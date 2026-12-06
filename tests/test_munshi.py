@@ -122,6 +122,20 @@ class Bookkeeping(unittest.TestCase):
         dec, qs = decide_bank_lines([self.line(0, "UPI CR RAVI@okbank 1234567890", credit=50000)], [], [], Memory(), {})
         self.assertEqual(qs[0]["kind"], "UNEXPLAINED_RECEIPT")
 
+    def test_payee_ending_in_and_co_is_a_business_so_missing_bill_is_asked(self):
+        dec, qs = decide_bank_lines([self.line(0, "NEFT DR-EVEREST & CO-ADV", debit=12800)], [], [], Memory(), {})
+        self.assertEqual(qs[0]["kind"], "MISSING_BILL")
+
+    def test_learned_supplier_rule_never_skips_the_bill_check(self):
+        # Regression (v2 held-out): once a person had placed a supplier, later advances were booked silently.
+        mem = Memory()
+        mem.learn("NEFT DR-EVEREST TRADING-ADV", "2100")
+        dec, qs = decide_bank_lines([self.line(0, "NEFT DR-EVEREST TRADING-ADV", debit=5000)], [], [], mem, {})
+        self.assertEqual((qs[0]["kind"], dec[0]["account"]), ("MISSING_BILL", "2100"))
+        mem.learn("UPI CR EVEREST TRADING 1", "1300")
+        dec, qs = decide_bank_lines([self.line(0, "UPI CR EVEREST TRADING 1", credit=5000)], [], [], mem, {})
+        self.assertEqual(qs[0]["kind"], "UNEXPLAINED_RECEIPT")
+
     def test_merchant_key_formats(self):
         self.assertEqual(merchant_key("UPI/DR/1/ZESTO FOODS/okaxis"), "ZESTO FOODS")
         self.assertEqual(merchant_key("UPI-ZESTO FOODS-zesto@ybl-1-PAYMENT"), "ZESTO FOODS")

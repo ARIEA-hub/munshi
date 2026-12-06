@@ -22,6 +22,8 @@ STARTER_RULES = [
 ]
 PERSONAL_HINTS = r"SCHOOL FEES|JEWELL|HOLIDAY|RESORT|PERSONAL"
 LLM_CONFIDENCE_BAR = 0.85
+# Accounts that only a document can justify: supplier payments need a bill, customer receipts need an invoice.
+DOCUMENT_BACKED = {"2100", "1300"}
 
 
 def decide_bank_lines(lines, sales, bills, memory, answers, llm=None, business="small business", known_vendors=()):
@@ -112,6 +114,13 @@ def decide_bank_lines(lines, sales, bills, memory, answers, llm=None, business="
         if rule:
             done(rule, "starter rule"); continue
         learned = memory.rule_for(n)
+        if learned in DOCUMENT_BACKED and ln["debit"] > 0:
+            # A learned rule never skips a document check: money to a supplier with no matching bill still needs the bill.
+            ask("MISSING_BILL", f"Paid {ln['debit']} to {merchant_key(n).title()} with no bill",
+                "Booked as an advance to the supplier. No input credit can be claimed until the bill arrives.", learned)
+            continue
+        if learned in DOCUMENT_BACKED:
+            learned = None  # a receipt must match an invoice, never a remembered habit
         if learned:
             done(learned, "learned from a person's earlier answer"); continue
         title = f"Where does '{merchant_key(n).title()}' go?"

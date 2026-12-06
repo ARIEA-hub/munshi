@@ -39,4 +39,5 @@ def name_key(name: str) -> str:
 
 
 def looks_like_business(narration: str) -> bool:
-    return bool(re.search(r"\b(PVT|LTD|LLP|ENTERPRISES|INDUSTRIES|SOLUTIONS|& CO|TRADERS)\b", narration.upper()))
+    # "&" is not a word character, so "& CO" needs its own pattern: \b(...& CO)\b never matches after a space.
+    return bool(re.search(r"\b(?:PVT|LTD|LLP|ENTERPRISES|INDUSTRIES|SOLUTIONS|TRADERS)\b|&\s*CO\b", narration.upper()))
