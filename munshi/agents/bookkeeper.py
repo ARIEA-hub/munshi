@@ -26,6 +26,13 @@ LLM_CONFIDENCE_BAR = 0.85
 DOCUMENT_BACKED = {"2100", "1300"}
 
 
+def names_in(keys, narration):
+    """Party names that appear in the narration as whole words, longest first. Whole words, because 'INDUS' is inside
+    'PINNACLE INDUSTRIES'; sorted, because set order changes between runs and the answer must not."""
+    hits = [k for k in keys if k and re.search(r"(?<![A-Z0-9])" + re.escape(k) + r"(?![A-Z0-9])", narration)]
+    return sorted(hits, key=lambda k: (-len(k), k))
+
+
 def decide_bank_lines(lines, sales, bills, memory, answers, llm=None, business="small business", known_vendors=()):
     """Return (decisions, questions). decisions[idx] = {account, ref, how, confident}."""
     decisions, questions = {}, []
@@ -43,7 +50,7 @@ def decide_bank_lines(lines, sales, bills, memory, answers, llm=None, business="
     for ln in lines:
         if ln["credit"] > 0:
             n = ln["narration"].upper()
-            cust = next((c for c in customers if c and c in n), None)
+            cust = next(iter(names_in(customers, n)), None)
             exact = [s for s in open_inv.values() if cust and name_key(s["customer"]) == cust and s["total"] == ln["credit"]]
             exact.sort(key=lambda s: s["invoice_no"].split("/")[-1] not in n)
             if exact:
@@ -71,7 +78,7 @@ def decide_bank_lines(lines, sales, bills, memory, answers, llm=None, business="
 
         # 1. receipts against sales invoices
         if ln["credit"] > 0 and not re.search(r"INT\.PD", n):
-            cust = next((c for c in customers if c and c in n), None)
+            cust = next(iter(names_in(customers, n)), None)
             if cust:
                 cands = [s for s in open_inv.values() if name_key(s["customer"]) == cust]
                 exact = [s for s in cands if s["total"] == ln["credit"]]
@@ -92,12 +99,16 @@ def decide_bank_lines(lines, sales, bills, memory, answers, llm=None, business="
 
         # 2. payments against purchase bills
         if ln["debit"] > 0 and "NEFT" in n and not re.search(r"\bRENT\b|\bSALARY\b", n):
-            vk = next((k for k in vendor_keys if k and k in n), None)
-            if vk:
-                cands = bill_by_vendor.get(vk, [])
+            found = names_in(vendor_keys, n)
+            vk = found[0] if found else None
+            hit = []
+            for k in found:  # the supplier whose bill matches wins over a shorter name that happens to appear
+                cands = bill_by_vendor.get(k, [])
                 hit = [b for b in cands if b.get("invoice_no") and b["invoice_no"].upper() in n] or [b for b in cands if b.get("total") == ln["debit"]]
                 if hit:
-                    done("2100", "matched bill", ref=hit[0]["invoice_no"]); hit[0]["paid_line"] = ln["idx"]; continue
+                    break
+            if hit:
+                done("2100", "matched bill", ref=hit[0]["invoice_no"]); hit[0]["paid_line"] = ln["idx"]; continue
             if vk or looks_like_business(n):
                 ask("MISSING_BILL", f"Paid {ln['debit']} to {merchant_key(n).title()} with no bill",
                     "Booked as an advance to the supplier. No input credit can be claimed until the bill arrives.", "2100")

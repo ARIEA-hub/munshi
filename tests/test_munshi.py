@@ -136,6 +136,13 @@ class Bookkeeping(unittest.TestCase):
         dec, qs = decide_bank_lines([self.line(0, "UPI CR EVEREST TRADING 1", credit=5000)], [], [], mem, {})
         self.assertEqual(qs[0]["kind"], "UNEXPLAINED_RECEIPT")
 
+    def test_a_short_supplier_name_inside_a_longer_one_does_not_steal_the_payment(self):
+        # Regression: 'INDUS' (Indus LLP) is inside 'PINNACLE INDUSTRIES'; set order used to decide which won.
+        bill = {"vendor": "Pinnacle Industries", "invoice_no": "LX-9265", "total": D("30090.00"), "file": "b1", "duplicate": False}
+        dec, qs = decide_bank_lines([self.line(0, "NEFT DR-PINNACLE INDUSTRIES-LX-9265", debit="30090.00")], [], [bill], Memory(), {},
+                                    known_vendors=["Indus Llp", "Pinnacle Industries"])
+        self.assertEqual((dec[0]["how"], dec[0]["ref"], qs), ("matched bill", "LX-9265", []))
+
     def test_merchant_key_formats(self):
         self.assertEqual(merchant_key("UPI/DR/1/ZESTO FOODS/okaxis"), "ZESTO FOODS")
         self.assertEqual(merchant_key("UPI-ZESTO FOODS-zesto@ybl-1-PAYMENT"), "ZESTO FOODS")
