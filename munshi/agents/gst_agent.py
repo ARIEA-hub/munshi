@@ -13,6 +13,9 @@ from .common import question
 
 NAME = "GST"
 
+# When a bill's description is lost (a cropped photo), the supplier's own name often says what it sells.
+VENDOR_NAME_HINTS = [(r"cater|food|restaurant|kitchen|tiffin|meals|canteen", "6600"),
+                     (r"software|cloud|hosting|saas", "6400")]
 ACCOUNT_HINTS = [("cater|lunch|food|meal", "6600"), ("software|licence|license|subscription", "6400"),
                  ("professional|services|design|development|consult", "6800"), ("goods|challan|items|material", "5100")]
 
@@ -32,10 +35,13 @@ def classify_bills(bills, gstr2b, memory, cid, period, answers):
             b["missing"] = []
             b["arithmetic_ok"] = b["taxable"] + sum(b[h] for h in HEADS) == b["total"]
         desc = (b.get("description") or "").lower()
-        b["account"] = b.get("account") or next((acc for pat, acc in ACCOUNT_HINTS if re.search(pat, desc)), None) \
-            or vendor_acc.get(b.get("gstin") or "")
-        if not b["account"] and "account" not in b["missing"]:
-            b["missing"] = b["missing"] + ["account"]
+        cat = answers.get(f"BILL_CATEGORY:{b['file']}")
+        b["account"], b["account_from"] = next(((acc, how) for acc, how in [
+            (b.get("account"), "keyed in"), (cat, "a person"),
+            (next((acc for pat, acc in ACCOUNT_HINTS if re.search(pat, desc)), None), "description"),
+            (vendor_acc.get(b.get("gstin") or ""), "this supplier's earlier bills"),
+            (next((acc for pat, acc in VENDOR_NAME_HINTS if re.search(pat, (b.get("vendor") or "").lower())), None), "supplier name")]
+            if acc), (None, None))
         if b["missing"] or not b["arithmetic_ok"]:
             q = question("EXTRACTION_FAILED", b["file"], f"Could not read {b['file']} reliably",
                          f"Missing: {', '.join(b['missing']) or 'none'}; totals add up: {b['arithmetic_ok']}. A person should key it in.", NAME, ref=b["file"])
@@ -43,7 +49,8 @@ def classify_bills(bills, gstr2b, memory, cid, period, answers):
                 q["status"], q["answer"] = "answered", "keyed in"
             questions.append(q); b["itc"] = "HOLD"; b["account"] = b["account"] or "6900"; b["duplicate"] = False
             continue
-        vendor_acc[b["gstin"]] = b["account"]
+        if b["account"]:
+            vendor_acc[b["gstin"]] = b["account"]
         key = (b["gstin"], b["invoice_no"])
         earlier = memory.bill_seen(cid, *key)
         if key in seen_now or (earlier and earlier != period):
@@ -54,7 +61,20 @@ def classify_bills(bills, gstr2b, memory, cid, period, answers):
         b["duplicate"] = False
         seen_now.add(key)
         tax = {h: b[h] for h in HEADS}
-        if b["account"] in BLOCKED_ITC_ACCOUNTS:
+        if not b["account"]:
+            # Everything else on the bill was read, so every other check still runs; only the category waits for a person.
+            questions.append(question("BILL_CATEGORY", b["file"], f"What did {b['vendor']} supply on bill {b['invoice_no']}?",
+                                      "The description is missing from the photo. Credit is held until we know it isn't a blocked item (s.17(5)).",
+                                      NAME, ref=b["invoice_no"], amount=sum(tax.values())))
+            b["account"], b["itc"] = "6900", "HOLD"
+            r = in_2b.get(key)
+            if not gstin_valid(b["gstin"]):
+                questions.append(question("INVALID_GSTIN", b["file"], f"Supplier GSTIN on bill {b['invoice_no']} is not valid: {b['gstin']}",
+                                          "The check digit fails. Credit is held until the supplier issues a corrected bill.", NAME, ref=b["invoice_no"], amount=sum(tax.values())))
+            elif not (r and all(r[h] == b[h] for h in HEADS) and r["taxable"] == b["taxable"]):
+                questions.append(question("NOT_IN_GSTR2B", b["file"], f"{b['vendor']} has not reported bill {b['invoice_no']} in GSTR-2B",
+                                          "Credit can only be claimed once the supplier files, so it is held for now.", NAME, ref=b["invoice_no"], amount=sum(tax.values())))
+        elif b["account"] in BLOCKED_ITC_ACCOUNTS:
             b["itc"] = "BLOCKED"
         elif not gstin_valid(b["gstin"]):
             b["itc"] = "HOLD"

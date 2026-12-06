@@ -19,6 +19,8 @@ KINDS = {
     "NOT_IN_GSTR2B": (CLIENT, "info"),
     "DUPLICATE_BILL": (REVIEWER, "info"),
     "INPUT_PROBLEM": (REVIEWER, "acknowledge"),
+    "BILL_CATEGORY": (REVIEWER, "decide"),
+    "CLIENT_NOTE": (REVIEWER, "info"),
 }
 
 

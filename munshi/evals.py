@@ -33,6 +33,9 @@ def simulated_answer(q, truth):
     if q["kind"] == "EXTRACTION_FAILED":  # the reviewer types the bill in from the photo
         t = next((b for b in truth["bills"] if b["file"] == q["ref"]), None)
         return {k: t[k] for k in ("vendor", "gstin", "invoice_no", "date", "taxable", "igst", "cgst", "sgst", "total", "account")} if t else None
+    if q["kind"] == "BILL_CATEGORY":  # the reviewer looks at the photo and says what was bought
+        t = next((b for b in truth["bills"] if b["file"] == q["id"].split(":", 1)[1]), None)
+        return t["account"] if t else None
     if q["mode"] == "info" or q["kind"] == "INPUT_PROBLEM":
         return None
     if q["kind"] in ("UNKNOWN_CATEGORY", "PERSONAL_EXPENSE"):

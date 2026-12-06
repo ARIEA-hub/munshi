@@ -150,6 +150,41 @@ class Bookkeeping(unittest.TestCase):
         self.assertEqual(merchant_key("TO TRANSFER-NEFT*SBIN0000789*AB-12*LOTUS LLP"), "LOTUS LLP")
 
 
+class Bills(unittest.TestCase):
+    G = "27AAPFU0939F1Z" + rules.gstin_check_char("27AAPFU0939F1Z")
+
+    def bill(self, file, vendor, inv, desc="", taxable="1000.00", cgst="90.00", sgst="90.00"):
+        from munshi.agents.gst_agent import money
+        return {"file": file, "vendor": vendor, "gstin": self.G, "invoice_no": inv, "date": "2026-04-05", "description": desc,
+                "taxable": money(taxable), "igst": money(0), "cgst": money(cgst), "sgst": money(sgst),
+                "total": money(taxable) + money(cgst) + money(sgst), "missing": [], "arithmetic_ok": True}
+
+    def two_b(self, inv):
+        return [{"supplier_gstin": self.G, "invoice_no": inv, "taxable": D("1000.00"), "igst": D(0), "cgst": D("90.00"), "sgst": D("90.00")}]
+
+    def test_supplier_name_gives_the_category_when_the_description_is_lost(self):
+        from munshi.agents.gst_agent import classify_bills
+        b = self.bill("b1", "Annapurna Caterers", "AC-1")
+        classify_bills([b], self.two_b("AC-1"), Memory(), "C1", "2026-04", {})
+        self.assertEqual((b["account"], b["account_from"], b["itc"]), ("6600", "supplier name", "BLOCKED"))
+
+    def test_checks_still_run_when_only_the_category_is_missing(self):
+        from munshi.agents.gst_agent import classify_bills
+        a, copy = self.bill("b1", "Lotus Llp", "LX-1"), self.bill("b1_resent", "Lotus Llp", "LX-1")
+        qs = classify_bills([a, copy], [], Memory(), "C1", "2026-04", {})
+        kinds = sorted(q["kind"] for q in qs)
+        self.assertEqual(kinds, ["BILL_CATEGORY", "DUPLICATE_BILL", "NOT_IN_GSTR2B"])  # all found before any person
+        self.assertEqual((a["itc"], copy["duplicate"]), ("HOLD", True))
+        qs = classify_bills([self.bill("b1", "Lotus Llp", "LX-1")], self.two_b("LX-1"), Memory(), "C1", "2026-04", {"BILL_CATEGORY:b1": "6800"})
+        self.assertEqual([q["kind"] for q in qs], [])  # answered once, the bill is eligible
+
+    def test_a_resent_bill_is_claimed_once(self):
+        from munshi.agents.gst_agent import classify_bills, gstr3b
+        bills = [self.bill("bill_01.txt", "Lotus Llp", "LX-9", "design services"), self.bill("bill_02_resent.txt", "Lotus Llp", "LX-9", "design services")]
+        classify_bills(bills, self.two_b("LX-9"), Memory(), "C1", "2026-04", {})
+        self.assertEqual(gstr3b([], bills)["4(A)(5) all other ITC (in GSTR-2B)"], {"igst": "0.00", "cgst": "90.00", "sgst": "90.00"})
+
+
 class EndToEnd(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
