@@ -19,7 +19,7 @@ People appear only where judgment is needed. Each such decision is routed to the
 |---|---|
 | **The bottleneck** | 1.67 crore active GST taxpayers ([GSTN, June 2026](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026630905501.pdf)) and about 1.6 lakh chartered accountants in practice ([ICAI](https://www.jurishour.in/columns/india-has-around-4-23-lakh-active-ca/)). That's roughly 100 businesses per practising CA, every month. |
 | **What Munshi does** | Closes a client's month in **0.02 s**. **90%** of bank lines are booked with no person, **0** of those were booked wrong, and GST payable is **exact to the rupee in 100%** of held-out client-months. |
-| **What people do** | **3.3** decisions per client-month. Most are facts only the client knows (*"was this ₹40,000 your own money or a sale?"*); 0.2 go to the firm's reviewer. |
+| **What people do** | **3.1** decisions per client-month. Most are facts only the client knows (*"was this ₹40,000 your own money or a sale?"*); 0.2 go to the firm's reviewer. |
 | **Safety** | Agents cannot pay, file or message a client; a person approves each of those. Text is masked before any model call. Every action goes into a hash-chained audit trail. When unsure, Munshi holds credit and **never under-states tax**: 0 of 120 held-out months. |
 
 All data is synthetic: fictional businesses, made-up GSTINs with valid checksums. No real person's data is used anywhere.
@@ -52,7 +52,7 @@ In the app:
 Other commands:
 
 ```bash
-python -m unittest discover -s tests -v                    # 22 tests: rules, guardrails, parsing, regressions, end to end
+python -m unittest discover -s tests -v                    # 26 tests: rules, guardrails, parsing, regressions, end to end
 python -m munshi.synth --out data/mine --clients 10 --seed 1 [--hard]   # make your own fictional clients
 python -m munshi.evals --data data/test                    # reproduce the numbers below
 ```
@@ -116,7 +116,7 @@ Money math is never done by the model. Every published number was produced **off
 
 **Why most of it isn't an LLM.** Tax math and set-off order are law, so they are deterministic code with tests. LLMs handle language, which is the ambiguity in bank narrations and the client letter. A model that is "usually right" about GST is a liability; a rule plus a question to a person is not.
 
-**Learning.** When a person answers *"NETVISTA FIBRE is internet (6310)"*, the firm stores the rule, and every client benefits from then on, because merchant categories aren't private. Category questions per client-month fall from 2.65 (without learning) to 0.5 in month 1 and to **0** by month 3 (held-out clean set).
+**Learning.** When a person answers *"NETVISTA FIBRE is internet (6310)"*, the firm stores the rule, and every client benefits from then on, because merchant categories aren't private. Category questions per client-month: 2.95 in month 1 without learning; with learning 0.25 in month 1 and 0.15 by month 3 (held-out clean set).
 
 ## Guardrails (`munshi/guardrails.py`)
 
@@ -148,32 +148,34 @@ The generator (`munshi/synth.py`) creates fictional businesses (agencies, trader
 - **Development** used seeds 7 and 8.
 - **Held-out test sets** use seeds the code never saw while it was being built: 20 clients × 3 months each, clean and **hard**. The hard set adds other banks' statement formats, merchants no rule knows, and OCR damage on bills (dropped lines, misread letters).
 
-### Results (held-out, v3: `reports/eval-test.md`, `reports/eval-test-hard.md`)
+### Results (held-out, v4: `reports/eval-test.md`, `reports/eval-test-hard.md`)
 
 | Metric | Clean papers | Hard papers |
 |---|---:|---:|
-| Client-months / bank lines | 60 / 1,505 | 60 / 1,468 |
-| Bank lines booked with **no person** | **90.4%** (80.0% without learning) | **89.6%** (75.5% without learning) |
+| Client-months / bank lines | 60 / 1,497 | 60 / 1,501 |
+| Bank lines booked with **no person** | **90.6%** (81.8% without learning) | **90.1%** (75.6% without learning) |
 | ...of those, booked **wrong** (false-auto) | **0.0%** | **0.0%** |
-| Planted problems found, before any person | **100%** | 85.7% |
-| Planted problems found, after people answered | **100%** | **100%** |
-| Alarms that were real (precision) | 100% | 100% |
-| Bill fields read correctly | 100% | 99.3% |
-| GST payable exact to the rupee, **before any person** | **100%** | 53.3% |
+| Planted problems found, before any person | **99.6%** | **93.6%** |
+| Planted problems found, after people answered | 99.6% | **100%** |
+| Alarms that were real (precision) | 99.6% | 99.6% |
+| Bill fields read correctly | 100% | 99.5% |
+| GST payable exact to the rupee, **before any person** | **100%** | 58.3% |
 | ...months where tax came out **too low** (unsafe) | **0** | **0** |
 | GST payable exact to the rupee, after people answered | 100% | 100% |
 | Books balance / partner checks pass | 100% / 100% | 100% / 100% |
-| Decisions for people per client-month | **3.3** (5.9 without learning) | 4.4 (7.9 without learning) |
+| Decisions for people per client-month | **3.1** (5.3 without learning) | 3.8 (7.4 without learning) |
 | ...for the firm reviewer | 0.2 | 1.5 |
 | Time per client-month | 0.01 s | 0.01 s |
 
 ### What went wrong, and what we did about it
 
 - **v1 held-out run** (`reports/v1-heldout/`) found a real bug. When a customer with two open invoices paid one short *before* paying the other in full, the matcher paired the short payment with the wrong invoice, and the full payment then looked unexplained. That cost 4.4% precision. We fixed it (exact matches first across the month), left the v1 numbers in the repo, and **re-validated on fresh seeds (44, 45)** rather than re-scoring the set we had already seen (`reports/v2-heldout/`).
-- **Hard papers, before people:** GST was exact in only 53% of months. The cause is bills whose description line was lost in the photo: Munshi won't guess what was bought, so it holds the credit and asks the reviewer to key the bill in. The tax is overstated until then, never understated, and after people answer it's 100%.
+- **Hard papers, before people:** GST is exact in 58% of months (v4; 53% in v3). The cause is bills whose description line was lost in the photo: Munshi won't guess what was bought, so it holds the credit and asks the reviewer to key the bill in. The tax is overstated until then, never understated, and after people answer it's 100%.
 - **v2 held-out run** (`reports/v2-heldout/`) missed 3 of 31 "payment with no bill" cases. Root cause: the *is this payee a business?* check didn't recognise names ending in "& Co". The first such advance went to the reviewer as a category question, the firm learned "Everest & Co → supplier account", and it then booked later advances silently without asking for the bill. **Learning masked a check.** We fixed both parts: "& Co" is recognised, and a learned rule for a supplier or customer account can never skip the document check.
 - **Fixing that surfaced an older bug.** Supplier names were matched as substrings, so "INDUS" (Indus LLP) matched inside "PINNACLE INDUSTRIES", and which name won depended on Python's randomised set order. Results could therefore differ between runs. Matching is now whole-word, longest name first, and a name with a matching bill wins. Results are now identical under different hash seeds.
 - **v3, on fresh seeds (46, 47) never seen before:** the clean set has **zero misses of any kind**: every planted problem found, no false alarms, GST exact every month. Each fix has a regression test.
+
+- **v4, fresh seeds (48, 49):** a bill whose description was lost used to stop *every* check on it. Now the duplicate, GSTIN and GSTR-2B checks still run, the category comes from the supplier's earlier bills or its name ("Annapurna **Caterers**"), and only if both fail is the reviewer asked one question. Hard-paper problems found before any person rose from 85.7% to **93.6%**, GST exact before any person from 53% to 58%, still with zero wrong bookings and zero understated months. The client's covering note is now shown to the reviewer and never acted on, tested with a note that asks for unsafe actions. One clean-set miss remains: a customer with two open invoices paid one short by an amount close to both, so the short payment was matched to the wrong one. It is flagged either way, but against the wrong invoice.
 
 ### Limits (honest)
 
@@ -188,7 +190,7 @@ The generator (`munshi/synth.py`) creates fictional businesses (agencies, trader
 ## Company potential
 
 - **Who pays:** India's small GST-registered businesses (traders, agencies, shops), who today pay a local accountant, file late, or both. Late GSTR-3B attracts a late fee per day and 18% interest on late tax.
-- **Why it can be cheaper and faster:** one partner and one reviewer handle the judgment for many clients. People time is about 3.3 short decisions per client-month, and the work is done in seconds, not at month-end crunch.
+- **Why it can be cheaper and faster:** one partner and one reviewer handle the judgment for many clients. People time is about 3.1 short decisions per client-month, and the work is done in seconds, not at month-end crunch.
 - **Moat:** the firm memory. Every answer anywhere makes every client's next month need fewer people. The audit trail and conservative policy are what make a partner willing to sign.
 - **Next:** GSTR-1 and TDS returns, bank feeds through the Account Aggregator framework, WhatsApp intake of bill photos, more Indian languages in the client letter, then insurance claims and payroll on the same agent-firm pattern.
 
@@ -206,7 +208,7 @@ munshi/
   evals.py         scoring against the answer key
   server.py        web app (standard library only)
 static/index.html  the dashboard
-tests/             22 unit, regression and end-to-end tests
+tests/             26 unit, regression and end-to-end tests
 data/test*         held-out datasets (fictional), reports/ their scores
 docs/              pitch deck, demo script, architecture notes
 ```
