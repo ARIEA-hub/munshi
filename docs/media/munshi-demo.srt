@@ -1,0 +1,128 @@
+1
+00:00:00,000 --> 00:00:00,990
+Meet Munshi.
+
+2
+00:00:00,990 --> 00:00:07,100
+Not a tool for accountants, but the accounting firm itself, run by agents.
+
+3
+00:00:07,100 --> 00:00:12,054
+Our entry for the Agents track: A2, the full-stack AI firm.
+
+4
+00:00:12,804 --> 00:00:19,836
+India has 1.67 crore GST taxpayers, and about 1.6 lakh practising chartered accountants.
+
+5
+00:00:19,836 --> 00:00:23,831
+That is a hundred businesses per CA, every month.
+
+6
+00:00:24,582 --> 00:00:27,233
+So Munshi delivers the finished service.
+
+7
+00:00:27,233 --> 00:00:32,272
+Agents do the whole job, and people only make the calls that need judgment.
+
+8
+00:00:33,022 --> 00:00:40,818
+This is the real app, on a held-out test set: twenty fictional businesses the code never saw.
+
+9
+00:00:40,818 --> 00:00:45,093
+Bank statements, invoices, bill photos and GSTR-2B.
+
+10
+00:00:45,093 --> 00:00:50,374
+One click, and all 60 client-months are closed in 2.5 seconds.
+
+11
+00:00:51,124 --> 00:01:01,553
+Seven agents do the whole month: intake, GST checks, bookkeeping, TDS, the return, double-entry books, a partner review, and the client letter.
+
+12
+00:01:02,303 --> 00:01:06,339
+Only judgment reaches people, routed to whoever can answer.
+
+13
+00:01:06,339 --> 00:01:08,733
+The reviewer places a new merchant.
+
+14
+00:01:08,733 --> 00:01:12,495
+The client explains money that came in with no invoice.
+
+15
+00:01:12,495 --> 00:01:16,325
+And the partner decides on TDS that was never deducted.
+
+16
+00:01:17,075 --> 00:01:20,984
+Answers take seconds, and every answer teaches the firm.
+
+17
+00:01:20,984 --> 00:01:28,174
+Next month, the same merchant is booked automatically, marked: learned from a person's earlier answer.
+
+18
+00:01:28,924 --> 00:01:34,075
+Tax math is tested code, never a language model, and it follows the legal set-off order.
+
+19
+00:01:34,825 --> 00:01:41,965
+Every bill is checked against GSTR-2B, the GSTIN checksum, blocked credits, and duplicates.
+
+20
+00:01:41,965 --> 00:01:46,672
+When in doubt, credit is held, so tax is never understated.
+
+21
+00:01:47,422 --> 00:01:50,973
+The books balance, and a partner agent runs seven review checks.
+
+22
+00:01:51,723 --> 00:01:54,992
+No agent can send a message, pay, or file.
+
+23
+00:01:54,992 --> 00:01:58,572
+A person approves, and the partner signs off.
+
+24
+00:01:59,322 --> 00:02:05,568
+Every action is hash-chained, so tampering shows, and private details are masked before any model sees them.
+
+25
+00:02:06,318 --> 00:02:17,212
+And it is measured: 26 automated tests, and an evaluation that replays every client against a hidden answer key, with nine kinds of planted problems.
+
+26
+00:02:17,962 --> 00:02:30,142
+On clean held-out papers: 91 percent of bank lines booked with no person, none wrong, 99.6 percent of planted problems found, and GST exact in every month.
+
+27
+00:02:30,142 --> 00:02:33,757
+On damaged papers, tax was never understated.
+
+28
+00:02:34,507 --> 00:02:36,965
+Every test run found real bugs.
+
+29
+00:02:36,965 --> 00:02:42,198
+We fixed them, kept the old reports, and re-tested on fresh data.
+
+30
+00:02:42,948 --> 00:02:47,881
+Plain Python, no setup, Claude optional, every number reproducible.
+
+31
+00:02:47,881 --> 00:02:51,782
+A firm whose cost per client falls with every client.
+
+32
+00:02:51,782 --> 00:02:56,567
+The papers come in, the return goes out, and people only decide.
+
