@@ -1,0 +1,11 @@
+TAX INVOICE
+LOTUS SOLUTIONS
+GST No : 07HYJKS7473L1ZM
+Bill # KZ-7055   Date: 08.05.2026
+Bill to: Sahyadri Hardware Traders  GSTIN 33IEHNZ7833J1ZS
+
+Taxable value      59,100.00
+IGST                10,638.00
+Total       69,738.00
+
+Thank you for your business

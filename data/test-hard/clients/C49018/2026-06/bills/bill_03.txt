@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GST No: 29YBCZL8334W1ZE
+Bill # QZ-5643   Date: 13/06/2026
+Bill to: Malabar Boutique  GSTIN 29BAZHJ2161E4ZS
+
+Taxable value      72,500.00
+CGST                6,525.00
+SGST                6525.00
+Amount Payable       Rs. 85,550.00
+
+Thank you for your business

@@ -1,0 +1,291 @@
+{
+ "client": "C49018",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/654096698094/FUEL STATION/ybl",
+   "debit": "5400.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 6098904",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "POS 43757735XXXX5910 DESIGNHUB ANNUAL",
+   "debit": "2990.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "NEFT DR-MERIDIAN SOLUTIONS-ADV",
+   "debit": "33500.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N3841330*MERIDIAN ENTERPRISES",
+   "debit": "0.00",
+   "credit": "27300.00",
+   "account": "1300",
+   "ref": "018/26-27/117",
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "UPI/DR/736842313723/ST XAVIERS SCHOOL FEES/okhdfc",
+   "debit": "10500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "NEFT CR-UTIB0008338-GARUDA ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "108150.00",
+   "account": "1300",
+   "ref": "018/26-27/118",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI/DR/909063282394/ZOOMLINE ISP/ybl",
+   "debit": "8520.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "ATM WDL 653318 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N6132178*DHRUVA ENTERPRISES",
+   "debit": "0.00",
+   "credit": "177975.00",
+   "account": "1300",
+   "ref": "018/26-27/116",
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "GST CHALLAN CPIN 17724582738718",
+   "debit": "11470.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "POS 46010007XXXX1624 MSEDCL BILL PAY",
+   "debit": "4210.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "NEFT DR-CRESCENT & CO-YY-3127",
+   "debit": "101834.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YY-3127",
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "UPI/DR/201486305038/METRO SMART CARD TOPUP/okaxis",
+   "debit": "5950.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI-ZESTO FOODS-zesto@paytm-529965116082-PAYMENT FROM PHONE",
+   "debit": "2700.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*QZ-5643*PIXELFORGE SOFTWARE",
+   "debit": "85550.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QZ-5643",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1382.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 3826",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 6534",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 4159",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 6487",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Crescent & Co",
+   "gstin": "07LJVVN9026Q5ZC",
+   "invoice_no": "CW-9867",
+   "date": "2026-06-22",
+   "taxable": "78900.00",
+   "igst": "14202.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "93102.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Crescent & Co",
+   "gstin": "07LJVVN9026Q5ZC",
+   "invoice_no": "YY-3127",
+   "date": "2026-06-08",
+   "taxable": "86300.00",
+   "igst": "15534.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "101834.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29YBCZL8334W1ZE",
+   "invoice_no": "QZ-5643",
+   "date": "2026-06-13",
+   "taxable": "72500.00",
+   "igst": "0.00",
+   "cgst": "6525.00",
+   "sgst": "6525.00",
+   "total": "85550.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "MISSING_BILL",
+   "amount": "33500.00",
+   "vendor": "Meridian Solutions"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "10500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "7525.00",
+   "cgst": "8187.50",
+   "sgst": "8187.50"
+  },
+  "itc": {
+   "igst": "29736.00",
+   "cgst": "6525.00",
+   "sgst": "6525.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

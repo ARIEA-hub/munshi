@@ -1,0 +1,11 @@
+TAX INVOICE
+FALCON PVT LTD
+GSTIN/UIN: 07JETCU3425M9Z0
+Invoice No GM-8841   Date: 01.05.2026
+Bill to: Shivalik Hardware Traders  GSTIN 33INPEX7208V3Z3
+
+Taxable value      Rs. 87,500.00
+IGST                Rs. 15,750.00
+Total       103,250.00
+
+Thank you for your business

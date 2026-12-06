@@ -1,0 +1,12 @@
+INVOICE
+JASMINE & CO
+GST No: 07IMIWM6065U4ZD
+Bill # ZJ-3082   Date: 15-Apr-26
+Bill to: Coromandel Fabrics  GSTIN 29PZTCP6195S1Z1
+
+Description: Goods as per challan (assorted items)
+Taxable value      32900.00
+IGST                5922.00
+Total       38822.00
+
+Thank you for your business

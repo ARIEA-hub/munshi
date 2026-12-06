@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GST No: 29LOSKK8097D2Z5
+Inv No. WC-3079   Date: 12-May-26
+Bill to: Kosi Ethnic Wear  GSTIN 33LBAQC7257F4ZN
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      70,800.00
+IGST                12,744.00
+Tota1       83544.00
+
+Thank you for your business

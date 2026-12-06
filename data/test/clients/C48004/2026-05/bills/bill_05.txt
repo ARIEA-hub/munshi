@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN/UIN: 27JXKHS8645A8Z6
+Bill # UH-2960   Date: 01/05/2026
+Bill to: Tungabhadra Creative Labs  GSTIN 27DSZVQ9771H4Z1
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      4,050.00
+CGST                Rs. 101.25
+SGST                101.25
+Grand Total       4,252.50
+
+Thank you for your business

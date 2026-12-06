@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "002/26-27/114",
+  "date": "2026-05-07",
+  "customer": "Everest & Co",
+  "customer_gstin": "27LZCGH7566Y6Z8",
+  "place_of_supply": "27",
+  "taxable": "71000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "6390.00",
+  "sgst": "6390.00",
+  "total": "83780.00"
+ },
+ {
+  "invoice_no": "002/26-27/115",
+  "date": "2026-05-14",
+  "customer": "Apex & Co",
+  "customer_gstin": "07EYBIU8206S8ZP",
+  "place_of_supply": "07",
+  "taxable": "65500.00",
+  "rate": "18",
+  "igst": "11790.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "77290.00"
+ },
+ {
+  "invoice_no": "002/26-27/116",
+  "date": "2026-05-19",
+  "customer": "Apex & Co",
+  "customer_gstin": "07EYBIU8206S8ZP",
+  "place_of_supply": "07",
+  "taxable": "164000.00",
+  "rate": "18",
+  "igst": "29520.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "193520.00"
+ },
+ {
+  "invoice_no": "002/26-27/117",
+  "date": "2026-05-06",
+  "customer": "Dhruva & Co",
+  "customer_gstin": "24ZKBGO1514D9ZG",
+  "place_of_supply": "24",
+  "taxable": "33000.00",
+  "rate": "18",
+  "igst": "5940.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "38940.00"
+ },
+ {
+  "invoice_no": "002/26-27/118",
+  "date": "2026-05-14",
+  "customer": "Tulip Solutions",
+  "customer_gstin": "36XBEAR1530S2ZE",
+  "place_of_supply": "36",
+  "taxable": "91500.00",
+  "rate": "18",
+  "igst": "16470.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "107970.00"
+ },
+ {
+  "invoice_no": "002/26-27/119",
+  "date": "2026-05-04",
+  "customer": "Tulip Solutions",
+  "customer_gstin": "36XBEAR1530S2ZE",
+  "place_of_supply": "36",
+  "taxable": "52500.00",
+  "rate": "18",
+  "igst": "9450.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "61950.00"
+ }
+]

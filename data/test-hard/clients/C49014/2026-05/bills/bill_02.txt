@@ -1,0 +1,13 @@
+Tax Inv0ice
+APEX & CO
+GSTIN/UIN : 27VVPQD4256V5ZU
+Inv No. KR-4728   Date: 20/05/2026
+Bill to: Deccan Electricals  GSTIN 27AKMSA6612R2ZI
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 23,000.00
+CGST                2070.00
+SGST                2,070.00
+Total       27,140.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN: 33QSESP3627J6ZX
+Bill # DP-9493   Date: 06-Jun-26
+Bill t0: Kosi Ethnic Wear  GSTIN 33LBAQC7257F4ZN
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 7,150.00
+CGST                Rs. 178.75
+SGST                178.75
+Total       Rs. 7,507.50
+
+Thank you for your business

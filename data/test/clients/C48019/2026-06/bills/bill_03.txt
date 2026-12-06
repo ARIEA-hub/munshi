@@ -1,0 +1,12 @@
+Tax Invoice
+JASMINE SOLUTIONS
+GSTIN: 24VDOTG0164N6ZH
+Tax Invoice No: AT-6820   Date: 01/06/2026
+Bill to: Mahanadi Digital Works  GSTIN 29WFPZA1517P9ZP
+
+Description: Professional services - design / development work
+Taxable value      Rs. 18,100.00
+IGST                Rs. 3,258.00
+Amount Payable       21,358.00
+
+Thank you for your business

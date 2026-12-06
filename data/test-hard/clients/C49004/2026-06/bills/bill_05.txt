@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29ARNLO6341T1Z0
+Bill # VO-1003   Date: 04-Jun-26
+Bill to: Godavari Digital Works  GSTIN 27CKUBR4895S3Z6
+
+Description: Annua1 software licence - PixelForge Pro
+Taxable value      Rs. 62,900.00
+IGST                11322.00
+Grand Total       74222.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+Tax Invoice
+ORCHID & CO
+GSTIN/UIN: 29WRPDF9046G3ZD
+Inv No. MM-3839   Date: 02/06/2026
+Bill to: Aravali Fabrics  GSTIN 29EJKOX2182B6ZR
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 53,700.00
+CGST                4833.00
+SGST                Rs. 4,833.00
+Amount Payable       63366.00
+
+Thank you for your business

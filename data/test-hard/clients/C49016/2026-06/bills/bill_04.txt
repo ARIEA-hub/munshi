@@ -1,0 +1,12 @@
+TAX INVOICE
+EVEREST ENTERPRISES
+GSTIN/UIN: 24QOEUY2043P9ZK
+Tax Invoice No: HW-1774   Date: 22/06/2026
+Bill to: Vindhya Digital Works  GSTIN 27CNSSC2641R5Z2
+
+Description: Professional services - design / development work
+Taxable value      16300.00
+IGST                2,934.00
+Am0unt Payable       Rs. 19,234.00
+
+Thank y0u for your business

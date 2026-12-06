@@ -1,0 +1,13 @@
+TAX INVOICE
+BLUEFIN INDUSTRIES
+GSTIN/UIN: 33MUXTR0555W9ZK
+Inv N0. IC-6901   Date : 14.06.2026
+Bill to: Bhima Digital Works  GSTIN 33GZDQM5387M6ZI
+
+Description: Professiona1 services - design / development work
+Taxable value      9,700.00
+CGST                873.00
+SGST                Rs. 873.00
+Total       11,446.00
+
+Thank you for your business

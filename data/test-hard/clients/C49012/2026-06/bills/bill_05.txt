@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GST No: 29NMXOM4281L9ZI
+Inv0ice No BO-6780   Date : 04/06/2026
+Bill to: Aravali Ethnic Wear  GSTIN 33WRJST6128V9ZR
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      33800.00
+IGST                6,084.00
+Grand Total       39884.00
+
+Thank y0u for your business

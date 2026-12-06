@@ -1,0 +1,12 @@
+TAX INVOICE
+RIVERSIDE PVT LTD
+GSTIN/UIN: 24TXGOF5745P4ZI
+Tax Invoice No: FO-1338   Date: 05/05/2026
+Bill to: Pennar Hardware Traders  GSTIN 29PKBTJ5136G7ZG
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 18,400.00
+IGST                3312.00
+Total       21712.00
+
+Thank you for your business

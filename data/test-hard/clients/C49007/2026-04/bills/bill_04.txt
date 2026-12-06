@@ -1,0 +1,12 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN : 33KXQNU3445M9ZD
+Inv No. JH-3561   Date: 12-Apr-26
+Bill to: Bhima Digital Works  GSTIN 33GZDQM5387M6ZI
+
+Taxable value      3,700.00
+CGST                Rs. 92.50
+SGST                Rs. 92.50
+Total       3,885.00
+
+Thank you for your business

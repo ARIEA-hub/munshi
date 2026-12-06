@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "003/26-27/123",
+  "date": "2026-06-17",
+  "customer": "Kestrel Enterprises",
+  "customer_gstin": "27RCJWH3509G5ZS",
+  "place_of_supply": "27",
+  "taxable": "144500.00",
+  "rate": "5",
+  "igst": "7225.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "151725.00"
+ },
+ {
+  "invoice_no": "003/26-27/124",
+  "date": "2026-06-10",
+  "customer": "Kestrel Enterprises",
+  "customer_gstin": "27RCJWH3509G5ZS",
+  "place_of_supply": "27",
+  "taxable": "177500.00",
+  "rate": "5",
+  "igst": "8875.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "186375.00"
+ },
+ {
+  "invoice_no": "003/26-27/125",
+  "date": "2026-06-14",
+  "customer": "Tulip Solutions",
+  "customer_gstin": "24YEEAR3067T5ZV",
+  "place_of_supply": "24",
+  "taxable": "135000.00",
+  "rate": "5",
+  "igst": "6750.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "141750.00"
+ },
+ {
+  "invoice_no": "003/26-27/126",
+  "date": "2026-06-16",
+  "customer": "Orchid Pvt Ltd",
+  "customer_gstin": "33VQBFK1134W5ZG",
+  "place_of_supply": "33",
+  "taxable": "107000.00",
+  "rate": "5",
+  "igst": "5350.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "112350.00"
+ },
+ {
+  "invoice_no": "003/26-27/127",
+  "date": "2026-06-12",
+  "customer": "Orchid Pvt Ltd",
+  "customer_gstin": "33VQBFK1134W5ZG",
+  "place_of_supply": "33",
+  "taxable": "63000.00",
+  "rate": "5",
+  "igst": "3150.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "66150.00"
+ },
+ {
+  "invoice_no": "003/26-27/128",
+  "date": "2026-06-02",
+  "customer": "Kestrel Enterprises",
+  "customer_gstin": "27RCJWH3509G5ZS",
+  "place_of_supply": "27",
+  "taxable": "44500.00",
+  "rate": "5",
+  "igst": "2225.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "46725.00"
+ }
+]

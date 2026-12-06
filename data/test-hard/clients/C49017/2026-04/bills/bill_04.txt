@@ -1,0 +1,13 @@
+Tax Invoice
+KESTREL ENTERPRISES
+GST N0 : 29HSKZK6159V3ZM
+Tax Invoice No: RZ-6017   Date: 08.04.2026
+Bill to: Pennar Hardware Traders  GSTIN 29PKBTJ5136G7ZG
+
+Descripti0n : Goods as per challan (assorted items)
+Taxab1e value      Rs. 81,900.00
+CGST                7,371.00
+SGST                Rs. 7,371.00
+Grand Total       96642.00
+
+Thank y0u for your business

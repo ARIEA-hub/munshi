@@ -1,0 +1,424 @@
+{
+ "client": "C49004",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT VIKRAM 2744",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/984583004723/URJA DISCOM PORTAL/paytm",
+   "debit": "8060.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/774046062044/FUEL STATION/okaxis",
+   "debit": "5780.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 6086739",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N5289617*FALCON SOLUTIONS",
+   "debit": "0.00",
+   "credit": "207090.00",
+   "account": "1300",
+   "ref": "004/26-27/163",
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI-ACCOUNTS SOFTWARE ANNUAL-accounts@okaxis-414233785990-PAYMENT FROM PHONE",
+   "debit": "6440.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI/DR/194894962096/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "8770.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "NEFT CR-HDFC0007588-RIVERSIDE SOLUTIONS-INV 158",
+   "debit": "0.00",
+   "credit": "195290.00",
+   "account": "1300",
+   "ref": "004/26-27/158",
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*XM-9876*HORIZON & CO",
+   "debit": "52982.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XM-9876",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N9267220*KESTREL & CO",
+   "debit": "0.00",
+   "credit": "197650.00",
+   "account": "1300",
+   "ref": "004/26-27/161",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "NEFT DR-JASMINE INDUSTRIES-AF-5275",
+   "debit": "82010.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AF-5275",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-VO-1003",
+   "debit": "74222.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VO-1003",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT DR-HORIZON & CO-ADV",
+   "debit": "28700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "GST CHALLAN CPIN 55872491093519",
+   "debit": "98154.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "IMPS CR KESTREL & CO 879036",
+   "debit": "0.00",
+   "credit": "60132.80",
+   "account": "1300",
+   "ref": "004/26-27/159",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "POS 43728890XXXX9067 ZESTO FOODS",
+   "debit": "3580.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "UPI-TIFFIN WALA-tiffin@paytm-754581600209-PAYMENT FROM PHONE",
+   "debit": "4580.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "UPI/DR/643579962328/ACCOUNTS SOFTWARE ANNUAL/ybl",
+   "debit": "6730.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "IMPS CR MERIDIAN LLP 214649",
+   "debit": "0.00",
+   "credit": "178663.80",
+   "account": "1300",
+   "ref": "004/26-27/162",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "IMPS CR INDUS ENTERPRISES 216358",
+   "debit": "0.00",
+   "credit": "84635.50",
+   "account": "1300",
+   "ref": "004/26-27/160",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "ATM WDL 985192 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI/DR/544160570176/CITYCAB RIDES/okaxis",
+   "debit": "3580.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "UPI CR DEEPAK@okbank 7372128479",
+   "debit": "0.00",
+   "credit": "45000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2884.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 2170",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 5287",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 8037",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Everest LLP",
+   "gstin": "24YDIXC2322Y5ZZ",
+   "invoice_no": "CK-1113",
+   "date": "2026-06-01",
+   "taxable": "22200.00",
+   "igst": "3996.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "26196.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Horizon & Co",
+   "gstin": "07VGNJV4090G2ZN",
+   "invoice_no": "CS-5401",
+   "date": "2026-06-13",
+   "taxable": "48700.00",
+   "igst": "8766.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "57466.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Horizon & Co",
+   "gstin": "07VVSGZ3727C7Z0",
+   "invoice_no": "XM-9876",
+   "date": "2026-06-10",
+   "taxable": "44900.00",
+   "igst": "8082.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "52982.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Jasmine Industries",
+   "gstin": "07HJPMO9109B7ZW",
+   "invoice_no": "AF-5275",
+   "date": "2026-06-01",
+   "taxable": "69500.00",
+   "igst": "12510.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "82010.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29ARNLO6341T1Z0",
+   "invoice_no": "VO-1003",
+   "date": "2026-06-04",
+   "taxable": "62900.00",
+   "igst": "11322.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "74222.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "004/26-27/159"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "004/26-27/160"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "004/26-27/162"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "45000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "CS-5401"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "XM-9876"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "XM-9876"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "AF-5275"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "VO-1003"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "28700.00",
+   "vendor": "Horizon & Co"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "132300.00",
+   "cgst": "14895.00",
+   "sgst": "14895.00"
+  },
+  "itc": {
+   "igst": "16506.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "115794",
+   "cgst": "14895",
+   "sgst": "14895"
+  }
+ }
+}

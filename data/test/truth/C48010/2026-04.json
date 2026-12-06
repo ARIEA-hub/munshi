@@ -1,0 +1,279 @@
+{
+ "client": "C48010",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MRS S IYER-RENT APR26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 5568751",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "UPI/DR/594350736124/OFFICE CANTEEN/okaxis",
+   "debit": "2510.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "NEFT CR-HDFC0001546-CRESCENT & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "81420.00",
+   "account": "1300",
+   "ref": "010/26-27/145",
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "NEFT CR-HDFC0007712-CRESCENT & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "92040.00",
+   "account": "1300",
+   "ref": "010/26-27/147",
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "UPI/DR/581259269161/BESCOM BILLPAY/paytm",
+   "debit": "7260.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "NEFT DR-DHRUVA ENTERPRISES-UR-5608",
+   "debit": "79414.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UR-5608",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "NEFT DR-APEX ENTERPRISES-YC-6056",
+   "debit": "33276.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YC-6056",
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "UPI/DR/866478997714/PIXELFORGE PRO/ybl",
+   "debit": "5610.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "UPI/DR/144422402368/REDLINE TRAVELS/okaxis",
+   "debit": "410.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "UPI/DR/444532242346/URJA DISCOM PORTAL/ybl",
+   "debit": "1480.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "UPI/DR/529948800848/REDLINE TRAVELS/ybl",
+   "debit": "5740.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "IMPS CR CRESCENT & CO 820581",
+   "debit": "0.00",
+   "credit": "94824.80",
+   "account": "1300",
+   "ref": "010/26-27/149",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "NEFT CR-SBIN0009003-MERIDIAN PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "110920.00",
+   "account": "1300",
+   "ref": "010/26-27/148",
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "NEFT CR-SBIN0008801-CRESCENT & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "185850.00",
+   "account": "1300",
+   "ref": "010/26-27/146",
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "ATM WDL 573829 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "NEFT DR-PINNACLE PVT LTD-ADV",
+   "debit": "11400.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 7561",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 7682",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 4325",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 2787",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/559764896425/NETVISTA FIBRE/ybl",
+   "debit": "8880.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Dhruva Enterprises",
+   "gstin": "07AOPJY0420F7Z1",
+   "invoice_no": "UR-5608",
+   "date": "2026-04-18",
+   "taxable": "67300.00",
+   "igst": "12114.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "79414.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Apex Enterprises",
+   "gstin": "24HPZHK5308D7ZW",
+   "invoice_no": "YC-6056",
+   "date": "2026-04-13",
+   "taxable": "28200.00",
+   "igst": "5076.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "33276.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "010/26-27/149"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "UR-5608"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "11400.00",
+   "vendor": "Pinnacle Pvt Ltd"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "97830.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "17190.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "80640",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

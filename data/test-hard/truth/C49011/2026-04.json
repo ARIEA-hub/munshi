@@ -1,0 +1,316 @@
+{
+ "client": "C49011",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 7732247",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*ADV*ORCHID ENTERPRISES",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "ATM WDL 820612 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "UPI-SRI BALAJI FILLING STN-sri@okaxis-491505482897-PAYMENT FROM PHONE",
+   "debit": "5920.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "IMPS CR FALCON LLP 317554",
+   "debit": "0.00",
+   "credit": "118265.50",
+   "account": "1300",
+   "ref": "011/26-27/151",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-QB-1757",
+   "debit": "9607.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QB-1757",
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "UPI-CLOUDNEST HOSTING-cloudnest@paytm-176810675553-PAYMENT FROM PHONE",
+   "debit": "7930.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N4304800*INDUS ENTERPRISES",
+   "debit": "0.00",
+   "credit": "145140.00",
+   "account": "1300",
+   "ref": "011/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "UPI CR RAVI@okbank 8028151611",
+   "debit": "0.00",
+   "credit": "45000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "UPI/DR/593900834359/BESCOM BILLPAY/ybl",
+   "debit": "830.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "UPI/DR/588131359606/BESCOM BILLPAY/ybl",
+   "debit": "1860.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "UPI-WORKSUITE SUBSCRIPTION-worksuite@ybl-855812364634-PAYMENT FROM PHONE",
+   "debit": "1390.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "UPI/DR/514477518342/OFFICE CANTEEN/ybl",
+   "debit": "3840.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N9865541*MERIDIAN ENTERPRISES",
+   "debit": "0.00",
+   "credit": "73750.00",
+   "account": "1300",
+   "ref": "011/26-27/149",
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "UPI-OFFICE CANTEEN-office@ybl-652434629884-PAYMENT FROM PHONE",
+   "debit": "1290.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "NEFT DR-DHRUVA PVT LTD-AC-6779",
+   "debit": "53808.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AC-6779",
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "UPI-SKYLINK BROADBAND-skylink@paytm-595060308622-PAYMENT FROM PHONE",
+   "debit": "5550.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N6041240*INDUS ENTERPRISES",
+   "debit": "0.00",
+   "credit": "109740.00",
+   "account": "1300",
+   "ref": "011/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "UPI/DR/118194109894/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "3940.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 8276",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 6858",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Dhruva Pvt Ltd",
+   "gstin": "07TGTIR8926X1ZI",
+   "invoice_no": "IW-3734",
+   "date": "2026-04-10",
+   "taxable": "49100.00",
+   "igst": "8838.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "57938.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Dhruva Pvt Ltd",
+   "gstin": "07TGTIR8926X1ZI",
+   "invoice_no": "AC-6779",
+   "date": "2026-04-12",
+   "taxable": "45600.00",
+   "igst": "8208.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "53808.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33TXYXW1834O7ZB",
+   "invoice_no": "QB-1757",
+   "date": "2026-04-06",
+   "taxable": "9150.00",
+   "igst": "0.00",
+   "cgst": "228.75",
+   "sgst": "228.75",
+   "total": "9607.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "011/26-27/151"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "45000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "AC-6779"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "QB-1757"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "35000.00",
+   "vendor": "Orchid Enterprises"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "69120.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "8838.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "60282",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

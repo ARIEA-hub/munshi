@@ -1,0 +1,12 @@
+INVOICE
+QUARTZ ENTERPRISES
+GSTIN: 24TMAGB8841Y7Z7
+Tax Invoice No : ZN-7765   Date: 10.06.2026
+Bill to: Ganga Digital Works  GSTIN 33NWIRB4501E8ZM
+
+Description: Professional services - design / development work
+Taxable value      60,000.00
+IGST                10,800.00
+Total       70800.00
+
+Thank you for your business

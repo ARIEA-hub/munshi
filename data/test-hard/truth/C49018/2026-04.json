@@ -1,0 +1,412 @@
+{
+ "client": "C49018",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "UPI/DR/930540717555/TASKGRID INC/ybl",
+   "debit": "8380.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6670926",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*KK-1648*EVEREST PVT LTD",
+   "debit": "90270.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "KK-1648",
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "NEFT CR-HDFC0004310-GARUDA ENTERPRISES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "30975.00",
+   "account": "1300",
+   "ref": "018/26-27/108",
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "NEFT CR-ICIC0003206-GARUDA ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "34125.00",
+   "account": "1300",
+   "ref": "018/26-27/104",
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "NEFT CR-UTIB0008958-LOTUS LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "121275.00",
+   "account": "1300",
+   "ref": "018/26-27/105",
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "POS 49467007XXXX4203 URJA DISCOM PORTAL",
+   "debit": "1360.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N3341844*MERIDIAN ENTERPRISES",
+   "debit": "0.00",
+   "credit": "181650.00",
+   "account": "1300",
+   "ref": "018/26-27/107",
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-ZB-8902",
+   "debit": "11917.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZB-8902",
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "NEFT DR-CRESCENT & CO-FU-7724",
+   "debit": "78116.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FU-7724",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "UPI-ZOOMLINE ISP-zoomline@paytm-840702416468-PAYMENT FROM PHONE",
+   "debit": "8820.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "POS 48252281XXXX1873 HIGHWAY TOLL TAG RECHARGE",
+   "debit": "3230.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "POS 44395063XXXX3049 OFFICE CANTEEN",
+   "debit": "970.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT DR-PINNACLE & CO-XZ-7856",
+   "debit": "76700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XZ-7856",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "ATM WDL 282900 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "UPI/DR/915652521048/ST XAVIERS SCHOOL FEES/okhdfc",
+   "debit": "34000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "UPI/DR/106736747457/SHAKTI POWER CO/paytm",
+   "debit": "7450.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "POS 44644992XXXX5897 ANNAPURNA CATERERS DAILY",
+   "debit": "2710.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "UPI/DR/940580573861/TASKGRID INC/ybl",
+   "debit": "7400.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "NEFT DR-CRESCENT & CO-ADV",
+   "debit": "25800.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 3695",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 5962",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 6277",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 8275",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI CR RAVI@okbank 2291448466",
+   "debit": "0.00",
+   "credit": "54000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Crescent & Co",
+   "gstin": "07LJVVN9026Q5ZC",
+   "invoice_no": "FU-7724",
+   "date": "2026-04-15",
+   "taxable": "66200.00",
+   "igst": "11916.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "78116.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Everest Pvt Ltd",
+   "gstin": "29QIXWF1652T4ZA",
+   "invoice_no": "KK-1648",
+   "date": "2026-04-12",
+   "taxable": "76500.00",
+   "igst": "0.00",
+   "cgst": "6885.00",
+   "sgst": "6885.00",
+   "total": "90270.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Pinnacle & Co",
+   "gstin": "24JLCHS4711A9Z0",
+   "invoice_no": "XZ-7856",
+   "date": "2026-04-06",
+   "taxable": "65000.00",
+   "igst": "11700.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "76700.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Meridian Solutions",
+   "gstin": "29JWXSP6203J1Z0",
+   "invoice_no": "ST-7995",
+   "date": "2026-04-17",
+   "taxable": "28100.00",
+   "igst": "0.00",
+   "cgst": "2529.00",
+   "sgst": "2529.00",
+   "total": "33158.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29MQWDJ9545W4ZC",
+   "invoice_no": "ZB-8902",
+   "date": "2026-04-06",
+   "taxable": "11350.00",
+   "igst": "0.00",
+   "cgst": "283.75",
+   "sgst": "283.75",
+   "total": "11917.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06_resent.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29MQWDJ9545W4ZC",
+   "invoice_no": "ZB-8902",
+   "date": "2026-04-06",
+   "taxable": "11350.00",
+   "igst": "0.00",
+   "cgst": "283.75",
+   "sgst": "283.75",
+   "total": "11917.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "54000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "XZ-7856"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "ST-7995"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "ZB-8902"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "ZB-8902"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "25800.00",
+   "vendor": "Crescent & Co"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "34000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "19925.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "11916.00",
+   "cgst": "6885.00",
+   "sgst": "6885.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

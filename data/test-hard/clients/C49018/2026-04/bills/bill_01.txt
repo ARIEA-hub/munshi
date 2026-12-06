@@ -1,0 +1,12 @@
+INVOICE
+CRESCENT & CO
+GST No: 07LJVVN9026Q5ZC
+Tax Invoice No: FU-7724   Date: 15/04/2026
+Bill to: Malabar Boutique  GSTIN 29BAZHJ2161E4ZS
+
+Description : Goods as per challan (assorted items)
+Taxable value      Rs. 66,200.00
+IGST                11,916.00
+Grand Total       78116.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+Tax Inv0ice
+EVEREST LLP
+GSTIN: 07ONFKN0784R2Z0
+Invoice No FU-6552   Date : 07.04.2026
+Bill to: Saraswati Boutique  GSTIN 27QSYNO1606K8ZM
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 91,800.00
+IGST                Rs. 16,524.00
+Amount Payable       108324.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+INVOICE
+BLUEFIN ENTERPRISES
+GSTIN/UIN: 07BJDHM1080O1ZG
+Bill # JY-6194   Date: 08/04/2026
+Bill to: Vindhya Hardware Traders  GSTIN 29GMKEN1859A6ZA
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 42,200.00
+IGST                Rs. 7,596.00
+Grand Total       49,796.00
+
+Thank you for your business

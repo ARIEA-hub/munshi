@@ -1,0 +1,15 @@
+{
+ "gstin": "29JXCQY8181Q1ZW",
+ "period": "052026",
+ "b2b": [
+  {
+   "supplier_gstin": "29AGUEQ8157Z4ZY",
+   "invoice_no": "MT-2672",
+   "date": "2026-05-18",
+   "taxable": "42000.00",
+   "igst": "0.00",
+   "cgst": "3780.00",
+   "sgst": "3780.00"
+  }
+ ]
+}

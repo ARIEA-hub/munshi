@@ -1,0 +1,13 @@
+TAX INVOICE
+FALCON ENTERPRISES
+GSTIN/UIN: 27QPWJP3635B7ZC
+Invoice No JB-4077   Date : 05/04/2026
+Bill t0: Chambal Boutique  GSTIN 27EXPKL4469R2ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      26300.00
+CGST                2,367.00
+SGST                2,367.00
+Tota1       31034.00
+
+Thank you for your business

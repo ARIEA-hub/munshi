@@ -1,0 +1,13 @@
+INVOICE
+JASMINE & CO
+GSTIN/UIN: 33CXVBQ6133D9ZT
+Invoice No HA-3763   Date: 12/04/2026
+Bill to: Shivalik Hardware Traders  GSTIN 33INPEX7208V3Z3
+
+Descripti0n : Goods as per challan (assorted items)
+Taxable value      59,700.00
+CGST                Rs. 5,373.00
+SGST                Rs. 5,373.00
+Grand Total       Rs. 70,446.00
+
+Thank you for your business

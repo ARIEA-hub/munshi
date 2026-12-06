@@ -1,0 +1,13 @@
+Tax Invoice
+DHRUVA INDUSTRIES
+GSTIN: 29HIAUN9555U9ZD
+Bill # YA-3249   Date: 12/06/2026
+Bill to: Krishna Digital Works  GSTIN 29NHFJJ5517L3ZX
+
+Description: Professional services - design / development work
+Taxable value      10900.00
+CGST                981.00
+SGST                981.00
+Amount Payable       Rs. 12,862.00
+
+Thank you for your business

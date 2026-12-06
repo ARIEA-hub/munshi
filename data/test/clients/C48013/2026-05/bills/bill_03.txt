@@ -1,0 +1,13 @@
+Tax Invoice
+DHRUVA INDUSTRIES
+GST No: 29HIAUN9555U9ZD
+Tax Invoice No: MR-1733   Date: 09-May-26
+Bill to: Krishna Digital Works  GSTIN 29NHFJJ5517L3ZX
+
+Description: Professional services - design / development work
+Taxable value      Rs. 77,500.00
+CGST                6,975.00
+SGST                Rs. 6,975.00
+Amount Payable       Rs. 91,450.00
+
+Thank you for your business

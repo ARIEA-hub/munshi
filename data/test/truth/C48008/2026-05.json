@@ -1,0 +1,292 @@
+{
+ "client": "C48008",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT RAHUL 6486",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT SANA 6262",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "UPI/DR/518451196211/CITYCAB RIDES/okaxis",
+   "debit": "6820.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "ATM WDL 596380 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "UPI/DR/784905260802/CLOUDNEST HOSTING/paytm",
+   "debit": "3860.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 1182292",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "UPI/DR/574359737671/CHAI POINT KIOSK/paytm",
+   "debit": "7130.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "IMPS CR HORIZON ENTERPRISE 835979",
+   "debit": "0.00",
+   "credit": "152066.60",
+   "account": "1300",
+   "ref": "008/26-27/159",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "UPI/DR/386518088044/MSEDCL BILL PAY/ybl",
+   "debit": "8810.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "GST CHALLAN CPIN 34218636370495",
+   "debit": "34506.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "NEFT CR-HDFC0005657-RIVERSIDE & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "56050.00",
+   "account": "1300",
+   "ref": "008/26-27/155",
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "UPI/DR/225295437752/PETROL PUMP/paytm",
+   "debit": "3140.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "UPI/DR/870483837846/MSEDCL BILL PAY/ybl",
+   "debit": "4050.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "NEFT CR-SBIN0002126-NOVA INDUSTRIES-PAYMENT",
+   "debit": "0.00",
+   "credit": "184080.00",
+   "account": "1300",
+   "ref": "008/26-27/158",
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/358676915804/LIFESTYLE HOME DECOR PERSONAL/okhdfc",
+   "debit": "57000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "UPI/DR/185299227481/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "2400.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "NEFT CR-UTIB0005738-NOVA INDUSTRIES-PAYMENT",
+   "debit": "0.00",
+   "credit": "192340.00",
+   "account": "1300",
+   "ref": "008/26-27/157",
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "NEFT DR-RIVERSIDE ENTERPRISES-JS-9815",
+   "debit": "15340.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "JS-9815",
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Lotus LLP",
+   "gstin": "33BSGYP8666Z8ZJ",
+   "invoice_no": "MR-9980",
+   "date": "2026-05-08",
+   "taxable": "32500.00",
+   "igst": "0.00",
+   "cgst": "2925.00",
+   "sgst": "2925.00",
+   "total": "38350.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Riverside Enterprises",
+   "gstin": "33ETMCP5014H8Z6",
+   "invoice_no": "JS-9815",
+   "date": "2026-05-07",
+   "taxable": "13000.00",
+   "igst": "0.00",
+   "cgst": "1170.00",
+   "sgst": "1170.00",
+   "total": "15340.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Lotus LLP",
+   "gstin": "33BSGYP8666Z8ZJ",
+   "invoice_no": "HU-1101",
+   "date": "2026-05-10",
+   "taxable": "10100.00",
+   "igst": "0.00",
+   "cgst": "909.00",
+   "sgst": "909.00",
+   "total": "11918.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04_resent.txt",
+   "vendor": "Lotus LLP",
+   "gstin": "33BSGYP8666Z8ZJ",
+   "invoice_no": "MR-9980",
+   "date": "2026-05-08",
+   "taxable": "32500.00",
+   "igst": "0.00",
+   "cgst": "2925.00",
+   "sgst": "2925.00",
+   "total": "38350.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "008/26-27/159"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "MR-9980"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "57000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "112590.00",
+   "cgst": "4275.00",
+   "sgst": "4275.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "5004.00",
+   "sgst": "5004.00"
+  },
+  "cash_payable": {
+   "igst": "111132",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

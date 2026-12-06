@@ -1,0 +1,12 @@
+TAX INVOICE
+APEX & CO
+GST No: 07OEXCY4918T9Z1
+Invoice No DG-7801   Date: 13-Apr-26
+Bill to: Pennar Steel Mart  GSTIN 33SHZZV6367J3Z5
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 44,400.00
+IGST                Rs. 7,992.00
+Total       Rs. 52,392.00
+
+Thank you for your business

@@ -1,0 +1,11 @@
+Tax Invoice
+APEX INDUSTRIES
+GST No: 07SJNTM8057S7Z7
+Tax Invoice No : CH-9007   Date: 11-Jun-26
+Bill to: Sahyadri Hardware Traders  GSTIN 33IEHNZ7833J1ZS
+
+Taxab1e value      8200.00
+IGST                1,476.00
+Amount Payable       9,676.00
+
+Thank y0u for your business

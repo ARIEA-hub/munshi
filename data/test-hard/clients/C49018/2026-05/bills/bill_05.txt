@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN : 29MQWDJ9545W4ZC
+Bill # TD-3174   Date: 03-May-26
+Bill to : Malabar Boutique  GSTIN 29BAZHJ2161E4ZS
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 8,150.00
+CGST                203.75
+SGST                Rs. 203.75
+Grand Total       8,557.50
+
+Thank y0u for your business

@@ -1,0 +1,352 @@
+{
+ "client": "C49017",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/854846413088/ANNAPURNA CATERERS DAILY/okaxis",
+   "debit": "1670.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/200273400236/HIGHWAY TOLL TAG RECHARGE/paytm",
+   "debit": "4880.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/963974464697/TASKGRID INC/ybl",
+   "debit": "5390.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6899675",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N4235371*JASMINE & CO",
+   "debit": "0.00",
+   "credit": "145140.00",
+   "account": "1300",
+   "ref": "017/26-27/160",
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N1487391*INDUS ENTERPRISES",
+   "debit": "0.00",
+   "credit": "57230.00",
+   "account": "1300",
+   "ref": "017/26-27/159",
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*ADV*RIVERSIDE PVT LTD",
+   "debit": "22100.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "UPI/DR/573738904864/NETVISTA FIBRE/paytm",
+   "debit": "7220.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N9329298*JASMINE & CO",
+   "debit": "0.00",
+   "credit": "189980.00",
+   "account": "1300",
+   "ref": "017/26-27/156",
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "ATM WDL 587187 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "GST CHALLAN CPIN 19877771791033",
+   "debit": "73206.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "NEFT DR-RIVERSIDE PVT LTD-OR-7925",
+   "debit": "40946.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "OR-7925",
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "UPI-CITYCAB RIDES-citycab@okaxis-604022812147-PAYMENT FROM PHONE",
+   "debit": "6110.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "NEFT DR-JASMINE & CO-SD-5101",
+   "debit": "10384.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "SD-5101",
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "NEFT CR-ICIC0003104-JASMINE & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "179360.00",
+   "account": "1300",
+   "ref": "017/26-27/161",
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "UPI-MSEDCL BILL PAY-msedcl@ybl-464179469748-PAYMENT FROM PHONE",
+   "debit": "5550.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT DR-FALCON INDUSTRIES-AN-9165",
+   "debit": "25370.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AN-9165",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "UPI/DR/551729200800/MSEDCL BILL PAY/okaxis",
+   "debit": "7630.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "NEFT CR-ICIC0004769-HORIZON SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "197650.00",
+   "account": "1300",
+   "ref": "017/26-27/157",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/371921043031/OFFICE CANTEEN/paytm",
+   "debit": "4100.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/996285396401/TASKGRID INC/paytm",
+   "debit": "3480.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2553.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 4258",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 6794",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 7362",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 5550",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Riverside Pvt Ltd",
+   "gstin": "24TXGOF5745P4ZI",
+   "invoice_no": "OR-7925",
+   "date": "2026-06-09",
+   "taxable": "34700.00",
+   "igst": "6246.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "40946.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Jasmine & Co",
+   "gstin": "29LUCNA0886O6ZX",
+   "invoice_no": "SD-5101",
+   "date": "2026-06-06",
+   "taxable": "8800.00",
+   "igst": "0.00",
+   "cgst": "792.00",
+   "sgst": "792.00",
+   "total": "10384.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Falcon Industries",
+   "gstin": "29AAWRJ3253W3Z8",
+   "invoice_no": "AN-9165",
+   "date": "2026-06-15",
+   "taxable": "21500.00",
+   "igst": "0.00",
+   "cgst": "1935.00",
+   "sgst": "1935.00",
+   "total": "25370.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04_resent.txt",
+   "vendor": "Jasmine & Co",
+   "gstin": "29LUCNA0886O6ZX",
+   "invoice_no": "SD-5101",
+   "date": "2026-06-06",
+   "taxable": "8800.00",
+   "igst": "0.00",
+   "cgst": "792.00",
+   "sgst": "792.00",
+   "total": "10384.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "SD-5101"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "22100.00",
+   "vendor": "Riverside Pvt Ltd"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "70650.00",
+   "cgst": "39240.00",
+   "sgst": "39240.00"
+  },
+  "itc": {
+   "igst": "6246.00",
+   "cgst": "2727.00",
+   "sgst": "2727.00"
+  },
+  "cash_payable": {
+   "igst": "64404",
+   "cgst": "36513",
+   "sgst": "36513"
+  }
+ }
+}

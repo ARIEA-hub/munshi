@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN: 27GOUWN1326A3ZG
+Inv No. QQ-8476   Date: 06/06/2026
+Bill to: Bhima Design Studio  GSTIN 27SFLAX8018S4ZI
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      5,250.00
+CGST                131.25
+SGST                Rs. 131.25
+Amount Payable       5512.50
+
+Thank you for your business

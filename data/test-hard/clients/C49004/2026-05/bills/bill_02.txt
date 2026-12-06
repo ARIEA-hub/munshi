@@ -1,0 +1,12 @@
+INVOICE
+JASMINE INDUSTRIES
+GST No: 07HJPMO9109B7ZW
+Inv0ice No LZ-8419   Date: 18/05/2026
+Bill to: Godavari Digital Works  GSTIN 27CKUBR4895S3Z6
+
+Description: Professional services - design / development work
+Taxable value      16500.00
+IGST                2970.00
+Amount Payable       19,470.00
+
+Thank y0u for your business

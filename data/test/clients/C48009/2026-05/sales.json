@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "009/26-27/131",
+  "date": "2026-05-14",
+  "customer": "Meridian LLP",
+  "customer_gstin": "33NQUPZ9939V8ZB",
+  "place_of_supply": "33",
+  "taxable": "109500.00",
+  "rate": "5",
+  "igst": "5475.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "114975.00"
+ },
+ {
+  "invoice_no": "009/26-27/132",
+  "date": "2026-05-02",
+  "customer": "Meridian LLP",
+  "customer_gstin": "33NQUPZ9939V8ZB",
+  "place_of_supply": "33",
+  "taxable": "155500.00",
+  "rate": "5",
+  "igst": "7775.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "163275.00"
+ },
+ {
+  "invoice_no": "009/26-27/133",
+  "date": "2026-05-04",
+  "customer": "Bluefin Pvt Ltd",
+  "customer_gstin": "24PYDIY2323H1ZG",
+  "place_of_supply": "24",
+  "taxable": "69500.00",
+  "rate": "5",
+  "igst": "3475.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "72975.00"
+ },
+ {
+  "invoice_no": "009/26-27/134",
+  "date": "2026-05-10",
+  "customer": "Meridian LLP",
+  "customer_gstin": "33NQUPZ9939V8ZB",
+  "place_of_supply": "33",
+  "taxable": "41500.00",
+  "rate": "5",
+  "igst": "2075.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "43575.00"
+ },
+ {
+  "invoice_no": "009/26-27/135",
+  "date": "2026-05-17",
+  "customer": "Quartz & Co",
+  "customer_gstin": "27MDPSZ0583P4ZT",
+  "place_of_supply": "27",
+  "taxable": "149500.00",
+  "rate": "5",
+  "igst": "7475.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "156975.00"
+ },
+ {
+  "invoice_no": "009/26-27/136",
+  "date": "2026-05-05",
+  "customer": "Quartz & Co",
+  "customer_gstin": "27MDPSZ0583P4ZT",
+  "place_of_supply": "27",
+  "taxable": "39500.00",
+  "rate": "5",
+  "igst": "1975.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "41475.00"
+ }
+]

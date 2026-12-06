@@ -1,0 +1,13 @@
+TAX INVOICE
+HORIZON PVT LTD
+GSTIN/UIN: 27EJJQO6488C4ZK
+Inv No. JY-8188   Date: 01/06/2026
+Bill to: Tungabhadra Creative Labs  GSTIN 27DSZVQ9771H4Z1
+
+Description: Professional services - design / development work
+Taxable value      38,400.00
+CGST                3456.00
+SGST                Rs. 3,456.00
+Amount Payable       Rs. 45,312.00
+
+Thank you for your business

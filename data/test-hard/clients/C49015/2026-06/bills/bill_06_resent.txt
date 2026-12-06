@@ -1,0 +1,11 @@
+INVOICE
+CRESCENT INDUSTRIES
+GSTIN : 07RZFQJ3551B7Z3
+Bill # DN-8490   Date: 05/06/2026
+Bill to: Kaveri Ethnic Wear  GSTIN 33QLTJP2434L6ZF
+
+Taxable value      Rs. 25,000.00
+IGST                Rs. 4,500.00
+Grand Total       Rs. 29,500.00
+
+Thank you for your business

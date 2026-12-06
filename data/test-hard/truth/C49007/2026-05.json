@@ -1,0 +1,362 @@
+{
+ "client": "C49007",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT SANA 1135",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "UPI/DR/434085113744/FUEL STATION/ybl",
+   "debit": "4550.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 7163517",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "UPI/DR/920942829482/PETROL PUMP/paytm",
+   "debit": "5710.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI/DR/149610853213/CODEVAULT SEATS/ybl",
+   "debit": "3880.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "POS 48112531XXXX7044 ZESTO FOODS",
+   "debit": "5400.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*MM-7939*KESTREL PVT LTD",
+   "debit": "32096.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "MM-7939",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "NEFT DR-BLUEFIN INDUSTRIES-KH-8086",
+   "debit": "38822.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "KH-8086",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*PO-9073*ANNAPURNA CATERERS",
+   "debit": "9765.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PO-9073",
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "UPI-OFFICE CANTEEN-office@okaxis-596913300805-PAYMENT FROM PHONE",
+   "debit": "3220.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*AI-7374*PIXELFORGE SOFTWARE",
+   "debit": "25370.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AI-7374",
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "UPI/DR/601070197193/CLOUDNEST HOSTING/paytm",
+   "debit": "6860.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "GST CHALLAN CPIN 13020009135381",
+   "debit": "72684.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "ATM WDL 868622 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "POS 44942601XXXX6281 AIRWAVE MOBILE POSTPAID",
+   "debit": "1330.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "NEFT CR-UTIB0006915-ORCHID LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "202370.00",
+   "account": "1300",
+   "ref": "007/26-27/157",
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N9593733*KESTREL LLP",
+   "debit": "0.00",
+   "credit": "43070.00",
+   "account": "1300",
+   "ref": "007/26-27/159",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "POS 46496228XXXX7906 URJA DISCOM PORTAL",
+   "debit": "2320.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*GK-3147*KESTREL PVT LTD",
+   "debit": "34220.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GK-3147",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT PRIYA 6624",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT VIKRAM 7841",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT RAHUL 2388",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Kestrel Pvt Ltd",
+   "gstin": "07WDTGA6388O7Z0",
+   "invoice_no": "GK-3147",
+   "date": "2026-05-04",
+   "taxable": "29000.00",
+   "igst": "5220.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "34220.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Bluefin Industries",
+   "gstin": "33FFDUL6123P1Z0",
+   "invoice_no": "KH-8086",
+   "date": "2026-05-06",
+   "taxable": "32900.00",
+   "igst": "0.00",
+   "cgst": "2961.00",
+   "sgst": "2961.00",
+   "total": "38822.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Kestrel Pvt Ltd",
+   "gstin": "07LCBJD0026U8ZG",
+   "invoice_no": "MM-7939",
+   "date": "2026-05-06",
+   "taxable": "27200.00",
+   "igst": "4896.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "32096.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33KXQNU3445M9ZD",
+   "invoice_no": "PO-9073",
+   "date": "2026-05-18",
+   "taxable": "9300.00",
+   "igst": "0.00",
+   "cgst": "232.50",
+   "sgst": "232.50",
+   "total": "9765.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29LPLJE8740T2ZV",
+   "invoice_no": "AI-7374",
+   "date": "2026-05-16",
+   "taxable": "21500.00",
+   "igst": "3870.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "25370.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "GK-3147"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "GK-3147"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "KH-8086"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "KH-8086"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "MM-7939"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "PO-9073"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "67410.00",
+   "cgst": "3285.00",
+   "sgst": "3285.00"
+  },
+  "itc": {
+   "igst": "8766.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "58644",
+   "cgst": "3285",
+   "sgst": "3285"
+  }
+ }
+}

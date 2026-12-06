@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GST No: 33TJPDG0902U1Z0
+Bill # EK-7743   Date: 22.06.2026
+Bill to: Malabar Electricals  GSTIN 33JQJPQ7528T3ZJ
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      9,950.00
+CGST                248.75
+SGST                Rs. 248.75
+Grand Total       Rs. 10,447.50
+
+Thank you for your business

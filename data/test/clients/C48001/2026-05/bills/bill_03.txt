@@ -1,0 +1,12 @@
+TAX INVOICE
+SUMMIT SOLUTIONS
+GSTIN: 07YUWAO8401A1ZQ
+Tax Invoice No: TL-8334   Date: 17/05/2026
+Bill to: Chambal Design Studio  GSTIN 33PGACN1272E1Z9
+
+Description: Professional services - design / development work
+Taxable value      77,900.00
+IGST                Rs. 14,022.00
+Total       91,922.00
+
+Thank you for your business

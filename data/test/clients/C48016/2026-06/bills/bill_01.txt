@@ -1,0 +1,12 @@
+Tax Invoice
+ORCHID & CO
+GST No: 07XOJLF1207O9ZB
+Bill # FS-7033   Date: 22.06.2026
+Bill to: Godavari Creative Labs  GSTIN 29CIHCA5050R2ZK
+
+Description: Professional services - design / development work
+Taxable value      67,300.00
+IGST                12,114.00
+Total       79,414.00
+
+Thank you for your business

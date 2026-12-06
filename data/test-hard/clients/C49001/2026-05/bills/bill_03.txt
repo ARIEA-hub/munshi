@@ -1,0 +1,13 @@
+TAX INVOICE
+LOTUS & CO
+GST No: 33OVDYS7926T1ZQ
+Tax Invoice No: JS-8249   Date: 22/05/2026
+Bill to: Nilgiri Digital Works  GSTIN 33MAHXE1665Y6Z4
+
+Description: Professional services - design / development work
+Taxab1e value      94,700.00
+CGST                8,523.00
+SGST                8523.00
+Grand T0tal       111746.00
+
+Thank you for your business

@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "019/26-27/152",
+  "date": "2026-05-17",
+  "customer": "Summit LLP",
+  "customer_gstin": "29FJPZR2230N3ZU",
+  "place_of_supply": "29",
+  "taxable": "36000.00",
+  "rate": "18",
+  "igst": "6480.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "42480.00"
+ },
+ {
+  "invoice_no": "019/26-27/153",
+  "date": "2026-05-09",
+  "customer": "Dhruva & Co",
+  "customer_gstin": "07EQJUB9620C7ZM",
+  "place_of_supply": "07",
+  "taxable": "158000.00",
+  "rate": "18",
+  "igst": "28440.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "186440.00"
+ },
+ {
+  "invoice_no": "019/26-27/154",
+  "date": "2026-05-17",
+  "customer": "Bluefin Pvt Ltd",
+  "customer_gstin": "24RABWW1432V7Z4",
+  "place_of_supply": "24",
+  "taxable": "138000.00",
+  "rate": "18",
+  "igst": "24840.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "162840.00"
+ },
+ {
+  "invoice_no": "019/26-27/155",
+  "date": "2026-05-17",
+  "customer": "Nova & Co",
+  "customer_gstin": "07IXFJF2492K3ZD",
+  "place_of_supply": "07",
+  "taxable": "178500.00",
+  "rate": "18",
+  "igst": "32130.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "210630.00"
+ },
+ {
+  "invoice_no": "019/26-27/156",
+  "date": "2026-05-09",
+  "customer": "Summit LLP",
+  "customer_gstin": "29FJPZR2230N3ZU",
+  "place_of_supply": "29",
+  "taxable": "84500.00",
+  "rate": "18",
+  "igst": "15210.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "99710.00"
+ }
+]

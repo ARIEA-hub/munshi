@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GST No: 29KPBBQ2553G6Z7
+Invoice No JN-9103   Date: 04/04/2026
+Bill to: Tapti Electricals  GSTIN 27QUWNQ6350G4ZK
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 75,200.00
+IGST                13536.00
+Grand Total       88,736.00
+
+Thank you for your business

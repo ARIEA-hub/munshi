@@ -1,0 +1,13 @@
+INVOICE
+RIVERSIDE ENTERPRISES
+GSTIN/UIN: 33ETMCP5014H8Z6
+Bill # CK-5706   Date: 07.06.2026
+Bill to: Malabar Electricals  GSTIN 33JQJPQ7528T3ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      62900.00
+CGST                Rs. 5,661.00
+SGST                Rs. 5,661.00
+Grand Total       Rs. 74,222.00
+
+Thank you for your business

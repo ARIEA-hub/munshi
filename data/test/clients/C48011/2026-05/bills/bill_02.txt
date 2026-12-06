@@ -1,0 +1,12 @@
+TAX INVOICE
+FALCON INDUSTRIES
+GSTIN/UIN: 24ZUJAQ1677O1Z3
+Tax Invoice No: DU-2024   Date: 15/05/2026
+Bill to: Ganga Hardware Traders  GSTIN 27DVTAF3000H2ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      39,200.00
+IGST                7056.00
+Grand Total       Rs. 46,256.00
+
+Thank you for your business

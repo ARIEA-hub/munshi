@@ -1,0 +1,12 @@
+INVOICE
+GARUDA ENTERPRISES
+GSTIN: 24LTLEJ5200F5ZC
+Inv No. KR-3030   Date: 19/04/2026
+Bill to: Deccan Electricals  GSTIN 27AKMSA6612R2ZI
+
+Description: Goods as per challan (assorted items)
+Taxable value      56300.00
+IGST                Rs. 10,134.00
+Am0unt Payable       66434.00
+
+Thank you for your business

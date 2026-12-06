@@ -1,0 +1,12 @@
+Tax Inv0ice
+JASMINE INDUSTRIES
+GSTIN: 07RHFOO5892O2Z0
+Inv No. HG-6883   Date: 19-Jun-26
+Bill t0: Sahyadri Hardware Traders  GSTIN 33IEHNZ7833J1ZS
+
+Descripti0n: Goods as per challan (assorted items)
+Taxable value      69100.00
+IGST                Rs. 12,438.00
+Grand Total       Rs. 81,538.00
+
+Thank you for your business

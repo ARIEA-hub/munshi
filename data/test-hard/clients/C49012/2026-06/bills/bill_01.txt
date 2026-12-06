@@ -1,0 +1,13 @@
+TAX INVOICE
+PINNACLE ENTERPRISES
+GSTIN: 33CIPHL4088N2ZY
+Inv0ice No AF-4276   Date : 15.06.2026
+Bill to: Aravali Ethnic Wear  GSTIN 33WRJST6128V9ZR
+
+Descripti0n : Goods as per challan (assorted items)
+Taxable value      19,300.00
+CGST                Rs. 1,737.00
+SGST                1737.00
+Tota1       22,774.00
+
+Thank you for your business

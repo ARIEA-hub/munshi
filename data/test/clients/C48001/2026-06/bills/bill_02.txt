@@ -1,0 +1,12 @@
+Tax Invoice
+MERIDIAN SOLUTIONS
+GST No: 07BITAX5661W4ZB
+Inv No. SV-9037   Date: 05/06/2026
+Bill to: Chambal Design Studio  GSTIN 33PGACN1272E1Z9
+
+Description: Professional services - design / development work
+Taxable value      12,900.00
+IGST                2,322.00
+Grand Total       15222.00
+
+Thank you for your business

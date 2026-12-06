@@ -1,0 +1,311 @@
+{
+ "client": "C49011",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT SANA 3017",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "UPI-SKYLINK BROADBAND-skylink@paytm-572935820595-PAYMENT FROM PHONE",
+   "debit": "8190.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "UPI/DR/344968281621/SWIFTMOVE TAXI/paytm",
+   "debit": "1800.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 3491033",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*FQ-7011*DHRUVA PVT LTD",
+   "debit": "38114.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FQ-7011",
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N6639614*FALCON LLP",
+   "debit": "0.00",
+   "credit": "177000.00",
+   "account": "1300",
+   "ref": "011/26-27/163",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*TL-4423*ORCHID ENTERPRISES",
+   "debit": "51920.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "TL-4423",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "GST CHALLAN CPIN 71274682840647",
+   "debit": "80154.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/600896152099/WORKSUITE SUBSCRIPTION/paytm",
+   "debit": "5340.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/672444290204/BIRYANI HOUSE/ybl",
+   "debit": "8060.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*YD-9786*ORCHID ENTERPRISES",
+   "debit": "15458.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YD-9786",
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "ATM WDL 754256 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N1896714*NOVA LLP",
+   "debit": "0.00",
+   "credit": "177000.00",
+   "account": "1300",
+   "ref": "011/26-27/159",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT CR-ICIC0003081-INDUS ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "127440.00",
+   "account": "1300",
+   "ref": "011/26-27/160",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-VJ-8949",
+   "debit": "101244.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VJ-8949",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "IMPS CR NOVA LLP 976480",
+   "debit": "0.00",
+   "credit": "26019.00",
+   "account": "1300",
+   "ref": "011/26-27/161",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N7509733*MERIDIAN ENTERPRISES",
+   "debit": "0.00",
+   "credit": "34220.00",
+   "account": "1300",
+   "ref": "011/26-27/162",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "UPI/DR/228280083604/BESCOM BILLPAY/okaxis",
+   "debit": "1560.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/169841357912/OFFICE CANTEEN/ybl",
+   "debit": "2760.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "856.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 3261",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Dhruva Pvt Ltd",
+   "gstin": "07TGTIR8926X1ZI",
+   "invoice_no": "FQ-7011",
+   "date": "2026-06-01",
+   "taxable": "32300.00",
+   "igst": "5814.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "38114.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Orchid Enterprises",
+   "gstin": "24AXXTN2466L6ZC",
+   "invoice_no": "YD-9786",
+   "date": "2026-06-03",
+   "taxable": "13100.00",
+   "igst": "2358.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "15458.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Orchid Enterprises",
+   "gstin": "24AXXTN2466L6ZC",
+   "invoice_no": "TL-4423",
+   "date": "2026-06-06",
+   "taxable": "44000.00",
+   "igst": "7920.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "51920.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29GMGMO5410T5Z7",
+   "invoice_no": "VJ-8949",
+   "date": "2026-06-17",
+   "taxable": "85800.00",
+   "igst": "15444.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "101244.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "011/26-27/161"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "51660.00",
+   "cgst": "15705.00",
+   "sgst": "15705.00"
+  },
+  "itc": {
+   "igst": "31536.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "20124",
+   "cgst": "15705",
+   "sgst": "15705"
+  }
+ }
+}

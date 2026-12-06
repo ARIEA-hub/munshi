@@ -1,0 +1,13 @@
+INVOICE
+LOTUS SOLUTIONS
+GSTIN/UIN: 29AGUEQ8157Z4ZY
+Inv No. BH-4314   Date: 19.04.2026
+Bill to: Saraswati Boutique  GSTIN 29JXCQY8181Q1ZW
+
+Description: Goods as per challan (assorted items)
+Taxable value      72,500.00
+CGST                Rs. 6,525.00
+SGST                Rs. 6,525.00
+Grand Total       Rs. 85,550.00
+
+Thank you for your business

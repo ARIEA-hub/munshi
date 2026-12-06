@@ -1,0 +1,12 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN : 33HLTDA3782C8ZK
+Inv No. DE-5247   Date : 01-Jun-26
+Bill to: Ganga Digital Works  GSTIN 33NWIRB4501E8ZM
+
+Taxable value      8650.00
+CGST                216.25
+SGST                216.25
+T0tal       9082.50
+
+Thank you for your business

@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "011/26-27/121",
+  "date": "2026-05-05",
+  "customer": "Riverside Pvt Ltd",
+  "customer_gstin": "24OSNMZ2574V3Z2",
+  "place_of_supply": "24",
+  "taxable": "51000.00",
+  "rate": "18",
+  "igst": "9180.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "60180.00"
+ },
+ {
+  "invoice_no": "011/26-27/122",
+  "date": "2026-05-05",
+  "customer": "Garuda LLP",
+  "customer_gstin": "27EDKNM8732Q9ZF",
+  "place_of_supply": "27",
+  "taxable": "175000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "15750.00",
+  "sgst": "15750.00",
+  "total": "206500.00"
+ },
+ {
+  "invoice_no": "011/26-27/123",
+  "date": "2026-05-01",
+  "customer": "Garuda LLP",
+  "customer_gstin": "27EDKNM8732Q9ZF",
+  "place_of_supply": "27",
+  "taxable": "32500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "2925.00",
+  "sgst": "2925.00",
+  "total": "38350.00"
+ },
+ {
+  "invoice_no": "011/26-27/124",
+  "date": "2026-05-20",
+  "customer": "Nova Industries",
+  "customer_gstin": "33WWHAN8564N2Z1",
+  "place_of_supply": "33",
+  "taxable": "176500.00",
+  "rate": "18",
+  "igst": "31770.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "208270.00"
+ },
+ {
+  "invoice_no": "011/26-27/125",
+  "date": "2026-05-19",
+  "customer": "Riverside Pvt Ltd",
+  "customer_gstin": "24OSNMZ2574V3Z2",
+  "place_of_supply": "24",
+  "taxable": "48000.00",
+  "rate": "18",
+  "igst": "8640.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "56640.00"
+ },
+ {
+  "invoice_no": "011/26-27/126",
+  "date": "2026-05-07",
+  "customer": "Nova Industries",
+  "customer_gstin": "33WWHAN8564N2Z1",
+  "place_of_supply": "33",
+  "taxable": "177000.00",
+  "rate": "18",
+  "igst": "31860.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "208860.00"
+ }
+]

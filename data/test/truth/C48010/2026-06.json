@@ -1,0 +1,367 @@
+{
+ "client": "C48010",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT ARJUN 2703",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "UPI CR RAVI@okbank 1797136418",
+   "debit": "0.00",
+   "credit": "88000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 7580547",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI/DR/418308796224/AIRWAVE MOBILE POSTPAID/okaxis",
+   "debit": "2700.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "ATM WDL 485186 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "NEFT DR-APEX ENTERPRISES-NO-3957",
+   "debit": "80712.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "NO-3957",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI/DR/214048513188/CITYPOWER ELECTRICITY/paytm",
+   "debit": "7980.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT CR-SBIN0004120-GARUDA ENTERPRISES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "35990.00",
+   "account": "1300",
+   "ref": "010/26-27/160",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/406063321208/ACCOUNTS SOFTWARE ANNUAL/paytm",
+   "debit": "4320.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/418124124650/PETROL PUMP/okaxis",
+   "debit": "8100.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "GST CHALLAN CPIN 17453982740457",
+   "debit": "84366.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT CR-ICIC0007470-JASMINE ENTERPRISES-INV 158",
+   "debit": "0.00",
+   "credit": "164610.00",
+   "account": "1300",
+   "ref": "010/26-27/158",
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "NEFT DR-PINNACLE PVT LTD-GZ-8113",
+   "debit": "71036.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GZ-8113",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT CR-SBIN0006129-JASMINE ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "131570.00",
+   "account": "1300",
+   "ref": "010/26-27/157",
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "UPI/DR/359789838458/OFFICE CANTEEN/ybl",
+   "debit": "5300.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "UPI/DR/847488007039/ZESTO FOODS/paytm",
+   "debit": "7810.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT DR-PINNACLE PVT LTD-ADV",
+   "debit": "20400.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI/DR/529633312990/ACCOUNTS SOFTWARE ANNUAL/ybl",
+   "debit": "8140.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "IMPS CR MERIDIAN PVT LTD 324879",
+   "debit": "0.00",
+   "credit": "97527.00",
+   "account": "1300",
+   "ref": "010/26-27/155",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "NEFT DR-PINNACLE PVT LTD-IB-7574",
+   "debit": "30090.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "IB-7574",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "UPI/DR/558526107937/NETVISTA FIBRE/paytm",
+   "debit": "4190.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1147.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 7260",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 4813",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 3180",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI/DR/808756040667/PETROL PUMP/ybl",
+   "debit": "1400.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Apex Enterprises",
+   "gstin": "24AJFDQ8526A9Z0",
+   "invoice_no": "NO-3957",
+   "date": "2026-06-14",
+   "taxable": "68400.00",
+   "igst": "12312.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "80712.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Pinnacle Pvt Ltd",
+   "gstin": "29RNJAM8503U4Z9",
+   "invoice_no": "IB-7574",
+   "date": "2026-06-13",
+   "taxable": "25500.00",
+   "igst": "0.00",
+   "cgst": "2295.00",
+   "sgst": "2295.00",
+   "total": "30090.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Pinnacle Pvt Ltd",
+   "gstin": "29RNJAM8503U4Z9",
+   "invoice_no": "GZ-8113",
+   "date": "2026-06-22",
+   "taxable": "60200.00",
+   "igst": "0.00",
+   "cgst": "5418.00",
+   "sgst": "5418.00",
+   "total": "71036.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "010/26-27/155"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "88000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "NO-3957"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "NO-3957"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "IB-7574"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "GZ-8113"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "20400.00",
+   "vendor": "Pinnacle Pvt Ltd"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "96930.00",
+   "cgst": "2745.00",
+   "sgst": "2745.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "7713.00",
+   "sgst": "7713.00"
+  },
+  "cash_payable": {
+   "igst": "86994",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

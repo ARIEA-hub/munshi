@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "020/26-27/113",
+  "date": "2026-06-19",
+  "customer": "Horizon & Co",
+  "customer_gstin": "27VTHAB6053A6ZC",
+  "place_of_supply": "27",
+  "taxable": "104500.00",
+  "rate": "18",
+  "igst": "18810.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "123310.00"
+ },
+ {
+  "invoice_no": "020/26-27/114",
+  "date": "2026-06-14",
+  "customer": "Horizon & Co",
+  "customer_gstin": "27VTHAB6053A6ZC",
+  "place_of_supply": "27",
+  "taxable": "157000.00",
+  "rate": "18",
+  "igst": "28260.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "185260.00"
+ },
+ {
+  "invoice_no": "020/26-27/115",
+  "date": "2026-06-12",
+  "customer": "Horizon & Co",
+  "customer_gstin": "27VTHAB6053A6ZC",
+  "place_of_supply": "27",
+  "taxable": "39500.00",
+  "rate": "18",
+  "igst": "7110.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "46610.00"
+ },
+ {
+  "invoice_no": "020/26-27/116",
+  "date": "2026-06-03",
+  "customer": "Dhruva Pvt Ltd",
+  "customer_gstin": "27SDECN5167U8ZN",
+  "place_of_supply": "27",
+  "taxable": "179500.00",
+  "rate": "18",
+  "igst": "32310.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "211810.00"
+ }
+]

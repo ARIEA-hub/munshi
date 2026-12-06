@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GST No: 27ZBEZV0824X5ZC
+Bi1l # PK-8298   Date: 14-Jun-26
+Bi1l to : Chambal Boutique  GSTIN 27EXPKL4469R2ZF
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      5,250.00
+CGST                131.25
+SGST                131.25
+Total       5512.50
+
+Thank you for your business

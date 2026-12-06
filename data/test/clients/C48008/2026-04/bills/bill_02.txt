@@ -1,0 +1,13 @@
+Tax Invoice
+APEX INDUSTRIES
+GSTIN: 33NXOAX7697W4ZZ
+Tax Invoice No: MP-5987   Date: 11-Apr-26
+Bill to: Malabar Electricals  GSTIN 33JQJPQ7528T3ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      43700.00
+CGST                3933.00
+SGST                3933.00
+Grand Total       Rs. 51,566.00
+
+Thank you for your business

@@ -1,0 +1,314 @@
+{
+ "client": "C49006",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT MEERA 6410",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT PRIYA 8857",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT RAHUL 7449",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "POS 42223371XXXX2091 OFFICE CANTEEN",
+   "debit": "3220.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 9247464",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "UPI/DR/215117652111/URJA DISCOM PORTAL/okaxis",
+   "debit": "4100.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "IMPS CR PINNACLE LLP 176644",
+   "debit": "0.00",
+   "credit": "140458.50",
+   "account": "1300",
+   "ref": "006/26-27/149",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI CR KIRAN@okbank 6892226357",
+   "debit": "0.00",
+   "credit": "62000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "POS 45558474XXXX1644 ZESTO FOODS",
+   "debit": "4420.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "UPI/DR/762358992288/ST XAVIERS SCHOOL FEES/okhdfc",
+   "debit": "10500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "NEFT DR-EVEREST SOLUTIONS-GV-7539",
+   "debit": "93456.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GV-7539",
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "POS 43078330XXXX3360 CODEVAULT SEATS",
+   "debit": "1550.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "GST CHALLAN CPIN 75507474586902",
+   "debit": "18055.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "POS 49743130XXXX8557 MSEDCL BILL PAY",
+   "debit": "2220.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "ATM WDL 856210 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/527082686042/SWIFTMOVE TAXI/ybl",
+   "debit": "6910.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "UPI/DR/318224491431/NETVISTA FIBRE/ybl",
+   "debit": "960.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N8939672*QUARTZ SOLUTIONS",
+   "debit": "0.00",
+   "credit": "50400.00",
+   "account": "1300",
+   "ref": "006/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "POS 47838331XXXX2555 CLOUDNEST HOSTING",
+   "debit": "1230.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N4886299*QUARTZ SOLUTIONS",
+   "debit": "0.00",
+   "credit": "67200.00",
+   "account": "1300",
+   "ref": "006/26-27/151",
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT VIKRAM 1389",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Orchid Solutions",
+   "gstin": "07VSJFS9790S7Z3",
+   "invoice_no": "DR-9479",
+   "date": "2026-05-18",
+   "taxable": "73900.00",
+   "igst": "13302.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "87202.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Everest Solutions",
+   "gstin": "24NKHLG1090P2ZU",
+   "invoice_no": "GV-7539",
+   "date": "2026-05-05",
+   "taxable": "79200.00",
+   "igst": "14256.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "93456.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29HJOJB6532W2ZB",
+   "invoice_no": "KZ-1293",
+   "date": "2026-05-07",
+   "taxable": "20200.00",
+   "igst": "3636.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "23836.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04_resent.txt",
+   "vendor": "Everest Solutions",
+   "gstin": "24NKHLG1090P2ZU",
+   "invoice_no": "GV-7539",
+   "date": "2026-05-05",
+   "taxable": "79200.00",
+   "igst": "14256.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "93456.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "006/26-27/149"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "62000.00"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "GV-7539"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "10500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "25025.00",
+   "cgst": "5725.00",
+   "sgst": "5725.00"
+  },
+  "itc": {
+   "igst": "31194.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "5281"
+  }
+ }
+}

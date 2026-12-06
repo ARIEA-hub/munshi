@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "008/26-27/160",
+  "date": "2026-06-20",
+  "customer": "Riverside & Co",
+  "customer_gstin": "33IFBDT1408P2ZR",
+  "place_of_supply": "33",
+  "taxable": "27500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "2475.00",
+  "sgst": "2475.00",
+  "total": "32450.00"
+ },
+ {
+  "invoice_no": "008/26-27/161",
+  "date": "2026-06-10",
+  "customer": "Dhruva Enterprises",
+  "customer_gstin": "29IBIDN5832G8ZO",
+  "place_of_supply": "29",
+  "taxable": "62000.00",
+  "rate": "18",
+  "igst": "11160.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "73160.00"
+ },
+ {
+  "invoice_no": "008/26-27/162",
+  "date": "2026-06-13",
+  "customer": "Horizon Enterprises",
+  "customer_gstin": "36PNDYU6435Y5ZP",
+  "place_of_supply": "36",
+  "taxable": "26500.00",
+  "rate": "18",
+  "igst": "4770.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "31270.00"
+ },
+ {
+  "invoice_no": "008/26-27/163",
+  "date": "2026-06-03",
+  "customer": "Dhruva Enterprises",
+  "customer_gstin": "29IBIDN5832G8ZO",
+  "place_of_supply": "29",
+  "taxable": "125500.00",
+  "rate": "18",
+  "igst": "22590.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "148090.00"
+ },
+ {
+  "invoice_no": "008/26-27/164",
+  "date": "2026-06-11",
+  "customer": "Riverside & Co",
+  "customer_gstin": "33IFBDT1408P2ZR",
+  "place_of_supply": "33",
+  "taxable": "174000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "15660.00",
+  "sgst": "15660.00",
+  "total": "205320.00"
+ }
+]

@@ -1,0 +1,293 @@
+{
+ "client": "C49001",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT PRIYA 7543",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 5413642",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "UPI/DR/544666844995/PETROL PUMP/paytm",
+   "debit": "730.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "IMPS CR MERIDIAN SOLUTIONS 105866",
+   "debit": "0.00",
+   "credit": "70092.00",
+   "account": "1300",
+   "ref": "001/26-27/127",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI-AIRWAVE MOBILE POSTPAID-airwave@okaxis-914933002197-PAYMENT FROM PHONE",
+   "debit": "5810.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "UPI-SHAKTI POWER CO-shakti@paytm-612743815747-PAYMENT FROM PHONE",
+   "debit": "3290.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "UPI/DR/527484936837/DESIGNHUB ANNUAL/okaxis",
+   "debit": "7020.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-TE-6099",
+   "debit": "6037.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "TE-6099",
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "NEFT DR-SUMMIT ENTERPRISES-ZU-8200",
+   "debit": "104666.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZU-8200",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "GST CHALLAN CPIN 34092641145991",
+   "debit": "56628.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "POS 42280470XXXX9708 GOA HOLIDAY RESORT",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "POS 49751617XXXX9486 MSEDCL BILL PAY",
+   "debit": "1930.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI CR KIRAN@okbank 7144722098",
+   "debit": "0.00",
+   "credit": "61000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "ATM WDL 670979 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N2489609*MERIDIAN SOLUTIONS",
+   "debit": "0.00",
+   "credit": "38350.00",
+   "account": "1300",
+   "ref": "001/26-27/126",
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "POS 44789634XXXX8404 OFFICE CANTEEN",
+   "debit": "7100.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N6058325*BLUEFIN PVT LTD",
+   "debit": "0.00",
+   "credit": "145730.00",
+   "account": "1300",
+   "ref": "001/26-27/123",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT SANA 3739",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Summit Enterprises",
+   "gstin": "33KTSKN8883A4Z6",
+   "invoice_no": "ZU-8200",
+   "date": "2026-05-14",
+   "taxable": "88700.00",
+   "igst": "0.00",
+   "cgst": "7983.00",
+   "sgst": "7983.00",
+   "total": "104666.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Lotus & Co",
+   "gstin": "33OVDYS7926T1ZQ",
+   "invoice_no": "VN-4977",
+   "date": "2026-05-03",
+   "taxable": "25400.00",
+   "igst": "0.00",
+   "cgst": "2286.00",
+   "sgst": "2286.00",
+   "total": "29972.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Lotus & Co",
+   "gstin": "33OVDYS7926T1ZQ",
+   "invoice_no": "JS-8249",
+   "date": "2026-05-22",
+   "taxable": "94700.00",
+   "igst": "0.00",
+   "cgst": "8523.00",
+   "sgst": "8523.00",
+   "total": "111746.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33OHAPS2462I4ZY",
+   "invoice_no": "TE-6099",
+   "date": "2026-05-10",
+   "taxable": "5750.00",
+   "igst": "0.00",
+   "cgst": "143.75",
+   "sgst": "143.75",
+   "total": "6037.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "001/26-27/127"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "61000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "ZU-8200"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "TE-6099"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "12500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "54990.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "18792.00",
+   "sgst": "18792.00"
+  },
+  "cash_payable": {
+   "igst": "17406",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

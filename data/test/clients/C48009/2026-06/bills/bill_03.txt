@@ -1,0 +1,13 @@
+INVOICE
+CRESCENT SOLUTIONS
+GST No: 29DXFRL8945T3ZY
+Tax Invoice No: NU-6866   Date: 02/06/2026
+Bill to: Saraswati Boutique  GSTIN 29JXCQY8181Q1ZW
+
+Description: Goods as per challan (assorted items)
+Taxable value      84,800.00
+CGST                7,632.00
+SGST                7,632.00
+Grand Total       100064.00
+
+Thank you for your business

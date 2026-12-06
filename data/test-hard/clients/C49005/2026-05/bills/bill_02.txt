@@ -1,0 +1,11 @@
+INVOICE
+HORIZON PVT LTD
+GST No: 24XNYRJ9467L1Z6
+Bill # CM-9606   Date: 15/05/2026
+Bill to: Tapti Electricals  GSTIN 27CWEZJ2969I9ZC
+
+Taxable value      90,100.00
+IGST                Rs. 16,218.00
+Total       106318.00
+
+Thank you for your business

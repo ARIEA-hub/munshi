@@ -1,0 +1,12 @@
+INVOICE
+JASMINE INDUSTRIES
+GSTIN/UIN: 07EFPTT2267H1ZM
+Inv No. WY-7635   Date: 07-May-26
+Bill to: Deccan Fabrics  GSTIN 33RQUND0722Y8ZK
+
+Description: Goods as per challan (assorted items)
+Taxable value      50,400.00
+IGST                9072.00
+Grand Total       59472.00
+
+Thank you for your business

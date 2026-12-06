@@ -1,0 +1,338 @@
+{
+ "client": "C49003",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT SANA 7144",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "UPI/DR/860575520376/ACCOUNTS SOFTWARE ANNUAL/ybl",
+   "debit": "670.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/372715656236/CITYCAB RIDES/okaxis",
+   "debit": "5930.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 3454301",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "IMPS CR GARUDA ENTERPRISES 103201",
+   "debit": "0.00",
+   "credit": "81270.00",
+   "account": "1300",
+   "ref": "003/26-27/135",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "IMPS CR EVEREST ENTERPRISE 979904",
+   "debit": "0.00",
+   "credit": "166083.75",
+   "account": "1300",
+   "ref": "003/26-27/138",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "NEFT CR-HDFC0009779-PINNACLE SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "131775.00",
+   "account": "1300",
+   "ref": "003/26-27/134",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI-ZESTO FOODS-zesto@okaxis-541507137066-PAYMENT FROM PHONE",
+   "debit": "8580.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI/DR/220548234746/CITYCAB RIDES/okaxis",
+   "debit": "1020.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/662777066817/DESIGNHUB ANNUAL/paytm",
+   "debit": "8270.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "GST CHALLAN CPIN 99016201098730",
+   "debit": "6095.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "ATM WDL 736305 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "NEFT DR-JASMINE SOLUTIONS-EW-5066",
+   "debit": "55460.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EW-5066",
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-HW-2636",
+   "debit": "21948.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HW-2636",
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "NEFT CR-SBIN0006717-PINNACLE SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "67200.00",
+   "account": "1300",
+   "ref": "003/26-27/132",
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N5306110*EVEREST ENTERPRISES",
+   "debit": "0.00",
+   "credit": "92400.00",
+   "account": "1300",
+   "ref": "003/26-27/133",
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "UPI-NETVISTA FIBRE-netvista@okaxis-579491038675-PAYMENT FROM PHONE",
+   "debit": "8910.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "UPI/DR/547717884879/SHAKTI POWER CO/ybl",
+   "debit": "690.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N8542118*PINNACLE SOLUTIONS",
+   "debit": "0.00",
+   "credit": "23625.00",
+   "account": "1300",
+   "ref": "003/26-27/137",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI/DR/263374414391/ZOOMLINE ISP/okaxis",
+   "debit": "6130.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2156.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 7377",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 7652",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 6307",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Jasmine Solutions",
+   "gstin": "27KWZPW8492H4Z0",
+   "invoice_no": "EW-5066",
+   "date": "2026-06-13",
+   "taxable": "47000.00",
+   "igst": "0.00",
+   "cgst": "4230.00",
+   "sgst": "4230.00",
+   "total": "55460.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Everest LLP",
+   "gstin": "07VYULZ8358M5Z0",
+   "invoice_no": "BJ-9236",
+   "date": "2026-06-04",
+   "taxable": "68700.00",
+   "igst": "12366.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "81066.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29TZFQY5768G3ZV",
+   "invoice_no": "HW-2636",
+   "date": "2026-06-09",
+   "taxable": "18600.00",
+   "igst": "3348.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "21948.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "003/26-27/135"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "003/26-27/138"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "EW-5066"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "BJ-9236"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "26200.00",
+   "cgst": "2150.00",
+   "sgst": "2150.00"
+  },
+  "itc": {
+   "igst": "3348.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "22852",
+   "cgst": "2150",
+   "sgst": "2150"
+  }
+ }
+}

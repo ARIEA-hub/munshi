@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29ALRIB1759N1Z0
+Invoice No ZL-8290   Date: 17-Apr-26
+Bill to: Malabar Electricals  GSTIN 33JQJPQ7528T3ZJ
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      55,500.00
+IGST                9,990.00
+Total       65490.00
+
+Thank you for your business

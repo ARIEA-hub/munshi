@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN: 29LOSKK8097D2Z5
+Invoice No QF-9914   Date: 22/06/2026
+Bill t0: Kosi Ethnic Wear  GSTIN 33LBAQC7257F4ZN
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      76,300.00
+IGST                Rs. 13,734.00
+T0tal       90,034.00
+
+Thank you for your business

@@ -1,0 +1,372 @@
+{
+ "client": "C48006",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-04",
+   "narration": "UPI/DR/924675829753/URJA DISCOM PORTAL/paytm",
+   "debit": "6880.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6276255",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "NEFT CR-HDFC0006326-ORCHID ENTERPRISES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "137550.00",
+   "account": "1300",
+   "ref": "006/26-27/131",
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "UPI/DR/481126700301/CHAI POINT KIOSK/okaxis",
+   "debit": "6440.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "UPI/DR/905236660592/METRO SMART CARD TOPUP/ybl",
+   "debit": "7900.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "NEFT CR-ICIC0008490-QUARTZ INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "162750.00",
+   "account": "1300",
+   "ref": "006/26-27/129",
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "NEFT DR-ORCHID SOLUTIONS-UI-9960",
+   "debit": "40710.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UI-9960",
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "ATM WDL 404290 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "UPI/DR/857903694248/ZESTO FOODS/paytm",
+   "debit": "1020.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "NEFT CR-SBIN0005617-CRESCENT PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "67200.00",
+   "account": "1300",
+   "ref": "006/26-27/128",
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "NEFT CR-HDFC0007279-CRESCENT PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "111300.00",
+   "account": "1300",
+   "ref": "006/26-27/134",
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "UPI/DR/548652418226/ACCOUNTS SOFTWARE ANNUAL/okaxis",
+   "debit": "6910.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-HZ-6539",
+   "debit": "11235.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HZ-6539",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "UPI/DR/200787286879/PIXELFORGE PRO/okaxis",
+   "debit": "7990.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "NEFT CR-UTIB0001393-DHRUVA ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "156975.00",
+   "account": "1300",
+   "ref": "006/26-27/132",
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI/DR/925548828281/PETROL PUMP/paytm",
+   "debit": "4750.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "NEFT CR-SBIN0007192-DHRUVA ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "109725.00",
+   "account": "1300",
+   "ref": "006/26-27/133",
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "NEFT DR-LOTUS PVT LTD-FY-4203",
+   "debit": "11918.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FY-4203",
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "UPI/DR/817002063500/MSEDCL BILL PAY/ybl",
+   "debit": "4290.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "UPI/DR/653695887289/GOA HOLIDAY RESORT/okhdfc",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "NEFT DR-HORIZON & CO-GC-4303",
+   "debit": "101008.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GC-4303",
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "UPI/DR/513725680308/AIRWAVE MOBILE POSTPAID/okaxis",
+   "debit": "8590.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 8505",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 7484",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 2160",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Orchid Solutions",
+   "gstin": "33YTLZS8533F3Z4",
+   "invoice_no": "UI-9960",
+   "date": "2026-04-19",
+   "taxable": "34500.00",
+   "igst": "0.00",
+   "cgst": "3105.00",
+   "sgst": "3105.00",
+   "total": "40710.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Lotus Pvt Ltd",
+   "gstin": "33YBDBS3452Z4ZS",
+   "invoice_no": "FY-4203",
+   "date": "2026-04-10",
+   "taxable": "10100.00",
+   "igst": "0.00",
+   "cgst": "909.00",
+   "sgst": "909.00",
+   "total": "11918.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Horizon & Co",
+   "gstin": "33JQGRC4561H3ZQ",
+   "invoice_no": "GC-4303",
+   "date": "2026-04-06",
+   "taxable": "85600.00",
+   "igst": "0.00",
+   "cgst": "7704.00",
+   "sgst": "7704.00",
+   "total": "101008.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Lotus Pvt Ltd",
+   "gstin": "33YBDBS3452Z4ZS",
+   "invoice_no": "BO-2969",
+   "date": "2026-04-03",
+   "taxable": "66000.00",
+   "igst": "0.00",
+   "cgst": "5940.00",
+   "sgst": "5940.00",
+   "total": "77880.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33SOEDM2244N9ZV",
+   "invoice_no": "HZ-6539",
+   "date": "2026-04-07",
+   "taxable": "10700.00",
+   "igst": "0.00",
+   "cgst": "267.50",
+   "sgst": "267.50",
+   "total": "11235.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "FY-4203"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "BO-2969"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "HZ-6539"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "10000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "31300.00",
+   "cgst": "3875.00",
+   "sgst": "3875.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "10809.00",
+   "sgst": "10809.00"
+  },
+  "cash_payable": {
+   "igst": "17432",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

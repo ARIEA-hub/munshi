@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN: 29TOJEJ5325P7Z9
+Bill # RU-5231   Date: 06.05.2026
+Bill to: Narmada Ethnic Wear  GSTIN 33QIEYC5644H7ZH
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 19,000.00
+IGST                3,420.00
+Grand Total       Rs. 22,420.00
+
+Thank you for your business

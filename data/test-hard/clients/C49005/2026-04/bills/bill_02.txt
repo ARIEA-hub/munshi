@@ -1,0 +1,13 @@
+TAX INVOICE
+DHRUVA LLP
+GSTIN : 27JDQTM9141P2Z4
+Tax Invoice No: IN-2403   Date: 17-Apr-26
+Bill to: Tapti Electricals  GSTIN 27CWEZJ2969I9ZC
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 16,300.00
+CGST                1467.00
+SGST                Rs. 1,467.00
+Total       19234.00
+
+Thank you for your business

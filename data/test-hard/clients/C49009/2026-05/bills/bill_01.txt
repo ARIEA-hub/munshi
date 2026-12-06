@@ -1,0 +1,12 @@
+INVOICE
+HORIZON ENTERPRISES
+GSTIN/UIN: 33GANFL1182H1Z0
+Inv No. TA-9886   Date: 04.05.2026
+Bill to: Kosi Ethnic Wear  GSTIN 33LBAQC7257F4ZN
+
+Taxable value      80,200.00
+CGST                7218.00
+SGST                Rs. 7,218.00
+Total       94636.00
+
+Thank you for your business

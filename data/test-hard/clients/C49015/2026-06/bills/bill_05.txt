@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GST N0: 33BXSWX7148Q5ZN
+Invoice No SG-2274   Date: 06/06/2026
+Bill to: Kaveri Ethnic Wear  GSTIN 33QLTJP2434L6ZF
+
+Description : Lunch catering for staff - 22 plates
+Taxable value      8750.00
+CGST                218.75
+SGST                Rs. 218.75
+Tota1       Rs. 9,187.50
+
+Thank you for your business

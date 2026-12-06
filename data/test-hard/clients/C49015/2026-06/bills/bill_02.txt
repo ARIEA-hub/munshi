@@ -1,0 +1,12 @@
+TAX INVOICE
+CRESCENT INDUSTRIES
+GSTIN/UIN : 07RZFQJ3551B7Z3
+Inv No. DN-8490   Date: 05.06.2026
+Bill to : Kaveri Ethnic Wear  GSTIN 33QLTJP2434L6ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 25,000.00
+IGST                Rs. 4,500.00
+Amount Payable       Rs. 29,500.00
+
+Thank you for your business

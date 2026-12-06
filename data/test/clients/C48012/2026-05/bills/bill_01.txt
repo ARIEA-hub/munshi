@@ -1,0 +1,13 @@
+Tax Invoice
+KESTREL ENTERPRISES
+GSTIN/UIN: 29QEPMU3066E2ZP
+Tax Invoice No: JT-4005   Date: 11/05/2026
+Bill to: Coromandel Fabrics  GSTIN 29PZTCP6195S1Z1
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 28,000.00
+CGST                Rs. 2,520.00
+SGST                2520.00
+Amount Payable       33040.00
+
+Thank you for your business

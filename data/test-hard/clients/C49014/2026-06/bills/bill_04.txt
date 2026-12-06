@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN/UIN: 27YNZKC1051F3ZM
+Tax Invoice No: EX-9048   Date: 01/06/2026
+Bill t0: Deccan Electricals  GSTIN 27AKMSA6612R2ZI
+
+Description : Lunch catering for staff - 22 plates
+Taxable value      8,400.00
+CGST                Rs. 210.00
+SGST                210.00
+T0tal       8,820.00
+
+Thank you for your business

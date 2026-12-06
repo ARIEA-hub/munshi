@@ -1,0 +1,12 @@
+INVOICE
+LOTUS & CO
+GSTIN/UIN: 33OVDYS7926T1ZQ
+Invoice No VN-4977   Date: 03-May-26
+Bill to : Nilgiri Digital Works  GSTIN 33MAHXE1665Y6Z4
+
+Taxab1e value      Rs. 25,400.00
+CGST                Rs. 2,286.00
+SGST                2,286.00
+Amount Payab1e       Rs. 29,972.00
+
+Thank you for your business

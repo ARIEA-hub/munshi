@@ -1,0 +1,12 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GST N0: 33BXSWX7148Q5ZN
+Inv N0. PW-3203   Date: 15-May-26
+Bill t0: Kaveri Ethnic Wear  GSTIN 33QLTJP2434L6ZF
+
+Taxable value      8400.00
+CGST                210.00
+SGST                Rs. 210.00
+Amount Payable       Rs. 8,820.00
+
+Thank you for your business

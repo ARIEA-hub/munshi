@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29YGRGZ1439C5ZN
+Bill # MI-7975   Date: 07-May-26
+Bill to: Sutlej Fabrics  GSTIN 27VTULZ0237J3ZI
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 62,700.00
+IGST                Rs. 11,286.00
+Total       73,986.00
+
+Thank you for your business

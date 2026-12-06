@@ -1,0 +1,13 @@
+Tax Invoice
+RIVERSIDE SOLUTIONS
+GSTIN/UIN: 29MMRKQ4427X8ZA
+Tax Invoice No: NY-5276   Date: 11/05/2026
+Bill to: Godavari Creative Labs  GSTIN 29CIHCA5050R2ZK
+
+Description: Professional services - design / development work
+Taxable value      15,500.00
+CGST                1,395.00
+SGST                1,395.00
+Total       Rs. 18,290.00
+
+Thank you for your business

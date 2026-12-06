@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29QPFZR1030U5Z5
+Bill # XA-9261   Date: 05.04.2026
+Bill to: Tungabhadra Creative Labs  GSTIN 29PWSEP2562B3ZE
+
+Taxable value      Rs. 18,600.00
+CGST                Rs. 1,674.00
+SGST                Rs. 1,674.00
+Amount Payable       21,948.00
+
+Thank you for your business

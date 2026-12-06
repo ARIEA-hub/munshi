@@ -1,0 +1,329 @@
+{
+ "client": "C48008",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 2638510",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "UPI/DR/515233925289/URJA DISCOM PORTAL/ybl",
+   "debit": "1400.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "UPI/DR/892106574653/ZESTO FOODS/paytm",
+   "debit": "7570.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-07",
+   "narration": "ATM WDL 586164 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "IMPS CR RIVERSIDE & CO 997915",
+   "debit": "0.00",
+   "credit": "27081.00",
+   "account": "1300",
+   "ref": "008/26-27/153",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "UPI/DR/974227709470/ACCOUNTS SOFTWARE ANNUAL/okaxis",
+   "debit": "770.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "NEFT CR-SBIN0002338-GARUDA SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "60770.00",
+   "account": "1300",
+   "ref": "008/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "UPI/DR/210720566619/METRO SMART CARD TOPUP/ybl",
+   "debit": "6160.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "UPI/DR/483242491099/LIFESTYLE HOME DECOR PERSONAL/okhdfc",
+   "debit": "44000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-ZL-8290",
+   "debit": "65490.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZL-8290",
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "UPI/DR/274672488551/SKYLINK BROADBAND/paytm",
+   "debit": "8300.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "NEFT DR-APEX INDUSTRIES-MP-5987",
+   "debit": "51566.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "MP-5987",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "NEFT DR-RIVERSIDE ENTERPRISES-VV-5546",
+   "debit": "51448.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VV-5546",
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT CR-HDFC0003924-GARUDA SOLUTIONS-INV 151",
+   "debit": "0.00",
+   "credit": "129800.00",
+   "account": "1300",
+   "ref": "008/26-27/151",
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "NEFT CR-ICIC0003918-GARUDA SOLUTIONS-INV 154",
+   "debit": "0.00",
+   "credit": "129800.00",
+   "account": "1300",
+   "ref": "008/26-27/154",
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI/DR/413989425885/CITYPOWER ELECTRICITY/paytm",
+   "debit": "1250.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 2547",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 1127",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Lotus LLP",
+   "gstin": "33BSGYP8666Z8ZJ",
+   "invoice_no": "XZ-3264",
+   "date": "2026-04-07",
+   "taxable": "40300.00",
+   "igst": "0.00",
+   "cgst": "3627.00",
+   "sgst": "3627.00",
+   "total": "47554.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Apex Industries",
+   "gstin": "33NXOAX7697W4ZZ",
+   "invoice_no": "MP-5987",
+   "date": "2026-04-11",
+   "taxable": "43700.00",
+   "igst": "0.00",
+   "cgst": "3933.00",
+   "sgst": "3933.00",
+   "total": "51566.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Apex Industries",
+   "gstin": "33NXOAX7697W4ZZ",
+   "invoice_no": "OB-2229",
+   "date": "2026-04-06",
+   "taxable": "21300.00",
+   "igst": "0.00",
+   "cgst": "1917.00",
+   "sgst": "1917.00",
+   "total": "25134.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Riverside Enterprises",
+   "gstin": "33ENHOF2719D8Z0",
+   "invoice_no": "VV-5546",
+   "date": "2026-04-02",
+   "taxable": "43600.00",
+   "igst": "0.00",
+   "cgst": "3924.00",
+   "sgst": "3924.00",
+   "total": "51448.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33TJPDG0902U1Z0",
+   "invoice_no": "EW-6295",
+   "date": "2026-04-05",
+   "taxable": "5150.00",
+   "igst": "0.00",
+   "cgst": "128.75",
+   "sgst": "128.75",
+   "total": "5407.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29ALRIB1759N1Z0",
+   "invoice_no": "ZL-8290",
+   "date": "2026-04-17",
+   "taxable": "55500.00",
+   "igst": "9990.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "65490.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "008/26-27/153"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "VV-5546"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "EW-6295"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "ZL-8290"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "44000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "48870.00",
+   "cgst": "2295.00",
+   "sgst": "2295.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "9477.00",
+   "sgst": "9477.00"
+  },
+  "cash_payable": {
+   "igst": "34506",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

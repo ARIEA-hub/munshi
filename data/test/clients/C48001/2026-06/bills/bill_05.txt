@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 33OKYDU0132G2ZA
+Inv No. UC-4974   Date: 03.06.2026
+Bill to: Chambal Design Studio  GSTIN 33PGACN1272E1Z9
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      3750.00
+CGST                93.75
+SGST                Rs. 93.75
+Total       3,937.50
+
+Thank you for your business

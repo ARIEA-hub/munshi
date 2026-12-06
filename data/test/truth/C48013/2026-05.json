@@ -1,0 +1,365 @@
+{
+ "client": "C48013",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT RAHUL 9543",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT MAY26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 2282205",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "NEFT CR-UTIB0001151-LOTUS SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "56050.00",
+   "account": "1300",
+   "ref": "013/26-27/114",
+   "trap": null
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "NEFT DR-ORCHID PVT LTD-CH-1418",
+   "debit": "76582.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "CH-1418",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-IP-1618",
+   "debit": "22184.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "IP-1618",
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "NEFT DR-DHRUVA INDUSTRIES-MR-1733",
+   "debit": "91450.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "MR-1733",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "ATM WDL 145935 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "GST CHALLAN CPIN 38861259780688",
+   "debit": "119034.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "NEFT CR-ICIC0006209-HORIZON PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "62540.00",
+   "account": "1300",
+   "ref": "013/26-27/117",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "IMPS CR HORIZON PVT LTD 523641",
+   "debit": "0.00",
+   "credit": "75166.00",
+   "account": "1300",
+   "ref": "013/26-27/116",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "NEFT CR-ICIC0009851-HORIZON PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "71390.00",
+   "account": "1300",
+   "ref": "013/26-27/115",
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "NEFT DR-ORCHID PVT LTD-ADV",
+   "debit": "16600.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "UPI/DR/386420556228/ZESTO FOODS/okaxis",
+   "debit": "760.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "NEFT DR-KESTREL & CO-VX-9045",
+   "debit": "21122.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VX-9045",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "UPI/DR/908355957043/PIXELFORGE PRO/paytm",
+   "debit": "6320.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "UPI/DR/435683978204/PETROL PUMP/okaxis",
+   "debit": "8370.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "UPI/DR/114383875730/SKYLINK BROADBAND/paytm",
+   "debit": "3820.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "UPI/DR/835537485929/OFFICE CANTEEN/ybl",
+   "debit": "1440.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-YG-2936",
+   "debit": "10762.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YG-2936",
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "UPI/DR/938550198284/ACCOUNTS SOFTWARE ANNUAL/ybl",
+   "debit": "7180.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT ARJUN 6233",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "UPI/DR/481742911701/CITYPOWER ELECTRICITY/ybl",
+   "debit": "6970.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Orchid Pvt Ltd",
+   "gstin": "24AMNFV2659A1ZI",
+   "invoice_no": "CH-1418",
+   "date": "2026-05-13",
+   "taxable": "64900.00",
+   "igst": "11682.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "76582.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Kestrel & Co",
+   "gstin": "24CBUSC9343X5Z6",
+   "invoice_no": "VX-9045",
+   "date": "2026-05-13",
+   "taxable": "17900.00",
+   "igst": "3222.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "21122.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Dhruva Industries",
+   "gstin": "29HIAUN9555U9ZD",
+   "invoice_no": "MR-1733",
+   "date": "2026-05-09",
+   "taxable": "77500.00",
+   "igst": "0.00",
+   "cgst": "6975.00",
+   "sgst": "6975.00",
+   "total": "91450.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29ZTNOU6398W1Z2",
+   "invoice_no": "YG-2936",
+   "date": "2026-05-07",
+   "taxable": "10250.00",
+   "igst": "0.00",
+   "cgst": "256.25",
+   "sgst": "256.25",
+   "total": "10762.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29CRINC3298G6Z0",
+   "invoice_no": "IP-1618",
+   "date": "2026-05-13",
+   "taxable": "18800.00",
+   "igst": "0.00",
+   "cgst": "1692.00",
+   "sgst": "1692.00",
+   "total": "22184.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "013/26-27/116"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "CH-1418"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "VX-9045"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "MR-1733"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "YG-2936"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "IP-1618"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "16600.00",
+   "vendor": "Orchid Pvt Ltd"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "79920.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "14904.00",
+   "cgst": "6975.00",
+   "sgst": "6975.00"
+  },
+  "cash_payable": {
+   "igst": "51066",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29RRGNF5070Q7ZP
+Tax Invoice No: GT-8827   Date: 04-Apr-26
+Bill to : Godavari Digital Works  GSTIN 27CKUBR4895S3Z6
+
+Taxable value      75,600.00
+IGST                13,608.00
+Amount Payable       Rs. 89,208.00
+
+Thank you for your business

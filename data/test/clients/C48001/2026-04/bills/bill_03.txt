@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29EHIKG2960C2ZN
+Invoice No LZ-6652   Date: 07.04.2026
+Bill to: Chambal Design Studio  GSTIN 33PGACN1272E1Z9
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      93,300.00
+IGST                16,794.00
+Grand Total       110,094.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29FACJJ3327V1Z8
+Tax Inv0ice No: MN-4071   Date: 21.04.2026
+Bill to : Vindhya Digital Works  GSTIN 27CNSSC2641R5Z2
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      49500.00
+IGST                Rs. 8,910.00
+Grand Total       58,410.00
+
+Thank you for your business

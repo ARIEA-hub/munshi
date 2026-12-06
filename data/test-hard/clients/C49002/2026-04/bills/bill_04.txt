@@ -1,0 +1,12 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN : 33MFHPB8834K9ZT
+Invoice No MO-1121   Date: 15/04/2026
+Bill to : Shivalik Hardware Traders  GSTIN 33INPEX7208V3Z3
+
+Taxable value      7,450.00
+CGST                186.25
+SGST                186.25
+Grand Total       7822.50
+
+Thank you for your business

@@ -1,0 +1,12 @@
+INVOICE
+LOTUS INDUSTRIES
+GST No: 07QZTFD1343N8Z0
+Invoice No SW-4806   Date: 04.06.2026
+Bill to: Deccan Electricals  GSTIN 27AKMSA6612R2ZI
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 35,400.00
+IGST                6372.00
+Grand Total       41,772.00
+
+Thank y0u for your business

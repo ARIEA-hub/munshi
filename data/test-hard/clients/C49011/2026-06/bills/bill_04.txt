@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GST No : 29GMGMO5410T5Z7
+Tax Invoice No : VJ-8949   Date: 17/06/2026
+Bill t0: Krishna Steel Mart  GSTIN 33FHRYN6990Q3ZH
+
+Description: Annua1 software licence - PixelForge Pro
+Taxable value      85800.00
+IGST                Rs. 15,444.00
+Grand T0tal       101,244.00
+
+Thank you for your business

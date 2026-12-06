@@ -1,0 +1,12 @@
+INVOICE
+DHRUVA LLP
+GSTIN: 27JDQTM9141P2Z4
+Invoice No IO-2149   Date: 08-May-26
+Bill t0: Tapti Electricals  GSTIN 27CWEZJ2969I9ZC
+
+Taxable value      10,100.00
+CGST                909.00
+SGST                909.00
+Amount Payab1e       11918.00
+
+Thank you for your business

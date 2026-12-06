@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "008/26-27/121",
+  "date": "2026-04-14",
+  "customer": "Quartz Pvt Ltd",
+  "customer_gstin": "27RWNUG6066I1ZD",
+  "place_of_supply": "27",
+  "taxable": "166500.00",
+  "rate": "18",
+  "igst": "29970.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "196470.00"
+ },
+ {
+  "invoice_no": "008/26-27/122",
+  "date": "2026-04-18",
+  "customer": "Meridian Pvt Ltd",
+  "customer_gstin": "07YSSGB7618R2ZQ",
+  "place_of_supply": "07",
+  "taxable": "36500.00",
+  "rate": "18",
+  "igst": "6570.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "43070.00"
+ },
+ {
+  "invoice_no": "008/26-27/123",
+  "date": "2026-04-13",
+  "customer": "Garuda Industries",
+  "customer_gstin": "29DGXVN2917A4ZN",
+  "place_of_supply": "29",
+  "taxable": "114500.00",
+  "rate": "18",
+  "igst": "20610.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "135110.00"
+ },
+ {
+  "invoice_no": "008/26-27/124",
+  "date": "2026-04-01",
+  "customer": "Garuda Industries",
+  "customer_gstin": "29DGXVN2917A4ZN",
+  "place_of_supply": "29",
+  "taxable": "82500.00",
+  "rate": "18",
+  "igst": "14850.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "97350.00"
+ },
+ {
+  "invoice_no": "008/26-27/125",
+  "date": "2026-04-13",
+  "customer": "Garuda Industries",
+  "customer_gstin": "29DGXVN2917A4ZN",
+  "place_of_supply": "29",
+  "taxable": "114500.00",
+  "rate": "18",
+  "igst": "20610.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "135110.00"
+ },
+ {
+  "invoice_no": "008/26-27/126",
+  "date": "2026-04-08",
+  "customer": "Riverside Enterprises",
+  "customer_gstin": "27MPSJS3054G9Z8",
+  "place_of_supply": "27",
+  "taxable": "48000.00",
+  "rate": "18",
+  "igst": "8640.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "56640.00"
+ }
+]

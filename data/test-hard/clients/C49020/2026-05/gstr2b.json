@@ -1,0 +1,42 @@
+{
+ "gstin": "29SNBJG5065A5Z4",
+ "period": "052026",
+ "b2b": [
+  {
+   "supplier_gstin": "29SJWSU9642A7ZM",
+   "invoice_no": "XV-5037",
+   "date": "2026-05-21",
+   "taxable": "34300.00",
+   "igst": "0.00",
+   "cgst": "3087.00",
+   "sgst": "3087.00"
+  },
+  {
+   "supplier_gstin": "29HBOZA4962F7ZL",
+   "invoice_no": "QJ-5328",
+   "date": "2026-05-07",
+   "taxable": "74800.00",
+   "igst": "0.00",
+   "cgst": "6732.00",
+   "sgst": "6732.00"
+  },
+  {
+   "supplier_gstin": "29PCQIB7388G6ZV",
+   "invoice_no": "ZC-7577",
+   "date": "2026-05-06",
+   "taxable": "10300.00",
+   "igst": "0.00",
+   "cgst": "257.50",
+   "sgst": "257.50"
+  },
+  {
+   "supplier_gstin": "29FNAJD2584Q9ZI",
+   "invoice_no": "DQ-4520",
+   "date": "2026-05-20",
+   "taxable": "46600.00",
+   "igst": "0.00",
+   "cgst": "4194.00",
+   "sgst": "4194.00"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+INVOICE
+LOTUS INDUSTRIES
+GST No: 07WIDBC3337L7Z0
+Tax Invoice No : YO-8490   Date: 21-Apr-26
+Bill to: Deccan Electricals  GSTIN 27AKMSA6612R2ZI
+
+Taxable value      47,400.00
+IGST                8532.00
+Amount Payable       55932.00
+
+Thank you for your business

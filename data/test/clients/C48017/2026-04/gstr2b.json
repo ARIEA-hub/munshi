@@ -1,0 +1,24 @@
+{
+ "gstin": "29GMKEN1859A6ZA",
+ "period": "042026",
+ "b2b": [
+  {
+   "supplier_gstin": "29LAGJX5935O9ZG",
+   "invoice_no": "SL-2236",
+   "date": "2026-04-18",
+   "taxable": "66900.00",
+   "igst": "0.00",
+   "cgst": "6021.00",
+   "sgst": "6021.00"
+  },
+  {
+   "supplier_gstin": "07BJDHM1080O1ZG",
+   "invoice_no": "JY-6194",
+   "date": "2026-04-08",
+   "taxable": "42200.00",
+   "igst": "7596.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  }
+ ]
+}

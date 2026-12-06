@@ -1,0 +1,13 @@
+Tax Invoice
+RIVERSIDE INDUSTRIES
+GSTIN: 33IDDYD9258C3Z4
+Bill # GQ-4685   Date: 07-May-26
+Bill to: Narmada Ethnic Wear  GSTIN 33QIEYC5644H7ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      26800.00
+CGST                Rs. 2,412.00
+SGST                2412.00
+Amount Payable       31,624.00
+
+Thank you for your business

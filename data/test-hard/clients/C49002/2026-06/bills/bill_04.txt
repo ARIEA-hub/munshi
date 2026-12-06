@@ -1,0 +1,11 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29TSKEZ8614R9Z8
+Inv No. EK-6209   Date: 09/06/2026
+Bill t0: Shivalik Hardware Traders  GSTIN 33INPEX7208V3Z3
+
+Taxable value      60,400.00
+IGST                10,872.00
+Total       Rs. 71,272.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+Tax Invoice
+ORCHID SOLUTIONS
+GST No: 24XGZTC8056J6ZV
+Tax Invoice No : VK-2989   Date: 06/05/2026
+Bill t0 : Deccan Electricals  GSTIN 27AKMSA6612R2ZI
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 17,200.00
+IGST                3096.00
+Grand Total       20296.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+ORCHID ENTERPRISES
+GST No: 33QRZNH9677D9ZK
+Tax Invoice No : TL-8200   Date: 18.06.2026
+Bill to: Aravali Ethnic Wear  GSTIN 33WRJST6128V9ZR
+
+Description: Goods as per challan (assorted items)
+Taxable value      56,800.00
+CGST                Rs. 5,112.00
+SGST                5,112.00
+Amount Payab1e       67024.00
+
+Thank you for your business

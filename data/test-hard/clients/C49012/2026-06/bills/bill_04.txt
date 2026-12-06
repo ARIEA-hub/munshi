@@ -1,0 +1,13 @@
+Tax Inv0ice
+ANNAPURNA CATERERS
+GSTIN/UIN: 33QLMDV8249W3ZT
+Inv No. DX-7604   Date: 13/06/2026
+Bill to: Aravali Ethnic Wear  GSTIN 33WRJST6128V9ZR
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      5,950.00
+CGST                148.75
+SGST                148.75
+Amount Payable       Rs. 6,247.50
+
+Thank you for your business

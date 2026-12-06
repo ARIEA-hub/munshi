@@ -1,0 +1,13 @@
+TAX INVOICE
+LOTUS SOLUTIONS
+GST No: 29TXQGU4617O5Z0
+Inv No. MT-2672   Date: 18/05/2026
+Bill to: Saraswati Boutique  GSTIN 29JXCQY8181Q1ZW
+
+Description: Goods as per challan (assorted items)
+Taxable value      42000.00
+CGST                3780.00
+SGST                Rs. 3,780.00
+Amount Payable       49,560.00
+
+Thank you for your business

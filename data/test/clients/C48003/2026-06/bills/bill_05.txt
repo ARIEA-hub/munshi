@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN: 29GBMOE3755N9ZQ
+Bill # WE-7119   Date: 18.06.2026
+Bill to: Aravali Fabrics  GSTIN 29EJKOX2182B6ZR
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 4,550.00
+CGST                113.75
+SGST                Rs. 113.75
+Total       4777.50
+
+Thank you for your business

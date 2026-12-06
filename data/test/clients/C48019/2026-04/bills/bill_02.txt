@@ -1,0 +1,13 @@
+TAX INVOICE
+TULIP ENTERPRISES
+GSTIN: 29CMWMP9817D6Z0
+Tax Invoice No: MI-6050   Date: 21/04/2026
+Bill to: Mahanadi Digital Works  GSTIN 29WFPZA1517P9ZP
+
+Description: Professional services - design / development work
+Taxable value      38,100.00
+CGST                3,429.00
+SGST                3,429.00
+Amount Payable       Rs. 44,958.00
+
+Thank you for your business

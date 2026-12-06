@@ -1,0 +1,12 @@
+INVOICE
+CRESCENT & CO
+GST No: 07PWTBR9035C2ZG
+Bill # FZ-5805   Date: 18/05/2026
+Bill to: Tungabhadra Creative Labs  GSTIN 27DSZVQ9771H4Z1
+
+Description: Professional services - design / development work
+Taxable value      Rs. 10,900.00
+IGST                1962.00
+Total       Rs. 12,862.00
+
+Thank you for your business

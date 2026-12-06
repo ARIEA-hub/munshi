@@ -1,0 +1,12 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN: 33OHAPS2462I4ZY
+Invoice No AP-3715   Date: 16.04.2026
+Bill to: Nilgiri Digital Works  GSTIN 33MAHXE1665Y6Z4
+
+Taxable value      Rs. 6,800.00
+CGST                170.00
+SGST                170.00
+Total       7,140.00
+
+Thank you for your business

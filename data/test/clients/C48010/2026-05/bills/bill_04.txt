@@ -1,0 +1,13 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29BCLER6642Y9ZG
+Bill # QG-4771   Date: 17-May-26
+Bill to: Nilgiri Digital Works  GSTIN 29BRNZQ2864C3ZS
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 44,900.00
+CGST                4041.00
+SGST                4,041.00
+Amount Payable       52,982.00
+
+Thank you for your business

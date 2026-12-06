@@ -1,0 +1,13 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GST N0 : 29FNAJD2584Q9ZI
+Bill # DQ-4520   Date: 20/05/2026
+Bill to: Mahanadi Hardware Traders  GSTIN 29SNBJG5065A5Z4
+
+Descripti0n: Annual software licence - PixelForge Pro
+Taxab1e value      46600.00
+CGST                4194.00
+SGST                4194.00
+Amount Payable       54988.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+TAX INVOICE
+BLUEFIN LLP
+GSTIN/UIN: 33YAUEM8235F9Z0
+Invoice No PB-3514   Date: 05.05.2026
+Bill to: Deccan Fabrics  GSTIN 33RQUND0722Y8ZK
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 24,000.00
+CGST                2,160.00
+SGST                2160.00
+Total       28320.00
+
+Thank you for your business

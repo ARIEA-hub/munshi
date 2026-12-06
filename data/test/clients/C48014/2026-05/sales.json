@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "014/26-27/118",
+  "date": "2026-05-20",
+  "customer": "Tulip Pvt Ltd",
+  "customer_gstin": "29WDZGG5340W7ZZ",
+  "place_of_supply": "29",
+  "taxable": "145500.00",
+  "rate": "18",
+  "igst": "26190.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "171690.00"
+ },
+ {
+  "invoice_no": "014/26-27/119",
+  "date": "2026-05-11",
+  "customer": "Bluefin Pvt Ltd",
+  "customer_gstin": "29WMJPC7511L1Z8",
+  "place_of_supply": "29",
+  "taxable": "169000.00",
+  "rate": "18",
+  "igst": "30420.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "199420.00"
+ },
+ {
+  "invoice_no": "014/26-27/120",
+  "date": "2026-05-02",
+  "customer": "Tulip Pvt Ltd",
+  "customer_gstin": "29WDZGG5340W7ZZ",
+  "place_of_supply": "29",
+  "taxable": "33500.00",
+  "rate": "18",
+  "igst": "6030.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "39530.00"
+ },
+ {
+  "invoice_no": "014/26-27/121",
+  "date": "2026-05-08",
+  "customer": "Dhruva & Co",
+  "customer_gstin": "27WITDU6554U2ZP",
+  "place_of_supply": "27",
+  "taxable": "109500.00",
+  "rate": "18",
+  "igst": "19710.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "129210.00"
+ },
+ {
+  "invoice_no": "014/26-27/122",
+  "date": "2026-05-01",
+  "customer": "Everest & Co",
+  "customer_gstin": "36PPZYU7793T6ZT",
+  "place_of_supply": "36",
+  "taxable": "118000.00",
+  "rate": "18",
+  "igst": "21240.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "139240.00"
+ },
+ {
+  "invoice_no": "014/26-27/123",
+  "date": "2026-05-17",
+  "customer": "Riverside LLP",
+  "customer_gstin": "36HTXFC6538Z8ZD",
+  "place_of_supply": "36",
+  "taxable": "148000.00",
+  "rate": "18",
+  "igst": "26640.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "174640.00"
+ }
+]

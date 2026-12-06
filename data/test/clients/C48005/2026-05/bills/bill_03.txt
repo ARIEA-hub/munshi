@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 33JYACI1011W6ZS
+Invoice No BA-9421   Date: 03.05.2026
+Bill to: Pennar Steel Mart  GSTIN 33SHZZV6367J3Z5
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      9650.00
+CGST                241.25
+SGST                241.25
+Amount Payable       10,132.50
+
+Thank you for your business

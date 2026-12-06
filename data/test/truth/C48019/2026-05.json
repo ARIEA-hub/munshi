@@ -1,0 +1,310 @@
+{
+ "client": "C48019",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "UPI/DR/705815721037/SRI BALAJI FILLING STN/paytm",
+   "debit": "6350.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 6206714",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "UPI/DR/167882567548/SKYLINK BROADBAND/paytm",
+   "debit": "8320.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "UPI/DR/271346372591/GOA HOLIDAY RESORT/okhdfc",
+   "debit": "44500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "UPI/DR/638906861908/CLOUDNEST HOSTING/okaxis",
+   "debit": "6740.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "ATM WDL 878582 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "UPI/DR/535771779546/CITYPOWER ELECTRICITY/paytm",
+   "debit": "6720.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "IMPS CR KESTREL ENTERPRISE 142954",
+   "debit": "0.00",
+   "credit": "108324.00",
+   "account": "1300",
+   "ref": "019/26-27/141",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "NEFT CR-HDFC0005985-DHRUVA SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "140420.00",
+   "account": "1300",
+   "ref": "019/26-27/142",
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "GST CHALLAN CPIN 63952723606545",
+   "debit": "75240.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "NEFT DR-TULIP ENTERPRISES-XU-9078",
+   "debit": "45902.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XU-9078",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-AG-2459",
+   "debit": "4672.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AG-2459",
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "NEFT CR-SBIN0008321-CRESCENT SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "184670.00",
+   "account": "1300",
+   "ref": "019/26-27/144",
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "NEFT DR-NOVA SOLUTIONS-CU-7970",
+   "debit": "99710.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "CU-7970",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "UPI CR RAVI@okbank 8107633266",
+   "debit": "0.00",
+   "credit": "84000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT ARJUN 1811",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT PRIYA 2669",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "UPI/DR/592326105769/ZESTO FOODS/ybl",
+   "debit": "6320.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "NEFT DR-MERIDIAN SOLUTIONS-ADV",
+   "debit": "15600.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Nova Solutions",
+   "gstin": "24MKMLO6992Y7ZA",
+   "invoice_no": "CU-7970",
+   "date": "2026-05-16",
+   "taxable": "84500.00",
+   "igst": "15210.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "99710.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Tulip Enterprises",
+   "gstin": "29TAAAL5705Q4ZI",
+   "invoice_no": "XU-9078",
+   "date": "2026-05-22",
+   "taxable": "38900.00",
+   "igst": "0.00",
+   "cgst": "3501.00",
+   "sgst": "3501.00",
+   "total": "45902.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29NWFAE1673S3ZB",
+   "invoice_no": "AG-2459",
+   "date": "2026-05-13",
+   "taxable": "4450.00",
+   "igst": "0.00",
+   "cgst": "111.25",
+   "sgst": "111.25",
+   "total": "4672.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "019/26-27/141"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "84000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "CU-7970"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "XU-9078"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "XU-9078"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "AG-2459"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "15600.00",
+   "vendor": "Meridian Solutions"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "44500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "28170.00",
+   "cgst": "21960.00",
+   "sgst": "21960.00"
+  },
+  "itc": {
+   "igst": "15210.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "12960",
+   "cgst": "21960",
+   "sgst": "21960"
+  }
+ }
+}

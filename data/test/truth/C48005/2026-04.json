@@ -1,0 +1,341 @@
+{
+ "client": "C48005",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MRS S IYER-RENT APR26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 5467826",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-07",
+   "narration": "UPI/DR/951936968061/PIXELFORGE PRO/okaxis",
+   "debit": "7650.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "NEFT CR-HDFC0007137-APEX SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "113280.00",
+   "account": "1300",
+   "ref": "005/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "NEFT DR-APEX & CO-HA-1782",
+   "debit": "87792.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HA-1782",
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "NEFT DR-TULIP LLP-ADV",
+   "debit": "24200.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "UPI/DR/189141959749/CHAI POINT KIOSK/paytm",
+   "debit": "7860.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "UPI/DR/155351405054/PIXELFORGE PRO/ybl",
+   "debit": "3110.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "UPI/DR/718797152410/FUEL STATION/okaxis",
+   "debit": "650.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "NEFT DR-APEX & CO-DG-7801",
+   "debit": "52392.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DG-7801",
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "NEFT DR-APEX & CO-UY-9098",
+   "debit": "61832.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UY-9098",
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "NEFT CR-UTIB0001130-APEX SOLUTIONS-INV 152",
+   "debit": "0.00",
+   "credit": "97940.00",
+   "account": "1300",
+   "ref": "005/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "UPI/DR/997536440495/URJA DISCOM PORTAL/ybl",
+   "debit": "6130.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "UPI/DR/489194069757/BESCOM BILLPAY/okaxis",
+   "debit": "6620.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "NEFT CR-UTIB0008557-GARUDA SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "82010.00",
+   "account": "1300",
+   "ref": "005/26-27/148",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "UPI/DR/445992666946/SKYLINK BROADBAND/okaxis",
+   "debit": "1870.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI CR DEEPAK@okbank 5882026151",
+   "debit": "0.00",
+   "credit": "84000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "ATM WDL 569427 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "UPI/DR/736307260540/PETROL PUMP/paytm",
+   "debit": "3530.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-GL-8744",
+   "debit": "98412.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GL-8744",
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 2123",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 2329",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 5671",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 3877",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Apex & Co",
+   "gstin": "07OEXCY4918T9Z1",
+   "invoice_no": "DG-7801",
+   "date": "2026-04-13",
+   "taxable": "44400.00",
+   "igst": "7992.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "52392.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Apex & Co",
+   "gstin": "07OEXCY4918T9Z1",
+   "invoice_no": "HA-1782",
+   "date": "2026-04-09",
+   "taxable": "74400.00",
+   "igst": "13392.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "87792.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Falcon Pvt Ltd",
+   "gstin": "33FNTRP8136C8ZC",
+   "invoice_no": "KC-1065",
+   "date": "2026-04-20",
+   "taxable": "55700.00",
+   "igst": "0.00",
+   "cgst": "5013.00",
+   "sgst": "5013.00",
+   "total": "65726.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Apex & Co",
+   "gstin": "07OEXCY4918T9Z1",
+   "invoice_no": "UY-9098",
+   "date": "2026-04-11",
+   "taxable": "52400.00",
+   "igst": "9432.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "61832.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29RJZWN9610M1Z8",
+   "invoice_no": "GL-8744",
+   "date": "2026-04-03",
+   "taxable": "83400.00",
+   "igst": "15012.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "98412.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "84000.00"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "24200.00",
+   "vendor": "Tulip LLP"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "44730.00",
+   "cgst": "26595.00",
+   "sgst": "26595.00"
+  },
+  "itc": {
+   "igst": "45828.00",
+   "cgst": "5013.00",
+   "sgst": "5013.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "20484",
+   "sgst": "21582"
+  }
+ }
+}

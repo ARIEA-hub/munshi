@@ -1,0 +1,13 @@
+INVOICE
+MERIDIAN LLP
+GSTIN: 29HZNCE9034H4ZI
+Bill # US-7722   Date: 15-Apr-26
+Bill to: Aravali Fabrics  GSTIN 29EJKOX2182B6ZR
+
+Description: Goods as per challan (assorted items)
+Taxable value      41200.00
+CGST                3708.00
+SGST                Rs. 3,708.00
+Amount Payable       Rs. 48,616.00
+
+Thank you for your business

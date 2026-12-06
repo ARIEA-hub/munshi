@@ -1,0 +1,13 @@
+TAX INVOICE
+QUARTZ & CO
+GSTIN: 33VUKLC9787D8ZV
+Tax Invoice No: NL-3601   Date: 07/06/2026
+Bill to: Chambal Design Studio  GSTIN 33PGACN1272E1Z9
+
+Description: Professional services - design / development work
+Taxable value      Rs. 43,400.00
+CGST                Rs. 3,906.00
+SGST                3,906.00
+Amount Payable       51212.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+SUMMIT SOLUTIONS
+GSTIN: 33OMBWO2557T8Z0
+Tax Invoice No: GD-6026   Date: 04.05.2026
+Bill to: Ganga Digital Works  GSTIN 33NWIRB4501E8ZM
+
+Descripti0n : Professional services - design / development work
+Taxable value      60300.00
+CGST                5427.00
+SGST                5,427.00
+Grand Total       71154.00
+
+Thank you for your business

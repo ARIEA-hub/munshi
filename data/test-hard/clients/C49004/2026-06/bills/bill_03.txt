@@ -1,0 +1,12 @@
+TAX INVOICE
+HORIZON & CO
+GSTIN: 07VVSGZ3727C7Z0
+Tax Invoice No: XM-9876   Date: 10-Jun-26
+Bill t0: Godavari Digital Works  GSTIN 27CKUBR4895S3Z6
+
+Description: Professional services - design / development work
+Taxable value      44,900.00
+IGST                8082.00
+Amount Payable       52982.00
+
+Thank you for your business

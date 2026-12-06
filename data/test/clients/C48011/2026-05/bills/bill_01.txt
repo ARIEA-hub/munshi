@@ -1,0 +1,12 @@
+Tax Invoice
+RIVERSIDE ENTERPRISES
+GSTIN: 24MNENA7131R4Z0
+Inv No. UJ-4989   Date: 02.05.2026
+Bill to: Ganga Hardware Traders  GSTIN 27DVTAF3000H2ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      15,800.00
+IGST                Rs. 2,844.00
+Amount Payable       18644.00
+
+Thank you for your business

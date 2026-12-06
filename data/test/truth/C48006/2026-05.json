@@ -1,0 +1,338 @@
+{
+ "client": "C48006",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "UPI/DR/189352494337/OFFICE CANTEEN/okaxis",
+   "debit": "4250.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "UPI/DR/219417687623/URJA DISCOM PORTAL/ybl",
+   "debit": "5060.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT MAY26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 3060572",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI/DR/715034467437/CLOUDNEST HOSTING/ybl",
+   "debit": "6080.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "NEFT DR-HORIZON & CO-US-4617",
+   "debit": "35518.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "US-4617",
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "ATM WDL 382813 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "UPI/DR/214653014810/PETROL PUMP/okaxis",
+   "debit": "2160.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "NEFT CR-UTIB0003316-QUARTZ INDUSTRIES-INV 135",
+   "debit": "0.00",
+   "credit": "128625.00",
+   "account": "1300",
+   "ref": "006/26-27/135",
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "UPI/DR/368498714544/ZESTO FOODS/paytm",
+   "debit": "1690.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-RU-5231",
+   "debit": "22420.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "RU-5231",
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "GST CHALLAN CPIN 57915079324034",
+   "debit": "17432.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "UPI/DR/871571992775/CITYCAB RIDES/ybl",
+   "debit": "1260.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "NEFT CR-ICIC0009972-LOTUS LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "49350.00",
+   "account": "1300",
+   "ref": "006/26-27/138",
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI/DR/661561683311/AIRWAVE MOBILE POSTPAID/okaxis",
+   "debit": "2750.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "NEFT CR-HDFC0007337-CRESCENT PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "126000.00",
+   "account": "1300",
+   "ref": "006/26-27/136",
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "NEFT DR-HORIZON & CO-BY-6373",
+   "debit": "81892.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BY-6373",
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI CR DEEPAK@okbank 6904150177",
+   "debit": "0.00",
+   "credit": "53000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "UPI/DR/464378659671/TANISHKA JEWELLERS/okhdfc",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "UPI/DR/491692775955/AIRWAVE MOBILE POSTPAID/okaxis",
+   "debit": "7920.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "NEFT DR-ORCHID SOLUTIONS-ADV",
+   "debit": "39700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "NEFT DR-RIVERSIDE INDUSTRIES-GQ-4685",
+   "debit": "31624.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GQ-4685",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT MEERA 3192",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT PRIYA 3674",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT ARJUN 5615",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Horizon & Co",
+   "gstin": "33JQGRC4561H3ZQ",
+   "invoice_no": "BY-6373",
+   "date": "2026-05-19",
+   "taxable": "69400.00",
+   "igst": "0.00",
+   "cgst": "6246.00",
+   "sgst": "6246.00",
+   "total": "81892.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Riverside Industries",
+   "gstin": "33IDDYD9258C3Z4",
+   "invoice_no": "GQ-4685",
+   "date": "2026-05-07",
+   "taxable": "26800.00",
+   "igst": "0.00",
+   "cgst": "2412.00",
+   "sgst": "2412.00",
+   "total": "31624.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Horizon & Co",
+   "gstin": "33JQGRC4561H3ZQ",
+   "invoice_no": "US-4617",
+   "date": "2026-05-19",
+   "taxable": "30100.00",
+   "igst": "0.00",
+   "cgst": "2709.00",
+   "sgst": "2709.00",
+   "total": "35518.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29TOJEJ5325P7Z9",
+   "invoice_no": "RU-5231",
+   "date": "2026-05-06",
+   "taxable": "19000.00",
+   "igst": "3420.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "22420.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "53000.00"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "39700.00",
+   "vendor": "Orchid Solutions"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "25000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "15875.00",
+   "cgst": "3062.50",
+   "sgst": "3062.50"
+  },
+  "itc": {
+   "igst": "3420.00",
+   "cgst": "11367.00",
+   "sgst": "11367.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

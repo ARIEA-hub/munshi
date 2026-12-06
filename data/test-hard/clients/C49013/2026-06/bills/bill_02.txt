@@ -1,0 +1,13 @@
+Tax Invoice
+SUMMIT PVT LTD
+GSTIN: 29JGDDQ9403C9ZN
+Tax Invoice No: FW-9381   Date: 10/06/2026
+Bill to: Tungabhadra Creative Labs  GSTIN 29PWSEP2562B3ZE
+
+Description: Professional services - design / development work
+Taxab1e value      24900.00
+CGST                2241.00
+SGST                2,241.00
+Amount Payable       Rs. 29,382.00
+
+Thank you for your business

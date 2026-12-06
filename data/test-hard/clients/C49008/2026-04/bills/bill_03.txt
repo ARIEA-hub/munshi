@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN/UIN : 33TTJUX8697V5Z0
+Bill # KY-4241   Date: 09-Apr-26
+Bill to: Sahyadri Hardware Traders  GSTIN 33IEHNZ7833J1ZS
+
+Description: Lunch catering for staff - 22 p1ates
+Taxable value      5200.00
+CGST                Rs. 130.00
+SGST                Rs. 130.00
+Amount Payab1e       5460.00
+
+Thank you for your business

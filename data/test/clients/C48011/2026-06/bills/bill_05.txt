@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GST No: 27OPAWO3524X2ZB
+Bill # MJ-7379   Date: 12/06/2026
+Bill to: Ganga Hardware Traders  GSTIN 27DVTAF3000H2ZJ
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      5700.00
+CGST                Rs. 142.50
+SGST                142.50
+Total       5985.00
+
+Thank you for your business

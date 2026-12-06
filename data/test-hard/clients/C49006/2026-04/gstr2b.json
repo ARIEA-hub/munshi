@@ -1,0 +1,24 @@
+{
+ "gstin": "27EXPKL4469R2ZF",
+ "period": "042026",
+ "b2b": [
+  {
+   "supplier_gstin": "27QPWJP3635B7ZC",
+   "invoice_no": "JB-4077",
+   "date": "2026-04-05",
+   "taxable": "26300.00",
+   "igst": "0.00",
+   "cgst": "2367.00",
+   "sgst": "2367.00"
+  },
+  {
+   "supplier_gstin": "24NKHLG1090P2ZU",
+   "invoice_no": "NT-5412",
+   "date": "2026-04-19",
+   "taxable": "22700.00",
+   "igst": "4086.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+Tax Invoice
+QUARTZ LLP
+GSTIN/UIN : 24DRXUE6664P1ZH
+Tax Invoice No: NU-8605   Date: 03/04/2026
+Bill to: Coromandel Digital Works  GSTIN 33OUEQU7563W1ZY
+
+Taxable value      29,300.00
+IGST                Rs. 5,274.00
+Tota1       34574.00
+
+Thank you for your business

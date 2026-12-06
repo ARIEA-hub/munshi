@@ -1,0 +1,12 @@
+Tax Invoice
+DHRUVA PVT LTD
+GSTIN/UIN: 07TGTIR8926X1ZI
+Bill # AC-6779   Date: 12.04.2026
+Bill to: Krishna Steel Mart  GSTIN 33FHRYN6990Q3ZH
+
+Description: Goods as per cha1lan (assorted items)
+Taxable value      Rs. 45,600.00
+IGST                8,208.00
+Amount Payable       53808.00
+
+Thank you for your business

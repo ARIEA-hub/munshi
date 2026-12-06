@@ -1,0 +1,11 @@
+Tax Invoice
+APEX SOLUTIONS
+GSTIN/UIN : 24KIPKK7342X4Z2
+Inv N0. OW-3623   Date: 11-Jun-26
+Bill to: Kosi Ethnic Wear  GSTIN 33LBAQC7257F4ZN
+
+Taxab1e value      10,100.00
+IGST                1,818.00
+Grand T0tal       Rs. 11,918.00
+
+Thank y0u for your business

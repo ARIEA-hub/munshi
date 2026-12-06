@@ -1,0 +1,13 @@
+TAX INVOICE
+KESTREL ENTERPRISES
+GSTIN: 29QEPMU3066E2ZP
+Invoice No OL-4806   Date: 04-Apr-26
+Bill to: Coromandel Fabrics  GSTIN 29PZTCP6195S1Z1
+
+Description: Goods as per challan (assorted items)
+Taxable value      85600.00
+CGST                7,704.00
+SGST                7,704.00
+Amount Payable       101008.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+INVOICE
+GARUDA PVT LTD
+GSTIN/UIN: 07NZTCG9257F8Z1
+Invoice No FF-1496   Date : 16-Apr-26
+Bill t0: Vindhya Digital Works  GSTIN 27CNSSC2641R5Z2
+
+Descripti0n: Professional services - design / development work
+Taxable value      Rs. 75,500.00
+IGST                13,590.00
+Grand Total       89,090.00
+
+Thank y0u for your business

@@ -1,0 +1,13 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29NGOEZ8391S5Z0
+Invoice No FO-1183   Date: 14.06.2026
+Bill to: Mahanadi Digital Works  GSTIN 29WFPZA1517P9ZP
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 17,900.00
+CGST                1611.00
+SGST                Rs. 1,611.00
+Amount Payable       21,122.00
+
+Thank you for your business

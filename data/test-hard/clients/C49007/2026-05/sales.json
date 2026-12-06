@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "007/26-27/157",
+  "date": "2026-05-17",
+  "customer": "Orchid LLP",
+  "customer_gstin": "24WNZNZ0059C3Z1",
+  "place_of_supply": "24",
+  "taxable": "171500.00",
+  "rate": "18",
+  "igst": "30870.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "202370.00"
+ },
+ {
+  "invoice_no": "007/26-27/158",
+  "date": "2026-05-03",
+  "customer": "Dhruva Industries",
+  "customer_gstin": "36LBNHS2707Q1Z2",
+  "place_of_supply": "36",
+  "taxable": "129500.00",
+  "rate": "18",
+  "igst": "23310.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "152810.00"
+ },
+ {
+  "invoice_no": "007/26-27/159",
+  "date": "2026-05-09",
+  "customer": "Kestrel LLP",
+  "customer_gstin": "33MXOOT6237X8ZN",
+  "place_of_supply": "33",
+  "taxable": "36500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "3285.00",
+  "sgst": "3285.00",
+  "total": "43070.00"
+ },
+ {
+  "invoice_no": "007/26-27/160",
+  "date": "2026-05-16",
+  "customer": "Dhruva Industries",
+  "customer_gstin": "36LBNHS2707Q1Z2",
+  "place_of_supply": "36",
+  "taxable": "73500.00",
+  "rate": "18",
+  "igst": "13230.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "86730.00"
+ }
+]

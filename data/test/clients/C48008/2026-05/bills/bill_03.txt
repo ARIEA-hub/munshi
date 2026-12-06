@@ -1,0 +1,13 @@
+Tax Invoice
+LOTUS LLP
+GSTIN: 33BSGYP8666Z8ZJ
+Invoice No HU-1101   Date: 10-May-26
+Bill to: Malabar Electricals  GSTIN 33JQJPQ7528T3ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 10,100.00
+CGST                909.00
+SGST                909.00
+Amount Payable       11918.00
+
+Thank you for your business

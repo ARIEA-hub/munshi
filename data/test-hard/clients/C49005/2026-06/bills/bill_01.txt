@@ -1,0 +1,12 @@
+TAX INVOICE
+DHRUVA LLP
+GST No: 27JDQTM9141P2Z4
+Inv No. WA-2070   Date: 16/06/2026
+Bill to: Tapti Electricals  GSTIN 27CWEZJ2969I9ZC
+
+Taxable value      Rs. 29,400.00
+CGST                2646.00
+SGST                2,646.00
+Total       Rs. 34,692.00
+
+Thank you for your business

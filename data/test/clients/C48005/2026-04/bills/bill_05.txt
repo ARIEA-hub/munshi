@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN: 29RJZWN9610M1Z8
+Bill # GL-8744   Date: 03/04/2026
+Bill to: Pennar Steel Mart  GSTIN 33SHZZV6367J3Z5
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 83,400.00
+IGST                Rs. 15,012.00
+Total       Rs. 98,412.00
+
+Thank you for your business

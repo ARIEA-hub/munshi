@@ -1,0 +1,13 @@
+Tax Invoice
+FALCON SOLUTIONS
+GSTIN/UIN: 29SJWSU9642A7ZM
+Invoice No XV-5037   Date: 21/05/2026
+Bill t0: Mahanadi Hardware Traders  GSTIN 29SNBJG5065A5Z4
+
+Description: Goods as per challan (assorted items)
+Taxable value      34,300.00
+CGST                Rs. 3,087.00
+SGST                3,087.00
+Amount Payable       40474.00
+
+Thank y0u for your business

@@ -1,0 +1,13 @@
+INVOICE
+RIVERSIDE SOLUTIONS
+GST No: 29MMRKQ4427X8ZA
+Invoice No HL-2079   Date: 20.06.2026
+Bill to: Godavari Creative Labs  GSTIN 29CIHCA5050R2ZK
+
+Description: Professional services - design / development work
+Taxable value      50600.00
+CGST                4,554.00
+SGST                Rs. 4,554.00
+Total       59708.00
+
+Thank you for your business

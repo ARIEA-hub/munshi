@@ -1,0 +1,12 @@
+TAX INVOICE
+JASMINE & CO
+GSTIN/UIN: 07RHMKR7398B9Z0
+Inv No. KN-9433   Date: 22/06/2026
+Bill to: Coromandel Fabrics  GSTIN 29PZTCP6195S1Z1
+
+Description: Goods as per challan (assorted items)
+Taxable value      84,500.00
+IGST                15,210.00
+Amount Payable       99710.00
+
+Thank you for your business

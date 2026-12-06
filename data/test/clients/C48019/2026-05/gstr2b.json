@@ -1,0 +1,24 @@
+{
+ "gstin": "29WFPZA1517P9ZP",
+ "period": "052026",
+ "b2b": [
+  {
+   "supplier_gstin": "24MKMLO6992Y7ZA",
+   "invoice_no": "CU-7970",
+   "date": "2026-05-16",
+   "taxable": "84500.00",
+   "igst": "15210.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  {
+   "supplier_gstin": "29NWFAE1673S3ZB",
+   "invoice_no": "AG-2459",
+   "date": "2026-05-13",
+   "taxable": "4450.00",
+   "igst": "0.00",
+   "cgst": "111.25",
+   "sgst": "111.25"
+  }
+ ]
+}

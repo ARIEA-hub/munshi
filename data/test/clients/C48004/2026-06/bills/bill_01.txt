@@ -1,0 +1,12 @@
+INVOICE
+CRESCENT & CO
+GSTIN/UIN: 07PWTBR9035C2ZG
+Invoice No WN-6519   Date: 22-Jun-26
+Bill to: Tungabhadra Creative Labs  GSTIN 27DSZVQ9771H4Z1
+
+Description: Professional services - design / development work
+Taxable value      16400.00
+IGST                Rs. 2,952.00
+Grand Total       Rs. 19,352.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 33MGXIY5054K7ZE
+Bill # DE-9599   Date: 12-Apr-26
+Bill to: Coromandel Digital Works  GSTIN 33OUEQU7563W1ZY
+
+Taxab1e value      10050.00
+CGST                Rs. 251.25
+SGST                251.25
+Grand Total       10,552.50
+
+Thank y0u for your business

@@ -1,0 +1,11 @@
+INVOICE
+ORCHID ENTERPRISES
+GSTIN/UIN: 24AXXTN2466L6ZC
+Tax Inv0ice No : TL-4423   Date: 06.06.2026
+Bill to: Krishna Steel Mart  GSTIN 33FHRYN6990Q3ZH
+
+Taxable value      44000.00
+IGST                Rs. 7,920.00
+Total       51920.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+Tax Invoice
+PINNACLE PVT LTD
+GSTIN: 24PYZBT5533P8ZG
+Inv No. KL-2347   Date: 17.05.2026
+Bill to: Saraswati Boutique  GSTIN 27QSYNO1606K8ZM
+
+Description: Goods as per cha1lan (assorted items)
+Taxab1e value      Rs. 32,900.00
+IGST                5,922.00
+Grand Total       Rs. 38,822.00
+
+Thank you for your business

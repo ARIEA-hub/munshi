@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "020/26-27/151",
+  "date": "2026-05-14",
+  "customer": "Quartz Pvt Ltd",
+  "customer_gstin": "29KKWAZ0095C1Z1",
+  "place_of_supply": "29",
+  "taxable": "35000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "3150.00",
+  "sgst": "3150.00",
+  "total": "41300.00"
+ },
+ {
+  "invoice_no": "020/26-27/152",
+  "date": "2026-05-10",
+  "customer": "Dhruva & Co",
+  "customer_gstin": "24ZCPBK0743I4ZM",
+  "place_of_supply": "24",
+  "taxable": "51000.00",
+  "rate": "18",
+  "igst": "9180.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "60180.00"
+ },
+ {
+  "invoice_no": "020/26-27/153",
+  "date": "2026-05-13",
+  "customer": "Bluefin & Co",
+  "customer_gstin": "27HNRSU0954K7ZO",
+  "place_of_supply": "27",
+  "taxable": "101000.00",
+  "rate": "18",
+  "igst": "18180.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "119180.00"
+ },
+ {
+  "invoice_no": "020/26-27/154",
+  "date": "2026-05-10",
+  "customer": "Dhruva & Co",
+  "customer_gstin": "24ZCPBK0743I4ZM",
+  "place_of_supply": "24",
+  "taxable": "170000.00",
+  "rate": "18",
+  "igst": "30600.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "200600.00"
+ },
+ {
+  "invoice_no": "020/26-27/155",
+  "date": "2026-05-07",
+  "customer": "Quartz Pvt Ltd",
+  "customer_gstin": "29KKWAZ0095C1Z1",
+  "place_of_supply": "29",
+  "taxable": "31000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "2790.00",
+  "sgst": "2790.00",
+  "total": "36580.00"
+ },
+ {
+  "invoice_no": "020/26-27/156",
+  "date": "2026-05-02",
+  "customer": "Nova LLP",
+  "customer_gstin": "24BLMEG8280S3ZT",
+  "place_of_supply": "24",
+  "taxable": "146500.00",
+  "rate": "18",
+  "igst": "26370.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "172870.00"
+ }
+]

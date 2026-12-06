@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 33MGXIY5054K7ZE
+Inv N0. DE-9599   Date: 12-Apr-26
+Bill to: Coromandel Digital Works  GSTIN 33OUEQU7563W1ZY
+
+Descripti0n: Lunch catering for staff - 22 plates
+Taxable value      Rs. 10,050.00
+CGST                Rs. 251.25
+SGST                251.25
+Grand Total       10552.50
+
+Thank you for your business

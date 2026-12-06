@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "006/26-27/140",
+  "date": "2026-06-13",
+  "customer": "Crescent Pvt Ltd",
+  "customer_gstin": "36PWEMK4606V3ZJ",
+  "place_of_supply": "36",
+  "taxable": "92000.00",
+  "rate": "5",
+  "igst": "4600.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "96600.00"
+ },
+ {
+  "invoice_no": "006/26-27/141",
+  "date": "2026-06-02",
+  "customer": "Crescent Pvt Ltd",
+  "customer_gstin": "36PWEMK4606V3ZJ",
+  "place_of_supply": "36",
+  "taxable": "137500.00",
+  "rate": "5",
+  "igst": "6875.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "144375.00"
+ },
+ {
+  "invoice_no": "006/26-27/142",
+  "date": "2026-06-04",
+  "customer": "Lotus LLP",
+  "customer_gstin": "27HGVJM8193R4ZZ",
+  "place_of_supply": "27",
+  "taxable": "95000.00",
+  "rate": "5",
+  "igst": "4750.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "99750.00"
+ },
+ {
+  "invoice_no": "006/26-27/143",
+  "date": "2026-06-05",
+  "customer": "Dhruva Enterprises",
+  "customer_gstin": "27RBULP7192F9ZG",
+  "place_of_supply": "27",
+  "taxable": "142500.00",
+  "rate": "5",
+  "igst": "7125.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "149625.00"
+ },
+ {
+  "invoice_no": "006/26-27/144",
+  "date": "2026-06-14",
+  "customer": "Quartz Industries",
+  "customer_gstin": "33IQSZS5127F7ZN",
+  "place_of_supply": "33",
+  "taxable": "37000.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "925.00",
+  "sgst": "925.00",
+  "total": "38850.00"
+ }
+]

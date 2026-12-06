@@ -1,0 +1,12 @@
+INVOICE
+LOTUS PVT LTD
+GSTIN: 07AUSSX9027G2ZN
+Bill # PH-1602   Date: 11.05.2026
+Bill to: Ganga Digital Works  GSTIN 33NWIRB4501E8ZM
+
+Description: Professional services - design / development work
+Taxable value      Rs. 88,600.00
+IGST                Rs. 15,948.00
+Total       104548.00
+
+Thank you for your business

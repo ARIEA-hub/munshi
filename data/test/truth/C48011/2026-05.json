@@ -1,0 +1,320 @@
+{
+ "client": "C48011",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT PRIYA 3860",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "UPI/DR/700623344327/CITYPOWER ELECTRICITY/okaxis",
+   "debit": "3970.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 9857506",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI/DR/442766701083/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "7720.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI/DR/931660329454/ACCOUNTS SOFTWARE ANNUAL/paytm",
+   "debit": "7850.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI/DR/974588297723/WORKSUITE SUBSCRIPTION/paytm",
+   "debit": "3630.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "ATM WDL 497987 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-PN-7335",
+   "debit": "7612.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PN-7335",
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "UPI/DR/522613310440/SRI BALAJI FILLING STN/ybl",
+   "debit": "8120.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "GST CHALLAN CPIN 70889352503758",
+   "debit": "67464.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "NEFT CR-SBIN0002817-NOVA INDUSTRIES-INV 124",
+   "debit": "0.00",
+   "credit": "208270.00",
+   "account": "1300",
+   "ref": "011/26-27/124",
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "NEFT DR-RIVERSIDE ENTERPRISES-UJ-4989",
+   "debit": "18644.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UJ-4989",
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "NEFT DR-FALCON INDUSTRIES-DU-2024",
+   "debit": "46256.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DU-2024",
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI/DR/109528498921/URJA DISCOM PORTAL/ybl",
+   "debit": "6040.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "UPI CR KIRAN@okbank 6334271338",
+   "debit": "0.00",
+   "credit": "50000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "NEFT CR-SBIN0002941-GARUDA LLP-INV 122",
+   "debit": "0.00",
+   "credit": "206500.00",
+   "account": "1300",
+   "ref": "011/26-27/122",
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "NEFT CR-UTIB0004961-RIVERSIDE PVT LTD-INV 121",
+   "debit": "0.00",
+   "credit": "60180.00",
+   "account": "1300",
+   "ref": "011/26-27/121",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "IMPS CR NOVA INDUSTRIES 323556",
+   "debit": "0.00",
+   "credit": "198417.00",
+   "account": "1300",
+   "ref": "011/26-27/126",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "NEFT CR-ICIC0003660-RIVERSIDE PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "56640.00",
+   "account": "1300",
+   "ref": "011/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT RAHUL 6966",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT SANA 8499",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "UPI/DR/146565520210/ZESTO FOODS/okaxis",
+   "debit": "2740.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Riverside Enterprises",
+   "gstin": "24MNENA7131R4Z0",
+   "invoice_no": "UJ-4989",
+   "date": "2026-05-02",
+   "taxable": "15800.00",
+   "igst": "2844.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "18644.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Falcon Industries",
+   "gstin": "24ZUJAQ1677O1Z3",
+   "invoice_no": "DU-2024",
+   "date": "2026-05-15",
+   "taxable": "39200.00",
+   "igst": "7056.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "46256.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27OPAWO3524X2ZB",
+   "invoice_no": "PN-7335",
+   "date": "2026-05-16",
+   "taxable": "7250.00",
+   "igst": "0.00",
+   "cgst": "181.25",
+   "sgst": "181.25",
+   "total": "7612.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "011/26-27/126"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "50000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "UJ-4989"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "PN-7335"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "81450.00",
+   "cgst": "18675.00",
+   "sgst": "18675.00"
+  },
+  "itc": {
+   "igst": "7056.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "74394",
+   "cgst": "18675",
+   "sgst": "18675"
+  }
+ }
+}

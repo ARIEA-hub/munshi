@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "010/26-27/102",
+  "date": "2026-04-02",
+  "customer": "Bluefin Industries",
+  "customer_gstin": "33WXNMR0211C4ZH",
+  "place_of_supply": "33",
+  "taxable": "21500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "1935.00",
+  "sgst": "1935.00",
+  "total": "25370.00"
+ },
+ {
+  "invoice_no": "010/26-27/103",
+  "date": "2026-04-08",
+  "customer": "Bluefin Industries",
+  "customer_gstin": "33WXNMR0211C4ZH",
+  "place_of_supply": "33",
+  "taxable": "115500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "10395.00",
+  "sgst": "10395.00",
+  "total": "136290.00"
+ },
+ {
+  "invoice_no": "010/26-27/104",
+  "date": "2026-04-02",
+  "customer": "Orchid LLP",
+  "customer_gstin": "36AXKGU0592N9ZY",
+  "place_of_supply": "36",
+  "taxable": "114500.00",
+  "rate": "18",
+  "igst": "20610.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "135110.00"
+ },
+ {
+  "invoice_no": "010/26-27/105",
+  "date": "2026-04-08",
+  "customer": "Horizon & Co",
+  "customer_gstin": "24KPDUY0273W4ZC",
+  "place_of_supply": "24",
+  "taxable": "144000.00",
+  "rate": "18",
+  "igst": "25920.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "169920.00"
+ },
+ {
+  "invoice_no": "010/26-27/106",
+  "date": "2026-04-11",
+  "customer": "Pinnacle LLP",
+  "customer_gstin": "24EVOVD0059I7Z3",
+  "place_of_supply": "24",
+  "taxable": "22500.00",
+  "rate": "18",
+  "igst": "4050.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "26550.00"
+ },
+ {
+  "invoice_no": "010/26-27/107",
+  "date": "2026-04-12",
+  "customer": "Riverside LLP",
+  "customer_gstin": "24PAVWS6027G2ZH",
+  "place_of_supply": "24",
+  "taxable": "114000.00",
+  "rate": "18",
+  "igst": "20520.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "134520.00"
+ }
+]

@@ -1,0 +1,12 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 29PCQIB7388G6ZV
+Inv No. ZC-7577   Date: 06.05.2026
+Bill to: Mahanadi Hardware Traders  GSTIN 29SNBJG5065A5Z4
+
+Taxable value      10300.00
+CGST                Rs. 257.50
+SGST                257.50
+Amount Payable       10,815.00
+
+Thank you for your business

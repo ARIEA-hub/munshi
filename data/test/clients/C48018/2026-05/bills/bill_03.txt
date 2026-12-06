@@ -1,0 +1,13 @@
+Tax Invoice
+BLUEFIN PVT LTD
+GSTIN: 27DCKLD6177I8Z0
+Bill # TK-8178   Date: 19-May-26
+Bill to: Sutlej Fabrics  GSTIN 27VTULZ0237J3ZI
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 52,800.00
+CGST                4,752.00
+SGST                Rs. 4,752.00
+Total       62304.00
+
+Thank you for your business

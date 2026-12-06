@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "019/26-27/141",
+  "date": "2026-05-15",
+  "customer": "Kestrel Enterprises",
+  "customer_gstin": "29DZMXU1194A1ZK",
+  "place_of_supply": "29",
+  "taxable": "102000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "9180.00",
+  "sgst": "9180.00",
+  "total": "120360.00"
+ },
+ {
+  "invoice_no": "019/26-27/142",
+  "date": "2026-05-17",
+  "customer": "Dhruva Solutions",
+  "customer_gstin": "29RZJUC0579M3Z3",
+  "place_of_supply": "29",
+  "taxable": "119000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "10710.00",
+  "sgst": "10710.00",
+  "total": "140420.00"
+ },
+ {
+  "invoice_no": "019/26-27/143",
+  "date": "2026-05-20",
+  "customer": "Dhruva Solutions",
+  "customer_gstin": "29RZJUC0579M3Z3",
+  "place_of_supply": "29",
+  "taxable": "23000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "2070.00",
+  "sgst": "2070.00",
+  "total": "27140.00"
+ },
+ {
+  "invoice_no": "019/26-27/144",
+  "date": "2026-05-16",
+  "customer": "Crescent Solutions",
+  "customer_gstin": "24ADFHG6752T7Z9",
+  "place_of_supply": "24",
+  "taxable": "156500.00",
+  "rate": "18",
+  "igst": "28170.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "184670.00"
+ }
+]

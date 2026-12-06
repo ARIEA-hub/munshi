@@ -1,0 +1,301 @@
+{
+ "client": "C49015",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-01",
+   "narration": "POS 48763936XXXX3739 WORKSUITE SUBSCRIPTION",
+   "debit": "8170.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MRS S IYER-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-03",
+   "narration": "UPI/DR/522834489086/LIFESTYLE HOME DECOR PERSONAL/okhdfc",
+   "debit": "52000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 6098894",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N2382316*RIVERSIDE SOLUTIONS",
+   "debit": "0.00",
+   "credit": "122325.00",
+   "account": "1300",
+   "ref": "015/26-27/141",
+   "trap": null
+  },
+  {
+   "date": "2026-04-07",
+   "narration": "UPI/DR/959289534136/CITYPOWER ELECTRICITY/paytm",
+   "debit": "4390.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "UPI-REDLINE TRAVELS-redline@paytm-265019603080-PAYMENT FROM PHONE",
+   "debit": "4850.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "UPI/DR/870332929453/SHAKTI POWER CO/paytm",
+   "debit": "780.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "NEFT CR-UTIB0003804-NOVA PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "144375.00",
+   "account": "1300",
+   "ref": "015/26-27/142",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "NEFT DR-APEX PVT LTD-XM-9046",
+   "debit": "108678.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XM-9046",
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "NEFT DR-CRESCENT INDUSTRIES-ADV",
+   "debit": "38300.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "NEFT DR-CRESCENT INDUSTRIES-XP-7338",
+   "debit": "23718.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XP-7338",
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "NEFT CR-ICIC0001498-KESTREL SOLUTIONS-INV 138",
+   "debit": "0.00",
+   "credit": "121800.00",
+   "account": "1300",
+   "ref": "015/26-27/138",
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "UPI/DR/654047531076/CHAI POINT KIOSK/paytm",
+   "debit": "6240.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*WB-1837*SUMMIT ENTERPRISES",
+   "debit": "74930.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WB-1837",
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "UPI/DR/411044133102/SKYLINK BROADBAND/okaxis",
+   "debit": "7320.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "ATM WDL 525604 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "UPI/DR/385871657963/ZOOMLINE ISP/paytm",
+   "debit": "5470.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 1526",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 4942",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Crescent Industries",
+   "gstin": "07RZFQJ3551B7Z3",
+   "invoice_no": "XP-7338",
+   "date": "2026-04-10",
+   "taxable": "20100.00",
+   "igst": "3618.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "23718.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Summit Enterprises",
+   "gstin": "33PXPEY5609O8ZJ",
+   "invoice_no": "WB-1837",
+   "date": "2026-04-12",
+   "taxable": "63500.00",
+   "igst": "0.00",
+   "cgst": "5715.00",
+   "sgst": "5715.00",
+   "total": "74930.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Apex Pvt Ltd",
+   "gstin": "24ZROQB2525X2ZE",
+   "invoice_no": "XM-9046",
+   "date": "2026-04-17",
+   "taxable": "92100.00",
+   "igst": "16578.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "108678.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33BXSWX7148Q5ZN",
+   "invoice_no": "EF-7425",
+   "date": "2026-04-03",
+   "taxable": "10150.00",
+   "igst": "0.00",
+   "cgst": "253.75",
+   "sgst": "253.75",
+   "total": "10657.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "XP-7338"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "EF-7425"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "38300.00",
+   "vendor": "Crescent Industries"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "52000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "27925.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "16578.00",
+   "cgst": "5715.00",
+   "sgst": "5715.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

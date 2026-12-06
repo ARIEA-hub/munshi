@@ -1,0 +1,13 @@
+INVOICE
+SUMMIT SOLUTIONS
+GSTIN: 33PULIR0794I4Z3
+Inv No. PY-5621   Date: 07-Jun-26
+Bill to: Ganga Digital Works  GSTIN 33NWIRB4501E8ZM
+
+Description : Professiona1 services - design / development work
+Taxable value      28100.00
+CGST                2529.00
+SGST                2,529.00
+Total       Rs. 33,158.00
+
+Thank you for your business

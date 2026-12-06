@@ -1,0 +1,13 @@
+Tax Invoice
+HORIZON & CO
+GSTIN/UIN: 33JQGRC4561H3ZQ
+Tax Invoice No: GC-4303   Date: 06.04.2026
+Bill to: Narmada Ethnic Wear  GSTIN 33QIEYC5644H7ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 85,600.00
+CGST                7704.00
+SGST                7704.00
+Amount Payable       Rs. 101,008.00
+
+Thank you for your business

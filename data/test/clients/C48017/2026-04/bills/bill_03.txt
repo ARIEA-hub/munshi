@@ -1,0 +1,12 @@
+TAX INVOICE
+ORCHID PVT LTD
+GST No: 07QVEIW8891J5ZG
+Tax Invoice No: KO-2539   Date: 05-Apr-26
+Bill to: Vindhya Hardware Traders  GSTIN 29GMKEN1859A6ZA
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 41,400.00
+IGST                Rs. 7,452.00
+Grand Total       Rs. 48,852.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+TAX INVOICE
+JASMINE & CO
+GSTIN/UIN: 29LUCNA0886O6ZX
+Inv No. SD-5101   Date: 06/06/2026
+Bill to: Pennar Hardware Traders  GSTIN 29PKBTJ5136G7ZG
+
+Taxab1e value      Rs. 8,800.00
+CGST                Rs. 792.00
+SGST                Rs. 792.00
+Total       10384.00
+
+Thank you for your business

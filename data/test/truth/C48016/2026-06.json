@@ -1,0 +1,400 @@
+{
+ "client": "C48016",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT PRIYA 7332",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "UPI/DR/143183580724/PIXELFORGE PRO/ybl",
+   "debit": "7860.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 9920594",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "IMPS CR TULIP PVT LTD 736451",
+   "debit": "0.00",
+   "credit": "96559.40",
+   "account": "1300",
+   "ref": "016/26-27/166",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "UPI/DR/150518659268/SKYLINK BROADBAND/ybl",
+   "debit": "6060.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "NEFT DR-ORCHID & CO-FS-7033",
+   "debit": "79414.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FS-7033",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI/DR/894628389444/PIXELFORGE PRO/paytm",
+   "debit": "450.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "UPI/DR/401559475169/FUEL STATION/paytm",
+   "debit": "5470.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "NEFT CR-HDFC0002447-TULIP PVT LTD-INV 167",
+   "debit": "0.00",
+   "credit": "63130.00",
+   "account": "1300",
+   "ref": "016/26-27/167",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "GST CHALLAN CPIN 65058401214166",
+   "debit": "112806.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT CR-SBIN0003505-TULIP PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "117410.00",
+   "account": "1300",
+   "ref": "016/26-27/162",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-LW-5982",
+   "debit": "9712.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LW-5982",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/112610106525/CITYPOWER ELECTRICITY/ybl",
+   "debit": "2950.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "ATM WDL 995833 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "NEFT CR-UTIB0009512-DHRUVA & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "68440.00",
+   "account": "1300",
+   "ref": "016/26-27/165",
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT DR-RIVERSIDE SOLUTIONS-HL-2079",
+   "debit": "59708.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HL-2079",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "UPI/DR/949848065334/SRI BALAJI FILLING STN/paytm",
+   "debit": "2400.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "UPI/DR/596238472102/OFFICE CANTEEN/paytm",
+   "debit": "1040.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "NEFT CR-UTIB0005912-SUMMIT LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "160480.00",
+   "account": "1300",
+   "ref": "016/26-27/164",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/389079551137/CITYPOWER ELECTRICITY/paytm",
+   "debit": "690.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2798.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "NEFT DR-RIVERSIDE SOLUTIONS-TW-2394",
+   "debit": "62776.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "TW-2394",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 1745",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 1446",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Orchid & Co",
+   "gstin": "07XOJLF1207O9ZB",
+   "invoice_no": "FS-7033",
+   "date": "2026-06-22",
+   "taxable": "67300.00",
+   "igst": "12114.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "79414.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Riverside Solutions",
+   "gstin": "29MMRKQ4427X8ZA",
+   "invoice_no": "TW-2394",
+   "date": "2026-06-06",
+   "taxable": "53200.00",
+   "igst": "0.00",
+   "cgst": "4788.00",
+   "sgst": "4788.00",
+   "total": "62776.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Riverside Solutions",
+   "gstin": "29MMRKQ4427X8ZA",
+   "invoice_no": "HL-2079",
+   "date": "2026-06-20",
+   "taxable": "50600.00",
+   "igst": "0.00",
+   "cgst": "4554.00",
+   "sgst": "4554.00",
+   "total": "59708.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29CHANP6498A4Z3",
+   "invoice_no": "LW-5982",
+   "date": "2026-06-07",
+   "taxable": "9250.00",
+   "igst": "0.00",
+   "cgst": "231.25",
+   "sgst": "231.25",
+   "total": "9712.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29EZADL6234J6ZM",
+   "invoice_no": "ZQ-6997",
+   "date": "2026-06-22",
+   "taxable": "57500.00",
+   "igst": "0.00",
+   "cgst": "5175.00",
+   "sgst": "5175.00",
+   "total": "67850.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06_resent.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29CHANP6498A4Z3",
+   "invoice_no": "LW-5982",
+   "date": "2026-06-07",
+   "taxable": "9250.00",
+   "igst": "0.00",
+   "cgst": "231.25",
+   "sgst": "231.25",
+   "total": "9712.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "016/26-27/166"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "FS-7033"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "FS-7033"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "TW-2394"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "HL-2079"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "LW-5982"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "LW-5982"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "97290.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "14517.00",
+   "sgst": "14517.00"
+  },
+  "cash_payable": {
+   "igst": "68256",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

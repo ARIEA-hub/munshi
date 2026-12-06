@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 33MGXIY5054K7ZE
+Bill # PH-6111   Date: 03.06.2026
+Bi1l to: Coromandel Digital Works  GSTIN 33OUEQU7563W1ZY
+
+Descripti0n: Lunch catering for staff - 22 plates
+Taxab1e value      11300.00
+CGST                282.50
+SGST                282.50
+Tota1       Rs. 11,865.00
+
+Thank you for your business

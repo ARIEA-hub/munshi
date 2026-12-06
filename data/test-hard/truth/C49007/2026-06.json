@@ -1,0 +1,403 @@
+{
+ "client": "C49007",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT RAHUL 8118",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 3628438",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "NEFT CR-SBIN0006769-QUARTZ & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "43070.00",
+   "account": "1300",
+   "ref": "007/26-27/163",
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "UPI-CLOUDNEST HOSTING-cloudnest@okaxis-852070603383-PAYMENT FROM PHONE",
+   "debit": "8370.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*ADV*CRESCENT SOLUTIONS",
+   "debit": "29700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI/DR/802052074360/SRI BALAJI FILLING STN/ybl",
+   "debit": "2140.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "IMPS CR CRESCENT INDUSTRIE 288600",
+   "debit": "0.00",
+   "credit": "115758.00",
+   "account": "1300",
+   "ref": "007/26-27/161",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*GO-4772*BLUEFIN INDUSTRIES",
+   "debit": "59000.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GO-4772",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "UPI-OFFICE CANTEEN-office@paytm-378356223591-PAYMENT FROM PHONE",
+   "debit": "7280.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI-AIRWAVE MOBILE POSTPAID-airwave@paytm-780172241187-PAYMENT FROM PHONE",
+   "debit": "5250.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "GST CHALLAN CPIN 84659152972606",
+   "debit": "65214.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "UPI/DR/902483540938/HIGHWAY TOLL TAG RECHARGE/paytm",
+   "debit": "6710.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N8620211*CRESCENT INDUSTRIES",
+   "debit": "0.00",
+   "credit": "110330.00",
+   "account": "1300",
+   "ref": "007/26-27/162",
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "NEFT CR-UTIB0009024-DHRUVA INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "197650.00",
+   "account": "1300",
+   "ref": "007/26-27/166",
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-GH-9896",
+   "debit": "11760.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GH-9896",
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "NEFT DR-APEX PVT LTD-FV-8375",
+   "debit": "20296.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FV-8375",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "ATM WDL 815685 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI-ACCOUNTS SOFTWARE ANNUAL-accounts@okaxis-685845547412-PAYMENT FROM PHONE",
+   "debit": "7130.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI/DR/454805244806/URJA DISCOM PORTAL/okaxis",
+   "debit": "4240.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "NEFT DR-BLUEFIN INDUSTRIES-IC-6901",
+   "debit": "11446.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "IC-6901",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/369567767189/AIRWAVE MOBILE POSTPAID/okaxis",
+   "debit": "5200.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1314.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 4118",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 1516",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 6460",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Bluefin Industries",
+   "gstin": "33MUXTR0555W9ZK",
+   "invoice_no": "GO-4772",
+   "date": "2026-06-08",
+   "taxable": "50000.00",
+   "igst": "0.00",
+   "cgst": "4500.00",
+   "sgst": "4500.00",
+   "total": "59000.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Apex Pvt Ltd",
+   "gstin": "07QKNXB9909O3ZJ",
+   "invoice_no": "FV-8375",
+   "date": "2026-06-12",
+   "taxable": "17200.00",
+   "igst": "3096.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "20296.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Bluefin Industries",
+   "gstin": "33MUXTR0555W9ZK",
+   "invoice_no": "IC-6901",
+   "date": "2026-06-14",
+   "taxable": "9700.00",
+   "igst": "0.00",
+   "cgst": "873.00",
+   "sgst": "873.00",
+   "total": "11446.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33KXQNU3445M9ZD",
+   "invoice_no": "GH-9896",
+   "date": "2026-06-01",
+   "taxable": "11200.00",
+   "igst": "0.00",
+   "cgst": "280.00",
+   "sgst": "280.00",
+   "total": "11760.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29LPLJE8740T2ZV",
+   "invoice_no": "KA-1903",
+   "date": "2026-06-19",
+   "taxable": "26000.00",
+   "igst": "4680.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "30680.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06_resent.txt",
+   "vendor": "Bluefin Industries",
+   "gstin": "33MUXTR0555W9ZK",
+   "invoice_no": "IC-6901",
+   "date": "2026-06-14",
+   "taxable": "9700.00",
+   "igst": "0.00",
+   "cgst": "873.00",
+   "sgst": "873.00",
+   "total": "11446.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "007/26-27/161"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "GO-4772"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "GO-4772"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "FV-8375"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "IC-6901"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "GH-9896"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "IC-6901"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "29700.00",
+   "vendor": "Crescent Solutions"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "52380.00",
+   "cgst": "32715.00",
+   "sgst": "32715.00"
+  },
+  "itc": {
+   "igst": "7776.00",
+   "cgst": "873.00",
+   "sgst": "873.00"
+  },
+  "cash_payable": {
+   "igst": "44604",
+   "cgst": "31842",
+   "sgst": "31842"
+  }
+ }
+}

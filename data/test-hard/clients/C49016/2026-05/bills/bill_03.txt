@@ -1,0 +1,11 @@
+Tax Invoice
+SUMMIT PVT LTD
+GST No: 24LYOST8757S6ZC
+Tax Invoice No: OQ-8312   Date: 19-May-26
+Bi1l to : Vindhya Digital Works  GSTIN 27CNSSC2641R5Z2
+
+Taxable value      43900.00
+IGST                7902.00
+Grand Tota1       51802.00
+
+Thank you for your business

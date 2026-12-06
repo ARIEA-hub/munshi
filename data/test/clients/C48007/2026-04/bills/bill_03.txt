@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 27GOUWN1326A3ZG
+Tax Invoice No: AR-7893   Date: 22-Apr-26
+Bill to: Bhima Design Studio  GSTIN 27SFLAX8018S4ZI
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      10,050.00
+CGST                251.25
+SGST                251.25
+Amount Payable       10,552.50
+
+Thank you for your business

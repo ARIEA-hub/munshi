@@ -1,0 +1,13 @@
+Tax Invoice
+GARUDA PVT LTD
+GST No: 33WKHQN2582U4ZM
+Inv No. HC-9151   Date: 16-Jun-26
+Bill to: Pennar Steel Mart  GSTIN 33SHZZV6367J3Z5
+
+Description: Goods as per challan (assorted items)
+Taxable value      61,900.00
+CGST                Rs. 5,571.00
+SGST                Rs. 5,571.00
+Grand Total       Rs. 73,042.00
+
+Thank you for your business

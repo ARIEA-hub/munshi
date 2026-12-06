@@ -1,0 +1,12 @@
+Tax Inv0ice
+RIVERSIDE PVT LTD
+GSTIN/UIN: 07ZKSJL7968I8ZN
+Tax Invoice No : YA-8631   Date: 01-Apr-26
+Bi1l to: Sahyadri Hardware Traders  GSTIN 33IEHNZ7833J1ZS
+
+Description : Goods as per challan (assorted items)
+Taxable value      Rs. 24,300.00
+IGST                4,374.00
+Amount Payab1e       28674.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+Tax Invoice
+HORIZON ENTERPRISES
+GSTIN : 33NKWPT3215A8Z0
+Inv No. DX-2888   Date: 17.04.2026
+Bill to: Kosi Ethnic Wear  GSTIN 33LBAQC7257F4ZN
+
+Description: Goods as per challan (assorted items)
+Taxable value      43,200.00
+CGST                3,888.00
+SGST                Rs. 3,888.00
+Grand T0tal       Rs. 50,976.00
+
+Thank you for your business

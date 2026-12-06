@@ -1,0 +1,338 @@
+{
+ "client": "C49004",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT VIKRAM 5803",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "POS 49086876XXXX9079 ZOOMLINE ISP",
+   "debit": "8860.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "UPI/DR/762476052249/CITYCAB RIDES/paytm",
+   "debit": "8810.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6060213",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "NEFT CR-UTIB0009908-INDUS ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "75520.00",
+   "account": "1300",
+   "ref": "004/26-27/156",
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "POS 46936363XXXX3807 DESIGNHUB ANNUAL",
+   "debit": "790.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N9139614*RIVERSIDE SOLUTIONS",
+   "debit": "0.00",
+   "credit": "87320.00",
+   "account": "1300",
+   "ref": "004/26-27/151",
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N2855538*RIVERSIDE SOLUTIONS",
+   "debit": "0.00",
+   "credit": "195880.00",
+   "account": "1300",
+   "ref": "004/26-27/154",
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "NEFT DR-FALCON PVT LTD-FC-4709",
+   "debit": "29028.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FC-4709",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "POS 44130179XXXX7970 URJA DISCOM PORTAL",
+   "debit": "4700.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*ML-2150*HORIZON & CO",
+   "debit": "44958.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ML-2150",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "UPI/DR/510142440374/NETVISTA FIBRE/okaxis",
+   "debit": "6560.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "ATM WDL 803187 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "UPI/DR/801530161558/SWIFTMOVE TAXI/ybl",
+   "debit": "5490.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "GST CHALLAN CPIN 44336082687909",
+   "debit": "75330.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "NEFT DR-JASMINE INDUSTRIES-LZ-8419",
+   "debit": "19470.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LZ-8419",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "UPI-GOA HOLIDAY RESORT-goa@okhdfc-978475800846-PAYMENT FROM PHONE",
+   "debit": "13000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "NEFT CR-ICIC0009949-KESTREL & CO-INV 155",
+   "debit": "0.00",
+   "credit": "100890.00",
+   "account": "1300",
+   "ref": "004/26-27/155",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT RAHUL 7629",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "UPI/DR/231315903866/BIRYANI HOUSE/ybl",
+   "debit": "2960.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT PRIYA 6809",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT SANA 4325",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*UC-5299*ANNAPURNA CATERERS",
+   "debit": "11182.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UC-5299",
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Horizon & Co",
+   "gstin": "07VGNJV4090G2ZN",
+   "invoice_no": "ML-2150",
+   "date": "2026-05-04",
+   "taxable": "38100.00",
+   "igst": "6858.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "44958.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Jasmine Industries",
+   "gstin": "07HJPMO9109B7ZW",
+   "invoice_no": "LZ-8419",
+   "date": "2026-05-18",
+   "taxable": "16500.00",
+   "igst": "2970.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "19470.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Falcon Pvt Ltd",
+   "gstin": "07KNHHO4663M9ZE",
+   "invoice_no": "FC-4709",
+   "date": "2026-05-13",
+   "taxable": "24600.00",
+   "igst": "4428.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "29028.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27BIEAE2952D7ZB",
+   "invoice_no": "UC-5299",
+   "date": "2026-05-11",
+   "taxable": "10650.00",
+   "igst": "0.00",
+   "cgst": "266.25",
+   "sgst": "266.25",
+   "total": "11182.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "ML-2150"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "LZ-8419"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "FC-4709"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "UC-5299"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "13000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "42480.00",
+   "cgst": "34965.00",
+   "sgst": "34965.00"
+  },
+  "itc": {
+   "igst": "14256.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "28224",
+   "cgst": "34965",
+   "sgst": "34965"
+  }
+ }
+}

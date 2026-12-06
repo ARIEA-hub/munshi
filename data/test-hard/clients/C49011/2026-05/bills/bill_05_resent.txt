@@ -1,0 +1,12 @@
+INVOICE
+ORCHID ENTERPRISES
+GSTIN/UIN: 24AXXTN2466L6ZC
+Inv No. ND-9857   Date : 12/05/2026
+Bill to: Krishna Steel Mart  GSTIN 33FHRYN6990Q3ZH
+
+Description : Goods as per cha1lan (assorted items)
+Taxab1e value      70,600.00
+IGST                Rs. 12,708.00
+Grand Total       83,308.00
+
+Thank you for your business

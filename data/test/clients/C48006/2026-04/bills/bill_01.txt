@@ -1,0 +1,13 @@
+INVOICE
+ORCHID SOLUTIONS
+GSTIN/UIN: 33YTLZS8533F3Z4
+Inv No. UI-9960   Date: 19/04/2026
+Bill to: Narmada Ethnic Wear  GSTIN 33QIEYC5644H7ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      34,500.00
+CGST                Rs. 3,105.00
+SGST                Rs. 3,105.00
+Grand Total       40,710.00
+
+Thank you for your business

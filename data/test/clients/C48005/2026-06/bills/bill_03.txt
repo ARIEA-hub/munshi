@@ -1,0 +1,13 @@
+Tax Invoice
+FALCON PVT LTD
+GSTIN: 33FNTRP8136C8ZC
+Tax Invoice No: WK-5783   Date: 03-Jun-26
+Bill to: Pennar Steel Mart  GSTIN 33SHZZV6367J3Z5
+
+Description: Goods as per challan (assorted items)
+Taxable value      49,200.00
+CGST                4428.00
+SGST                4,428.00
+Grand Total       58,056.00
+
+Thank you for your business

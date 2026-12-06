@@ -1,0 +1,11 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN : 29TOXOK0380D1Z7
+Tax Invoice No : TU-4001   Date: 04/04/2026
+Bill t0: Ganga Digital Works  GSTIN 33NWIRB4501E8ZM
+
+Taxable value      Rs. 78,900.00
+IGST                Rs. 14,202.00
+Total       Rs. 93,102.00
+
+Thank you for your business

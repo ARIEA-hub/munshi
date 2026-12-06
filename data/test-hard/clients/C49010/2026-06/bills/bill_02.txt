@@ -1,0 +1,12 @@
+TAX INVOICE
+HORIZON PVT LTD
+GSTIN/UIN : 24SJTZJ9437W1ZS
+Invoice No GG-7213   Date : 03.06.2026
+Bill to: Coromandel Digital Works  GSTIN 33OUEQU7563W1ZY
+
+Descripti0n: Professional services - design / development work
+Taxable value      21,200.00
+IGST                3816.00
+Amount Payable       25,016.00
+
+Thank you for your business

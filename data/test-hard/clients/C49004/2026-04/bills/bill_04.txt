@@ -1,0 +1,11 @@
+TAX INVOICE
+HORIZON & CO
+GSTIN : 07VGNJV4090G2ZN
+Bill # UN-4662   Date: 04/04/2026
+Bill to: Godavari Digital Works  GSTIN 27CKUBR4895S3Z6
+
+Taxable value      9600.00
+IGST                1728.00
+Grand Total       11328.00
+
+Thank you for your business

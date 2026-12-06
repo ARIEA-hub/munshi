@@ -1,0 +1,12 @@
+INVOICE
+NOVA SOLUTIONS
+GST No: 24MKMLO6992Y7ZA
+Tax Invoice No: CU-7970   Date: 16/05/2026
+Bill to: Mahanadi Digital Works  GSTIN 29WFPZA1517P9ZP
+
+Description: Professional services - design / development work
+Taxable value      Rs. 84,500.00
+IGST                Rs. 15,210.00
+Total       Rs. 99,710.00
+
+Thank you for your business

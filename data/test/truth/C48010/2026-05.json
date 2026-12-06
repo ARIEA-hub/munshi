@@ -1,0 +1,358 @@
+{
+ "client": "C48010",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT SANA 1653",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT VIKRAM 2012",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "UPI/DR/583524376374/NETVISTA FIBRE/paytm",
+   "debit": "5860.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 5721646",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "UPI/DR/370508928618/MSEDCL BILL PAY/paytm",
+   "debit": "5730.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI/DR/387347428743/ZESTO FOODS/ybl",
+   "debit": "1410.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "NEFT CR-HDFC0006242-JASMINE ENTERPRISES-INV 152",
+   "debit": "0.00",
+   "credit": "197060.00",
+   "account": "1300",
+   "ref": "010/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "NEFT DR-JASMINE PVT LTD-UM-7149",
+   "debit": "84488.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UM-7149",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "IMPS CR MERIDIAN PVT LTD 185667",
+   "debit": "0.00",
+   "credit": "109297.50",
+   "account": "1300",
+   "ref": "010/26-27/154",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "UPI/DR/970675807316/NETVISTA FIBRE/okaxis",
+   "debit": "7740.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "UPI/DR/982185848206/CITYCAB RIDES/ybl",
+   "debit": "2820.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "GST CHALLAN CPIN 77833120892424",
+   "debit": "80640.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-QG-4771",
+   "debit": "52982.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QG-4771",
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI/DR/817558750868/REDLINE TRAVELS/paytm",
+   "debit": "2370.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "NEFT DR-PINNACLE PVT LTD-KM-3200",
+   "debit": "105610.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "KM-3200",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "ATM WDL 936367 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "UPI/DR/392924280432/PIXELFORGE PRO/paytm",
+   "debit": "1480.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "NEFT DR-PINNACLE PVT LTD-ADV",
+   "debit": "14900.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "NEFT CR-HDFC0004190-GARUDA ENTERPRISES-INV 150",
+   "debit": "0.00",
+   "credit": "52510.00",
+   "account": "1300",
+   "ref": "010/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "NEFT DR-PINNACLE PVT LTD-RB-6107",
+   "debit": "91804.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "RB-6107",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT MEERA 8510",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "NEFT CR-UTIB0003308-JASMINE ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "195290.00",
+   "account": "1300",
+   "ref": "010/26-27/153",
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT ARJUN 2936",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Jasmine Pvt Ltd",
+   "gstin": "24YMXEH4993V1ZK",
+   "invoice_no": "UM-7149",
+   "date": "2026-05-14",
+   "taxable": "71600.00",
+   "igst": "12888.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "84488.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Pinnacle Pvt Ltd",
+   "gstin": "29RNJAM8503U4Z9",
+   "invoice_no": "RB-6107",
+   "date": "2026-05-22",
+   "taxable": "77800.00",
+   "igst": "0.00",
+   "cgst": "7002.00",
+   "sgst": "7002.00",
+   "total": "91804.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Pinnacle Pvt Ltd",
+   "gstin": "29RNJAM8503U4Z9",
+   "invoice_no": "KM-3200",
+   "date": "2026-05-09",
+   "taxable": "89500.00",
+   "igst": "0.00",
+   "cgst": "8055.00",
+   "sgst": "8055.00",
+   "total": "105610.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29BCLER6642Y9ZG",
+   "invoice_no": "QG-4771",
+   "date": "2026-05-17",
+   "taxable": "44900.00",
+   "igst": "0.00",
+   "cgst": "4041.00",
+   "sgst": "4041.00",
+   "total": "52982.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "010/26-27/154"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "UM-7149"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "UM-7149"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "RB-6107"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "KM-3200"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "QG-4771"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "14900.00",
+   "vendor": "Pinnacle Pvt Ltd"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "106470.00",
+   "cgst": "4005.00",
+   "sgst": "4005.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "15057.00",
+   "sgst": "15057.00"
+  },
+  "cash_payable": {
+   "igst": "84366",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

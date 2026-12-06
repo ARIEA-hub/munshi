@@ -1,0 +1,12 @@
+TAX INVOICE
+BLUEFIN INDUSTRIES
+GST No: 24JFCBA9608W8Z0
+Inv No. RV-8673   Date: 05.06.2026
+Bill to: Konkan Steel Mart  GSTIN 29BFFST3699P1Z0
+
+Description: Goods as per challan (assorted items)
+Taxable value      55200.00
+IGST                9936.00
+Total       65136.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+INVOICE
+JASMINE & CO
+GSTIN: 29LUCNA0886O6ZX
+Tax Invoice No: KA-4790   Date: 22.05.2026
+Bi1l to: Pennar Hardware Traders  GSTIN 29PKBTJ5136G7ZG
+
+Taxable value      42,900.00
+CGST                Rs. 3,861.00
+SGST                3861.00
+Total       50622.00
+
+Thank you for your business

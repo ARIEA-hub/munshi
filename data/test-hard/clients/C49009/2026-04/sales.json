@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "009/26-27/142",
+  "date": "2026-04-11",
+  "customer": "Quartz Solutions",
+  "customer_gstin": "24BVLMT6222U4ZP",
+  "place_of_supply": "24",
+  "taxable": "111000.00",
+  "rate": "5",
+  "igst": "5550.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "116550.00"
+ },
+ {
+  "invoice_no": "009/26-27/143",
+  "date": "2026-04-13",
+  "customer": "Quartz Solutions",
+  "customer_gstin": "24BVLMT6222U4ZP",
+  "place_of_supply": "24",
+  "taxable": "118500.00",
+  "rate": "5",
+  "igst": "5925.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "124425.00"
+ },
+ {
+  "invoice_no": "009/26-27/144",
+  "date": "2026-04-11",
+  "customer": "Summit Solutions",
+  "customer_gstin": "24DBTVN1257E3Z5",
+  "place_of_supply": "24",
+  "taxable": "26500.00",
+  "rate": "5",
+  "igst": "1325.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "27825.00"
+ },
+ {
+  "invoice_no": "009/26-27/145",
+  "date": "2026-04-13",
+  "customer": "Everest LLP",
+  "customer_gstin": "27WQFKL0056O5Z5",
+  "place_of_supply": "27",
+  "taxable": "80500.00",
+  "rate": "5",
+  "igst": "4025.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "84525.00"
+ },
+ {
+  "invoice_no": "009/26-27/146",
+  "date": "2026-04-10",
+  "customer": "Garuda Pvt Ltd",
+  "customer_gstin": "24IKVYP4473T7Z0",
+  "place_of_supply": "24",
+  "taxable": "177000.00",
+  "rate": "5",
+  "igst": "8850.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "185850.00"
+ }
+]

@@ -1,0 +1,13 @@
+Tax Invoice
+NOVA LLP
+GST No: 27ZSTPA6314H5ZV
+Tax Invoice No: VB-7395   Date: 09-Jun-26
+Bill to: Ganga Hardware Traders  GSTIN 27DVTAF3000H2ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      25100.00
+CGST                Rs. 2,259.00
+SGST                Rs. 2,259.00
+Amount Payable       Rs. 29,618.00
+
+Thank you for your business

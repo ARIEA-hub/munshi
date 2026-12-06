@@ -1,0 +1,13 @@
+Tax Inv0ice
+ANNAPURNA CATERERS
+GSTIN/UIN: 33BXSWX7148Q5ZN
+Bill # EF-7425   Date: 03-Apr-26
+Bill to: Kaveri Ethnic Wear  GSTIN 33QLTJP2434L6ZF
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      10,150.00
+CGST                253.75
+SGST                253.75
+Total       Rs. 10,657.50
+
+Thank you for your business

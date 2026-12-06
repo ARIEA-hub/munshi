@@ -1,0 +1,12 @@
+TAX INVOICE
+NOVA SOLUTIONS
+GSTIN/UIN: 24MKMLO6992Y7ZA
+Invoice No JT-9157   Date: 18-Jun-26
+Bill to: Mahanadi Digital Works  GSTIN 29WFPZA1517P9ZP
+
+Description: Professional services - design / development work
+Taxable value      57300.00
+IGST                10,314.00
+Total       67,614.00
+
+Thank you for your business

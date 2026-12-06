@@ -1,0 +1,384 @@
+{
+ "client": "C48015",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT MEERA 7849",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "UPI/DR/784834065272/PETROL PUMP/okaxis",
+   "debit": "5630.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "UPI/DR/334552220149/URJA DISCOM PORTAL/ybl",
+   "debit": "5690.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 3823547",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "IMPS CR FALCON ENTERPRISES 842350",
+   "debit": "0.00",
+   "credit": "98752.50",
+   "account": "1300",
+   "ref": "015/26-27/140",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "UPI/DR/310447148710/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "7450.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "NEFT DR-FALCON SOLUTIONS-HA-3819",
+   "debit": "101716.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HA-3819",
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "UPI/DR/795169866771/ST XAVIERS SCHOOL FEES/okhdfc",
+   "debit": "42000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "UPI/DR/704847242210/CLOUDNEST HOSTING/ybl",
+   "debit": "2640.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "UPI/DR/511086599091/SRI BALAJI FILLING STN/paytm",
+   "debit": "5040.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "UPI/DR/654188706324/URJA DISCOM PORTAL/okaxis",
+   "debit": "8610.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "NEFT DR-JASMINE INDUSTRIES-WY-7635",
+   "debit": "59472.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WY-7635",
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "IMPS CR MERIDIAN ENTERPRIS 428065",
+   "debit": "0.00",
+   "credit": "101871.00",
+   "account": "1300",
+   "ref": "015/26-27/139",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "IMPS CR TULIP INDUSTRIES 419348",
+   "debit": "0.00",
+   "credit": "148690.50",
+   "account": "1300",
+   "ref": "015/26-27/142",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "UPI/DR/716873206782/OFFICE CANTEEN/okaxis",
+   "debit": "2020.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "NEFT DR-FALCON SOLUTIONS-KA-6862",
+   "debit": "25606.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "KA-6862",
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "NEFT CR-UTIB0003295-JASMINE & CO-INV 141",
+   "debit": "0.00",
+   "credit": "175875.00",
+   "account": "1300",
+   "ref": "015/26-27/141",
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "NEFT DR-BLUEFIN LLP-PB-3514",
+   "debit": "28320.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PB-3514",
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "UPI/DR/641346161515/SKYLINK BROADBAND/paytm",
+   "debit": "1130.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "UPI/DR/857683337758/PIXELFORGE PRO/ybl",
+   "debit": "6940.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "UPI/DR/928831667653/ZESTO FOODS/paytm",
+   "debit": "3310.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "UPI CR RAVI@okbank 4833754305",
+   "debit": "0.00",
+   "credit": "35000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "ATM WDL 745584 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "NEFT CR-SBIN0003550-TULIP INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "165900.00",
+   "account": "1300",
+   "ref": "015/26-27/143",
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT PRIYA 8664",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT VIKRAM 9578",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Falcon Solutions",
+   "gstin": "07KEGDE8571M3Z0",
+   "invoice_no": "KA-6862",
+   "date": "2026-05-12",
+   "taxable": "21700.00",
+   "igst": "3906.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "25606.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Bluefin LLP",
+   "gstin": "33YAUEM8235F9Z0",
+   "invoice_no": "PB-3514",
+   "date": "2026-05-05",
+   "taxable": "24000.00",
+   "igst": "0.00",
+   "cgst": "2160.00",
+   "sgst": "2160.00",
+   "total": "28320.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Jasmine Industries",
+   "gstin": "07EFPTT2267H1ZM",
+   "invoice_no": "WY-7635",
+   "date": "2026-05-07",
+   "taxable": "50400.00",
+   "igst": "9072.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "59472.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Falcon Solutions",
+   "gstin": "07BLKEE4606E9ZU",
+   "invoice_no": "HA-3819",
+   "date": "2026-05-21",
+   "taxable": "86200.00",
+   "igst": "15516.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "101716.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "015/26-27/139"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "015/26-27/140"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "015/26-27/142"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "35000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "KA-6862"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "PB-3514"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "42000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "33675.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "24588.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "9087",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

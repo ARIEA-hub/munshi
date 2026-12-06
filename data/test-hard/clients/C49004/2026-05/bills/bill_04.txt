@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN : 27BIEAE2952D7ZB
+Invoice No UC-5299   Date : 11.05.2026
+Bill to: Godavari Digital Works  GSTIN 27CKUBR4895S3Z6
+
+Description: Lunch catering for staff - 22 p1ates
+Taxable value      10650.00
+CGST                266.25
+SGST                266.25
+Grand Total       Rs. 11,182.50
+
+Thank you for your business

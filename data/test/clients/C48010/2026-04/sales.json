@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "010/26-27/144",
+  "date": "2026-04-18",
+  "customer": "Crescent & Co",
+  "customer_gstin": "07UMKBR6897H8Z8",
+  "place_of_supply": "07",
+  "taxable": "63000.00",
+  "rate": "18",
+  "igst": "11340.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "74340.00"
+ },
+ {
+  "invoice_no": "010/26-27/145",
+  "date": "2026-04-14",
+  "customer": "Crescent & Co",
+  "customer_gstin": "07UMKBR6897H8Z8",
+  "place_of_supply": "07",
+  "taxable": "69000.00",
+  "rate": "18",
+  "igst": "12420.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "81420.00"
+ },
+ {
+  "invoice_no": "010/26-27/146",
+  "date": "2026-04-02",
+  "customer": "Crescent & Co",
+  "customer_gstin": "07UMKBR6897H8Z8",
+  "place_of_supply": "07",
+  "taxable": "157500.00",
+  "rate": "18",
+  "igst": "28350.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "185850.00"
+ },
+ {
+  "invoice_no": "010/26-27/147",
+  "date": "2026-04-08",
+  "customer": "Crescent & Co",
+  "customer_gstin": "07UMKBR6897H8Z8",
+  "place_of_supply": "07",
+  "taxable": "78000.00",
+  "rate": "18",
+  "igst": "14040.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "92040.00"
+ },
+ {
+  "invoice_no": "010/26-27/148",
+  "date": "2026-04-07",
+  "customer": "Meridian Pvt Ltd",
+  "customer_gstin": "24IEVYD7895A6ZD",
+  "place_of_supply": "24",
+  "taxable": "94000.00",
+  "rate": "18",
+  "igst": "16920.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "110920.00"
+ },
+ {
+  "invoice_no": "010/26-27/149",
+  "date": "2026-04-20",
+  "customer": "Crescent & Co",
+  "customer_gstin": "07UMKBR6897H8Z8",
+  "place_of_supply": "07",
+  "taxable": "82000.00",
+  "rate": "18",
+  "igst": "14760.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "96760.00"
+ }
+]

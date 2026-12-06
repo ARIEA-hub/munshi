@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "018/26-27/152",
+  "date": "2026-06-02",
+  "customer": "Jasmine LLP",
+  "customer_gstin": "07FMYEE5195T7Z3",
+  "place_of_supply": "07",
+  "taxable": "44500.00",
+  "rate": "5",
+  "igst": "2225.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "46725.00"
+ },
+ {
+  "invoice_no": "018/26-27/153",
+  "date": "2026-06-06",
+  "customer": "Summit & Co",
+  "customer_gstin": "36MSEOA2598C1ZQ",
+  "place_of_supply": "36",
+  "taxable": "169000.00",
+  "rate": "5",
+  "igst": "8450.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "177450.00"
+ },
+ {
+  "invoice_no": "018/26-27/154",
+  "date": "2026-06-01",
+  "customer": "Summit & Co",
+  "customer_gstin": "36MSEOA2598C1ZQ",
+  "place_of_supply": "36",
+  "taxable": "158000.00",
+  "rate": "5",
+  "igst": "7900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "165900.00"
+ },
+ {
+  "invoice_no": "018/26-27/155",
+  "date": "2026-06-11",
+  "customer": "Bluefin LLP",
+  "customer_gstin": "33EHRRB4170U5ZE",
+  "place_of_supply": "33",
+  "taxable": "160000.00",
+  "rate": "5",
+  "igst": "8000.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "168000.00"
+ },
+ {
+  "invoice_no": "018/26-27/156",
+  "date": "2026-06-06",
+  "customer": "Summit & Co",
+  "customer_gstin": "36MSEOA2598C1ZQ",
+  "place_of_supply": "36",
+  "taxable": "85000.00",
+  "rate": "5",
+  "igst": "4250.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "89250.00"
+ },
+ {
+  "invoice_no": "018/26-27/157",
+  "date": "2026-06-19",
+  "customer": "Summit & Co",
+  "customer_gstin": "36MSEOA2598C1ZQ",
+  "place_of_supply": "36",
+  "taxable": "103500.00",
+  "rate": "5",
+  "igst": "5175.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "108675.00"
+ }
+]

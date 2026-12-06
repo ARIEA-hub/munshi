@@ -1,0 +1,11 @@
+Tax Inv0ice
+KESTREL PVT LTD
+GST No: 07LCBJD0026U8ZG
+Tax Invoice No : MM-7939   Date: 06-May-26
+Bill to : Bhima Digital Works  GSTIN 33GZDQM5387M6ZI
+
+Taxable value      27200.00
+IGST                4,896.00
+T0tal       32,096.00
+
+Thank you for your business

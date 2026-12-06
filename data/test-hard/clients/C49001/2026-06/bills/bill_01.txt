@@ -1,0 +1,12 @@
+TAX INVOICE
+SUMMIT ENTERPRISES
+GSTIN/UIN: 33KTSKN8883A4Z6
+Bill # NS-7851   Date : 03/06/2026
+Bi1l to : Nilgiri Digital Works  GSTIN 33MAHXE1665Y6Z4
+
+Taxable value      43300.00
+CGST                3,897.00
+SGST                3897.00
+Grand T0tal       51,094.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 27CHUWF9434T4ZM
+Bill # TN-8995   Date: 14.05.2026
+Bill to: Tapti Electricals  GSTIN 27CWEZJ2969I9ZC
+
+Taxable value      11,950.00
+CGST                298.75
+SGST                Rs. 298.75
+Total       12547.50
+
+Thank you for your business

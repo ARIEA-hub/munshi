@@ -1,0 +1,13 @@
+INVOICE
+KESTREL ENTERPRISES
+GSTIN/UIN: 29QEPMU3066E2ZP
+Tax Invoice No: UU-3710   Date: 09.06.2026
+Bill to: Coromandel Fabrics  GSTIN 29PZTCP6195S1Z1
+
+Description: Goods as per challan (assorted items)
+Taxable value      60600.00
+CGST                5454.00
+SGST                Rs. 5,454.00
+Amount Payable       71508.00
+
+Thank you for your business

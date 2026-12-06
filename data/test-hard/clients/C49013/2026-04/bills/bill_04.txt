@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GST No : 29DIDFJ1532M9ZG
+Invoice No VI-6499   Date: 06-Apr-26
+Bill to: Tungabhadra Creative Labs  GSTIN 29PWSEP2562B3ZE
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      10300.00
+CGST                Rs. 257.50
+SGST                257.50
+Total       10815.00
+
+Thank you for your business

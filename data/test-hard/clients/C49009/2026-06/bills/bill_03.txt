@@ -1,0 +1,12 @@
+TAX INVOICE
+APEX SOLUTIONS
+GSTIN: 24KIPKK7342X4Z2
+Inv No. JN-2787   Date: 06.06.2026
+Bi1l to: Kosi Ethnic Wear  GSTIN 33LBAQC7257F4ZN
+
+Description: Goods as per challan (assorted items)
+Taxable value      75200.00
+IGST                13,536.00
+Amount Payable       88,736.00
+
+Thank you for your business

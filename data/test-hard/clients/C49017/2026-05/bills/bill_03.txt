@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN : 29HKDNL1446J1ZY
+Tax Invoice No: XP-3544   Date: 01/05/2026
+Bill to: Pennar Hardware Traders  GSTIN 29PKBTJ5136G7ZG
+
+Description: Lunch catering for staff - 22 plates
+Taxab1e value      Rs. 11,250.00
+CGST                Rs. 281.25
+SGST                281.25
+Grand Total       11812.50
+
+Thank you for your business

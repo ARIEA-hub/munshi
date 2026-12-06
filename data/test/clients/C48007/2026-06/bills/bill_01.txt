@@ -1,0 +1,12 @@
+Tax Invoice
+QUARTZ ENTERPRISES
+GSTIN: 24JDSJR5414C3ZL
+Invoice No LL-9191   Date: 02-Jun-26
+Bill to: Bhima Design Studio  GSTIN 27SFLAX8018S4ZI
+
+Description: Professional services - design / development work
+Taxable value      16300.00
+IGST                2934.00
+Total       Rs. 19,234.00
+
+Thank you for your business

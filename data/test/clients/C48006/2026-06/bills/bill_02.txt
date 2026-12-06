@@ -1,0 +1,13 @@
+Tax Invoice
+LOTUS PVT LTD
+GSTIN: 33YBDBS3452Z4ZS
+Invoice No OX-8500   Date: 17-Jun-26
+Bill to: Narmada Ethnic Wear  GSTIN 33QIEYC5644H7ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      13600.00
+CGST                Rs. 1,224.00
+SGST                1,224.00
+Total       Rs. 16,048.00
+
+Thank you for your business

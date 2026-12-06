@@ -1,0 +1,382 @@
+{
+ "client": "C48012",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT PRIYA 6150",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT MAY26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "UPI/DR/200987371467/ACCOUNTS SOFTWARE ANNUAL/ybl",
+   "debit": "7720.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 8202977",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "UPI/DR/543020794458/BESCOM BILLPAY/okaxis",
+   "debit": "7340.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "NEFT DR-JASMINE & CO-SP-9839",
+   "debit": "21476.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "SP-9839",
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "NEFT CR-HDFC0002447-NOVA INDUSTRIES-PAYMENT",
+   "debit": "0.00",
+   "credit": "65100.00",
+   "account": "1300",
+   "ref": "012/26-27/126",
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "UPI/DR/613149177305/ANNAPURNA CATERERS DAILY/okaxis",
+   "debit": "1650.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "UPI/DR/283112090336/FUEL STATION/okaxis",
+   "debit": "1640.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "UPI/DR/551624643002/CITYCAB RIDES/ybl",
+   "debit": "3650.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "UPI CR DEEPAK@okbank 2085628283",
+   "debit": "0.00",
+   "credit": "16000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "NEFT CR-UTIB0004277-FALCON LLP-INV 122",
+   "debit": "0.00",
+   "credit": "66150.00",
+   "account": "1300",
+   "ref": "012/26-27/122",
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "ATM WDL 263733 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "UPI/DR/452640567806/BESCOM BILLPAY/paytm",
+   "debit": "2200.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "GST CHALLAN CPIN 40980696521131",
+   "debit": "12597.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "NEFT DR-NOVA INDUSTRIES-SG-9342",
+   "debit": "78942.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "SG-9342",
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "UPI/DR/101259648191/ACCOUNTS SOFTWARE ANNUAL/ybl",
+   "debit": "1070.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "NEFT DR-KESTREL ENTERPRISES-ADV",
+   "debit": "19700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/983745547301/NETVISTA FIBRE/paytm",
+   "debit": "3840.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "NEFT CR-SBIN0001982-PINNACLE LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "151725.00",
+   "account": "1300",
+   "ref": "012/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "IMPS CR LOTUS & CO 849646",
+   "debit": "0.00",
+   "credit": "45790.50",
+   "account": "1300",
+   "ref": "012/26-27/128",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "NEFT DR-NOVA INDUSTRIES-CV-4550",
+   "debit": "70918.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "CV-4550",
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "NEFT DR-KESTREL ENTERPRISES-JT-4005",
+   "debit": "33040.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "JT-4005",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "NEFT CR-ICIC0004055-LOTUS & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "86625.00",
+   "account": "1300",
+   "ref": "012/26-27/124",
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT VIKRAM 3312",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "UPI/DR/883561065141/ST XAVIERS SCHOOL FEES/okhdfc",
+   "debit": "38000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Kestrel Enterprises",
+   "gstin": "29QEPMU3066E2ZP",
+   "invoice_no": "JT-4005",
+   "date": "2026-05-11",
+   "taxable": "28000.00",
+   "igst": "0.00",
+   "cgst": "2520.00",
+   "sgst": "2520.00",
+   "total": "33040.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Nova Industries",
+   "gstin": "24ZKEBS8294W2ZW",
+   "invoice_no": "CV-4550",
+   "date": "2026-05-01",
+   "taxable": "60100.00",
+   "igst": "10818.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "70918.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Nova Industries",
+   "gstin": "24ZKEBS8294W2ZW",
+   "invoice_no": "SG-9342",
+   "date": "2026-05-17",
+   "taxable": "66900.00",
+   "igst": "12042.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "78942.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Jasmine & Co",
+   "gstin": "07IMIWM6065U4ZD",
+   "invoice_no": "SP-9839",
+   "date": "2026-05-05",
+   "taxable": "18200.00",
+   "igst": "3276.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "21476.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29LAYJJ2094Q4Z0",
+   "invoice_no": "GO-2331",
+   "date": "2026-05-17",
+   "taxable": "77000.00",
+   "igst": "0.00",
+   "cgst": "6930.00",
+   "sgst": "6930.00",
+   "total": "90860.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "012/26-27/128"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "16000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "GO-2331"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "19700.00",
+   "vendor": "Kestrel Enterprises"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "38000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "23900.00",
+   "cgst": "3200.00",
+   "sgst": "3200.00"
+  },
+  "itc": {
+   "igst": "26136.00",
+   "cgst": "2520.00",
+   "sgst": "2520.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "680"
+  }
+ }
+}

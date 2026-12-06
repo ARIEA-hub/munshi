@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 33MFHPB8834K9ZT
+Bill # EZ-5797   Date: 08.06.2026
+Bi1l to: Shivalik Hardware Traders  GSTIN 33INPEX7208V3Z3
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      9,650.00
+CGST                Rs. 241.25
+SGST                241.25
+Amount Payable       Rs. 10,132.50
+
+Thank you for your business

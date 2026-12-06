@@ -1,0 +1,12 @@
+TAX INVOICE
+DHRUVA PVT LTD
+GSTIN: 24AZBNA0556K9Z0
+Inv N0. ZH-7622   Date: 16-Jun-26
+Bill to: Nilgiri Digital Works  GSTIN 33MAHXE1665Y6Z4
+
+Description : Professional services - design / development work
+Taxable value      Rs. 21,100.00
+IGST                Rs. 3,798.00
+Amount Payab1e       24898.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+Tax Invoice
+INDUS LLP
+GSTIN: 07SCMDL8930F7ZE
+Tax Invoice No: PN-8910   Date: 12-May-26
+Bill to: Tapti Electricals  GSTIN 27QUWNQ6350G4ZK
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 14,000.00
+IGST                Rs. 2,520.00
+Total       Rs. 16,520.00
+
+Thank you for your business

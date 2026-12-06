@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "002/26-27/149",
+  "date": "2026-05-09",
+  "customer": "Everest Industries",
+  "customer_gstin": "07KEOWD4241V6Z1",
+  "place_of_supply": "07",
+  "taxable": "93500.00",
+  "rate": "18",
+  "igst": "16830.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "110330.00"
+ },
+ {
+  "invoice_no": "002/26-27/150",
+  "date": "2026-05-13",
+  "customer": "Quartz Enterprises",
+  "customer_gstin": "27GSHDD2120X3ZT",
+  "place_of_supply": "27",
+  "taxable": "72500.00",
+  "rate": "18",
+  "igst": "13050.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "85550.00"
+ },
+ {
+  "invoice_no": "002/26-27/151",
+  "date": "2026-05-16",
+  "customer": "Horizon Enterprises",
+  "customer_gstin": "27JPFMW4334O8ZX",
+  "place_of_supply": "27",
+  "taxable": "124500.00",
+  "rate": "18",
+  "igst": "22410.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "146910.00"
+ },
+ {
+  "invoice_no": "002/26-27/152",
+  "date": "2026-05-01",
+  "customer": "Everest Industries",
+  "customer_gstin": "07KEOWD4241V6Z1",
+  "place_of_supply": "07",
+  "taxable": "47500.00",
+  "rate": "18",
+  "igst": "8550.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "56050.00"
+ },
+ {
+  "invoice_no": "002/26-27/153",
+  "date": "2026-05-05",
+  "customer": "Horizon Enterprises",
+  "customer_gstin": "27JPFMW4334O8ZX",
+  "place_of_supply": "27",
+  "taxable": "138000.00",
+  "rate": "18",
+  "igst": "24840.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "162840.00"
+ },
+ {
+  "invoice_no": "002/26-27/154",
+  "date": "2026-05-07",
+  "customer": "Horizon Enterprises",
+  "customer_gstin": "27JPFMW4334O8ZX",
+  "place_of_supply": "27",
+  "taxable": "62500.00",
+  "rate": "18",
+  "igst": "11250.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "73750.00"
+ }
+]

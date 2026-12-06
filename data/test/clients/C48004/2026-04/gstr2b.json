@@ -1,0 +1,24 @@
+{
+ "gstin": "27DSZVQ9771H4Z1",
+ "period": "042026",
+ "b2b": [
+  {
+   "supplier_gstin": "07PWTBR9035C2ZG",
+   "invoice_no": "JA-7291",
+   "date": "2026-04-14",
+   "taxable": "73400.00",
+   "igst": "13212.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  {
+   "supplier_gstin": "29XIQFX4408L3Z8",
+   "invoice_no": "EM-1097",
+   "date": "2026-04-09",
+   "taxable": "53500.00",
+   "igst": "9630.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  }
+ ]
+}

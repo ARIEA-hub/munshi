@@ -1,0 +1,340 @@
+{
+ "client": "C49005",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT PRIYA 9773",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT SANA 1979",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/314636837548/SHAKTI POWER CO/paytm",
+   "debit": "5730.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "POS 46857722XXXX3900 METRO SMART CARD TOPUP",
+   "debit": "7710.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 3059710",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "NEFT CR-HDFC0009737-PINNACLE & CO-INV 161",
+   "debit": "0.00",
+   "credit": "25370.00",
+   "account": "1300",
+   "ref": "005/26-27/161",
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "UPI-CITYPOWER ELECTRICITY-citypower@okaxis-379672924712-PAYMENT FROM PHONE",
+   "debit": "7460.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N3280844*NOVA SOLUTIONS",
+   "debit": "0.00",
+   "credit": "162840.00",
+   "account": "1300",
+   "ref": "005/26-27/162",
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "UPI-HIGHWAY TOLL TAG RECHARGE-highway@paytm-626760129976-PAYMENT FROM PHONE",
+   "debit": "8930.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI/DR/591219109830/ST XAVIERS SCHOOL FEES/okhdfc",
+   "debit": "36000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "NEFT DR-GARUDA & CO-FL-2534",
+   "debit": "76110.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FL-2534",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "GST CHALLAN CPIN 72114232757980",
+   "debit": "76752.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/117129864542/ZESTO FOODS/paytm",
+   "debit": "480.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "POS 43091473XXXX4320 ZOOMLINE ISP",
+   "debit": "3530.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*ADV*DHRUVA LLP",
+   "debit": "37700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "UPI/DR/301714735502/ZOOMLINE ISP/paytm",
+   "debit": "930.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*WA-2070*DHRUVA LLP",
+   "debit": "34692.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WA-2070",
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI-CODEVAULT SEATS-codevault@ybl-338257063306-PAYMENT FROM PHONE",
+   "debit": "800.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI-TASKGRID INC-taskgrid@paytm-149818951332-PAYMENT FROM PHONE",
+   "debit": "6030.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N8977616*PINNACLE & CO",
+   "debit": "0.00",
+   "credit": "25370.00",
+   "account": "1300",
+   "ref": "005/26-27/159",
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT CR-UTIB0008254-EVEREST & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "112100.00",
+   "account": "1300",
+   "ref": "005/26-27/160",
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "UPI-OFFICE CANTEEN-office@okaxis-745883921480-PAYMENT FROM PHONE",
+   "debit": "1030.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "ATM WDL 378094 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "IMPS CR NOVA SOLUTIONS 858945",
+   "debit": "0.00",
+   "credit": "108855.00",
+   "account": "1300",
+   "ref": "005/26-27/157",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1982.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 5577",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Dhruva LLP",
+   "gstin": "27JDQTM9141P2Z4",
+   "invoice_no": "WA-2070",
+   "date": "2026-06-16",
+   "taxable": "29400.00",
+   "igst": "0.00",
+   "cgst": "2646.00",
+   "sgst": "2646.00",
+   "total": "34692.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Bluefin Pvt Ltd",
+   "gstin": "27VXXUK9163A3Z4",
+   "invoice_no": "VI-2976",
+   "date": "2026-06-19",
+   "taxable": "47800.00",
+   "igst": "0.00",
+   "cgst": "4302.00",
+   "sgst": "4302.00",
+   "total": "56404.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Garuda & Co",
+   "gstin": "27BDNHQ1013D4Z8",
+   "invoice_no": "FL-2534",
+   "date": "2026-06-03",
+   "taxable": "64500.00",
+   "igst": "0.00",
+   "cgst": "5805.00",
+   "sgst": "5805.00",
+   "total": "76110.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "005/26-27/157"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "37700.00",
+   "vendor": "Dhruva LLP"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "36000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "47610.00",
+   "cgst": "21645.00",
+   "sgst": "21645.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "12753.00",
+   "sgst": "12753.00"
+  },
+  "cash_payable": {
+   "igst": "47610",
+   "cgst": "8892",
+   "sgst": "8892"
+  }
+ }
+}

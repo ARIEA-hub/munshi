@@ -1,0 +1,12 @@
+Tax Invoice
+TULIP LLP
+GST No: 07NDNXS8506S3Z0
+Inv No. BC-3737   Date: 17-Jun-26
+Bill to: Tapti Electricals  GSTIN 27QUWNQ6350G4ZK
+
+Description: Goods as per challan (assorted items)
+Taxable value      18100.00
+IGST                3,258.00
+Grand Total       21358.00
+
+Thank you for your business

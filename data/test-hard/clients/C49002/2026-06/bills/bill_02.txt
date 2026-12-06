@@ -1,0 +1,12 @@
+INVOICE
+FALCON PVT LTD
+GSTIN: 07JETCU3425M9Z0
+Inv No. IN-9967   Date: 05-Jun-26
+Bill to: Shivalik Hardware Traders  GSTIN 33INPEX7208V3Z3
+
+Description: Goods as per cha1lan (assorted items)
+Taxable value      Rs. 42,100.00
+IGST                Rs. 7,578.00
+Total       49,678.00
+
+Thank you for your business

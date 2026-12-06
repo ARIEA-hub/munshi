@@ -1,0 +1,12 @@
+INVOICE
+ANNAPURNA CATERERS
+GST No: 33QLMDV8249W3ZT
+Tax Inv0ice No: DE-8404   Date: 12.04.2026
+Bill t0: Aravali Ethnic Wear  GSTIN 33WRJST6128V9ZR
+
+Taxable value      11,200.00
+CGST                280.00
+SGST                Rs. 280.00
+Amount Payab1e       11760.00
+
+Thank you for your business

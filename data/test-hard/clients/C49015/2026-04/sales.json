@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "015/26-27/138",
+  "date": "2026-04-07",
+  "customer": "Kestrel Solutions",
+  "customer_gstin": "24GTKOI5395U6ZE",
+  "place_of_supply": "24",
+  "taxable": "116000.00",
+  "rate": "5",
+  "igst": "5800.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "121800.00"
+ },
+ {
+  "invoice_no": "015/26-27/139",
+  "date": "2026-04-19",
+  "customer": "Meridian Solutions",
+  "customer_gstin": "36QJLKA6374E8ZW",
+  "place_of_supply": "36",
+  "taxable": "150500.00",
+  "rate": "5",
+  "igst": "7525.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "158025.00"
+ },
+ {
+  "invoice_no": "015/26-27/140",
+  "date": "2026-04-15",
+  "customer": "Meridian Solutions",
+  "customer_gstin": "36QJLKA6374E8ZW",
+  "place_of_supply": "36",
+  "taxable": "38000.00",
+  "rate": "5",
+  "igst": "1900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "39900.00"
+ },
+ {
+  "invoice_no": "015/26-27/141",
+  "date": "2026-04-16",
+  "customer": "Riverside Solutions",
+  "customer_gstin": "29MCQNS1815S3Z9",
+  "place_of_supply": "29",
+  "taxable": "116500.00",
+  "rate": "5",
+  "igst": "5825.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "122325.00"
+ },
+ {
+  "invoice_no": "015/26-27/142",
+  "date": "2026-04-01",
+  "customer": "Nova Pvt Ltd",
+  "customer_gstin": "36HAAEJ2636E8ZE",
+  "place_of_supply": "36",
+  "taxable": "137500.00",
+  "rate": "5",
+  "igst": "6875.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "144375.00"
+ }
+]

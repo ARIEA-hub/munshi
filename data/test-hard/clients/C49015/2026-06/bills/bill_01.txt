@@ -1,0 +1,12 @@
+Tax Invoice
+RIVERSIDE ENTERPRISES
+GST No: 07AZKOE0248G3ZM
+Bill # KD-1563   Date : 05.06.2026
+Bi1l to: Kaveri Ethnic Wear  GSTIN 33QLTJP2434L6ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      73,400.00
+IGST                13,212.00
+Amount Payable       Rs. 86,612.00
+
+Thank you for your business

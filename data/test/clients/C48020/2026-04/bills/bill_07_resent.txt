@@ -1,0 +1,13 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29YOIQH7334U1Z9
+Bill # GI-5556   Date: 07/04/2026
+Bill to: Konkan Steel Mart  GSTIN 29BFFST3699P1Z0
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 77,800.00
+CGST                7002.00
+SGST                Rs. 7,002.00
+Total       91,804.00
+
+Thank you for your business

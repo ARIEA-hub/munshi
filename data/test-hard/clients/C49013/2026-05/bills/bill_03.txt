@@ -1,0 +1,12 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GST No: 29DIDFJ1532M9ZG
+Inv No. IF-2671   Date: 21.05.2026
+Bill to: Tungabhadra Creative Labs  GSTIN 29PWSEP2562B3ZE
+
+Taxable value      Rs. 3,050.00
+CGST                76.25
+SGST                Rs. 76.25
+Grand Total       3202.50
+
+Thank you for your business

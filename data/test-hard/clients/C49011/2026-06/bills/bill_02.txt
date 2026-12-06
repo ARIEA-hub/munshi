@@ -1,0 +1,12 @@
+INVOICE
+ORCHID ENTERPRISES
+GST No : 24AXXTN2466L6ZC
+Inv No. YD-9786   Date : 03-Jun-26
+Bi1l to: Krishna Steel Mart  GSTIN 33FHRYN6990Q3ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      13100.00
+IGST                2,358.00
+Grand Total       15458.00
+
+Thank you for your business

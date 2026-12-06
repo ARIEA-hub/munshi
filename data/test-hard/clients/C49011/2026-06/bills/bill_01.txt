@@ -1,0 +1,11 @@
+INVOICE
+DHRUVA PVT LTD
+GSTIN : 07TGTIR8926X1ZI
+Tax Invoice No: FQ-7011   Date: 01-Jun-26
+Bill to: Krishna Steel Mart  GSTIN 33FHRYN6990Q3ZH
+
+Taxable value      32300.00
+IGST                5,814.00
+Grand Total       Rs. 38,114.00
+
+Thank you for your business

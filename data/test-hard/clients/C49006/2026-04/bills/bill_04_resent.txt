@@ -1,0 +1,11 @@
+TAX INVOICE
+EVEREST SOLUTIONS
+GSTIN : 24NKHLG1090P2ZU
+Inv No. NT-5412   Date: 19/04/2026
+Bill to : Chambal Boutique  GSTIN 27EXPKL4469R2ZF
+
+Taxable value      22700.00
+IGST                4,086.00
+Grand Total       26,786.00
+
+Thank you for your business

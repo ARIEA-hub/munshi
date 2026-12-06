@@ -1,0 +1,12 @@
+Tax Invoice
+JASMINE SOLUTIONS
+GSTIN: 07OTKOR4157S3ZA
+Invoice No TB-8323   Date: 06/04/2026
+Bill to: Tungabhadra Creative Labs  GSTIN 29PWSEP2562B3ZE
+
+Descripti0n: Professional services - design / development work
+Taxable value      87700.00
+IGST                15786.00
+Total       Rs. 103,486.00
+
+Thank you for your business

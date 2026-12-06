@@ -1,0 +1,282 @@
+{
+ "client": "C48002",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT RAHUL 5765",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/528242445530/FUEL STATION/ybl",
+   "debit": "4820.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "UPI/DR/142357834885/TELEDOT RECHARGE/paytm",
+   "debit": "2800.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 4454943",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "NEFT CR-HDFC0006486-APEX & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "142780.00",
+   "account": "1300",
+   "ref": "002/26-27/124",
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "ATM WDL 191327 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI/DR/274108236414/OFFICE CANTEEN/okaxis",
+   "debit": "8570.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI CR KIRAN@okbank 7084753025",
+   "debit": "0.00",
+   "credit": "49000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/705359440268/CLOUDNEST HOSTING/paytm",
+   "debit": "7870.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI/DR/563872533455/CLOUDNEST HOSTING/okaxis",
+   "debit": "8890.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "GST CHALLAN CPIN 83979146504660",
+   "debit": "69984.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI/DR/517076590316/ZESTO FOODS/ybl",
+   "debit": "470.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI/DR/806708214916/URJA DISCOM PORTAL/paytm",
+   "debit": "2590.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "UPI/DR/764738259113/URJA DISCOM PORTAL/ybl",
+   "debit": "6890.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT CR-SBIN0004550-APEX & CO-INV 125",
+   "debit": "0.00",
+   "credit": "107380.00",
+   "account": "1300",
+   "ref": "002/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT CR-UTIB0003130-CRESCENT PVT LTD-INV 123",
+   "debit": "0.00",
+   "credit": "152810.00",
+   "account": "1300",
+   "ref": "002/26-27/123",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2169.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 6966",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 7683",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 7321",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Lotus LLP",
+   "gstin": "24YOTFR5380V3Z0",
+   "invoice_no": "JW-2946",
+   "date": "2026-06-09",
+   "taxable": "76800.00",
+   "igst": "13824.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "90624.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Tulip LLP",
+   "gstin": "07NDNXS8506S3Z0",
+   "invoice_no": "BC-3737",
+   "date": "2026-06-17",
+   "taxable": "18100.00",
+   "igst": "3258.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "21358.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "49000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "JW-2946"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "BC-3737"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "76140.00",
+   "cgst": "16425.00",
+   "sgst": "16425.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "76140",
+   "cgst": "16425",
+   "sgst": "16425"
+  }
+ }
+}

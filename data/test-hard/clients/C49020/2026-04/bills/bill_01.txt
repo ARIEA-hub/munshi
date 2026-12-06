@@ -1,0 +1,13 @@
+Tax Invoice
+KESTREL ENTERPRISES
+GSTIN/UIN: 29HBOZA4962F7ZL
+Tax Invoice No: JG-7826   Date: 01/04/2026
+Bill to : Mahanadi Hardware Traders  GSTIN 29SNBJG5065A5Z4
+
+Description : Goods as per challan (assorted items)
+Taxable value      88000.00
+CGST                7,920.00
+SGST                7920.00
+Grand Total       103840.00
+
+Thank you for your business

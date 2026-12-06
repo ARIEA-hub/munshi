@@ -1,0 +1,11 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN: 29TKRDH4818A1ZA
+Tax Invoice No : VI-2409   Date: 22/04/2026
+Bi1l to: Deccan Electricals  GSTIN 27AKMSA6612R2ZI
+
+Taxable value      20900.00
+IGST                3,762.00
+Total       24662.00
+
+Thank you for your business

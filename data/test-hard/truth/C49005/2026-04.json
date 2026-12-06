@@ -1,0 +1,400 @@
+{
+ "client": "C49005",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "UPI/DR/483641892007/ACCOUNTS SOFTWARE ANNUAL/paytm",
+   "debit": "1450.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 3210196",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N3863082*RIVERSIDE LLP",
+   "debit": "0.00",
+   "credit": "119180.00",
+   "account": "1300",
+   "ref": "005/26-27/147",
+   "trap": null
+  },
+  {
+   "date": "2026-04-07",
+   "narration": "NEFT CR-HDFC0003332-EVEREST & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "112100.00",
+   "account": "1300",
+   "ref": "005/26-27/145",
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "NEFT CR-SBIN0002785-EVEREST & CO-INV 144",
+   "debit": "0.00",
+   "credit": "50150.00",
+   "account": "1300",
+   "ref": "005/26-27/144",
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "UPI-HIGHWAY TOLL TAG RECHARGE-highway@ybl-473063277766-PAYMENT FROM PHONE",
+   "debit": "6340.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "NEFT CR-UTIB0009080-RIVERSIDE LLP-INV 150",
+   "debit": "0.00",
+   "credit": "34810.00",
+   "account": "1300",
+   "ref": "005/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "NEFT CR-ICIC0008939-NOVA SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "150450.00",
+   "account": "1300",
+   "ref": "005/26-27/149",
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "NEFT DR-BLUEFIN PVT LTD-ZJ-1685",
+   "debit": "72688.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZJ-1685",
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N9799009*PINNACLE & CO",
+   "debit": "0.00",
+   "credit": "107970.00",
+   "account": "1300",
+   "ref": "005/26-27/146",
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "POS 49845998XXXX1629 ST XAVIERS SCHOOL FEES",
+   "debit": "9500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "NEFT DR-DHRUVA LLP-IN-2403",
+   "debit": "19234.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "IN-2403",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "UPI-ZESTO FOODS-zesto@paytm-489176508806-PAYMENT FROM PHONE",
+   "debit": "6560.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "ATM WDL 523038 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "POS 41430067XXXX3188 CLOUDNEST HOSTING",
+   "debit": "5160.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "NEFT DR-DHRUVA LLP-ADV",
+   "debit": "35200.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "UPI-BIRYANI HOUSE-biryani@ybl-924087043462-PAYMENT FROM PHONE",
+   "debit": "2610.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "UPI/DR/531225500482/URJA DISCOM PORTAL/paytm",
+   "debit": "4750.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*FU-1744*ANNAPURNA CATERERS",
+   "debit": "6615.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FU-1744",
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "UPI/DR/792975062089/SKYLINK BROADBAND/paytm",
+   "debit": "3530.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "POS 47694686XXXX9928 FUEL STATION",
+   "debit": "5040.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 7970",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 3765",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 9090",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*VX-5135*BLUEFIN PVT LTD",
+   "debit": "76346.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VX-5135",
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Bluefin Pvt Ltd",
+   "gstin": "27VXXUK9163A3Z4",
+   "invoice_no": "LJ-4011",
+   "date": "2026-04-07",
+   "taxable": "92800.00",
+   "igst": "0.00",
+   "cgst": "8352.00",
+   "sgst": "8352.00",
+   "total": "109504.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Dhruva LLP",
+   "gstin": "27JDQTM9141P2Z4",
+   "invoice_no": "IN-2403",
+   "date": "2026-04-17",
+   "taxable": "16300.00",
+   "igst": "0.00",
+   "cgst": "1467.00",
+   "sgst": "1467.00",
+   "total": "19234.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Bluefin Pvt Ltd",
+   "gstin": "27VXXUK9163A3Z4",
+   "invoice_no": "VX-5135",
+   "date": "2026-04-09",
+   "taxable": "64700.00",
+   "igst": "0.00",
+   "cgst": "5823.00",
+   "sgst": "5823.00",
+   "total": "76346.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Bluefin Pvt Ltd",
+   "gstin": "27VXXUK9163A3Z4",
+   "invoice_no": "ZJ-1685",
+   "date": "2026-04-19",
+   "taxable": "61600.00",
+   "igst": "0.00",
+   "cgst": "5544.00",
+   "sgst": "5544.00",
+   "total": "72688.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27CHUWF9434T4ZM",
+   "invoice_no": "FU-1744",
+   "date": "2026-04-22",
+   "taxable": "6300.00",
+   "igst": "0.00",
+   "cgst": "157.50",
+   "sgst": "157.50",
+   "total": "6615.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06_resent.txt",
+   "vendor": "Dhruva LLP",
+   "gstin": "27JDQTM9141P2Z4",
+   "invoice_no": "IN-2403",
+   "date": "2026-04-17",
+   "taxable": "16300.00",
+   "igst": "0.00",
+   "cgst": "1467.00",
+   "sgst": "1467.00",
+   "total": "19234.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "ZJ-1685"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "FU-1744"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "IN-2403"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "35200.00",
+   "vendor": "Dhruva LLP"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "9500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "95580.00",
+   "cgst": "11475.00",
+   "sgst": "11475.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "15642.00",
+   "sgst": "15642.00"
+  },
+  "cash_payable": {
+   "igst": "87246",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

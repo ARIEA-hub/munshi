@@ -1,0 +1,12 @@
+TAX INVOICE
+ORCHID SOLUTIONS
+GST No: 07VSJFS9790S7Z3
+Tax Invoice No: DR-9479   Date: 18.05.2026
+Bill to: Chambal Boutique  GSTIN 27EXPKL4469R2ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      73900.00
+IGST                13302.00
+Total       87,202.00
+
+Thank you for your business

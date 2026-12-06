@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "005/26-27/148",
+  "date": "2026-04-14",
+  "customer": "Garuda Solutions",
+  "customer_gstin": "27DIVQH7235J7ZD",
+  "place_of_supply": "27",
+  "taxable": "69500.00",
+  "rate": "18",
+  "igst": "12510.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "82010.00"
+ },
+ {
+  "invoice_no": "005/26-27/149",
+  "date": "2026-04-04",
+  "customer": "Bluefin Solutions",
+  "customer_gstin": "33ZQRPA8934F4ZZ",
+  "place_of_supply": "33",
+  "taxable": "122500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "11025.00",
+  "sgst": "11025.00",
+  "total": "144550.00"
+ },
+ {
+  "invoice_no": "005/26-27/150",
+  "date": "2026-04-17",
+  "customer": "Apex Solutions",
+  "customer_gstin": "29RHOMU8618O5ZN",
+  "place_of_supply": "29",
+  "taxable": "96000.00",
+  "rate": "18",
+  "igst": "17280.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "113280.00"
+ },
+ {
+  "invoice_no": "005/26-27/151",
+  "date": "2026-04-06",
+  "customer": "Bluefin Solutions",
+  "customer_gstin": "33ZQRPA8934F4ZZ",
+  "place_of_supply": "33",
+  "taxable": "173000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "15570.00",
+  "sgst": "15570.00",
+  "total": "204140.00"
+ },
+ {
+  "invoice_no": "005/26-27/152",
+  "date": "2026-04-11",
+  "customer": "Apex Solutions",
+  "customer_gstin": "29RHOMU8618O5ZN",
+  "place_of_supply": "29",
+  "taxable": "83000.00",
+  "rate": "18",
+  "igst": "14940.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "97940.00"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "018/26-27/115",
+  "date": "2026-06-06",
+  "customer": "Apex & Co",
+  "customer_gstin": "33QRYIQ2377B1ZF",
+  "place_of_supply": "33",
+  "taxable": "21500.00",
+  "rate": "5",
+  "igst": "1075.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "22575.00"
+ },
+ {
+  "invoice_no": "018/26-27/116",
+  "date": "2026-06-06",
+  "customer": "Dhruva Enterprises",
+  "customer_gstin": "29QPFFL7719Z4ZJ",
+  "place_of_supply": "29",
+  "taxable": "169500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "4237.50",
+  "sgst": "4237.50",
+  "total": "177975.00"
+ },
+ {
+  "invoice_no": "018/26-27/117",
+  "date": "2026-06-05",
+  "customer": "Meridian Enterprises",
+  "customer_gstin": "36RSEFQ1394U6ZQ",
+  "place_of_supply": "36",
+  "taxable": "26000.00",
+  "rate": "5",
+  "igst": "1300.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "27300.00"
+ },
+ {
+  "invoice_no": "018/26-27/118",
+  "date": "2026-06-04",
+  "customer": "Garuda Enterprises",
+  "customer_gstin": "33LLINH3962H1ZY",
+  "place_of_supply": "33",
+  "taxable": "103000.00",
+  "rate": "5",
+  "igst": "5150.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "108150.00"
+ },
+ {
+  "invoice_no": "018/26-27/119",
+  "date": "2026-06-04",
+  "customer": "Dhruva Enterprises",
+  "customer_gstin": "29QPFFL7719Z4ZJ",
+  "place_of_supply": "29",
+  "taxable": "158000.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "3950.00",
+  "sgst": "3950.00",
+  "total": "165900.00"
+ }
+]

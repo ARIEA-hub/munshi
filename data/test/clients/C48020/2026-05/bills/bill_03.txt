@@ -1,0 +1,13 @@
+TAX INVOICE
+DHRUVA ENTERPRISES
+GSTIN/UIN: 29EJYCU5482U8ZR
+Bill # CG-9271   Date: 17-May-26
+Bill to: Konkan Steel Mart  GSTIN 29BFFST3699P1Z0
+
+Description: Goods as per challan (assorted items)
+Taxable value      63,300.00
+CGST                5,697.00
+SGST                5697.00
+Amount Payable       Rs. 74,694.00
+
+Thank you for your business

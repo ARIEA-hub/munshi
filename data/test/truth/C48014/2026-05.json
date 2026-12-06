@@ -1,0 +1,285 @@
+{
+ "client": "C48014",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT RAHUL 7979",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "UPI/DR/280731974247/METRO SMART CARD TOPUP/paytm",
+   "debit": "2110.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "UPI/DR/976855206640/FUEL STATION/paytm",
+   "debit": "4400.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 7650026",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "NEFT CR-UTIB0006440-RIVERSIDE LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "174640.00",
+   "account": "1300",
+   "ref": "014/26-27/123",
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "UPI CR KIRAN@okbank 1297963212",
+   "debit": "0.00",
+   "credit": "46000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "NEFT DR-LOTUS & CO-GQ-4452",
+   "debit": "57702.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GQ-4452",
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "NEFT CR-UTIB0006676-TULIP PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "39530.00",
+   "account": "1300",
+   "ref": "014/26-27/120",
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "UPI/DR/994482989511/URJA DISCOM PORTAL/paytm",
+   "debit": "1810.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "UPI/DR/293219723943/ZESTO FOODS/ybl",
+   "debit": "4480.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "GST CHALLAN CPIN 14831836321311",
+   "debit": "32094.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "UPI/DR/419024941218/TANISHKA JEWELLERS/okhdfc",
+   "debit": "50500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "NEFT CR-SBIN0006606-EVEREST & CO-INV 122",
+   "debit": "0.00",
+   "credit": "139240.00",
+   "account": "1300",
+   "ref": "014/26-27/122",
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/317052810098/SKYLINK BROADBAND/okaxis",
+   "debit": "8690.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-NN-1727",
+   "debit": "53218.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "NN-1727",
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "UPI/DR/888794111266/PIXELFORGE PRO/okaxis",
+   "debit": "8190.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "ATM WDL 281437 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "IMPS CR DHRUVA & CO 954207",
+   "debit": "0.00",
+   "credit": "126625.80",
+   "account": "1300",
+   "ref": "014/26-27/121",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT PRIYA 4805",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "NEFT CR-ICIC0005768-BLUEFIN PVT LTD-INV 119",
+   "debit": "0.00",
+   "credit": "199420.00",
+   "account": "1300",
+   "ref": "014/26-27/119",
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Lotus & Co",
+   "gstin": "33QOGXK5435C8Z9",
+   "invoice_no": "PQ-5248",
+   "date": "2026-05-14",
+   "taxable": "45700.00",
+   "igst": "0.00",
+   "cgst": "4113.00",
+   "sgst": "4113.00",
+   "total": "53926.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Lotus & Co",
+   "gstin": "33QOGXK5435C8Z9",
+   "invoice_no": "GQ-4452",
+   "date": "2026-05-10",
+   "taxable": "48900.00",
+   "igst": "0.00",
+   "cgst": "4401.00",
+   "sgst": "4401.00",
+   "total": "57702.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29CQUHB1141P9ZL",
+   "invoice_no": "NN-1727",
+   "date": "2026-05-15",
+   "taxable": "45100.00",
+   "igst": "8118.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "53218.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "014/26-27/121"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "46000.00"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "50500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "130230.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "8118.00",
+   "cgst": "8514.00",
+   "sgst": "8514.00"
+  },
+  "cash_payable": {
+   "igst": "105084",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

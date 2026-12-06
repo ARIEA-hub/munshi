@@ -1,0 +1,12 @@
+INVOICE
+TULIP LLP
+GST No: 33MSQMV4833O8Z0
+Tax Invoice No: QL-4285   Date: 20/06/2026
+Bill to: Coromandel Digital Works  GSTIN 33OUEQU7563W1ZY
+
+Taxable value      26,300.00
+CGST                2,367.00
+SGST                Rs. 2,367.00
+Grand Total       31034.00
+
+Thank you for your business

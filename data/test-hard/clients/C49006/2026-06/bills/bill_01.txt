@@ -1,0 +1,12 @@
+TAX INVOICE
+BLUEFIN PVT LTD
+GSTIN: 24VBPVN4672Z3ZB
+Invoice No XT-7045   Date: 11-Jun-26
+Bill to: Chambal Boutique  GSTIN 27EXPKL4469R2ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      87800.00
+IGST                Rs. 15,804.00
+Amount Payable       Rs. 103,604.00
+
+Thank you for your business

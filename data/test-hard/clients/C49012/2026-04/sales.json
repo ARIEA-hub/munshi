@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "012/26-27/144",
+  "date": "2026-04-16",
+  "customer": "Kestrel LLP",
+  "customer_gstin": "36IHGAO0980A1Z8",
+  "place_of_supply": "36",
+  "taxable": "178500.00",
+  "rate": "5",
+  "igst": "8925.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "187425.00"
+ },
+ {
+  "invoice_no": "012/26-27/145",
+  "date": "2026-04-07",
+  "customer": "Tulip & Co",
+  "customer_gstin": "36IHMFF9186C8ZA",
+  "place_of_supply": "36",
+  "taxable": "33000.00",
+  "rate": "5",
+  "igst": "1650.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "34650.00"
+ },
+ {
+  "invoice_no": "012/26-27/146",
+  "date": "2026-04-20",
+  "customer": "Tulip & Co",
+  "customer_gstin": "36IHMFF9186C8ZA",
+  "place_of_supply": "36",
+  "taxable": "137000.00",
+  "rate": "5",
+  "igst": "6850.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "143850.00"
+ },
+ {
+  "invoice_no": "012/26-27/147",
+  "date": "2026-04-08",
+  "customer": "Quartz Enterprises",
+  "customer_gstin": "24KLDVD1509U5Z9",
+  "place_of_supply": "24",
+  "taxable": "50500.00",
+  "rate": "5",
+  "igst": "2525.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "53025.00"
+ },
+ {
+  "invoice_no": "012/26-27/148",
+  "date": "2026-04-08",
+  "customer": "Meridian Pvt Ltd",
+  "customer_gstin": "29BQKDC3885B7ZB",
+  "place_of_supply": "29",
+  "taxable": "69000.00",
+  "rate": "5",
+  "igst": "3450.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "72450.00"
+ }
+]

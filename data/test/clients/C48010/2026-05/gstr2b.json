@@ -1,0 +1,24 @@
+{
+ "gstin": "29BRNZQ2864C3ZS",
+ "period": "052026",
+ "b2b": [
+  {
+   "supplier_gstin": "29RNJAM8503U4Z9",
+   "invoice_no": "RB-6107",
+   "date": "2026-05-22",
+   "taxable": "77800.00",
+   "igst": "0.00",
+   "cgst": "7002.00",
+   "sgst": "7002.00"
+  },
+  {
+   "supplier_gstin": "29RNJAM8503U4Z9",
+   "invoice_no": "KM-3200",
+   "date": "2026-05-09",
+   "taxable": "89500.00",
+   "igst": "0.00",
+   "cgst": "8055.00",
+   "sgst": "8055.00"
+  }
+ ]
+}

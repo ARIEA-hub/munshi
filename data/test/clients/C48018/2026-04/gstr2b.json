@@ -1,0 +1,24 @@
+{
+ "gstin": "27VTULZ0237J3ZI",
+ "period": "042026",
+ "b2b": [
+  {
+   "supplier_gstin": "24IAUMI2151R3Z2",
+   "invoice_no": "FO-6271",
+   "date": "2026-04-21",
+   "taxable": "68100.00",
+   "igst": "12258.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  {
+   "supplier_gstin": "24IAUMI2151R3Z2",
+   "invoice_no": "UH-3628",
+   "date": "2026-04-08",
+   "taxable": "93600.00",
+   "igst": "16848.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  }
+ ]
+}

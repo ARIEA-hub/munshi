@@ -1,0 +1,341 @@
+{
+ "client": "C49010",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "UPI/DR/578179197077/CITYPOWER ELECTRICITY/okaxis",
+   "debit": "6680.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 5165864",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "UPI/DR/901603669606/URJA DISCOM PORTAL/okaxis",
+   "debit": "1550.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "UPI CR ANITA@okbank 3628030668",
+   "debit": "0.00",
+   "credit": "70000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "UPI-WORKSUITE SUBSCRIPTION-worksuite@ybl-162905726426-PAYMENT FROM PHONE",
+   "debit": "7190.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*QL-4285*TULIP LLP",
+   "debit": "31034.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QL-4285",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "POS 45943037XXXX8552 AIRWAVE MOBILE POSTPAID",
+   "debit": "4850.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "ATM WDL 874552 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/625718010098/CODEVAULT SEATS/paytm",
+   "debit": "5470.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/872717000576/TIFFIN WALA/ybl",
+   "debit": "7090.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "GST CHALLAN CPIN 85641324513169",
+   "debit": "97434.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "IMPS CR RIVERSIDE LLP 346722",
+   "debit": "0.00",
+   "credit": "159005.00",
+   "account": "1300",
+   "ref": "010/26-27/118",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N9667584*HORIZON & CO",
+   "debit": "0.00",
+   "credit": "36580.00",
+   "account": "1300",
+   "ref": "010/26-27/115",
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "UPI/DR/992993929586/TELEDOT RECHARGE/ybl",
+   "debit": "5010.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "UPI-HIGHWAY TOLL TAG RECHARGE-highway@ybl-615806708990-PAYMENT FROM PHONE",
+   "debit": "7810.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*GG-7213*HORIZON PVT LTD",
+   "debit": "25016.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GG-7213",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-PH-6111",
+   "debit": "11865.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PH-6111",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "UPI/DR/653369995689/TIFFIN WALA/paytm",
+   "debit": "1930.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "UPI/DR/937658982055/CITYCAB RIDES/paytm",
+   "debit": "1350.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1734.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 3670",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 9919",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Tulip LLP",
+   "gstin": "33MSQMV4833O8Z0",
+   "invoice_no": "QL-4285",
+   "date": "2026-06-20",
+   "taxable": "26300.00",
+   "igst": "0.00",
+   "cgst": "2367.00",
+   "sgst": "2367.00",
+   "total": "31034.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Horizon Pvt Ltd",
+   "gstin": "24SJTZJ9437W1ZS",
+   "invoice_no": "GG-7213",
+   "date": "2026-06-03",
+   "taxable": "21200.00",
+   "igst": "3816.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "25016.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33MGXIY5054K7ZE",
+   "invoice_no": "PH-6111",
+   "date": "2026-06-03",
+   "taxable": "11300.00",
+   "igst": "0.00",
+   "cgst": "282.50",
+   "sgst": "282.50",
+   "total": "11865.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04_resent.txt",
+   "vendor": "Tulip LLP",
+   "gstin": "33MSQMV4833O8Z0",
+   "invoice_no": "QL-4285",
+   "date": "2026-06-20",
+   "taxable": "26300.00",
+   "igst": "0.00",
+   "cgst": "2367.00",
+   "sgst": "2367.00",
+   "total": "31034.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "010/26-27/118"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "70000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "QL-4285"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "QL-4285"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "GG-7213"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "PH-6111"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "QL-4285"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "61470.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "3816.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "57654",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

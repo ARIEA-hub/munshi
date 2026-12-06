@@ -1,0 +1,339 @@
+{
+ "client": "C49017",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT MEERA 3978",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "POS 49633175XXXX6671 TASKGRID INC",
+   "debit": "5380.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 3434643",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N9389504*INDUS ENTERPRISES",
+   "debit": "0.00",
+   "credit": "59590.00",
+   "account": "1300",
+   "ref": "017/26-27/151",
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "UPI-URJA DISCOM PORTAL-urja@ybl-571131193255-PAYMENT FROM PHONE",
+   "debit": "1540.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "UPI/DR/711424599709/CLOUDNEST HOSTING/paytm",
+   "debit": "3600.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "ATM WDL 533687 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "UPI CR KIRAN@okbank 1151065624",
+   "debit": "0.00",
+   "credit": "80000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*ADV*RIVERSIDE PVT LTD",
+   "debit": "11600.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "GST CHALLAN CPIN 25756371917039",
+   "debit": "46494.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "NEFT CR-HDFC0001198-INDUS ENTERPRISES-INV 150",
+   "debit": "0.00",
+   "credit": "110330.00",
+   "account": "1300",
+   "ref": "017/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "POS 44399691XXXX2354 PETROL PUMP",
+   "debit": "4970.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "UPI/DR/956981352321/NETVISTA FIBRE/okaxis",
+   "debit": "4800.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "NEFT CR-UTIB0006226-HORIZON SOLUTIONS-INV 154",
+   "debit": "0.00",
+   "credit": "164020.00",
+   "account": "1300",
+   "ref": "017/26-27/154",
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI/DR/234127740927/TANISHKA JEWELLERS/okhdfc",
+   "debit": "55500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "NEFT CR-HDFC0004821-DHRUVA LLP-INV 152",
+   "debit": "0.00",
+   "credit": "24780.00",
+   "account": "1300",
+   "ref": "017/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "UPI/DR/446515531243/ANNAPURNA CATERERS DAILY/okaxis",
+   "debit": "2130.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "UPI-BESCOM BILLPAY-bescom@ybl-483294327374-PAYMENT FROM PHONE",
+   "debit": "7500.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N2494398*TULIP ENTERPRISES",
+   "debit": "0.00",
+   "credit": "130390.00",
+   "account": "1300",
+   "ref": "017/26-27/149",
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "UPI/DR/540667933929/CITYCAB RIDES/okaxis",
+   "debit": "2180.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT RAHUL 9170",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT ARJUN 5389",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT PRIYA 9107",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Jasmine & Co",
+   "gstin": "29LUCNA0886O6ZX",
+   "invoice_no": "KA-4790",
+   "date": "2026-05-22",
+   "taxable": "42900.00",
+   "igst": "0.00",
+   "cgst": "3861.00",
+   "sgst": "3861.00",
+   "total": "50622.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Riverside Pvt Ltd",
+   "gstin": "24TXGOF5745P4ZI",
+   "invoice_no": "FO-1338",
+   "date": "2026-05-05",
+   "taxable": "18400.00",
+   "igst": "3312.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "21712.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29HKDNL1446J1ZY",
+   "invoice_no": "XP-3544",
+   "date": "2026-05-01",
+   "taxable": "11250.00",
+   "igst": "0.00",
+   "cgst": "281.25",
+   "sgst": "281.25",
+   "total": "11812.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04_resent.txt",
+   "vendor": "Jasmine & Co",
+   "gstin": "29LUCNA0886O6ZX",
+   "invoice_no": "KA-4790",
+   "date": "2026-05-22",
+   "taxable": "42900.00",
+   "igst": "0.00",
+   "cgst": "3861.00",
+   "sgst": "3861.00",
+   "total": "50622.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "80000.00"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "XP-3544"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "KA-4790"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "11600.00",
+   "vendor": "Riverside Pvt Ltd"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "55500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "84240.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "3312.00",
+   "cgst": "3861.00",
+   "sgst": "3861.00"
+  },
+  "cash_payable": {
+   "igst": "73206",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+Tax Invoice
+FALCON INDUSTRIES
+GSTIN : 29AAWRJ3253W3Z8
+Tax Invoice No: AN-9165   Date: 15/06/2026
+Bill to: Pennar Hardware Traders  GSTIN 29PKBTJ5136G7ZG
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 21,500.00
+CGST                1,935.00
+SGST                1,935.00
+Tota1       25,370.00
+
+Thank you for your business

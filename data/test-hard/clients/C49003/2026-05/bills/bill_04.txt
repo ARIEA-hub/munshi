@@ -1,0 +1,13 @@
+INVOICE
+JASMINE SOLUTIONS
+GSTIN: 27JZQPR1480J6ZC
+Inv No. OT-9542   Date: 06-May-26
+Bill to: Saraswati Boutique  GSTIN 27QSYNO1606K8ZM
+
+Description: Goods as per challan (assorted items)
+Taxable value      71800.00
+CGST                6462.00
+SGST                6462.00
+Grand Tota1       84724.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+INVOICE
+EVEREST SOLUTIONS
+GSTIN: 24LYNFJ4108T7Z0
+Inv0ice No UN-4881   Date: 10/06/2026
+Bill t0: Chambal Boutique  GSTIN 27EXPKL4469R2ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 62,200.00
+IGST                Rs. 11,196.00
+Total       73,396.00
+
+Thank you for your business

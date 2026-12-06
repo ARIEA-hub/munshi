@@ -1,0 +1,13 @@
+Tax Invoice
+FALCON LLP
+GSTIN: 27EPXJH3389Z3ZB
+Invoice No CC-5917   Date: 14.05.2026
+Bill to: Sutlej Fabrics  GSTIN 27VTULZ0237J3ZI
+
+Description: Goods as per challan (assorted items)
+Taxable value      65,400.00
+CGST                Rs. 5,886.00
+SGST                5886.00
+Grand Total       77172.00
+
+Thank you for your business

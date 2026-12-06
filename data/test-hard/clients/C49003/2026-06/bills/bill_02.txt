@@ -1,0 +1,12 @@
+INVOICE
+EVEREST LLP
+GST No: 07VYULZ8358M5Z0
+Invoice No BJ-9236   Date: 04/06/2026
+Bill to: Saraswati Boutique  GSTIN 27QSYNO1606K8ZM
+
+Description: Goods as per challan (assorted items)
+Taxab1e value      68700.00
+IGST                12,366.00
+Amount Payable       81,066.00
+
+Thank you for your business

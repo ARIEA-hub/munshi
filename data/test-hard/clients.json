@@ -1,162 +1,162 @@
 [
  {
-  "id": "C47001",
-  "name": "Shivalik Digital Works",
+  "id": "C49001",
+  "name": "Nilgiri Digital Works",
   "kind": "agency",
-  "gstin": "27SNHHQ8573B9ZG",
-  "state": "27",
-  "plan": "Starter"
- },
- {
-  "id": "C47002",
-  "name": "Nilgiri Electricals",
-  "kind": "trader",
-  "gstin": "33HPFSN6305B4ZZ",
-  "state": "33",
-  "plan": "Starter"
- },
- {
-  "id": "C47003",
-  "name": "Saraswati Fabrics",
-  "kind": "boutique",
-  "gstin": "27TBBDN4766Z7ZF",
-  "state": "27",
-  "plan": "Starter"
- },
- {
-  "id": "C47004",
-  "name": "Chambal Digital Works",
-  "kind": "agency",
-  "gstin": "33MVKVM9563A6ZQ",
+  "gstin": "33MAHXE1665Y6Z4",
   "state": "33",
   "plan": "Growth"
  },
  {
-  "id": "C47005",
-  "name": "Ganga Electricals",
+  "id": "C49002",
+  "name": "Shivalik Hardware Traders",
   "kind": "trader",
-  "gstin": "27VVDBQ3427J7ZF",
-  "state": "27",
-  "plan": "Starter"
- },
- {
-  "id": "C47006",
-  "name": "Kosi Boutique",
-  "kind": "boutique",
-  "gstin": "29CPEKF3590I6ZS",
-  "state": "29",
-  "plan": "Starter"
- },
- {
-  "id": "C47007",
-  "name": "Tapti Creative Labs",
-  "kind": "agency",
-  "gstin": "27FTZAR2441K8ZF",
-  "state": "27",
-  "plan": "Starter"
- },
- {
-  "id": "C47008",
-  "name": "Vindhya Electricals",
-  "kind": "trader",
-  "gstin": "29DOLPA3400M6ZS",
-  "state": "29",
-  "plan": "Starter"
- },
- {
-  "id": "C47009",
-  "name": "Coromandel Ethnic Wear",
-  "kind": "boutique",
-  "gstin": "27TXVMA6713X7ZT",
-  "state": "27",
-  "plan": "Starter"
- },
- {
-  "id": "C47010",
-  "name": "Malabar Creative Labs",
-  "kind": "agency",
-  "gstin": "27QGIFS9021Z5Z4",
-  "state": "27",
-  "plan": "Growth"
- },
- {
-  "id": "C47011",
-  "name": "Narmada Steel Mart",
-  "kind": "trader",
-  "gstin": "29RANJO2230U9ZI",
-  "state": "29",
-  "plan": "Growth"
- },
- {
-  "id": "C47012",
-  "name": "Kaveri Boutique",
-  "kind": "boutique",
-  "gstin": "27WEPHL8102X3Z8",
-  "state": "27",
-  "plan": "Growth"
- },
- {
-  "id": "C47013",
-  "name": "Sutlej Design Studio",
-  "kind": "agency",
-  "gstin": "27TOBWH7828S8Z3",
-  "state": "27",
-  "plan": "Starter"
- },
- {
-  "id": "C47014",
-  "name": "Pennar Steel Mart",
-  "kind": "trader",
-  "gstin": "27PLUEG0409H3Z9",
-  "state": "27",
-  "plan": "Starter"
- },
- {
-  "id": "C47015",
-  "name": "Yamuna Fabrics",
-  "kind": "boutique",
-  "gstin": "33JVYKB8394S7Z7",
-  "state": "33",
-  "plan": "Growth"
- },
- {
-  "id": "C47016",
-  "name": "Sahyadri Creative Labs",
-  "kind": "agency",
-  "gstin": "29QXSYK4765Q4Z6",
-  "state": "29",
-  "plan": "Starter"
- },
- {
-  "id": "C47017",
-  "name": "Mahanadi Steel Mart",
-  "kind": "trader",
-  "gstin": "29SPZBG9450H2ZD",
-  "state": "29",
-  "plan": "Growth"
- },
- {
-  "id": "C47018",
-  "name": "Krishna Boutique",
-  "kind": "boutique",
-  "gstin": "27IKSRJ4387V7Z8",
-  "state": "27",
-  "plan": "Starter"
- },
- {
-  "id": "C47019",
-  "name": "Godavari Creative Labs",
-  "kind": "agency",
-  "gstin": "33NPASA6270P1ZD",
+  "gstin": "33INPEX7208V3Z3",
   "state": "33",
   "plan": "Starter"
  },
  {
-  "id": "C47020",
-  "name": "Aravali Electricals",
+  "id": "C49003",
+  "name": "Saraswati Boutique",
+  "kind": "boutique",
+  "gstin": "27QSYNO1606K8ZM",
+  "state": "27",
+  "plan": "Growth"
+ },
+ {
+  "id": "C49004",
+  "name": "Godavari Digital Works",
+  "kind": "agency",
+  "gstin": "27CKUBR4895S3Z6",
+  "state": "27",
+  "plan": "Starter"
+ },
+ {
+  "id": "C49005",
+  "name": "Tapti Electricals",
   "kind": "trader",
-  "gstin": "33AOZYC4202F4ZN",
+  "gstin": "27CWEZJ2969I9ZC",
+  "state": "27",
+  "plan": "Growth"
+ },
+ {
+  "id": "C49006",
+  "name": "Chambal Boutique",
+  "kind": "boutique",
+  "gstin": "27EXPKL4469R2ZF",
+  "state": "27",
+  "plan": "Growth"
+ },
+ {
+  "id": "C49007",
+  "name": "Bhima Digital Works",
+  "kind": "agency",
+  "gstin": "33GZDQM5387M6ZI",
   "state": "33",
   "plan": "Starter"
+ },
+ {
+  "id": "C49008",
+  "name": "Sahyadri Hardware Traders",
+  "kind": "trader",
+  "gstin": "33IEHNZ7833J1ZS",
+  "state": "33",
+  "plan": "Growth"
+ },
+ {
+  "id": "C49009",
+  "name": "Kosi Ethnic Wear",
+  "kind": "boutique",
+  "gstin": "33LBAQC7257F4ZN",
+  "state": "33",
+  "plan": "Growth"
+ },
+ {
+  "id": "C49010",
+  "name": "Coromandel Digital Works",
+  "kind": "agency",
+  "gstin": "33OUEQU7563W1ZY",
+  "state": "33",
+  "plan": "Growth"
+ },
+ {
+  "id": "C49011",
+  "name": "Krishna Steel Mart",
+  "kind": "trader",
+  "gstin": "33FHRYN6990Q3ZH",
+  "state": "33",
+  "plan": "Growth"
+ },
+ {
+  "id": "C49012",
+  "name": "Aravali Ethnic Wear",
+  "kind": "boutique",
+  "gstin": "33WRJST6128V9ZR",
+  "state": "33",
+  "plan": "Growth"
+ },
+ {
+  "id": "C49013",
+  "name": "Tungabhadra Creative Labs",
+  "kind": "agency",
+  "gstin": "29PWSEP2562B3ZE",
+  "state": "29",
+  "plan": "Growth"
+ },
+ {
+  "id": "C49014",
+  "name": "Deccan Electricals",
+  "kind": "trader",
+  "gstin": "27AKMSA6612R2ZI",
+  "state": "27",
+  "plan": "Growth"
+ },
+ {
+  "id": "C49015",
+  "name": "Kaveri Ethnic Wear",
+  "kind": "boutique",
+  "gstin": "33QLTJP2434L6ZF",
+  "state": "33",
+  "plan": "Starter"
+ },
+ {
+  "id": "C49016",
+  "name": "Vindhya Digital Works",
+  "kind": "agency",
+  "gstin": "27CNSSC2641R5Z2",
+  "state": "27",
+  "plan": "Starter"
+ },
+ {
+  "id": "C49017",
+  "name": "Pennar Hardware Traders",
+  "kind": "trader",
+  "gstin": "29PKBTJ5136G7ZG",
+  "state": "29",
+  "plan": "Starter"
+ },
+ {
+  "id": "C49018",
+  "name": "Malabar Boutique",
+  "kind": "boutique",
+  "gstin": "29BAZHJ2161E4ZS",
+  "state": "29",
+  "plan": "Starter"
+ },
+ {
+  "id": "C49019",
+  "name": "Ganga Digital Works",
+  "kind": "agency",
+  "gstin": "33NWIRB4501E8ZM",
+  "state": "33",
+  "plan": "Starter"
+ },
+ {
+  "id": "C49020",
+  "name": "Mahanadi Hardware Traders",
+  "kind": "trader",
+  "gstin": "29SNBJG5065A5Z4",
+  "state": "29",
+  "plan": "Growth"
  }
 ]

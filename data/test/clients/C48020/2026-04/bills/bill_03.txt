@@ -1,0 +1,12 @@
+Tax Invoice
+QUARTZ SOLUTIONS
+GSTIN/UIN: 07TPSTH3103P8Z0
+Tax Invoice No: AB-7639   Date: 22-Apr-26
+Bill to: Konkan Steel Mart  GSTIN 29BFFST3699P1Z0
+
+Description: Goods as per challan (assorted items)
+Taxable value      64,000.00
+IGST                11520.00
+Grand Total       75,520.00
+
+Thank you for your business

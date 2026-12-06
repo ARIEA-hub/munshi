@@ -1,0 +1,13 @@
+TAX INVOICE
+SUMMIT ENTERPRISES
+GSTIN/UIN: 33KTSKN8883A4Z6
+Invoice No ZU-8200   Date: 14.05.2026
+Bill to: Nilgiri Digital Works  GSTIN 33MAHXE1665Y6Z4
+
+Description: Professiona1 services - design / development work
+Taxable value      88700.00
+CGST                7983.00
+SGST                Rs. 7,983.00
+Grand Tota1       104,666.00
+
+Thank you for your business

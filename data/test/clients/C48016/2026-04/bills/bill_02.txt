@@ -1,0 +1,13 @@
+Tax Invoice
+RIVERSIDE SOLUTIONS
+GST No: 29MMRKQ4427X8ZA
+Bill # PE-8150   Date: 14/04/2026
+Bill to: Godavari Creative Labs  GSTIN 29CIHCA5050R2ZK
+
+Description: Professional services - design / development work
+Taxable value      78800.00
+CGST                7092.00
+SGST                Rs. 7,092.00
+Total       92984.00
+
+Thank you for your business

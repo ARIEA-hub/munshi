@@ -1,0 +1,13 @@
+Tax Invoice
+ORCHID SOLUTIONS
+GST No: 33YTLZS8533F3Z4
+Invoice No WQ-8361   Date: 17.06.2026
+Bill to: Narmada Ethnic Wear  GSTIN 33QIEYC5644H7ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 57,700.00
+CGST                Rs. 5,193.00
+SGST                5193.00
+Grand Total       68,086.00
+
+Thank you for your business

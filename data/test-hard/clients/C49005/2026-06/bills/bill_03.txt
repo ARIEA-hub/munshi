@@ -1,0 +1,12 @@
+INVOICE
+GARUDA & CO
+GST No: 27BDNHQ1013D4Z8
+Bill # FL-2534   Date : 03-Jun-26
+Bi1l to : Tapti Electricals  GSTIN 27CWEZJ2969I9ZC
+
+Taxable value      64,500.00
+CGST                Rs. 5,805.00
+SGST                Rs. 5,805.00
+Amount Payable       76,110.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+APEX INDUSTRIES
+GSTIN/UIN: 33KGTLC0328C9ZO
+Inv No. GX-4330   Date : 12-Jun-26
+Bi1l to: Aravali Ethnic Wear  GSTIN 33WRJST6128V9ZR
+
+Description: Goods as per challan (assorted items)
+Taxable value      61,000.00
+CGST                5490.00
+SGST                5,490.00
+Grand Total       71,980.00
+
+Thank y0u for your business

@@ -1,0 +1,13 @@
+TAX INVOICE
+TULIP ENTERPRISES
+GSTIN: 29TAAAL5705Q4ZI
+Tax Invoice No: LZ-3127   Date: 09-Apr-26
+Bill to: Mahanadi Digital Works  GSTIN 29WFPZA1517P9ZP
+
+Description: Professional services - design / development work
+Taxable value      81400.00
+CGST                7326.00
+SGST                7,326.00
+Grand Total       Rs. 96,052.00
+
+Thank you for your business

@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "012/26-27/129",
+  "date": "2026-06-09",
+  "customer": "Lotus & Co",
+  "customer_gstin": "27NYDLI9798R3ZY",
+  "place_of_supply": "27",
+  "taxable": "162500.00",
+  "rate": "5",
+  "igst": "8125.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "170625.00"
+ },
+ {
+  "invoice_no": "012/26-27/130",
+  "date": "2026-06-08",
+  "customer": "Garuda Pvt Ltd",
+  "customer_gstin": "27KSDGJ5134T7Z9",
+  "place_of_supply": "27",
+  "taxable": "152500.00",
+  "rate": "5",
+  "igst": "7625.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "160125.00"
+ },
+ {
+  "invoice_no": "012/26-27/131",
+  "date": "2026-06-11",
+  "customer": "Falcon LLP",
+  "customer_gstin": "33XGHLL8046N1ZK",
+  "place_of_supply": "33",
+  "taxable": "161500.00",
+  "rate": "5",
+  "igst": "8075.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "169575.00"
+ },
+ {
+  "invoice_no": "012/26-27/132",
+  "date": "2026-06-14",
+  "customer": "Lotus & Co",
+  "customer_gstin": "27NYDLI9798R3ZY",
+  "place_of_supply": "27",
+  "taxable": "69000.00",
+  "rate": "5",
+  "igst": "3450.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "72450.00"
+ },
+ {
+  "invoice_no": "012/26-27/133",
+  "date": "2026-06-03",
+  "customer": "Falcon LLP",
+  "customer_gstin": "33XGHLL8046N1ZK",
+  "place_of_supply": "33",
+  "taxable": "53000.00",
+  "rate": "5",
+  "igst": "2650.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "55650.00"
+ }
+]

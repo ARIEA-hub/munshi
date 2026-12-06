@@ -1,0 +1,13 @@
+INVOICE
+TULIP LLP
+GSTIN: 33WWUZC0303H2Z0
+Invoice No CU-4307   Date : 02.05.2026
+Bill to: Coromandel Digital Works  GSTIN 33OUEQU7563W1ZY
+
+Description: Professional services - design / development work
+Taxable value      13700.00
+CGST                Rs. 1,233.00
+SGST                1233.00
+Amount Payable       16166.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+INVOICE
+MERIDIAN SOLUTIONS
+GST No: 29KKQTA8735G4Z7
+Bill # QP-5143   Date: 12/05/2026
+Bill to: Malabar Boutique  GSTIN 29BAZHJ2161E4ZS
+
+Taxable value      46000.00
+CGST                4140.00
+SGST                4140.00
+Am0unt Payable       54280.00
+
+Thank you for your business

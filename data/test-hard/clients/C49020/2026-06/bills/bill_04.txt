@@ -1,0 +1,13 @@
+INVOICE
+CRESCENT SOLUTIONS
+GSTIN : 29AFIQB8280W4Z8
+Inv0ice No AV-4801   Date : 12/06/2026
+Bill to: Mahanadi Hardware Traders  GSTIN 29SNBJG5065A5Z4
+
+Description: Goods as per challan (assorted items)
+Taxable value      88700.00
+CGST                7,983.00
+SGST                7983.00
+Amount Payable       Rs. 104,666.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+TAX INVOICE
+ORCHID & CO
+GSTIN: 07XOJLF1207O9ZB
+Tax Invoice No: ZP-3530   Date: 02-May-26
+Bill to: Godavari Creative Labs  GSTIN 29CIHCA5050R2ZK
+
+Description: Professional services - design / development work
+Taxable value      Rs. 35,800.00
+IGST                Rs. 6,444.00
+Total       42244.00
+
+Thank you for your business

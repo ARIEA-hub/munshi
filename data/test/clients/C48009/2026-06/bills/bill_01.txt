@@ -1,0 +1,13 @@
+INVOICE
+ORCHID LLP
+GSTIN/UIN: 29XPDAZ3814M6Z0
+Inv No. FE-3630   Date: 12.06.2026
+Bill to: Saraswati Boutique  GSTIN 29JXCQY8181Q1ZW
+
+Description: Goods as per challan (assorted items)
+Taxable value      71,100.00
+CGST                6399.00
+SGST                6,399.00
+Total       83,898.00
+
+Thank you for your business

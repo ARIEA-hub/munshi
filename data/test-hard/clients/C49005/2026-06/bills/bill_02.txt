@@ -1,0 +1,13 @@
+TAX INVOICE
+BLUEFIN PVT LTD
+GSTIN/UIN: 27VXXUK9163A3Z4
+Inv0ice No VI-2976   Date: 19-Jun-26
+Bill to: Tapti Electricals  GSTIN 27CWEZJ2969I9ZC
+
+Description : Goods as per challan (assorted items)
+Taxable value      47,800.00
+CGST                4302.00
+SGST                4302.00
+Amount Payable       Rs. 56,404.00
+
+Thank you for your business

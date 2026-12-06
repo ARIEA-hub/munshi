@@ -1,0 +1,12 @@
+TAX INVOICE
+LOTUS LLP
+GSTIN/UIN: 24YOTFR5380V3Z0
+Inv No. JW-2946   Date: 09/06/2026
+Bill to: Tapti Electricals  GSTIN 27QUWNQ6350G4ZK
+
+Description: Goods as per challan (assorted items)
+Taxable value      76800.00
+IGST                13,824.00
+Grand Total       90,624.00
+
+Thank you for your business

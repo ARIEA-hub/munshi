@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 27UIIJX9503T2ZT
+Tax Invoice No : YQ-4099   Date: 10/04/2026
+Bill to: Saraswati Boutique  GSTIN 27QSYNO1606K8ZM
+
+Descripti0n: Lunch catering for staff - 22 plates
+Taxable value      9,800.00
+CGST                245.00
+SGST                Rs. 245.00
+Tota1       Rs. 10,290.00
+
+Thank you for your business

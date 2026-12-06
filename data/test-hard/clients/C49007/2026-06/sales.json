@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "007/26-27/161",
+  "date": "2026-06-17",
+  "customer": "Crescent Industries",
+  "customer_gstin": "33ITTGN9485J4ZX",
+  "place_of_supply": "33",
+  "taxable": "109000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "9810.00",
+  "sgst": "9810.00",
+  "total": "128620.00"
+ },
+ {
+  "invoice_no": "007/26-27/162",
+  "date": "2026-06-18",
+  "customer": "Crescent Industries",
+  "customer_gstin": "33ITTGN9485J4ZX",
+  "place_of_supply": "33",
+  "taxable": "93500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "8415.00",
+  "sgst": "8415.00",
+  "total": "110330.00"
+ },
+ {
+  "invoice_no": "007/26-27/163",
+  "date": "2026-06-15",
+  "customer": "Quartz & Co",
+  "customer_gstin": "27HGHNG6008U9ZI",
+  "place_of_supply": "27",
+  "taxable": "36500.00",
+  "rate": "18",
+  "igst": "6570.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "43070.00"
+ },
+ {
+  "invoice_no": "007/26-27/164",
+  "date": "2026-06-04",
+  "customer": "Kestrel LLP",
+  "customer_gstin": "33MXOOT6237X8ZN",
+  "place_of_supply": "33",
+  "taxable": "161000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "14490.00",
+  "sgst": "14490.00",
+  "total": "189980.00"
+ },
+ {
+  "invoice_no": "007/26-27/165",
+  "date": "2026-06-07",
+  "customer": "Quartz & Co",
+  "customer_gstin": "27HGHNG6008U9ZI",
+  "place_of_supply": "27",
+  "taxable": "87000.00",
+  "rate": "18",
+  "igst": "15660.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "102660.00"
+ },
+ {
+  "invoice_no": "007/26-27/166",
+  "date": "2026-06-07",
+  "customer": "Dhruva Industries",
+  "customer_gstin": "36LBNHS2707Q1Z2",
+  "place_of_supply": "36",
+  "taxable": "167500.00",
+  "rate": "18",
+  "igst": "30150.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "197650.00"
+ }
+]

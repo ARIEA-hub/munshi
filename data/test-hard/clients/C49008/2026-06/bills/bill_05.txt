@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN: 33TTJUX8697V5Z0
+Invoice No DT-8503   Date: 16-Jun-26
+Bill to : Sahyadri Hardware Traders  GSTIN 33IEHNZ7833J1ZS
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      11700.00
+CGST                292.50
+SGST                Rs. 292.50
+Total       12285.00
+
+Thank you for your business

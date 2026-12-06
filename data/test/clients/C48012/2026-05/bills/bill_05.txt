@@ -1,0 +1,13 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29LAYJJ2094Q4Z0
+Tax Invoice No: GO-2331   Date: 17.05.2026
+Bill to: Coromandel Fabrics  GSTIN 29PZTCP6195S1Z1
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      77000.00
+CGST                6,930.00
+SGST                Rs. 6,930.00
+Grand Total       90860.00
+
+Thank you for your business

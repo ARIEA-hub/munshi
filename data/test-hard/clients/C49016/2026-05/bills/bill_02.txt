@@ -1,0 +1,12 @@
+TAX INVOICE
+JASMINE SOLUTIONS
+GSTIN: 07WVMJV6197P6Z0
+Invoice No EO-3693   Date: 21-May-26
+Bill to: Vindhya Digital Works  GSTIN 27CNSSC2641R5Z2
+
+Descripti0n: Professional services - design / development work
+Taxable value      Rs. 60,800.00
+IGST                10,944.00
+Amount Payable       71744.00
+
+Thank you for your business

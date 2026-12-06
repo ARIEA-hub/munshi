@@ -1,0 +1,11 @@
+TAX INVOICE
+APEX INDUSTRIES
+GSTIN/UIN: 07SJNTM8057S7Z7
+Inv0ice No ZP-9658   Date: 07.06.2026
+Bill t0: Sahyadri Hardware Traders  GSTIN 33IEHNZ7833J1ZS
+
+Taxable value      70900.00
+IGST                12762.00
+Amount Payab1e       83,662.00
+
+Thank you for your business

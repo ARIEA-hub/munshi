@@ -1,0 +1,12 @@
+TAX INVOICE
+GARUDA ENTERPRISES
+GST No: 24IAUMI2151R3Z2
+Bill # UH-3628   Date: 08.04.2026
+Bill to: Sutlej Fabrics  GSTIN 27VTULZ0237J3ZI
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 93,600.00
+IGST                16848.00
+Amount Payable       110,448.00
+
+Thank you for your business

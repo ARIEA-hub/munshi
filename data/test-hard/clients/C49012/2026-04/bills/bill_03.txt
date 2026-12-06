@@ -1,0 +1,12 @@
+Tax Invoice
+QUARTZ INDUSTRIES
+GSTIN: 24XBOYQ1315G3Z0
+Invoice No XP-2580   Date : 16/04/2026
+Bill to : Aravali Ethnic Wear  GSTIN 33WRJST6128V9ZR
+
+Description : Goods as per challan (assorted items)
+Taxable value      Rs. 31,600.00
+IGST                5688.00
+Amount Payable       37288.00
+
+Thank you for your business

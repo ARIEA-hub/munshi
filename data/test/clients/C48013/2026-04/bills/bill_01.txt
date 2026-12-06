@@ -1,0 +1,12 @@
+Tax Invoice
+KESTREL & CO
+GSTIN/UIN: 24CBUSC9343X5Z6
+Invoice No DX-2377   Date: 02/04/2026
+Bill to: Krishna Digital Works  GSTIN 29NHFJJ5517L3ZX
+
+Description: Professional services - design / development work
+Taxable value      11,300.00
+IGST                2,034.00
+Total       13334.00
+
+Thank you for your business

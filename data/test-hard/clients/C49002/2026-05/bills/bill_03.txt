@@ -1,0 +1,12 @@
+Tax Invoice
+RIVERSIDE INDUSTRIES
+GST No : 33OHSNH9603D7ZY
+Inv No. FT-3455   Date : 13.05.2026
+Bill to: Shivalik Hardware Traders  GSTIN 33INPEX7208V3Z3
+
+Taxable value      66,700.00
+CGST                6,003.00
+SGST                6,003.00
+Amount Payable       78,706.00
+
+Thank you for your business

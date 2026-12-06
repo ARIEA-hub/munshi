@@ -1,0 +1,305 @@
+{
+ "client": "C49010",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT MAY26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "UPI/DR/936237265820/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "7390.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "POS 47400791XXXX8534 SWIFTMOVE TAXI",
+   "debit": "3800.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "UPI CR DEEPAK@okbank 9733579177",
+   "debit": "0.00",
+   "credit": "37000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 8141970",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "IMPS CR HORIZON & CO 118670",
+   "debit": "0.00",
+   "credit": "52126.50",
+   "account": "1300",
+   "ref": "010/26-27/112",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N6432054*BLUEFIN INDUSTRIES",
+   "debit": "0.00",
+   "credit": "99710.00",
+   "account": "1300",
+   "ref": "010/26-27/109",
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "NEFT DR-GARUDA SOLUTIONS-PD-9739",
+   "debit": "16048.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PD-9739",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "NEFT CR-ICIC0009032-ORCHID LLP-INV 111",
+   "debit": "0.00",
+   "credit": "151630.00",
+   "account": "1300",
+   "ref": "010/26-27/111",
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "POS 49816542XXXX2570 SWIFTMOVE TAXI",
+   "debit": "1490.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "UPI/DR/655983380885/CLOUDNEST HOSTING/ybl",
+   "debit": "7270.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "UPI-CITYPOWER ELECTRICITY-citypower@ybl-103266900951-PAYMENT FROM PHONE",
+   "debit": "600.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "UPI-ZESTO FOODS-zesto@okaxis-180465378475-PAYMENT FROM PHONE",
+   "debit": "4700.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "GST CHALLAN CPIN 83482880298658",
+   "debit": "73818.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "UPI-TELEDOT RECHARGE-teledot@okaxis-495837581126-PAYMENT FROM PHONE",
+   "debit": "3920.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "ATM WDL 692176 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI/DR/969694952481/ZESTO FOODS/okaxis",
+   "debit": "5030.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N3424493*ORCHID LLP",
+   "debit": "0.00",
+   "credit": "128620.00",
+   "account": "1300",
+   "ref": "010/26-27/113",
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "NEFT CR-ICIC0009044-PINNACLE LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "187620.00",
+   "account": "1300",
+   "ref": "010/26-27/110",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*ADV*HORIZON PVT LTD",
+   "debit": "16800.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT ARJUN 7082",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT RAHUL 7838",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Garuda Solutions",
+   "gstin": "33OJZOF3631S7ZZ",
+   "invoice_no": "PD-9739",
+   "date": "2026-05-13",
+   "taxable": "13600.00",
+   "igst": "0.00",
+   "cgst": "1224.00",
+   "sgst": "1224.00",
+   "total": "16048.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Tulip LLP",
+   "gstin": "33RERYB3774T5ZN",
+   "invoice_no": "KS-8419",
+   "date": "2026-05-19",
+   "taxable": "69100.00",
+   "igst": "0.00",
+   "cgst": "6219.00",
+   "sgst": "6219.00",
+   "total": "81538.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Tulip LLP",
+   "gstin": "33WWUZC0303H2Z0",
+   "invoice_no": "CU-4307",
+   "date": "2026-05-02",
+   "taxable": "13700.00",
+   "igst": "0.00",
+   "cgst": "1233.00",
+   "sgst": "1233.00",
+   "total": "16166.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "010/26-27/112"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "37000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "PD-9739"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "CU-4307"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "16800.00",
+   "vendor": "Horizon Pvt Ltd"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "97110.00",
+   "cgst": "7605.00",
+   "sgst": "7605.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "7443.00",
+   "sgst": "7443.00"
+  },
+  "cash_payable": {
+   "igst": "97110",
+   "cgst": "162",
+   "sgst": "162"
+  }
+ }
+}

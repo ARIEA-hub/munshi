@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "015/26-27/139",
+  "date": "2026-05-14",
+  "customer": "Meridian Enterprises",
+  "customer_gstin": "07ZJGFR7986L6ZY",
+  "place_of_supply": "07",
+  "taxable": "99000.00",
+  "rate": "5",
+  "igst": "4950.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "103950.00"
+ },
+ {
+  "invoice_no": "015/26-27/140",
+  "date": "2026-05-07",
+  "customer": "Falcon Enterprises",
+  "customer_gstin": "27KUNOS8749X1ZK",
+  "place_of_supply": "27",
+  "taxable": "104500.00",
+  "rate": "5",
+  "igst": "5225.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "109725.00"
+ },
+ {
+  "invoice_no": "015/26-27/141",
+  "date": "2026-05-10",
+  "customer": "Jasmine & Co",
+  "customer_gstin": "29ZTBAU5179N8ZP",
+  "place_of_supply": "29",
+  "taxable": "167500.00",
+  "rate": "5",
+  "igst": "8375.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "175875.00"
+ },
+ {
+  "invoice_no": "015/26-27/142",
+  "date": "2026-05-09",
+  "customer": "Tulip Industries",
+  "customer_gstin": "29ZNTOG9265R7ZU",
+  "place_of_supply": "29",
+  "taxable": "144500.00",
+  "rate": "5",
+  "igst": "7225.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "151725.00"
+ },
+ {
+  "invoice_no": "015/26-27/143",
+  "date": "2026-05-05",
+  "customer": "Tulip Industries",
+  "customer_gstin": "29ZNTOG9265R7ZU",
+  "place_of_supply": "29",
+  "taxable": "158000.00",
+  "rate": "5",
+  "igst": "7900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "165900.00"
+ }
+]

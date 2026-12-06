@@ -1,0 +1,12 @@
+TAX INVOICE
+JASMINE INDUSTRIES
+GST No: 07EFPTT2267H1ZM
+Bill # JG-8283   Date: 11.04.2026
+Bill to: Deccan Fabrics  GSTIN 33RQUND0722Y8ZK
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 36,200.00
+IGST                Rs. 6,516.00
+Grand Total       42,716.00
+
+Thank you for your business

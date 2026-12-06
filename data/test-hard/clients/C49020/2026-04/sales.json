@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "020/26-27/146",
+  "date": "2026-04-02",
+  "customer": "Lotus & Co",
+  "customer_gstin": "27PACLR2675Z7Z3",
+  "place_of_supply": "27",
+  "taxable": "172500.00",
+  "rate": "18",
+  "igst": "31050.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "203550.00"
+ },
+ {
+  "invoice_no": "020/26-27/147",
+  "date": "2026-04-20",
+  "customer": "Lotus & Co",
+  "customer_gstin": "27PACLR2675Z7Z3",
+  "place_of_supply": "27",
+  "taxable": "108500.00",
+  "rate": "18",
+  "igst": "19530.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "128030.00"
+ },
+ {
+  "invoice_no": "020/26-27/148",
+  "date": "2026-04-18",
+  "customer": "Lotus & Co",
+  "customer_gstin": "27PACLR2675Z7Z3",
+  "place_of_supply": "27",
+  "taxable": "137000.00",
+  "rate": "18",
+  "igst": "24660.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "161660.00"
+ },
+ {
+  "invoice_no": "020/26-27/149",
+  "date": "2026-04-01",
+  "customer": "Nova LLP",
+  "customer_gstin": "24BLMEG8280S3ZT",
+  "place_of_supply": "24",
+  "taxable": "170000.00",
+  "rate": "18",
+  "igst": "30600.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "200600.00"
+ },
+ {
+  "invoice_no": "020/26-27/150",
+  "date": "2026-04-14",
+  "customer": "Lotus & Co",
+  "customer_gstin": "27PACLR2675Z7Z3",
+  "place_of_supply": "27",
+  "taxable": "89500.00",
+  "rate": "18",
+  "igst": "16110.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "105610.00"
+ }
+]

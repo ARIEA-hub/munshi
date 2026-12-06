@@ -1,0 +1,13 @@
+Tax Invoice
+RIVERSIDE ENTERPRISES
+GST No: 33ETMCP5014H8Z6
+Invoice No JS-9815   Date: 07-May-26
+Bill to: Malabar Electricals  GSTIN 33JQJPQ7528T3ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      13000.00
+CGST                1,170.00
+SGST                Rs. 1,170.00
+Grand Total       Rs. 15,340.00
+
+Thank you for your business

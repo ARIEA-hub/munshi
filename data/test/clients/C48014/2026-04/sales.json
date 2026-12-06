@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "014/26-27/113",
+  "date": "2026-04-15",
+  "customer": "Bluefin Pvt Ltd",
+  "customer_gstin": "29WMJPC7511L1Z8",
+  "place_of_supply": "29",
+  "taxable": "79000.00",
+  "rate": "18",
+  "igst": "14220.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "93220.00"
+ },
+ {
+  "invoice_no": "014/26-27/114",
+  "date": "2026-04-03",
+  "customer": "Tulip Pvt Ltd",
+  "customer_gstin": "29WDZGG5340W7ZZ",
+  "place_of_supply": "29",
+  "taxable": "33500.00",
+  "rate": "18",
+  "igst": "6030.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "39530.00"
+ },
+ {
+  "invoice_no": "014/26-27/115",
+  "date": "2026-04-19",
+  "customer": "Bluefin Pvt Ltd",
+  "customer_gstin": "29WMJPC7511L1Z8",
+  "place_of_supply": "29",
+  "taxable": "22000.00",
+  "rate": "18",
+  "igst": "3960.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "25960.00"
+ },
+ {
+  "invoice_no": "014/26-27/116",
+  "date": "2026-04-19",
+  "customer": "Bluefin Pvt Ltd",
+  "customer_gstin": "29WMJPC7511L1Z8",
+  "place_of_supply": "29",
+  "taxable": "116500.00",
+  "rate": "18",
+  "igst": "20970.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "137470.00"
+ },
+ {
+  "invoice_no": "014/26-27/117",
+  "date": "2026-04-11",
+  "customer": "Riverside LLP",
+  "customer_gstin": "36HTXFC6538Z8ZD",
+  "place_of_supply": "36",
+  "taxable": "80500.00",
+  "rate": "18",
+  "igst": "14490.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "94990.00"
+ }
+]

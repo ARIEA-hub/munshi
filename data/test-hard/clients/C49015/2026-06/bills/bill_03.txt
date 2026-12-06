@@ -1,0 +1,13 @@
+Tax Invoice
+SUMMIT ENTERPRISES
+GSTIN/UIN: 33PXPEY5609O8ZJ
+Bill # PJ-8946   Date: 15/06/2026
+Bill t0: Kaveri Ethnic Wear  GSTIN 33QLTJP2434L6ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      24700.00
+CGST                2223.00
+SGST                2,223.00
+Tota1       29146.00
+
+Thank you for your business

@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "002/26-27/144",
+  "date": "2026-04-06",
+  "customer": "Everest Industries",
+  "customer_gstin": "07KEOWD4241V6Z1",
+  "place_of_supply": "07",
+  "taxable": "109500.00",
+  "rate": "18",
+  "igst": "19710.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "129210.00"
+ },
+ {
+  "invoice_no": "002/26-27/145",
+  "date": "2026-04-01",
+  "customer": "Everest Industries",
+  "customer_gstin": "07KEOWD4241V6Z1",
+  "place_of_supply": "07",
+  "taxable": "86500.00",
+  "rate": "18",
+  "igst": "15570.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "102070.00"
+ },
+ {
+  "invoice_no": "002/26-27/146",
+  "date": "2026-04-14",
+  "customer": "Everest Industries",
+  "customer_gstin": "07KEOWD4241V6Z1",
+  "place_of_supply": "07",
+  "taxable": "38500.00",
+  "rate": "18",
+  "igst": "6930.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "45430.00"
+ },
+ {
+  "invoice_no": "002/26-27/147",
+  "date": "2026-04-17",
+  "customer": "Crescent Enterprises",
+  "customer_gstin": "33CMPHS2353V3ZE",
+  "place_of_supply": "33",
+  "taxable": "171500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "15435.00",
+  "sgst": "15435.00",
+  "total": "202370.00"
+ },
+ {
+  "invoice_no": "002/26-27/148",
+  "date": "2026-04-03",
+  "customer": "Quartz Enterprises",
+  "customer_gstin": "27GSHDD2120X3ZT",
+  "place_of_supply": "27",
+  "taxable": "129500.00",
+  "rate": "18",
+  "igst": "23310.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "152810.00"
+ }
+]

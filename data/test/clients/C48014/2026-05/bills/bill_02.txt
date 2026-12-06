@@ -1,0 +1,13 @@
+TAX INVOICE
+LOTUS & CO
+GST No: 33QOGXK5435C8Z9
+Tax Invoice No: GQ-4452   Date: 10/05/2026
+Bill to: Sahyadri Electricals  GSTIN 33WBMPA7330F7ZB
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 48,900.00
+CGST                4,401.00
+SGST                4,401.00
+Grand Total       57702.00
+
+Thank you for your business

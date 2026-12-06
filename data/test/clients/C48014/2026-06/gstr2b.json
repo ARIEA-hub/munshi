@@ -1,0 +1,15 @@
+{
+ "gstin": "33WBMPA7330F7ZB",
+ "period": "062026",
+ "b2b": [
+  {
+   "supplier_gstin": "24KMVSY1074M4ZN",
+   "invoice_no": "DM-9971",
+   "date": "2026-06-07",
+   "taxable": "90700.00",
+   "igst": "16326.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  }
+ ]
+}

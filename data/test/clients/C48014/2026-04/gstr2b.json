@@ -1,0 +1,24 @@
+{
+ "gstin": "33WBMPA7330F7ZB",
+ "period": "042026",
+ "b2b": [
+  {
+   "supplier_gstin": "07ZOCPM9409X3Z5",
+   "invoice_no": "GF-8754",
+   "date": "2026-04-10",
+   "taxable": "90700.00",
+   "igst": "16326.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  {
+   "supplier_gstin": "07RKMPQ6788L7ZF",
+   "invoice_no": "ZL-9305",
+   "date": "2026-04-11",
+   "taxable": "62500.00",
+   "igst": "11250.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  }
+ ]
+}

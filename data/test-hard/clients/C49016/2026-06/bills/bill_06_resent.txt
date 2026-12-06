@@ -1,0 +1,12 @@
+INVOICE
+SUMMIT PVT LTD
+GST No : 24LYOST8757S6ZC
+Inv No. YR-6917   Date: 05.06.2026
+Bill to: Vindhya Digital Works  GSTIN 27CNSSC2641R5Z2
+
+Description: Professional services - design / development work
+Taxab1e value      49,600.00
+IGST                Rs. 8,928.00
+Grand Total       58528.00
+
+Thank you for your business

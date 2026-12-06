@@ -1,0 +1,337 @@
+{
+ "client": "C49017",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 7641957",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "UPI CR ANITA@okbank 2637690839",
+   "debit": "0.00",
+   "credit": "31000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "IMPS CR JASMINE & CO 155416",
+   "debit": "0.00",
+   "credit": "52126.50",
+   "account": "1300",
+   "ref": "017/26-27/146",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "NEFT CR-SBIN0004541-DHRUVA LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "87320.00",
+   "account": "1300",
+   "ref": "017/26-27/148",
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*HF-6428*RIVERSIDE PVT LTD",
+   "debit": "84252.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HF-6428",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N2828096*DHRUVA LLP",
+   "debit": "0.00",
+   "credit": "198240.00",
+   "account": "1300",
+   "ref": "017/26-27/147",
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "UPI-BESCOM BILLPAY-bescom@okaxis-405380158042-PAYMENT FROM PHONE",
+   "debit": "6250.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "POS 48438975XXXX7891 ANNAPURNA CATERERS DAILY",
+   "debit": "800.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "ATM WDL 548673 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "IMPS CR DHRUVA LLP 502899",
+   "debit": "0.00",
+   "credit": "63720.00",
+   "account": "1300",
+   "ref": "017/26-27/142",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "NEFT CR-SBIN0005900-INDUS ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "27730.00",
+   "account": "1300",
+   "ref": "017/26-27/145",
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "POS 43323879XXXX3013 CODEVAULT SEATS",
+   "debit": "6440.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI/DR/680676338945/NETVISTA FIBRE/okaxis",
+   "debit": "3750.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "POS 48034433XXXX2542 METRO SMART CARD TOPUP",
+   "debit": "1600.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "NEFT DR-KESTREL ENTERPRISES-NT-9736",
+   "debit": "105964.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "NT-9736",
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*JA-1780*JASMINE & CO",
+   "debit": "57348.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "JA-1780",
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "UPI/DR/618416782651/ANNAPURNA CATERERS DAILY/ybl",
+   "debit": "3320.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "UPI/DR/857183407787/SKYLINK BROADBAND/paytm",
+   "debit": "8100.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "UPI/DR/896670791008/SHAKTI POWER CO/ybl",
+   "debit": "6340.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 6042",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 1433",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 5268",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 1312",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Riverside Pvt Ltd",
+   "gstin": "24TXGOF5745P4ZI",
+   "invoice_no": "HF-6428",
+   "date": "2026-04-05",
+   "taxable": "71400.00",
+   "igst": "12852.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "84252.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Jasmine & Co",
+   "gstin": "29LUCNA0886O6ZX",
+   "invoice_no": "JA-1780",
+   "date": "2026-04-14",
+   "taxable": "48600.00",
+   "igst": "0.00",
+   "cgst": "4374.00",
+   "sgst": "4374.00",
+   "total": "57348.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Kestrel Enterprises",
+   "gstin": "29HSKZK6159V3ZM",
+   "invoice_no": "NT-9736",
+   "date": "2026-04-11",
+   "taxable": "89800.00",
+   "igst": "0.00",
+   "cgst": "8082.00",
+   "sgst": "8082.00",
+   "total": "105964.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Kestrel Enterprises",
+   "gstin": "29HSKZK6159V3ZM",
+   "invoice_no": "RZ-6017",
+   "date": "2026-04-08",
+   "taxable": "81900.00",
+   "igst": "0.00",
+   "cgst": "7371.00",
+   "sgst": "7371.00",
+   "total": "96642.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "017/26-27/142"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "017/26-27/146"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "31000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "90630.00",
+   "cgst": "4185.00",
+   "sgst": "4185.00"
+  },
+  "itc": {
+   "igst": "12852.00",
+   "cgst": "19827.00",
+   "sgst": "19827.00"
+  },
+  "cash_payable": {
+   "igst": "46494",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

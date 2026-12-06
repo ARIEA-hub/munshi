@@ -1,0 +1,12 @@
+INVOICE
+BLUEFIN SOLUTIONS
+GSTIN/UIN: 24ELGNA5708K2Z9
+Inv No. YN-9500   Date: 12.04.2026
+Bill to: Aravali Fabrics  GSTIN 29EJKOX2182B6ZR
+
+Description: Goods as per challan (assorted items)
+Taxable value      61,300.00
+IGST                Rs. 11,034.00
+Grand Total       72,334.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GST No: 33KXQNU3445M9ZD
+Bill # PO-9073   Date: 18/05/2026
+Bill to : Bhima Digital Works  GSTIN 33GZDQM5387M6ZI
+
+Description : Lunch catering for staff - 22 plates
+Taxable value      9,300.00
+CGST                232.50
+SGST                232.50
+Amount Payable       Rs. 9,765.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+Tax Invoice
+FALCON INDUSTRIES
+GST No: 24RCPKV9473H8Z0
+Bill # FF-9404   Date: 13/06/2026
+Bill to: Ganga Hardware Traders  GSTIN 27DVTAF3000H2ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 41,100.00
+IGST                7398.00
+Amount Payable       48,498.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+TAX INVOICE
+EVEREST PVT LTD
+GSTIN/UIN: 29QIXWF1652T4ZA
+Invoice No KK-1648   Date: 12/04/2026
+Bill t0: Malabar Boutique  GSTIN 29BAZHJ2161E4ZS
+
+Descripti0n: Goods as per challan (assorted items)
+Taxable value      76,500.00
+CGST                Rs. 6,885.00
+SGST                6,885.00
+Grand Total       90,270.00
+
+Thank you for your business

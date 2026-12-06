@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN: 29XIQFX4408L3Z8
+Tax Invoice No: EM-1097   Date: 09.04.2026
+Bill to: Tungabhadra Creative Labs  GSTIN 27DSZVQ9771H4Z1
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 53,500.00
+IGST                Rs. 9,630.00
+Total       63130.00
+
+Thank you for your business

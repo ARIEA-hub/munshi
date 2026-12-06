@@ -1,0 +1,364 @@
+{
+ "client": "C49008",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT ARJUN 2832",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT SANA 4530",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "ATM WDL 632470 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "POS 45350610XXXX7027 WORKSUITE SUBSCRIPTION",
+   "debit": "4580.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 1099020",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI-FUEL STATION-fuel@okaxis-242223883471-PAYMENT FROM PHONE",
+   "debit": "6000.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI/DR/153836924265/SWIFTMOVE TAXI/paytm",
+   "debit": "3860.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI/DR/781190721654/SHAKTI POWER CO/ybl",
+   "debit": "8200.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*DT-8503*ANNAPURNA CATERERS",
+   "debit": "12285.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DT-8503",
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "GST CHALLAN CPIN 87368102618534",
+   "debit": "65178.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI-ZOOMLINE ISP-zoomline@paytm-644589371020-PAYMENT FROM PHONE",
+   "debit": "5510.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT CR-SBIN0001363-MERIDIAN PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "175230.00",
+   "account": "1300",
+   "ref": "008/26-27/132",
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*HG-6883*JASMINE INDUSTRIES",
+   "debit": "81538.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HG-6883",
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "UPI/DR/463512485672/TIFFIN WALA/okaxis",
+   "debit": "5730.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*ADV*RIVERSIDE PVT LTD",
+   "debit": "8600.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT DR-APEX INDUSTRIES-ZP-9658",
+   "debit": "83662.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZP-9658",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N6012867*QUARTZ PVT LTD",
+   "debit": "0.00",
+   "credit": "94400.00",
+   "account": "1300",
+   "ref": "008/26-27/134",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-XT-9094",
+   "debit": "75048.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XT-9094",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1034.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Apex Industries",
+   "gstin": "07SJNTM8057S7Z7",
+   "invoice_no": "CH-9007",
+   "date": "2026-06-11",
+   "taxable": "8200.00",
+   "igst": "1476.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "9676.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Apex Industries",
+   "gstin": "07ZXKHS2727T3Z0",
+   "invoice_no": "PC-9330",
+   "date": "2026-06-21",
+   "taxable": "18600.00",
+   "igst": "3348.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "21948.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Jasmine Industries",
+   "gstin": "07RHFOO5892O2Z0",
+   "invoice_no": "HG-6883",
+   "date": "2026-06-19",
+   "taxable": "69100.00",
+   "igst": "12438.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "81538.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Apex Industries",
+   "gstin": "07SJNTM8057S7Z7",
+   "invoice_no": "ZP-9658",
+   "date": "2026-06-07",
+   "taxable": "70900.00",
+   "igst": "12762.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "83662.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33TTJUX8697V5Z0",
+   "invoice_no": "DT-8503",
+   "date": "2026-06-16",
+   "taxable": "11700.00",
+   "igst": "0.00",
+   "cgst": "292.50",
+   "sgst": "292.50",
+   "total": "12285.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29KGKXZ3999W5ZJ",
+   "invoice_no": "XT-9094",
+   "date": "2026-06-11",
+   "taxable": "63600.00",
+   "igst": "11448.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "75048.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_07_resent.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29KGKXZ3999W5ZJ",
+   "invoice_no": "XT-9094",
+   "date": "2026-06-11",
+   "taxable": "63600.00",
+   "igst": "11448.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "75048.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "PC-9330"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "HG-6883"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "DT-8503"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "XT-9094"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "8600.00",
+   "vendor": "Riverside Pvt Ltd"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "81810.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "25686.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "56124",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

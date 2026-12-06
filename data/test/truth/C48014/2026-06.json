@@ -1,0 +1,295 @@
+{
+ "client": "C48014",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/369636888311/CHAI POINT KIOSK/ybl",
+   "debit": "6600.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 4269862",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "UPI/DR/407827711633/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "2100.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "ATM WDL 895173 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI/DR/824710547171/GOA HOLIDAY RESORT/okhdfc",
+   "debit": "35500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "IMPS CR EVEREST & CO 118125",
+   "debit": "0.00",
+   "credit": "69561.00",
+   "account": "1300",
+   "ref": "014/26-27/126",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "NEFT CR-ICIC0009196-RIVERSIDE LLP-INV 125",
+   "debit": "0.00",
+   "credit": "195290.00",
+   "account": "1300",
+   "ref": "014/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/742256252067/MSEDCL BILL PAY/paytm",
+   "debit": "8850.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT DR-PINNACLE LLP-DM-9971",
+   "debit": "107026.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DM-9971",
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "GST CHALLAN CPIN 64650474057686",
+   "debit": "105084.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "UPI/DR/244512126719/CITYCAB RIDES/okaxis",
+   "debit": "6440.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "UPI/DR/868714747986/CHAI POINT KIOSK/okaxis",
+   "debit": "1020.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "UPI/DR/260086561019/BESCOM BILLPAY/ybl",
+   "debit": "5250.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI/DR/516891344165/PIXELFORGE PRO/paytm",
+   "debit": "5620.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI/DR/640366746201/NETVISTA FIBRE/ybl",
+   "debit": "6610.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "NEFT CR-UTIB0003409-EVEREST & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "204730.00",
+   "account": "1300",
+   "ref": "014/26-27/128",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "UPI CR ANITA@okbank 8157144357",
+   "debit": "0.00",
+   "credit": "82000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2694.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 9168",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 3159",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Meridian Pvt Ltd",
+   "gstin": "07RKMPQ6788L7ZF",
+   "invoice_no": "WK-8629",
+   "date": "2026-06-21",
+   "taxable": "10200.00",
+   "igst": "1836.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "12036.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Pinnacle LLP",
+   "gstin": "24KMVSY1074M4ZN",
+   "invoice_no": "DM-9971",
+   "date": "2026-06-07",
+   "taxable": "90700.00",
+   "igst": "16326.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "107026.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03_resent.txt",
+   "vendor": "Pinnacle LLP",
+   "gstin": "24KMVSY1074M4ZN",
+   "invoice_no": "DM-9971",
+   "date": "2026-06-07",
+   "taxable": "90700.00",
+   "igst": "16326.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "107026.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "014/26-27/126"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "82000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "WK-8629"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "DM-9971"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "35500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "81900.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "16326.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "65574",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

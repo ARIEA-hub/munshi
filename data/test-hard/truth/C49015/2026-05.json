@@ -1,0 +1,330 @@
+{
+ "client": "C49015",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "UPI/DR/670693639037/SHAKTI POWER CO/paytm",
+   "debit": "5570.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 7605127",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "NEFT CR-HDFC0002918-SUMMIT LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "40425.00",
+   "account": "1300",
+   "ref": "015/26-27/143",
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "IMPS CR SUMMIT LLP 314274",
+   "debit": "0.00",
+   "credit": "131197.50",
+   "account": "1300",
+   "ref": "015/26-27/144",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-PW-3203",
+   "debit": "8820.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PW-3203",
+   "trap": null
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*ADV*SUMMIT ENTERPRISES",
+   "debit": "7700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "ATM WDL 869249 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "NEFT CR-SBIN0001373-RIVERSIDE SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "90300.00",
+   "account": "1300",
+   "ref": "015/26-27/145",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "UPI-SKYLINK BROADBAND-skylink@okaxis-609258757935-PAYMENT FROM PHONE",
+   "debit": "2400.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "UPI/DR/336169920095/CLOUDNEST HOSTING/paytm",
+   "debit": "3200.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*DU-6059*RIVERSIDE ENTERPRISES",
+   "debit": "56404.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DU-6059",
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/840746091391/BIRYANI HOUSE/okaxis",
+   "debit": "6690.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "NEFT DR-CRESCENT INDUSTRIES-PG-6900",
+   "debit": "64310.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PG-6900",
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "UPI/DR/393298875978/HIGHWAY TOLL TAG RECHARGE/okaxis",
+   "debit": "4810.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "UPI/DR/986641480252/SKYLINK BROADBAND/paytm",
+   "debit": "5020.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "UPI CR ANITA@okbank 6532539689",
+   "debit": "0.00",
+   "credit": "18000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "POS 41170553XXXX5728 SHAKTI POWER CO",
+   "debit": "8520.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N7068713*RIVERSIDE SOLUTIONS",
+   "debit": "0.00",
+   "credit": "88200.00",
+   "account": "1300",
+   "ref": "015/26-27/146",
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT ARJUN 7528",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT VIKRAM 3574",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "UPI-CHAI POINT KIOSK-chai@paytm-653167658926-PAYMENT FROM PHONE",
+   "debit": "6450.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Riverside Enterprises",
+   "gstin": "07AZKOE0248G3ZM",
+   "invoice_no": "DU-6059",
+   "date": "2026-05-14",
+   "taxable": "47800.00",
+   "igst": "8604.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "56404.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Crescent Industries",
+   "gstin": "07RZFQJ3551B7Z3",
+   "invoice_no": "PG-6900",
+   "date": "2026-05-12",
+   "taxable": "54500.00",
+   "igst": "9810.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "64310.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33BXSWX7148Q5ZN",
+   "invoice_no": "PW-3203",
+   "date": "2026-05-15",
+   "taxable": "8400.00",
+   "igst": "0.00",
+   "cgst": "210.00",
+   "sgst": "210.00",
+   "total": "8820.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04_resent.txt",
+   "vendor": "Riverside Enterprises",
+   "gstin": "07AZKOE0248G3ZM",
+   "invoice_no": "DU-6059",
+   "date": "2026-05-14",
+   "taxable": "47800.00",
+   "igst": "8604.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "56404.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "015/26-27/144"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "18000.00"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "PW-3203"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "DU-6059"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "7700.00",
+   "vendor": "Summit Enterprises"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "18800.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "18414.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "386",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+Tax Inv0ice
+PINNACLE PVT LTD
+GSTIN/UIN: 24PYZBT5533P8ZG
+Inv0ice No XN-4074   Date: 11-May-26
+Bill t0: Saraswati Boutique  GSTIN 27QSYNO1606K8ZM
+
+Description: Goods as per challan (assorted items)
+Taxab1e value      56300.00
+IGST                Rs. 10,134.00
+Am0unt Payable       66,434.00
+
+Thank you for your business

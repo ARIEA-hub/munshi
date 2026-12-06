@@ -1,0 +1,329 @@
+{
+ "client": "C48011",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 6565712",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "UPI/DR/675399880337/OFFICE CANTEEN/okaxis",
+   "debit": "7750.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "NEFT CR-HDFC0005082-NOVA INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "136290.00",
+   "account": "1300",
+   "ref": "011/26-27/117",
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-AT-2424",
+   "debit": "5617.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AT-2424",
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "NEFT CR-ICIC0008360-NOVA INDUSTRIES-INV 120",
+   "debit": "0.00",
+   "credit": "161660.00",
+   "account": "1300",
+   "ref": "011/26-27/120",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "UPI/DR/416367320388/SKYLINK BROADBAND/paytm",
+   "debit": "5190.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "ATM WDL 710443 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-QP-9135",
+   "debit": "96642.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QP-9135",
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "NEFT CR-UTIB0002514-NOVA INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "38940.00",
+   "account": "1300",
+   "ref": "011/26-27/114",
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "NEFT DR-RIVERSIDE ENTERPRISES-TS-3340",
+   "debit": "25960.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "TS-3340",
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "UPI/DR/674429858869/TASKGRID INC/ybl",
+   "debit": "3050.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "UPI/DR/869252365704/URJA DISCOM PORTAL/paytm",
+   "debit": "5540.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "NEFT CR-ICIC0009429-PINNACLE & CO-INV 115",
+   "debit": "0.00",
+   "credit": "31270.00",
+   "account": "1300",
+   "ref": "011/26-27/115",
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "UPI/DR/275053992117/BESCOM BILLPAY/paytm",
+   "debit": "2490.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "NEFT DR-NOVA LLP-HK-8016",
+   "debit": "100182.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HK-8016",
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT CR-HDFC0009777-RIVERSIDE PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "83190.00",
+   "account": "1300",
+   "ref": "011/26-27/119",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "UPI/DR/373184617094/NETVISTA FIBRE/okaxis",
+   "debit": "6240.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI/DR/112743568955/PETROL PUMP/ybl",
+   "debit": "7950.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "NEFT DR-NOVA LLP-YA-4835",
+   "debit": "12862.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YA-4835",
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 4451",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 8777",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 5338",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Nova LLP",
+   "gstin": "27ZSTPA6314H5ZV",
+   "invoice_no": "YA-4835",
+   "date": "2026-04-16",
+   "taxable": "10900.00",
+   "igst": "0.00",
+   "cgst": "981.00",
+   "sgst": "981.00",
+   "total": "12862.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Riverside Enterprises",
+   "gstin": "24YFBJM8133D8ZB",
+   "invoice_no": "TS-3340",
+   "date": "2026-04-16",
+   "taxable": "22000.00",
+   "igst": "3960.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "25960.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Nova LLP",
+   "gstin": "27ZSTPA6314H5ZV",
+   "invoice_no": "HK-8016",
+   "date": "2026-04-16",
+   "taxable": "84900.00",
+   "igst": "0.00",
+   "cgst": "7641.00",
+   "sgst": "7641.00",
+   "total": "100182.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27OPAWO3524X2ZB",
+   "invoice_no": "AT-2424",
+   "date": "2026-04-17",
+   "taxable": "5350.00",
+   "igst": "0.00",
+   "cgst": "133.75",
+   "sgst": "133.75",
+   "total": "5617.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29AYXUJ8328T6ZH",
+   "invoice_no": "QP-9135",
+   "date": "2026-04-14",
+   "taxable": "81900.00",
+   "igst": "14742.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "96642.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "AT-2424"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "98640.00",
+   "cgst": "2385.00",
+   "sgst": "2385.00"
+  },
+  "itc": {
+   "igst": "18702.00",
+   "cgst": "8622.00",
+   "sgst": "8622.00"
+  },
+  "cash_payable": {
+   "igst": "67464",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

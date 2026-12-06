@@ -1,0 +1,13 @@
+TAX INVOICE
+PINNACLE PVT LTD
+GST No: 29RNJAM8503U4Z9
+Inv No. KM-3200   Date: 09/05/2026
+Bill to: Nilgiri Digital Works  GSTIN 29BRNZQ2864C3ZS
+
+Description: Professional services - design / development work
+Taxable value      89,500.00
+CGST                8055.00
+SGST                8,055.00
+Grand Total       105610.00
+
+Thank you for your business

@@ -1,0 +1,409 @@
+{
+ "client": "C48004",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT ARJUN 9282",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 9420088",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "ATM WDL 508781 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "NEFT DR-CRESCENT & CO-ADV",
+   "debit": "22300.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "NEFT DR-CRESCENT & CO-WN-6519",
+   "debit": "19352.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WN-6519",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "NEFT CR-ICIC0005334-ORCHID SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "186440.00",
+   "account": "1300",
+   "ref": "004/26-27/118",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI/DR/434876114077/SKYLINK BROADBAND/ybl",
+   "debit": "1970.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI/DR/797536904318/CITYPOWER ELECTRICITY/paytm",
+   "debit": "2480.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI/DR/594332350138/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "3970.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI/DR/630032041309/TASKGRID INC/paytm",
+   "debit": "4810.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI/DR/911943672535/FUEL STATION/ybl",
+   "debit": "3200.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT CR-HDFC0007136-ORCHID SOLUTIONS-INV 121",
+   "debit": "0.00",
+   "credit": "109150.00",
+   "account": "1300",
+   "ref": "004/26-27/121",
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "UPI/DR/723229880632/OFFICE CANTEEN/paytm",
+   "debit": "2190.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "GST CHALLAN CPIN 57295900799702",
+   "debit": "70002.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-GC-7008",
+   "debit": "3780.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GC-7008",
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "NEFT DR-HORIZON PVT LTD-JY-8188",
+   "debit": "45312.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "JY-8188",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI/DR/655694326004/CLOUDNEST HOSTING/okaxis",
+   "debit": "2590.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI/DR/997910535184/OFFICE CANTEEN/paytm",
+   "debit": "6580.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-PB-1697",
+   "debit": "20768.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PB-1697",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "UPI CR KIRAN@okbank 2082805244",
+   "debit": "0.00",
+   "credit": "53000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1136.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 1714",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 8091",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 8245",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI/DR/261869457474/PETROL PUMP/ybl",
+   "debit": "5470.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI/DR/587607123926/BESCOM BILLPAY/ybl",
+   "debit": "850.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Crescent & Co",
+   "gstin": "07PWTBR9035C2ZG",
+   "invoice_no": "WN-6519",
+   "date": "2026-06-22",
+   "taxable": "16400.00",
+   "igst": "2952.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "19352.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Horizon Pvt Ltd",
+   "gstin": "27EJJQO6488C4ZK",
+   "invoice_no": "JY-8188",
+   "date": "2026-06-01",
+   "taxable": "38400.00",
+   "igst": "0.00",
+   "cgst": "3456.00",
+   "sgst": "3456.00",
+   "total": "45312.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27JXKHS8645A8Z6",
+   "invoice_no": "GC-7008",
+   "date": "2026-06-21",
+   "taxable": "3600.00",
+   "igst": "0.00",
+   "cgst": "90.00",
+   "sgst": "90.00",
+   "total": "3780.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29FSAYK9857H6Z0",
+   "invoice_no": "PB-1697",
+   "date": "2026-06-18",
+   "taxable": "17600.00",
+   "igst": "3168.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "20768.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29FSAYK9857H6Z0",
+   "invoice_no": "PB-1697",
+   "date": "2026-06-18",
+   "taxable": "17600.00",
+   "igst": "3168.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "20768.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "53000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "WN-6519"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "WN-6519"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "JY-8188"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "GC-7008"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "PB-1697"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "PB-1697"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "22300.00",
+   "vendor": "Crescent & Co"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "87120.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "3456.00",
+   "sgst": "3456.00"
+  },
+  "cash_payable": {
+   "igst": "80208",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

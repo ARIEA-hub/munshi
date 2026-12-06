@@ -1,0 +1,13 @@
+TAX INVOICE
+GARUDA SOLUTIONS
+GST No: 33OJZOF3631S7ZZ
+Inv No. PD-9739   Date: 13-May-26
+Bill to: Coromandel Digital Works  GSTIN 33OUEQU7563W1ZY
+
+Description: Professional services - design / development work
+Taxable value      Rs. 13,600.00
+CGST                1224.00
+SGST                Rs. 1,224.00
+Amount Payable       Rs. 16,048.00
+
+Thank y0u for your business

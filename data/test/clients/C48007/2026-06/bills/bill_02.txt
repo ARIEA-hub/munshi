@@ -1,0 +1,12 @@
+INVOICE
+TULIP LLP
+GSTIN/UIN: 24CIDTG5106V3ZN
+Inv No. XL-9999   Date: 12/06/2026
+Bill to: Bhima Design Studio  GSTIN 27SFLAX8018S4ZI
+
+Description: Professional services - design / development work
+Taxable value      Rs. 51,300.00
+IGST                9,234.00
+Total       60534.00
+
+Thank you for your business

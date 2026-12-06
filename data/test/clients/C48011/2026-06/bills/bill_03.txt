@@ -1,0 +1,12 @@
+INVOICE
+RIVERSIDE ENTERPRISES
+GSTIN/UIN: 24YFBJM8133D8ZB
+Tax Invoice No: AD-9506   Date: 19-Jun-26
+Bill to: Ganga Hardware Traders  GSTIN 27DVTAF3000H2ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 64,800.00
+IGST                11664.00
+Grand Total       76464.00
+
+Thank you for your business

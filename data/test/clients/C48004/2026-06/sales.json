@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "004/26-27/118",
+  "date": "2026-06-04",
+  "customer": "Orchid Solutions",
+  "customer_gstin": "29RLXRW6392U8ZB",
+  "place_of_supply": "29",
+  "taxable": "158000.00",
+  "rate": "18",
+  "igst": "28440.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "186440.00"
+ },
+ {
+  "invoice_no": "004/26-27/119",
+  "date": "2026-06-17",
+  "customer": "Bluefin Enterprises",
+  "customer_gstin": "24HITWC4627J8ZB",
+  "place_of_supply": "24",
+  "taxable": "178500.00",
+  "rate": "18",
+  "igst": "32130.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "210630.00"
+ },
+ {
+  "invoice_no": "004/26-27/120",
+  "date": "2026-06-13",
+  "customer": "Quartz Industries",
+  "customer_gstin": "07WYAYW1146Z8Z3",
+  "place_of_supply": "07",
+  "taxable": "55000.00",
+  "rate": "18",
+  "igst": "9900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "64900.00"
+ },
+ {
+  "invoice_no": "004/26-27/121",
+  "date": "2026-06-05",
+  "customer": "Orchid Solutions",
+  "customer_gstin": "29RLXRW6392U8ZB",
+  "place_of_supply": "29",
+  "taxable": "92500.00",
+  "rate": "18",
+  "igst": "16650.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "109150.00"
+ }
+]

@@ -1,0 +1,12 @@
+Tax Inv0ice
+CRESCENT SOLUTIONS
+GST No: 29AFIQB8280W4Z8
+Bill # FD-6824   Date: 13/04/2026
+Bill to: Mahanadi Hardware Traders  GSTIN 29SNBJG5065A5Z4
+
+Taxab1e value      79,300.00
+CGST                7,137.00
+SGST                Rs. 7,137.00
+Grand Total       93574.00
+
+Thank you for your business

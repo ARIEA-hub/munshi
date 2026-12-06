@@ -1,0 +1,12 @@
+INVOICE
+TULIP INDUSTRIES
+GSTIN : 24LNTUO6845X2ZV
+Bill # HL-2425   Date: 04-Apr-26
+Bill to: Shivalik Hardware Traders  GSTIN 33INPEX7208V3Z3
+
+Descripti0n : Goods as per challan (assorted items)
+Taxable value      76,300.00
+IGST                13734.00
+Amount Payable       90,034.00
+
+Thank you for your business

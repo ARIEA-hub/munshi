@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "018/26-27/141",
+  "date": "2026-04-03",
+  "customer": "Tulip LLP",
+  "customer_gstin": "27DCQFZ2559B3ZK",
+  "place_of_supply": "27",
+  "taxable": "79500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "1987.50",
+  "sgst": "1987.50",
+  "total": "83475.00"
+ },
+ {
+  "invoice_no": "018/26-27/142",
+  "date": "2026-04-16",
+  "customer": "Summit & Co",
+  "customer_gstin": "36MSEOA2598C1ZQ",
+  "place_of_supply": "36",
+  "taxable": "157000.00",
+  "rate": "5",
+  "igst": "7850.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "164850.00"
+ },
+ {
+  "invoice_no": "018/26-27/143",
+  "date": "2026-04-13",
+  "customer": "Bluefin LLP",
+  "customer_gstin": "33EHRRB4170U5ZE",
+  "place_of_supply": "33",
+  "taxable": "34500.00",
+  "rate": "5",
+  "igst": "1725.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "36225.00"
+ },
+ {
+  "invoice_no": "018/26-27/144",
+  "date": "2026-04-12",
+  "customer": "Tulip LLP",
+  "customer_gstin": "27DCQFZ2559B3ZK",
+  "place_of_supply": "27",
+  "taxable": "131500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "3287.50",
+  "sgst": "3287.50",
+  "total": "138075.00"
+ }
+]

@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GST No : 33TXYXW1834O7ZB
+Inv No. QB-1757   Date: 06.04.2026
+Bill to: Krishna Steel Mart  GSTIN 33FHRYN6990Q3ZH
+
+Description: Lunch catering for staff - 22 p1ates
+Taxab1e value      Rs. 9,150.00
+CGST                228.75
+SGST                228.75
+Grand Total       Rs. 9,607.50
+
+Thank you for your business

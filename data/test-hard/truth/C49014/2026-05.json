@@ -1,0 +1,305 @@
+{
+ "client": "C49014",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT PRIYA 6742",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 9072397",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "POS 47334501XXXX4235 AIRWAVE MOBILE POSTPAID",
+   "debit": "2630.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI/DR/254198440187/LIFESTYLE HOME DECOR PERSONAL/okhdfc",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI/DR/577267018547/OFFICE CANTEEN/okaxis",
+   "debit": "5250.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "UPI/DR/557882197525/METRO SMART CARD TOPUP/okaxis",
+   "debit": "2090.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "POS 48303143XXXX3011 DESIGNHUB ANNUAL",
+   "debit": "7710.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "UPI/DR/298705151846/SWIFTMOVE TAXI/ybl",
+   "debit": "7350.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "UPI/DR/494419270583/CITYPOWER ELECTRICITY/paytm",
+   "debit": "6150.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "NEFT CR-HDFC0002545-QUARTZ & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "205910.00",
+   "account": "1300",
+   "ref": "014/26-27/136",
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "NEFT DR-ORCHID SOLUTIONS-VK-2989",
+   "debit": "20296.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VK-2989",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "GST CHALLAN CPIN 90434444611499",
+   "debit": "50292.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*KR-4728*APEX & CO",
+   "debit": "27140.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "KR-4728",
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*TI-7017*ORCHID SOLUTIONS",
+   "debit": "85314.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "TI-7017",
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "ATM WDL 489560 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "NEFT CR-HDFC0008927-NOVA INDUSTRIES-PAYMENT",
+   "debit": "0.00",
+   "credit": "165200.00",
+   "account": "1300",
+   "ref": "014/26-27/135",
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "POS 42325019XXXX5106 ANNAPURNA CATERERS DAILY",
+   "debit": "4000.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT RAHUL 9019",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT SANA 9381",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT VIKRAM 7961",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Orchid Solutions",
+   "gstin": "24XGZTC8056J6ZV",
+   "invoice_no": "VK-2989",
+   "date": "2026-05-06",
+   "taxable": "17200.00",
+   "igst": "3096.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "20296.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Apex & Co",
+   "gstin": "27VVPQD4256V5ZU",
+   "invoice_no": "KR-4728",
+   "date": "2026-05-20",
+   "taxable": "23000.00",
+   "igst": "0.00",
+   "cgst": "2070.00",
+   "sgst": "2070.00",
+   "total": "27140.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Orchid Solutions",
+   "gstin": "24XGZTC8056J6ZV",
+   "invoice_no": "XA-7252",
+   "date": "2026-05-16",
+   "taxable": "28800.00",
+   "igst": "5184.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "33984.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Orchid Solutions",
+   "gstin": "24XGZTC8056J6ZV",
+   "invoice_no": "TI-7017",
+   "date": "2026-05-10",
+   "taxable": "72300.00",
+   "igst": "13014.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "85314.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "VK-2989"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "KR-4728"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "35000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "104490.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "18198.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "86292",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29LYBQR7414Z1ZS
+Invoice No VF-7564   Date: 17.05.2026
+Bill to: Bhima Design Studio  GSTIN 27SFLAX8018S4ZI
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      18900.00
+IGST                3402.00
+Amount Payable       22,302.00
+
+Thank you for your business

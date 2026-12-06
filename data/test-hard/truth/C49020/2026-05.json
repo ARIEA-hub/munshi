@@ -1,0 +1,321 @@
+{
+ "client": "C49020",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT ARJUN 9216",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT MEERA 6300",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT PRIYA 6646",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "ATM WDL 854786 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "POS 49202678XXXX5098 TELEDOT RECHARGE",
+   "debit": "8810.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 9644750",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*QJ-5328*KESTREL ENTERPRISES",
+   "debit": "88264.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QJ-5328",
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "UPI-ANNAPURNA CATERERS DAILY-annapurna@ybl-387977718843-PAYMENT FROM PHONE",
+   "debit": "2180.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "IMPS CR DHRUVA & CO 997789",
+   "debit": "0.00",
+   "credit": "57171.00",
+   "account": "1300",
+   "ref": "020/26-27/152",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "POS 43176912XXXX8428 CITYCAB RIDES",
+   "debit": "3380.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "UPI/DR/460229502643/ANNAPURNA CATERERS DAILY/ybl",
+   "debit": "5630.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "NEFT DR-FALCON SOLUTIONS-XV-5037",
+   "debit": "40474.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XV-5037",
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "UPI/DR/478158981688/WORKSUITE SUBSCRIPTION/paytm",
+   "debit": "3110.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "UPI/DR/284647122856/BESCOM BILLPAY/ybl",
+   "debit": "3120.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "UPI/DR/997814610024/CITYPOWER ELECTRICITY/ybl",
+   "debit": "1600.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "GST CHALLAN CPIN 42042596470955",
+   "debit": "101664.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "UPI/DR/595987929216/SKYLINK BROADBAND/ybl",
+   "debit": "1990.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N8446809*BLUEFIN & CO",
+   "debit": "0.00",
+   "credit": "119180.00",
+   "account": "1300",
+   "ref": "020/26-27/153",
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "IMPS CR QUARTZ PVT LTD 789240",
+   "debit": "0.00",
+   "credit": "34751.00",
+   "account": "1300",
+   "ref": "020/26-27/155",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N4982749*DHRUVA & CO",
+   "debit": "0.00",
+   "credit": "200600.00",
+   "account": "1300",
+   "ref": "020/26-27/154",
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "NEFT CR-HDFC0006033-QUARTZ PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "41300.00",
+   "account": "1300",
+   "ref": "020/26-27/151",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Falcon Solutions",
+   "gstin": "29SJWSU9642A7ZM",
+   "invoice_no": "XV-5037",
+   "date": "2026-05-21",
+   "taxable": "34300.00",
+   "igst": "0.00",
+   "cgst": "3087.00",
+   "sgst": "3087.00",
+   "total": "40474.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Kestrel Enterprises",
+   "gstin": "29HBOZA4962F7ZL",
+   "invoice_no": "QJ-5328",
+   "date": "2026-05-07",
+   "taxable": "74800.00",
+   "igst": "0.00",
+   "cgst": "6732.00",
+   "sgst": "6732.00",
+   "total": "88264.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29PCQIB7388G6ZV",
+   "invoice_no": "ZC-7577",
+   "date": "2026-05-06",
+   "taxable": "10300.00",
+   "igst": "0.00",
+   "cgst": "257.50",
+   "sgst": "257.50",
+   "total": "10815.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29FNAJD2584Q9ZI",
+   "invoice_no": "DQ-4520",
+   "date": "2026-05-20",
+   "taxable": "46600.00",
+   "igst": "0.00",
+   "cgst": "4194.00",
+   "sgst": "4194.00",
+   "total": "54988.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "020/26-27/152"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "020/26-27/155"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "ZC-7577"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "84330.00",
+   "cgst": "5940.00",
+   "sgst": "5940.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "14013.00",
+   "sgst": "14013.00"
+  },
+  "cash_payable": {
+   "igst": "68184",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

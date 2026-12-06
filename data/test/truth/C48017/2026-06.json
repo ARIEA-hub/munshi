@@ -1,0 +1,321 @@
+{
+ "client": "C48017",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/104629742179/ANNAPURNA CATERERS DAILY/paytm",
+   "debit": "5330.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "UPI/DR/216957189259/FUEL STATION/paytm",
+   "debit": "8600.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 1554936",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ATM WDL 403064 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "NEFT DR-ORCHID PVT LTD-DU-4976",
+   "debit": "76228.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DU-4976",
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "NEFT CR-ICIC0002005-RIVERSIDE ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "61950.00",
+   "account": "1300",
+   "ref": "017/26-27/153",
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "NEFT CR-ICIC0003464-HORIZON PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "202960.00",
+   "account": "1300",
+   "ref": "017/26-27/154",
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "NEFT CR-UTIB0009167-RIVERSIDE ENTERPRISES-INV 155",
+   "debit": "0.00",
+   "credit": "37170.00",
+   "account": "1300",
+   "ref": "017/26-27/155",
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "NEFT DR-ORCHID PVT LTD-ADV",
+   "debit": "6300.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/153921093166/MSEDCL BILL PAY/ybl",
+   "debit": "5450.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "GST CHALLAN CPIN 43374449221278",
+   "debit": "28386.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/299149523644/CLOUDNEST HOSTING/okaxis",
+   "debit": "4170.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "UPI/DR/266912157104/TELEDOT RECHARGE/paytm",
+   "debit": "7850.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "UPI/DR/296744405519/LIFESTYLE HOME DECOR PERSONAL/okhdfc",
+   "debit": "42500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT DR-ORCHID PVT LTD-AM-5494",
+   "debit": "97586.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AM-5494",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "UPI/DR/599776977518/BESCOM BILLPAY/ybl",
+   "debit": "440.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT DR-ORCHID PVT LTD-ON-5427",
+   "debit": "47790.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ON-5427",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1352.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "NEFT CR-ICIC0003048-KESTREL & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "37170.00",
+   "account": "1300",
+   "ref": "017/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 2776",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 9887",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 1888",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Orchid Pvt Ltd",
+   "gstin": "07QVEIW8891J5ZG",
+   "invoice_no": "AM-5494",
+   "date": "2026-06-18",
+   "taxable": "82700.00",
+   "igst": "14886.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "97586.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Orchid Pvt Ltd",
+   "gstin": "07QVEIW8891J5ZG",
+   "invoice_no": "ON-5427",
+   "date": "2026-06-03",
+   "taxable": "40500.00",
+   "igst": "7290.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "47790.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Orchid Pvt Ltd",
+   "gstin": "07QVEIW8891J5ZG",
+   "invoice_no": "DU-4976",
+   "date": "2026-06-02",
+   "taxable": "64600.00",
+   "igst": "11628.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "76228.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "AM-5494"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "DU-4976"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "6300.00",
+   "vendor": "Orchid Pvt Ltd"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "42500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "20790.00",
+   "cgst": "15480.00",
+   "sgst": "15480.00"
+  },
+  "itc": {
+   "igst": "7290.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "13500",
+   "cgst": "15480",
+   "sgst": "15480"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+TAX INVOICE
+TULIP LLP
+GST No: 33RERYB3774T5ZN
+Bill # KS-8419   Date: 19-May-26
+Bi1l to: Coromandel Digital Works  GSTIN 33OUEQU7563W1ZY
+
+Taxable value      Rs. 69,100.00
+CGST                6219.00
+SGST                6219.00
+Total       81,538.00
+
+Thank you for your business

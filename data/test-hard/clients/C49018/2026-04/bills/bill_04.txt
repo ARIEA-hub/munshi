@@ -1,0 +1,13 @@
+Tax Invoice
+MERIDIAN SOLUTIONS
+GST No: 29JWXSP6203J1Z0
+Inv No. ST-7995   Date: 17/04/2026
+Bill to : Malabar Boutique  GSTIN 29BAZHJ2161E4ZS
+
+Description: Goods as per challan (assorted items)
+Taxable value      28,100.00
+CGST                2529.00
+SGST                2529.00
+Grand T0tal       33,158.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+TAX INVOICE
+FALCON SOLUTIONS
+GST No: 07BLKEE4606E9ZU
+Tax Invoice No: YK-1100   Date: 21/06/2026
+Bill to: Deccan Fabrics  GSTIN 33RQUND0722Y8ZK
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 30,400.00
+IGST                5472.00
+Total       35872.00
+
+Thank you for your business

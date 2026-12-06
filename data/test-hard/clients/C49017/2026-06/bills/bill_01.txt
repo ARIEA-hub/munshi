@@ -1,0 +1,11 @@
+TAX INVOICE
+RIVERSIDE PVT LTD
+GSTIN/UIN: 24TXGOF5745P4ZI
+Tax Invoice No: OR-7925   Date: 09.06.2026
+Bill to: Pennar Hardware Traders  GSTIN 29PKBTJ5136G7ZG
+
+Taxable value      34,700.00
+IGST                6,246.00
+Grand Total       40,946.00
+
+Thank you for your business

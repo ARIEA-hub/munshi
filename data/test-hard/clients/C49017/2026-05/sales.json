@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "017/26-27/149",
+  "date": "2026-05-20",
+  "customer": "Tulip Enterprises",
+  "customer_gstin": "33AUTMK0982B5ZP",
+  "place_of_supply": "33",
+  "taxable": "110500.00",
+  "rate": "18",
+  "igst": "19890.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "130390.00"
+ },
+ {
+  "invoice_no": "017/26-27/150",
+  "date": "2026-05-07",
+  "customer": "Indus Enterprises",
+  "customer_gstin": "36CJHYD6072D1ZX",
+  "place_of_supply": "36",
+  "taxable": "93500.00",
+  "rate": "18",
+  "igst": "16830.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "110330.00"
+ },
+ {
+  "invoice_no": "017/26-27/151",
+  "date": "2026-05-10",
+  "customer": "Indus Enterprises",
+  "customer_gstin": "36CJHYD6072D1ZX",
+  "place_of_supply": "36",
+  "taxable": "50500.00",
+  "rate": "18",
+  "igst": "9090.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "59590.00"
+ },
+ {
+  "invoice_no": "017/26-27/152",
+  "date": "2026-05-11",
+  "customer": "Dhruva LLP",
+  "customer_gstin": "27MRBJQ8501D4ZW",
+  "place_of_supply": "27",
+  "taxable": "21000.00",
+  "rate": "18",
+  "igst": "3780.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "24780.00"
+ },
+ {
+  "invoice_no": "017/26-27/153",
+  "date": "2026-05-16",
+  "customer": "Tulip Enterprises",
+  "customer_gstin": "33AUTMK0982B5ZP",
+  "place_of_supply": "33",
+  "taxable": "53500.00",
+  "rate": "18",
+  "igst": "9630.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "63130.00"
+ },
+ {
+  "invoice_no": "017/26-27/154",
+  "date": "2026-05-14",
+  "customer": "Horizon Solutions",
+  "customer_gstin": "24ZBMEM9722R2ZQ",
+  "place_of_supply": "24",
+  "taxable": "139000.00",
+  "rate": "18",
+  "igst": "25020.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "164020.00"
+ }
+]

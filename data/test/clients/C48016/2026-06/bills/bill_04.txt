@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 29CHANP6498A4Z3
+Bill # LW-5982   Date: 07.06.2026
+Bill to: Godavari Creative Labs  GSTIN 29CIHCA5050R2ZK
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      9250.00
+CGST                Rs. 231.25
+SGST                231.25
+Amount Payable       9,712.50
+
+Thank you for your business

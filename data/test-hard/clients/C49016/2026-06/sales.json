@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "016/26-27/119",
+  "date": "2026-06-20",
+  "customer": "Garuda Pvt Ltd",
+  "customer_gstin": "33AIUOJ7667L7ZA",
+  "place_of_supply": "33",
+  "taxable": "91500.00",
+  "rate": "18",
+  "igst": "16470.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "107970.00"
+ },
+ {
+  "invoice_no": "016/26-27/120",
+  "date": "2026-06-17",
+  "customer": "Apex LLP",
+  "customer_gstin": "27LAQWY0019R9ZW",
+  "place_of_supply": "27",
+  "taxable": "132500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "11925.00",
+  "sgst": "11925.00",
+  "total": "156350.00"
+ },
+ {
+  "invoice_no": "016/26-27/121",
+  "date": "2026-06-11",
+  "customer": "Garuda Pvt Ltd",
+  "customer_gstin": "33AIUOJ7667L7ZA",
+  "place_of_supply": "33",
+  "taxable": "175500.00",
+  "rate": "18",
+  "igst": "31590.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "207090.00"
+ },
+ {
+  "invoice_no": "016/26-27/122",
+  "date": "2026-06-02",
+  "customer": "Lotus LLP",
+  "customer_gstin": "36UFHAA5693N7Z4",
+  "place_of_supply": "36",
+  "taxable": "171000.00",
+  "rate": "18",
+  "igst": "30780.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "201780.00"
+ },
+ {
+  "invoice_no": "016/26-27/123",
+  "date": "2026-06-07",
+  "customer": "Apex LLP",
+  "customer_gstin": "27LAQWY0019R9ZW",
+  "place_of_supply": "27",
+  "taxable": "155000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "13950.00",
+  "sgst": "13950.00",
+  "total": "182900.00"
+ },
+ {
+  "invoice_no": "016/26-27/124",
+  "date": "2026-06-01",
+  "customer": "Orchid Pvt Ltd",
+  "customer_gstin": "29BVACY3425T9Z4",
+  "place_of_supply": "29",
+  "taxable": "157000.00",
+  "rate": "18",
+  "igst": "28260.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "185260.00"
+ }
+]

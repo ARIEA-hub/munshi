@@ -1,0 +1,12 @@
+INVOICE
+ORCHID SOLUTIONS
+GSTIN : 24XGZTC8056J6ZV
+Bi1l # XA-7252   Date: 16.05.2026
+Bill to: Deccan Electricals  GSTIN 27AKMSA6612R2ZI
+
+Description: Goods as per challan (assorted items)
+Taxable value      28800.00
+IGST                Rs. 5,184.00
+Am0unt Payable       Rs. 33,984.00
+
+Thank you for your business

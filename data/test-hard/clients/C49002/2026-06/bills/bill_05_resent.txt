@@ -1,0 +1,13 @@
+INVOICE
+RIVERSIDE INDUSTRIES
+GSTIN: 33OHSNH9603D7ZY
+Invoice No FA-6093   Date: 15/06/2026
+Bill to: Shivalik Hardware Traders  GSTIN 33INPEX7208V3Z3
+
+Description : Goods as per challan (assorted items)
+Taxable value      35400.00
+CGST                3,186.00
+SGST                3186.00
+Grand Tota1       41,772.00
+
+Thank you for your business

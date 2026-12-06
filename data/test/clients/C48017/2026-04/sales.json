@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "017/26-27/140",
+  "date": "2026-04-07",
+  "customer": "Riverside Enterprises",
+  "customer_gstin": "33HTAEB3214E7ZY",
+  "place_of_supply": "33",
+  "taxable": "133000.00",
+  "rate": "18",
+  "igst": "23940.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "156940.00"
+ },
+ {
+  "invoice_no": "017/26-27/141",
+  "date": "2026-04-15",
+  "customer": "Orchid & Co",
+  "customer_gstin": "27LTSIQ8010G3ZD",
+  "place_of_supply": "27",
+  "taxable": "172000.00",
+  "rate": "18",
+  "igst": "30960.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "202960.00"
+ },
+ {
+  "invoice_no": "017/26-27/142",
+  "date": "2026-04-07",
+  "customer": "Horizon Pvt Ltd",
+  "customer_gstin": "29WAGIE6456N9ZQ",
+  "place_of_supply": "29",
+  "taxable": "134000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "12060.00",
+  "sgst": "12060.00",
+  "total": "158120.00"
+ },
+ {
+  "invoice_no": "017/26-27/143",
+  "date": "2026-04-09",
+  "customer": "Everest LLP",
+  "customer_gstin": "24RSEZA6413B6ZF",
+  "place_of_supply": "24",
+  "taxable": "120000.00",
+  "rate": "18",
+  "igst": "21600.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "141600.00"
+ },
+ {
+  "invoice_no": "017/26-27/144",
+  "date": "2026-04-09",
+  "customer": "Kestrel & Co",
+  "customer_gstin": "07RNDGP1200T8ZO",
+  "place_of_supply": "07",
+  "taxable": "102000.00",
+  "rate": "18",
+  "igst": "18360.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "120360.00"
+ },
+ {
+  "invoice_no": "017/26-27/145",
+  "date": "2026-04-14",
+  "customer": "Horizon Pvt Ltd",
+  "customer_gstin": "29WAGIE6456N9ZQ",
+  "place_of_supply": "29",
+  "taxable": "100000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "9000.00",
+  "sgst": "9000.00",
+  "total": "118000.00"
+ }
+]

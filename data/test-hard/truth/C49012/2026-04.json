@@ -1,0 +1,354 @@
+{
+ "client": "C49012",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "UPI/DR/322433564175/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "5950.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-04",
+   "narration": "UPI/DR/772107471850/GOA HOLIDAY RESORT/okhdfc",
+   "debit": "37500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 6192205",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N8286179*TULIP & CO",
+   "debit": "0.00",
+   "credit": "34650.00",
+   "account": "1300",
+   "ref": "012/26-27/145",
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "POS 47431237XXXX9700 METRO SMART CARD TOPUP",
+   "debit": "7070.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "POS 43430028XXXX3853 ZESTO FOODS",
+   "debit": "5880.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "NEFT CR-UTIB0009019-MERIDIAN PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "72450.00",
+   "account": "1300",
+   "ref": "012/26-27/148",
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*UG-4217*QUARTZ INDUSTRIES",
+   "debit": "105138.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UG-4217",
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "POS 49494080XXXX3819 URJA DISCOM PORTAL",
+   "debit": "6300.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "IMPS CR KESTREL LLP 331901",
+   "debit": "0.00",
+   "credit": "183676.50",
+   "account": "1300",
+   "ref": "012/26-27/144",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "UPI-WORKSUITE SUBSCRIPTION-worksuite@paytm-908665033131-PAYMENT FROM PHONE",
+   "debit": "6580.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*ADV*APEX INDUSTRIES",
+   "debit": "14000.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "IMPS CR TULIP & CO 129568",
+   "debit": "0.00",
+   "credit": "136657.50",
+   "account": "1300",
+   "ref": "012/26-27/146",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "NEFT CR-UTIB0003243-QUARTZ ENTERPRISES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "53025.00",
+   "account": "1300",
+   "ref": "012/26-27/147",
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-DE-8404",
+   "debit": "11760.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DE-8404",
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "ATM WDL 998282 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "POS 42583756XXXX2481 CLOUDNEST HOSTING",
+   "debit": "3620.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*NE-9775*QUARTZ INDUSTRIES",
+   "debit": "105728.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "NE-9775",
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 1667",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 1488",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 6142",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 4185",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/972917105856/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "7910.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Quartz Industries",
+   "gstin": "24SMBAZ5700J9Z3",
+   "invoice_no": "NE-9775",
+   "date": "2026-04-21",
+   "taxable": "89600.00",
+   "igst": "16128.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "105728.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Quartz Industries",
+   "gstin": "24SMBAZ5700J9Z3",
+   "invoice_no": "UG-4217",
+   "date": "2026-04-03",
+   "taxable": "89100.00",
+   "igst": "16038.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "105138.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Quartz Industries",
+   "gstin": "24XBOYQ1315G3Z0",
+   "invoice_no": "XP-2580",
+   "date": "2026-04-16",
+   "taxable": "31600.00",
+   "igst": "5688.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "37288.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33QLMDV8249W3ZT",
+   "invoice_no": "DE-8404",
+   "date": "2026-04-12",
+   "taxable": "11200.00",
+   "igst": "0.00",
+   "cgst": "280.00",
+   "sgst": "280.00",
+   "total": "11760.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "012/26-27/144"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "012/26-27/146"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "XP-2580"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "DE-8404"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "14000.00",
+   "vendor": "Apex Industries"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "37500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "23400.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "32166.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

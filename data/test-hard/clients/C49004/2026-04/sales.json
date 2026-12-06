@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "004/26-27/145",
+  "date": "2026-04-02",
+  "customer": "Falcon Solutions",
+  "customer_gstin": "24EIQIU8892S9ZP",
+  "place_of_supply": "24",
+  "taxable": "98000.00",
+  "rate": "18",
+  "igst": "17640.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "115640.00"
+ },
+ {
+  "invoice_no": "004/26-27/146",
+  "date": "2026-04-19",
+  "customer": "Falcon Solutions",
+  "customer_gstin": "24EIQIU8892S9ZP",
+  "place_of_supply": "24",
+  "taxable": "63500.00",
+  "rate": "18",
+  "igst": "11430.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "74930.00"
+ },
+ {
+  "invoice_no": "004/26-27/147",
+  "date": "2026-04-10",
+  "customer": "Kestrel & Co",
+  "customer_gstin": "07KRPQA8151L9ZW",
+  "place_of_supply": "07",
+  "taxable": "149500.00",
+  "rate": "18",
+  "igst": "26910.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "176410.00"
+ },
+ {
+  "invoice_no": "004/26-27/148",
+  "date": "2026-04-13",
+  "customer": "Kestrel & Co",
+  "customer_gstin": "07KRPQA8151L9ZW",
+  "place_of_supply": "07",
+  "taxable": "162500.00",
+  "rate": "18",
+  "igst": "29250.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "191750.00"
+ },
+ {
+  "invoice_no": "004/26-27/149",
+  "date": "2026-04-02",
+  "customer": "Falcon Solutions",
+  "customer_gstin": "24EIQIU8892S9ZP",
+  "place_of_supply": "24",
+  "taxable": "157500.00",
+  "rate": "18",
+  "igst": "28350.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "185850.00"
+ }
+]

@@ -1,0 +1,13 @@
+INVOICE
+RIVERSIDE SOLUTIONS
+GSTIN/UIN: 29MMRKQ4427X8ZA
+Bill # TW-2394   Date: 06.06.2026
+Bill to: Godavari Creative Labs  GSTIN 29CIHCA5050R2ZK
+
+Description: Professional services - design / development work
+Taxable value      Rs. 53,200.00
+CGST                4,788.00
+SGST                4788.00
+Amount Payable       Rs. 62,776.00
+
+Thank you for your business

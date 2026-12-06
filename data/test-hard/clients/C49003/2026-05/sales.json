@@ -1,0 +1,93 @@
+[
+ {
+  "invoice_no": "003/26-27/125",
+  "date": "2026-05-12",
+  "customer": "Pinnacle Solutions",
+  "customer_gstin": "33ZLTZF2679C9ZL",
+  "place_of_supply": "33",
+  "taxable": "35000.00",
+  "rate": "5",
+  "igst": "1750.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "36750.00"
+ },
+ {
+  "invoice_no": "003/26-27/126",
+  "date": "2026-05-02",
+  "customer": "Pinnacle Solutions",
+  "customer_gstin": "33ZLTZF2679C9ZL",
+  "place_of_supply": "33",
+  "taxable": "166000.00",
+  "rate": "5",
+  "igst": "8300.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "174300.00"
+ },
+ {
+  "invoice_no": "003/26-27/127",
+  "date": "2026-05-01",
+  "customer": "Bluefin Pvt Ltd",
+  "customer_gstin": "29IANIX5981W7ZU",
+  "place_of_supply": "29",
+  "taxable": "81500.00",
+  "rate": "5",
+  "igst": "4075.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "85575.00"
+ },
+ {
+  "invoice_no": "003/26-27/128",
+  "date": "2026-05-16",
+  "customer": "Everest Enterprises",
+  "customer_gstin": "36TCGPC9949I4ZL",
+  "place_of_supply": "36",
+  "taxable": "176500.00",
+  "rate": "5",
+  "igst": "8825.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "185325.00"
+ },
+ {
+  "invoice_no": "003/26-27/129",
+  "date": "2026-05-02",
+  "customer": "Pinnacle Solutions",
+  "customer_gstin": "33ZLTZF2679C9ZL",
+  "place_of_supply": "33",
+  "taxable": "111000.00",
+  "rate": "5",
+  "igst": "5550.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "116550.00"
+ },
+ {
+  "invoice_no": "003/26-27/130",
+  "date": "2026-05-12",
+  "customer": "Bluefin Pvt Ltd",
+  "customer_gstin": "29IANIX5981W7ZU",
+  "place_of_supply": "29",
+  "taxable": "48500.00",
+  "rate": "5",
+  "igst": "2425.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "50925.00"
+ },
+ {
+  "invoice_no": "003/26-27/131",
+  "date": "2026-05-12",
+  "customer": "Riverside & Co",
+  "customer_gstin": "33IOGBY7267B1ZB",
+  "place_of_supply": "33",
+  "taxable": "83000.00",
+  "rate": "5",
+  "igst": "4150.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "87150.00"
+ }
+]

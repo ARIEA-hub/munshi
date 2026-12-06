@@ -1,0 +1,13 @@
+INVOICE
+NOVA LLP
+GSTIN/UIN: 27ZSTPA6314H5ZV
+Inv No. YA-4835   Date: 16.04.2026
+Bill to: Ganga Hardware Traders  GSTIN 27DVTAF3000H2ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      10900.00
+CGST                981.00
+SGST                981.00
+Amount Payable       Rs. 12,862.00
+
+Thank you for your business

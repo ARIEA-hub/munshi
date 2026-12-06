@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN/UIN: 29XRBMD2627U5ZP
+Invoice No TS-4283   Date: 07-May-26
+Bill to: Konkan Steel Mart  GSTIN 29BFFST3699P1Z0
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      11,600.00
+CGST                290.00
+SGST                Rs. 290.00
+Grand Total       12180.00
+
+Thank you for your business

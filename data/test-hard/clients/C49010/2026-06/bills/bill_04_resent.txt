@@ -1,0 +1,13 @@
+TAX INVOICE
+TULIP LLP
+GSTIN: 33MSQMV4833O8Z0
+Bill # QL-4285   Date: 20/06/2026
+Bill to : Coromandel Digital Works  GSTIN 33OUEQU7563W1ZY
+
+Description: Professional services - design / development work
+Taxable value      Rs. 26,300.00
+CGST                2,367.00
+SGST                2367.00
+T0tal       31,034.00
+
+Thank y0u for your business

@@ -1,0 +1,12 @@
+INVOICE
+ORCHID PVT LTD
+GSTIN/UIN: 07QVEIW8891J5ZG
+Bill # AM-5494   Date: 18.06.2026
+Bill to: Vindhya Hardware Traders  GSTIN 29GMKEN1859A6ZA
+
+Description: Goods as per challan (assorted items)
+Taxable value      82,700.00
+IGST                14886.00
+Total       97,586.00
+
+Thank you for your business

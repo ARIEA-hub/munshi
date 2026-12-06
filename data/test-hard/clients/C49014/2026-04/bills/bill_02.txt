@@ -1,0 +1,12 @@
+TAX INVOICE
+LOTUS INDUSTRIES
+GSTIN: 07CUEYI2200K7Z0
+Invoice No FT-3288   Date: 07.04.2026
+Bi1l to: Deccan Electricals  GSTIN 27AKMSA6612R2ZI
+
+Descripti0n: Goods as per challan (assorted items)
+Taxable value      33600.00
+IGST                Rs. 6,048.00
+Amount Payable       Rs. 39,648.00
+
+Thank you for your business

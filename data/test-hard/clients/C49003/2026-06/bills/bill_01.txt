@@ -1,0 +1,13 @@
+INVOICE
+JASMINE SOLUTIONS
+GSTIN/UIN : 27KWZPW8492H4Z0
+Tax Invoice No : EW-5066   Date: 13-Jun-26
+Bill t0: Saraswati Boutique  GSTIN 27QSYNO1606K8ZM
+
+Description: Goods as per challan (assorted items)
+Taxable value      47,000.00
+CGST                4230.00
+SGST                Rs. 4,230.00
+Total       Rs. 55,460.00
+
+Thank y0u for your business

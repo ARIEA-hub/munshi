@@ -1,0 +1,12 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GST No: 29MQWDJ9545W4ZC
+Tax Invoice No: ZB-8902   Date: 06-Apr-26
+Bill to: Malabar Boutique  GSTIN 29BAZHJ2161E4ZS
+
+Taxable value      11,350.00
+CGST                283.75
+SGST                283.75
+Grand T0tal       Rs. 11,917.50
+
+Thank you for your business

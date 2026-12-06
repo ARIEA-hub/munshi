@@ -1,0 +1,24 @@
+{
+ "gstin": "33LBAQC7257F4ZN",
+ "period": "042026",
+ "b2b": [
+  {
+   "supplier_gstin": "33HCKLK3707B8ZY",
+   "invoice_no": "DX-2888",
+   "date": "2026-04-17",
+   "taxable": "43200.00",
+   "igst": "0.00",
+   "cgst": "3888.00",
+   "sgst": "3888.00"
+  },
+  {
+   "supplier_gstin": "33LEWNB5234T6ZI",
+   "invoice_no": "GZ-1503",
+   "date": "2026-04-10",
+   "taxable": "89400.00",
+   "igst": "0.00",
+   "cgst": "8046.00",
+   "sgst": "8046.00"
+  }
+ ]
+}

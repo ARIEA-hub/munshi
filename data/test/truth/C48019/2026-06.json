@@ -1,0 +1,346 @@
+{
+ "client": "C48019",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT ARJUN 1641",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "UPI/DR/545216385511/CITYPOWER ELECTRICITY/paytm",
+   "debit": "6820.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "ATM WDL 496033 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 6321506",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI/DR/173019408164/NETVISTA FIBRE/okaxis",
+   "debit": "6090.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "NEFT CR-ICIC0003506-PINNACLE LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "62540.00",
+   "account": "1300",
+   "ref": "019/26-27/147",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "IMPS CR PINNACLE LLP 542161",
+   "debit": "0.00",
+   "credit": "89042.80",
+   "account": "1300",
+   "ref": "019/26-27/145",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT CR-HDFC0008709-EVEREST & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "25960.00",
+   "account": "1300",
+   "ref": "019/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT DR-JASMINE SOLUTIONS-AT-6820",
+   "debit": "21358.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AT-6820",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI/DR/725627375232/OFFICE CANTEEN/okaxis",
+   "debit": "1360.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/752083695181/TASKGRID INC/ybl",
+   "debit": "3140.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "GST CHALLAN CPIN 83799927096819",
+   "debit": "56880.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-FO-1183",
+   "debit": "21122.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FO-1183",
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "NEFT DR-NOVA SOLUTIONS-CT-2441",
+   "debit": "30326.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "CT-2441",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "NEFT CR-SBIN0007303-EVEREST & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "183490.00",
+   "account": "1300",
+   "ref": "019/26-27/151",
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "UPI/DR/591180450974/URJA DISCOM PORTAL/ybl",
+   "debit": "4820.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI/DR/620887080654/SKYLINK BROADBAND/paytm",
+   "debit": "7210.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "UPI/DR/728835512833/PETROL PUMP/okaxis",
+   "debit": "4020.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2916.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "NEFT DR-NOVA SOLUTIONS-JT-9157",
+   "debit": "67614.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "JT-9157",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 6393",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Nova Solutions",
+   "gstin": "24MKMLO6992Y7ZA",
+   "invoice_no": "JT-9157",
+   "date": "2026-06-18",
+   "taxable": "57300.00",
+   "igst": "10314.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "67614.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Nova Solutions",
+   "gstin": "24MKMLO6992Y7ZA",
+   "invoice_no": "CT-2441",
+   "date": "2026-06-14",
+   "taxable": "25700.00",
+   "igst": "4626.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "30326.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Jasmine Solutions",
+   "gstin": "24VDOTG0164N6ZH",
+   "invoice_no": "AT-6820",
+   "date": "2026-06-01",
+   "taxable": "18100.00",
+   "igst": "3258.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "21358.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29NGOEZ8391S5Z0",
+   "invoice_no": "FO-1183",
+   "date": "2026-06-14",
+   "taxable": "17900.00",
+   "igst": "0.00",
+   "cgst": "1611.00",
+   "sgst": "1611.00",
+   "total": "21122.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Jasmine Solutions",
+   "gstin": "24VDOTG0164N6ZH",
+   "invoice_no": "AT-6820",
+   "date": "2026-06-01",
+   "taxable": "18100.00",
+   "igst": "3258.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "21358.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "019/26-27/145"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "JT-9157"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "CT-2441"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "CT-2441"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "AT-6820"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "FO-1183"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "AT-6820"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "70920.00",
+   "cgst": "17730.00",
+   "sgst": "17730.00"
+  },
+  "itc": {
+   "igst": "13572.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "57348",
+   "cgst": "17730",
+   "sgst": "17730"
+  }
+ }
+}

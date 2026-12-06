@@ -1,0 +1,13 @@
+INVOICE
+LOTUS LLP
+GSTIN: 33BSGYP8666Z8ZJ
+Tax Invoice No: MR-9980   Date: 08.05.2026
+Bill to: Malabar Electricals  GSTIN 33JQJPQ7528T3ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      32500.00
+CGST                Rs. 2,925.00
+SGST                2,925.00
+Grand Total       38,350.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29YGBFV5442H3ZY
+Invoice No PY-5213   Date: 04-Jun-26
+Bill to: Saraswati Boutique  GSTIN 29JXCQY8181Q1ZW
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 88,200.00
+CGST                7938.00
+SGST                Rs. 7,938.00
+Amount Payable       104076.00
+
+Thank you for your business

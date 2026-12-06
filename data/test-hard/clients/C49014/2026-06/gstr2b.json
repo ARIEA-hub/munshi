@@ -1,0 +1,15 @@
+{
+ "gstin": "27AKMSA6612R2ZI",
+ "period": "062026",
+ "b2b": [
+  {
+   "supplier_gstin": "27YNZKC1051F3ZM",
+   "invoice_no": "EX-9048",
+   "date": "2026-06-01",
+   "taxable": "8400.00",
+   "igst": "0.00",
+   "cgst": "210.00",
+   "sgst": "210.00"
+  }
+ ]
+}

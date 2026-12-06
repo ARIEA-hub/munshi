@@ -1,0 +1,13 @@
+INVOICE
+KESTREL ENTERPRISES
+GSTIN/UIN: 27LXFZL8733J8ZZ
+Tax Invoice No: UW-4149   Date: 06/06/2026
+Bill to: Bhima Design Studio  GSTIN 27SFLAX8018S4ZI
+
+Description: Professional services - design / development work
+Taxable value      Rs. 22,900.00
+CGST                2061.00
+SGST                2061.00
+Total       27022.00
+
+Thank you for your business

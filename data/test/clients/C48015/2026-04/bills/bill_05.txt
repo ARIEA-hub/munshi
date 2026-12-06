@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29YSOUV6617O7ZF
+Inv No. IZ-9612   Date: 04/04/2026
+Bill to: Deccan Fabrics  GSTIN 33RQUND0722Y8ZK
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      91,600.00
+IGST                16488.00
+Grand Total       108088.00
+
+Thank you for your business

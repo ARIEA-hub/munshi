@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "005/26-27/157",
+  "date": "2026-06-18",
+  "customer": "Nova Solutions",
+  "customer_gstin": "27TJNBH5551W6ZA",
+  "place_of_supply": "27",
+  "taxable": "102500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "9225.00",
+  "sgst": "9225.00",
+  "total": "120950.00"
+ },
+ {
+  "invoice_no": "005/26-27/158",
+  "date": "2026-06-04",
+  "customer": "Summit LLP",
+  "customer_gstin": "07GCKEO9304E7ZV",
+  "place_of_supply": "07",
+  "taxable": "126500.00",
+  "rate": "18",
+  "igst": "22770.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "149270.00"
+ },
+ {
+  "invoice_no": "005/26-27/159",
+  "date": "2026-06-06",
+  "customer": "Pinnacle & Co",
+  "customer_gstin": "29MIAPS8176V1ZK",
+  "place_of_supply": "29",
+  "taxable": "21500.00",
+  "rate": "18",
+  "igst": "3870.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "25370.00"
+ },
+ {
+  "invoice_no": "005/26-27/160",
+  "date": "2026-06-15",
+  "customer": "Everest & Co",
+  "customer_gstin": "24TPBOQ9188P9ZA",
+  "place_of_supply": "24",
+  "taxable": "95000.00",
+  "rate": "18",
+  "igst": "17100.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "112100.00"
+ },
+ {
+  "invoice_no": "005/26-27/161",
+  "date": "2026-06-13",
+  "customer": "Pinnacle & Co",
+  "customer_gstin": "29MIAPS8176V1ZK",
+  "place_of_supply": "29",
+  "taxable": "21500.00",
+  "rate": "18",
+  "igst": "3870.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "25370.00"
+ },
+ {
+  "invoice_no": "005/26-27/162",
+  "date": "2026-06-17",
+  "customer": "Nova Solutions",
+  "customer_gstin": "27TJNBH5551W6ZA",
+  "place_of_supply": "27",
+  "taxable": "138000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "12420.00",
+  "sgst": "12420.00",
+  "total": "162840.00"
+ }
+]

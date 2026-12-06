@@ -1,0 +1,325 @@
+{
+ "client": "C49006",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-01",
+   "narration": "UPI/DR/303092690576/CLOUDNEST HOSTING/okaxis",
+   "debit": "7800.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "POS 48069586XXXX4896 ZOOMLINE ISP",
+   "debit": "3600.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-03",
+   "narration": "POS 47004509XXXX8641 ZESTO FOODS",
+   "debit": "6780.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-03",
+   "narration": "UPI/DR/160046505674/LIFESTYLE HOME DECOR PERSONAL/okhdfc",
+   "debit": "58500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 6039254",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N3291761*FALCON LLP",
+   "debit": "0.00",
+   "credit": "185325.00",
+   "account": "1300",
+   "ref": "006/26-27/146",
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "UPI/DR/277453689641/SHAKTI POWER CO/paytm",
+   "debit": "4170.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "ATM WDL 742963 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "POS 49284753XXXX9733 AIRWAVE MOBILE POSTPAID",
+   "debit": "3510.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "UPI/DR/556231769741/ZESTO FOODS/okaxis",
+   "debit": "700.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "IMPS CR FALCON LLP 799134",
+   "debit": "0.00",
+   "credit": "89276.25",
+   "account": "1300",
+   "ref": "006/26-27/143",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT DR-FALCON ENTERPRISES-JB-4077",
+   "debit": "31034.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "JB-4077",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "NEFT DR-EVEREST SOLUTIONS-NT-5412",
+   "debit": "26786.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "NT-5412",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "POS 46588183XXXX6974 FUEL STATION",
+   "debit": "3610.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N2534260*FALCON LLP",
+   "debit": "0.00",
+   "credit": "164850.00",
+   "account": "1300",
+   "ref": "006/26-27/145",
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 7479",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 6859",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 9920",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 3579",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/210088737839/PETROL PUMP/ybl",
+   "debit": "4580.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/938912823217/ACCOUNTS SOFTWARE ANNUAL/okaxis",
+   "debit": "7380.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Falcon Enterprises",
+   "gstin": "27QPWJP3635B7ZC",
+   "invoice_no": "JB-4077",
+   "date": "2026-04-05",
+   "taxable": "26300.00",
+   "igst": "0.00",
+   "cgst": "2367.00",
+   "sgst": "2367.00",
+   "total": "31034.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Everest Solutions",
+   "gstin": "24NKHLG1090P2ZU",
+   "invoice_no": "NT-5412",
+   "date": "2026-04-19",
+   "taxable": "22700.00",
+   "igst": "4086.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "26786.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Falcon Enterprises",
+   "gstin": "27QPWJP3635B7ZC",
+   "invoice_no": "AS-7328",
+   "date": "2026-04-18",
+   "taxable": "61400.00",
+   "igst": "0.00",
+   "cgst": "5526.00",
+   "sgst": "5526.00",
+   "total": "72452.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04_resent.txt",
+   "vendor": "Everest Solutions",
+   "gstin": "24NKHLG1090P2ZU",
+   "invoice_no": "NT-5412",
+   "date": "2026-04-19",
+   "taxable": "22700.00",
+   "igst": "4086.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "26786.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "006/26-27/143"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "AS-7328"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "NT-5412"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "58500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "26875.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "4086.00",
+   "cgst": "2367.00",
+   "sgst": "2367.00"
+  },
+  "cash_payable": {
+   "igst": "18055",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

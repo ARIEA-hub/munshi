@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29FACJJ3327V1Z8
+Inv0ice No ZE-3537   Date: 22-May-26
+Bill t0 : Vindhya Digital Works  GSTIN 27CNSSC2641R5Z2
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 60,300.00
+IGST                10,854.00
+T0tal       Rs. 71,154.00
+
+Thank you for your business

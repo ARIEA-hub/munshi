@@ -1,0 +1,12 @@
+Tax Invoice
+BLUEFIN ENTERPRISES
+GST No: 07ZOCPM9409X3Z5
+Tax Invoice No: GF-8754   Date: 10/04/2026
+Bill to: Sahyadri Electricals  GSTIN 33WBMPA7330F7ZB
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 90,700.00
+IGST                16326.00
+Grand Total       107026.00
+
+Thank you for your business

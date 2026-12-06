@@ -1,0 +1,405 @@
+{
+ "client": "C49006",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT PRIYA 8998",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT RAHUL 2284",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6274532",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI/DR/137851713420/URJA DISCOM PORTAL/okaxis",
+   "debit": "4810.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "IMPS CR QUARTZ SOLUTIONS 484874",
+   "debit": "0.00",
+   "credit": "94153.50",
+   "account": "1300",
+   "ref": "006/26-27/156",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "NEFT CR-UTIB0008177-LOTUS SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "188475.00",
+   "account": "1300",
+   "ref": "006/26-27/158",
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI/DR/633722451588/SRI BALAJI FILLING STN/ybl",
+   "debit": "5640.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/725085553030/ZESTO FOODS/okaxis",
+   "debit": "4430.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "NEFT CR-HDFC0008711-LOTUS SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "163800.00",
+   "account": "1300",
+   "ref": "006/26-27/161",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI/DR/659811324806/NETVISTA FIBRE/ybl",
+   "debit": "5430.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "GST CHALLAN CPIN 67545554648013",
+   "debit": "5281.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI-TASKGRID INC-taskgrid@ybl-186207718591-PAYMENT FROM PHONE",
+   "debit": "7720.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "IMPS CR LOTUS SOLUTIONS 978115",
+   "debit": "0.00",
+   "credit": "148365.00",
+   "account": "1300",
+   "ref": "006/26-27/159",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-PK-8298",
+   "debit": "5512.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PK-8298",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT DR-ORCHID SOLUTIONS-EZ-4831",
+   "debit": "23010.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EZ-4831",
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "ATM WDL 746399 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*XT-7045*BLUEFIN PVT LTD",
+   "debit": "103604.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XT-7045",
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "POS 48124035XXXX9639 HIGHWAY TOLL TAG RECHARGE",
+   "debit": "7140.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*UN-4881*EVEREST SOLUTIONS",
+   "debit": "73396.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UN-4881",
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N7397202*QUARTZ SOLUTIONS",
+   "debit": "0.00",
+   "credit": "61425.00",
+   "account": "1300",
+   "ref": "006/26-27/157",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N1463059*PINNACLE LLP",
+   "debit": "0.00",
+   "credit": "164325.00",
+   "account": "1300",
+   "ref": "006/26-27/155",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N4042318*FALCON LLP",
+   "debit": "0.00",
+   "credit": "121275.00",
+   "account": "1300",
+   "ref": "006/26-27/160",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI CR DEEPAK@okbank 4306600835",
+   "debit": "0.00",
+   "credit": "64000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2075.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 6288",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 6055",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Bluefin Pvt Ltd",
+   "gstin": "24VBPVN4672Z3ZB",
+   "invoice_no": "XT-7045",
+   "date": "2026-06-11",
+   "taxable": "87800.00",
+   "igst": "15804.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "103604.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Everest Solutions",
+   "gstin": "24LYNFJ4108T7Z0",
+   "invoice_no": "UN-4881",
+   "date": "2026-06-10",
+   "taxable": "62200.00",
+   "igst": "11196.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "73396.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Orchid Solutions",
+   "gstin": "07VSJFS9790S7Z3",
+   "invoice_no": "EZ-4831",
+   "date": "2026-06-10",
+   "taxable": "19500.00",
+   "igst": "3510.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "23010.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Bluefin Pvt Ltd",
+   "gstin": "24VBPVN4672Z3ZB",
+   "invoice_no": "MV-2996",
+   "date": "2026-06-11",
+   "taxable": "81500.00",
+   "igst": "14670.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "96170.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27ZBEZV0824X5ZC",
+   "invoice_no": "PK-8298",
+   "date": "2026-06-14",
+   "taxable": "5250.00",
+   "igst": "0.00",
+   "cgst": "131.25",
+   "sgst": "131.25",
+   "total": "5512.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06_resent.txt",
+   "vendor": "Everest Solutions",
+   "gstin": "24LYNFJ4108T7Z0",
+   "invoice_no": "UN-4881",
+   "date": "2026-06-10",
+   "taxable": "62200.00",
+   "igst": "11196.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "73396.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "006/26-27/156"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "006/26-27/159"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "64000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "UN-4881"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "PK-8298"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "UN-4881"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "38225.00",
+   "cgst": "3750.00",
+   "sgst": "3750.00"
+  },
+  "itc": {
+   "igst": "33984.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "4241",
+   "cgst": "3750",
+   "sgst": "3750"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+TAX INVOICE
+SUMMIT SOLUTIONS
+GSTIN: 33PULIR0794I4Z3
+Invoice No CB-4951   Date: 13-Jun-26
+Bill to: Ganga Digital Works  GSTIN 33NWIRB4501E8ZM
+
+Taxable value      16200.00
+CGST                1458.00
+SGST                Rs. 1,458.00
+Amount Payable       19,116.00
+
+Thank you for your business

@@ -1,0 +1,93 @@
+[
+ {
+  "invoice_no": "019/26-27/157",
+  "date": "2026-06-10",
+  "customer": "Bluefin Pvt Ltd",
+  "customer_gstin": "24RABWW1432V7Z4",
+  "place_of_supply": "24",
+  "taxable": "82000.00",
+  "rate": "18",
+  "igst": "14760.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "96760.00"
+ },
+ {
+  "invoice_no": "019/26-27/158",
+  "date": "2026-06-18",
+  "customer": "Falcon LLP",
+  "customer_gstin": "36CAGRN2606U3ZW",
+  "place_of_supply": "36",
+  "taxable": "118500.00",
+  "rate": "18",
+  "igst": "21330.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "139830.00"
+ },
+ {
+  "invoice_no": "019/26-27/159",
+  "date": "2026-06-19",
+  "customer": "Bluefin Pvt Ltd",
+  "customer_gstin": "24RABWW1432V7Z4",
+  "place_of_supply": "24",
+  "taxable": "112000.00",
+  "rate": "18",
+  "igst": "20160.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "132160.00"
+ },
+ {
+  "invoice_no": "019/26-27/160",
+  "date": "2026-06-10",
+  "customer": "Nova & Co",
+  "customer_gstin": "07IXFJF2492K3ZD",
+  "place_of_supply": "07",
+  "taxable": "50000.00",
+  "rate": "18",
+  "igst": "9000.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "59000.00"
+ },
+ {
+  "invoice_no": "019/26-27/161",
+  "date": "2026-06-06",
+  "customer": "Nova & Co",
+  "customer_gstin": "07IXFJF2492K3ZD",
+  "place_of_supply": "07",
+  "taxable": "149000.00",
+  "rate": "18",
+  "igst": "26820.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "175820.00"
+ },
+ {
+  "invoice_no": "019/26-27/162",
+  "date": "2026-06-04",
+  "customer": "Bluefin Pvt Ltd",
+  "customer_gstin": "24RABWW1432V7Z4",
+  "place_of_supply": "24",
+  "taxable": "125000.00",
+  "rate": "18",
+  "igst": "22500.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "147500.00"
+ },
+ {
+  "invoice_no": "019/26-27/163",
+  "date": "2026-06-14",
+  "customer": "Summit LLP",
+  "customer_gstin": "29FJPZR2230N3ZU",
+  "place_of_supply": "29",
+  "taxable": "81500.00",
+  "rate": "18",
+  "igst": "14670.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "96170.00"
+ }
+]

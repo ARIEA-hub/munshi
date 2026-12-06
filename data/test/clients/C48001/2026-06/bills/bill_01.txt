@@ -1,0 +1,13 @@
+TAX INVOICE
+RIVERSIDE SOLUTIONS
+GSTIN/UIN: 33VUTVZ7622C3Z0
+Invoice No EO-4001   Date: 08/06/2026
+Bill to: Chambal Design Studio  GSTIN 33PGACN1272E1Z9
+
+Description: Professional services - design / development work
+Taxable value      14,400.00
+CGST                Rs. 1,296.00
+SGST                Rs. 1,296.00
+Amount Payable       Rs. 16,992.00
+
+Thank you for your business

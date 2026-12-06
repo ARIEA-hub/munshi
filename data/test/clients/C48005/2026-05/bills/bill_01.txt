@@ -1,0 +1,12 @@
+INVOICE
+TULIP LLP
+GSTIN/UIN: 24MTJVG0797Y8ZR
+Bill # QU-4338   Date: 15-May-26
+Bill to: Pennar Steel Mart  GSTIN 33SHZZV6367J3Z5
+
+Description: Goods as per challan (assorted items)
+Taxable value      80,400.00
+IGST                Rs. 14,472.00
+Total       94,872.00
+
+Thank you for your business

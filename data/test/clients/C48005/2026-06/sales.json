@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "005/26-27/158",
+  "date": "2026-06-20",
+  "customer": "Indus Industries",
+  "customer_gstin": "24FTSKC4743Z9ZI",
+  "place_of_supply": "24",
+  "taxable": "25000.00",
+  "rate": "18",
+  "igst": "4500.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "29500.00"
+ },
+ {
+  "invoice_no": "005/26-27/159",
+  "date": "2026-06-07",
+  "customer": "Bluefin Solutions",
+  "customer_gstin": "33ZQRPA8934F4ZZ",
+  "place_of_supply": "33",
+  "taxable": "46000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "4140.00",
+  "sgst": "4140.00",
+  "total": "54280.00"
+ },
+ {
+  "invoice_no": "005/26-27/160",
+  "date": "2026-06-17",
+  "customer": "Garuda Solutions",
+  "customer_gstin": "27DIVQH7235J7ZD",
+  "place_of_supply": "27",
+  "taxable": "173000.00",
+  "rate": "18",
+  "igst": "31140.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "204140.00"
+ },
+ {
+  "invoice_no": "005/26-27/161",
+  "date": "2026-06-08",
+  "customer": "Jasmine Enterprises",
+  "customer_gstin": "29WCQNC8866U9ZG",
+  "place_of_supply": "29",
+  "taxable": "110500.00",
+  "rate": "18",
+  "igst": "19890.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "130390.00"
+ },
+ {
+  "invoice_no": "005/26-27/162",
+  "date": "2026-06-06",
+  "customer": "Garuda Solutions",
+  "customer_gstin": "27DIVQH7235J7ZD",
+  "place_of_supply": "27",
+  "taxable": "131000.00",
+  "rate": "18",
+  "igst": "23580.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "154580.00"
+ }
+]

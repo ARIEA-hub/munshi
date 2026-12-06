@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29HJOJB6532W2ZB
+Bill # KZ-1293   Date: 07.05.2026
+Bill to: Chambal Boutique  GSTIN 27EXPKL4469R2ZF
+
+Description : Annual software licence - PixelForge Pro
+Taxab1e value      20200.00
+IGST                Rs. 3,636.00
+Grand T0tal       23,836.00
+
+Thank you for your business

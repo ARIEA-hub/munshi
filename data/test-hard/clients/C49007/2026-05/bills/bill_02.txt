@@ -1,0 +1,13 @@
+INVOICE
+BLUEFIN INDUSTRIES
+GSTIN : 33FFDUL6123P1Z0
+Invoice No KH-8086   Date: 06-May-26
+Bill to: Bhima Digital Works  GSTIN 33GZDQM5387M6ZI
+
+Descripti0n: Professional services - design / development work
+Taxable value      32,900.00
+CGST                Rs. 2,961.00
+SGST                2,961.00
+Total       38822.00
+
+Thank you for your business

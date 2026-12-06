@@ -1,0 +1,12 @@
+TAX INVOICE
+RIVERSIDE PVT LTD
+GSTIN: 07ZKSJL7968I8ZN
+Invoice No GN-5457   Date: 14/05/2026
+Bill to: Sahyadri Hardware Traders  GSTIN 33IEHNZ7833J1ZS
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 45,300.00
+IGST                8,154.00
+Amount Payable       53,454.00
+
+Thank you for your business

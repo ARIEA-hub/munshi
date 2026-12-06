@@ -1,0 +1,12 @@
+TAX INVOICE
+EVEREST LLP
+GSTIN/UIN: 24YDIXC2322Y5ZZ
+Inv No. CK-1113   Date: 01.06.2026
+Bill t0: Godavari Digital Works  GSTIN 27CKUBR4895S3Z6
+
+Descripti0n: Professional services - design / development work
+Taxab1e value      22200.00
+IGST                3996.00
+Total       Rs. 26,196.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN: 29YGBFV5442H3ZY
+Bill # TA-5799   Date: 13-May-26
+Bill to: Saraswati Boutique  GSTIN 29JXCQY8181Q1ZW
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      48,500.00
+CGST                4365.00
+SGST                4,365.00
+Total       57230.00
+
+Thank you for your business

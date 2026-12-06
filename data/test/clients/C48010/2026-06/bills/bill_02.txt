@@ -1,0 +1,13 @@
+TAX INVOICE
+PINNACLE PVT LTD
+GSTIN/UIN: 29RNJAM8503U4Z9
+Tax Invoice No: IB-7574   Date: 13-Jun-26
+Bill to: Nilgiri Digital Works  GSTIN 29BRNZQ2864C3ZS
+
+Description: Professional services - design / development work
+Taxable value      Rs. 25,500.00
+CGST                2295.00
+SGST                2,295.00
+Total       Rs. 30,090.00
+
+Thank you for your business

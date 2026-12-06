@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "013/26-27/112",
+  "date": "2026-05-10",
+  "customer": "Apex & Co",
+  "customer_gstin": "33GQMZV9917M6Z0",
+  "place_of_supply": "33",
+  "taxable": "43000.00",
+  "rate": "18",
+  "igst": "7740.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "50740.00"
+ },
+ {
+  "invoice_no": "013/26-27/113",
+  "date": "2026-05-08",
+  "customer": "Horizon Pvt Ltd",
+  "customer_gstin": "07ZAULM0307N3ZT",
+  "place_of_supply": "07",
+  "taxable": "175000.00",
+  "rate": "18",
+  "igst": "31500.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "206500.00"
+ },
+ {
+  "invoice_no": "013/26-27/114",
+  "date": "2026-05-13",
+  "customer": "Lotus Solutions",
+  "customer_gstin": "33XRKCY4317U3ZU",
+  "place_of_supply": "33",
+  "taxable": "47500.00",
+  "rate": "18",
+  "igst": "8550.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "56050.00"
+ },
+ {
+  "invoice_no": "013/26-27/115",
+  "date": "2026-05-07",
+  "customer": "Horizon Pvt Ltd",
+  "customer_gstin": "07ZAULM0307N3ZT",
+  "place_of_supply": "07",
+  "taxable": "60500.00",
+  "rate": "18",
+  "igst": "10890.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "71390.00"
+ },
+ {
+  "invoice_no": "013/26-27/116",
+  "date": "2026-05-17",
+  "customer": "Horizon Pvt Ltd",
+  "customer_gstin": "07ZAULM0307N3ZT",
+  "place_of_supply": "07",
+  "taxable": "65000.00",
+  "rate": "18",
+  "igst": "11700.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "76700.00"
+ },
+ {
+  "invoice_no": "013/26-27/117",
+  "date": "2026-05-01",
+  "customer": "Horizon Pvt Ltd",
+  "customer_gstin": "07ZAULM0307N3ZT",
+  "place_of_supply": "07",
+  "taxable": "53000.00",
+  "rate": "18",
+  "igst": "9540.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "62540.00"
+ }
+]

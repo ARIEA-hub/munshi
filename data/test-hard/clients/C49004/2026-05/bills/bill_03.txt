@@ -1,0 +1,12 @@
+Tax Invoice
+FALCON PVT LTD
+GSTIN/UIN : 07KNHHO4663M9ZE
+Inv N0. FC-4709   Date: 13.05.2026
+Bill to: Godavari Digital Works  GSTIN 27CKUBR4895S3Z6
+
+Descripti0n: Professional services - design / development work
+Taxable value      24600.00
+IGST                4428.00
+Total       29,028.00
+
+Thank you for your business

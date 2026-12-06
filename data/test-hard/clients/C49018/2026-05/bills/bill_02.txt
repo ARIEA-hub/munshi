@@ -1,0 +1,12 @@
+INVOICE
+PINNACLE & CO
+GST No: 24LEHJD2740U1Z8
+Bill # EL-9976   Date: 11/05/2026
+Bill to: Malabar Boutique  GSTIN 29BAZHJ2161E4ZS
+
+Description: Goods as per cha1lan (assorted items)
+Taxable value      53800.00
+IGST                9684.00
+Grand T0tal       63484.00
+
+Thank you for your business

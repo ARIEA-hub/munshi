@@ -1,0 +1,13 @@
+Tax Invoice
+LOTUS & CO
+GST No: 29UOMUQ0939L1ZD
+Bill # LM-2191   Date: 02.05.2026
+Bill to: Godavari Creative Labs  GSTIN 29CIHCA5050R2ZK
+
+Description: Professional services - design / development work
+Taxable value      55,800.00
+CGST                5,022.00
+SGST                5022.00
+Grand Total       65844.00
+
+Thank you for your business

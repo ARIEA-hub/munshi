@@ -1,0 +1,12 @@
+INVOICE
+NOVA & CO
+GST No: 24CRYKC7344E4ZS
+Inv No. FH-3032   Date: 03-Jun-26
+Bill to: Aravali Fabrics  GSTIN 29EJKOX2182B6ZR
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 72,000.00
+IGST                12,960.00
+Amount Payable       84960.00
+
+Thank you for your business

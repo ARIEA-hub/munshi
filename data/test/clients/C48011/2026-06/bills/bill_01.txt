@@ -1,0 +1,12 @@
+INVOICE
+RIVERSIDE ENTERPRISES
+GST No: 24YFBJM8133D8ZB
+Tax Invoice No: SS-2214   Date: 18-Jun-26
+Bill to: Ganga Hardware Traders  GSTIN 27DVTAF3000H2ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 93,000.00
+IGST                Rs. 16,740.00
+Amount Payable       109740.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+TAX INVOICE
+PINNACLE & CO
+GSTIN/UIN : 24ICVJU0131G8Z0
+Bill # CI-2335   Date: 19-May-26
+Bill to: Malabar Boutique  GSTIN 29BAZHJ2161E4ZS
+
+Description : Goods as per cha1lan (assorted items)
+Taxable value      Rs. 47,500.00
+IGST                8,550.00
+Grand Total       Rs. 56,050.00
+
+Thank you for your business

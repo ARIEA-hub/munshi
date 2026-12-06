@@ -1,0 +1,11 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN: 29YFHTJ5301N1ZC
+Invoice No JE-8799   Date: 19/06/2026
+Bill to: Nilgiri Digital Works  GSTIN 33MAHXE1665Y6Z4
+
+Taxab1e value      Rs. 15,400.00
+IGST                2772.00
+T0tal       18172.00
+
+Thank you for your business

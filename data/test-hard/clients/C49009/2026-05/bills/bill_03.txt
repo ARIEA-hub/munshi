@@ -1,0 +1,13 @@
+TAX INVOICE
+TULIP & CO
+GST No: 33PFVKO5419G1ZZ
+Bill # HL-9763   Date: 17-May-26
+Bill to: Kosi Ethnic Wear  GSTIN 33LBAQC7257F4ZN
+
+Descripti0n: Goods as per challan (assorted items)
+Taxable value      12,000.00
+CGST                Rs. 1,080.00
+SGST                Rs. 1,080.00
+Grand Total       14,160.00
+
+Thank you for your business

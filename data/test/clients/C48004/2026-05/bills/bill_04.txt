@@ -1,0 +1,13 @@
+TAX INVOICE
+HORIZON PVT LTD
+GSTIN: 27EJJQO6488C4ZK
+Tax Invoice No: HK-8299   Date: 02/05/2026
+Bill to: Tungabhadra Creative Labs  GSTIN 27DSZVQ9771H4Z1
+
+Description: Professional services - design / development work
+Taxable value      31600.00
+CGST                2844.00
+SGST                2844.00
+Total       37288.00
+
+Thank you for your business

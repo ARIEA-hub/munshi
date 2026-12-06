@@ -1,0 +1,12 @@
+Tax Invoice
+INDUS LLP
+GSTIN/UIN: 07DRFLN5285A1Z1
+Tax Invoice No: OL-8174   Date: 22/05/2026
+Bill to: Tapti Electricals  GSTIN 27QUWNQ6350G4ZK
+
+Description: Goods as per challan (assorted items)
+Taxable value      71900.00
+IGST                Rs. 12,942.00
+Amount Payable       84,842.00
+
+Thank you for your business

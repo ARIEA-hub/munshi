@@ -1,0 +1,13 @@
+Tax Inv0ice
+SUMMIT PVT LTD
+GST No: 29JGDDQ9403C9ZN
+Inv No. KL-6045   Date: 03-May-26
+Bill to : Tungabhadra Creative Labs  GSTIN 29PWSEP2562B3ZE
+
+Description: Professional services - design / development work
+Taxable value      84,300.00
+CGST                7587.00
+SGST                Rs. 7,587.00
+Grand T0tal       99474.00
+
+Thank you for your business

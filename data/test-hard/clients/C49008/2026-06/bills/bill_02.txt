@@ -1,0 +1,12 @@
+INVOICE
+APEX INDUSTRIES
+GST No: 07ZXKHS2727T3Z0
+Invoice No PC-9330   Date: 21-Jun-26
+Bill to: Sahyadri Hardware Traders  GSTIN 33IEHNZ7833J1ZS
+
+Descripti0n : Goods as per challan (assorted items)
+Taxable value      Rs. 18,600.00
+IGST                Rs. 3,348.00
+Grand Total       21,948.00
+
+Thank you for your business

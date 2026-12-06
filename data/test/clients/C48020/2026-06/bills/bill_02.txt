@@ -1,0 +1,12 @@
+Tax Invoice
+QUARTZ SOLUTIONS
+GST No: 07NNPGS2004I4ZZ
+Tax Invoice No: LE-8316   Date: 03/06/2026
+Bill to: Konkan Steel Mart  GSTIN 29BFFST3699P1Z0
+
+Description: Goods as per challan (assorted items)
+Taxable value      29700.00
+IGST                5346.00
+Grand Total       35046.00
+
+Thank you for your business

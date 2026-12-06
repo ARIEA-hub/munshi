@@ -1,0 +1,12 @@
+INVOICE
+NOVA SOLUTIONS
+GSTIN/UIN: 24MKMLO6992Y7ZA
+Inv No. FB-3910   Date: 12-Apr-26
+Bill to: Mahanadi Digital Works  GSTIN 29WFPZA1517P9ZP
+
+Description: Professional services - design / development work
+Taxable value      40400.00
+IGST                7272.00
+Total       Rs. 47,672.00
+
+Thank you for your business

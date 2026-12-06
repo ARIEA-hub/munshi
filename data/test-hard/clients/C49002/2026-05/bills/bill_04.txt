@@ -1,0 +1,13 @@
+TAX INVOICE
+JASMINE & CO
+GSTIN: 33CXVBQ6133D9ZT
+Tax Invoice No: XE-7223   Date: 03.05.2026
+Bill t0: Shivalik Hardware Traders  GSTIN 33INPEX7208V3Z3
+
+Description: Goods as per cha1lan (assorted items)
+Taxab1e value      85,200.00
+CGST                7,668.00
+SGST                7,668.00
+Grand Total       100,536.00
+
+Thank you for your business

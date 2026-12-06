@@ -1,0 +1,24 @@
+{
+ "gstin": "27VTULZ0237J3ZI",
+ "period": "062026",
+ "b2b": [
+  {
+   "supplier_gstin": "24IAUMI2151R3Z2",
+   "invoice_no": "ME-9185",
+   "date": "2026-06-16",
+   "taxable": "40900.00",
+   "igst": "7362.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  {
+   "supplier_gstin": "29YGRGZ1439C5ZN",
+   "invoice_no": "GK-8143",
+   "date": "2026-06-02",
+   "taxable": "93100.00",
+   "igst": "16758.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  }
+ ]
+}

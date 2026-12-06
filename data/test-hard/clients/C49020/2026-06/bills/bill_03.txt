@@ -1,0 +1,13 @@
+TAX INVOICE
+KESTREL ENTERPRISES
+GST No : 29HBOZA4962F7ZL
+Bill # OX-3760   Date : 11.06.2026
+Bill to : Mahanadi Hardware Traders  GSTIN 29SNBJG5065A5Z4
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 54,200.00
+CGST                4878.00
+SGST                4878.00
+Grand Total       63956.00
+
+Thank you for your business

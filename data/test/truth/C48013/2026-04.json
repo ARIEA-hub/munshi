@@ -1,0 +1,336 @@
+{
+ "client": "C48013",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "UPI/DR/521834405443/SRI BALAJI FILLING STN/paytm",
+   "debit": "1130.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6666717",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "NEFT CR-SBIN0003194-LOTUS SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "102070.00",
+   "account": "1300",
+   "ref": "013/26-27/105",
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "UPI/DR/572446921050/URJA DISCOM PORTAL/ybl",
+   "debit": "7730.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "IMPS CR SUMMIT INDUSTRIES 993001",
+   "debit": "0.00",
+   "credit": "99828.00",
+   "account": "1300",
+   "ref": "013/26-27/111",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "UPI/DR/798683487328/ACCOUNTS SOFTWARE ANNUAL/okaxis",
+   "debit": "3610.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "NEFT DR-DHRUVA INDUSTRIES-ADV",
+   "debit": "17100.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "NEFT DR-ORCHID PVT LTD-QD-6817",
+   "debit": "84842.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QD-6817",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "UPI/DR/910070847511/FUEL STATION/paytm",
+   "debit": "3390.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "ATM WDL 404763 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "IMPS CR HORIZON PVT LTD 831739",
+   "debit": "0.00",
+   "credit": "48852.00",
+   "account": "1300",
+   "ref": "013/26-27/107",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "NEFT CR-UTIB0001228-LOTUS SOLUTIONS-INV 106",
+   "debit": "0.00",
+   "credit": "177590.00",
+   "account": "1300",
+   "ref": "013/26-27/106",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "NEFT CR-UTIB0006025-INDUS LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "149860.00",
+   "account": "1300",
+   "ref": "013/26-27/108",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-TS-3860",
+   "debit": "10657.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "TS-3860",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "NEFT DR-KESTREL & CO-DX-2377",
+   "debit": "13334.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DX-2377",
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI/DR/100919702690/OFFICE CANTEEN/okaxis",
+   "debit": "6080.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "UPI/DR/847224697060/CITYPOWER ELECTRICITY/ybl",
+   "debit": "3340.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "UPI/DR/180687058296/TELEDOT RECHARGE/okaxis",
+   "debit": "6640.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "UPI/DR/526012807191/SKYLINK BROADBAND/okaxis",
+   "debit": "6860.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 9316",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 1050",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI CR RAVI@okbank 8937348790",
+   "debit": "0.00",
+   "credit": "29000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/466446506664/ACCOUNTS SOFTWARE ANNUAL/okaxis",
+   "debit": "930.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Kestrel & Co",
+   "gstin": "24CBUSC9343X5Z6",
+   "invoice_no": "DX-2377",
+   "date": "2026-04-02",
+   "taxable": "11300.00",
+   "igst": "2034.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "13334.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Orchid Pvt Ltd",
+   "gstin": "24AMNFV2659A1ZI",
+   "invoice_no": "QD-6817",
+   "date": "2026-04-09",
+   "taxable": "71900.00",
+   "igst": "12942.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "84842.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29ZTNOU6398W1Z2",
+   "invoice_no": "TS-3860",
+   "date": "2026-04-05",
+   "taxable": "10150.00",
+   "igst": "0.00",
+   "cgst": "253.75",
+   "sgst": "253.75",
+   "total": "10657.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "013/26-27/107"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "013/26-27/111"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "29000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "QD-6817"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "TS-3860"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "17100.00",
+   "vendor": "Dhruva Industries"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "134010.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "14976.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "119034",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

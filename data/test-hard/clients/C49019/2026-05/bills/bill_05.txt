@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GST No: 33HLTDA3782C8ZK
+Inv No. LT-1141   Date: 10/05/2026
+Bill t0: Ganga Digital Works  GSTIN 33NWIRB4501E8ZM
+
+Description: Lunch catering for staff - 22 p1ates
+Taxable value      5,000.00
+CGST                125.00
+SGST                Rs. 125.00
+Grand Total       Rs. 5,250.00
+
+Thank y0u for your business

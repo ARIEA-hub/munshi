@@ -1,0 +1,12 @@
+Tax Invoice
+NOVA & CO
+GSTIN: 24CRYKC7344E4ZS
+Invoice No PD-6485   Date: 20-May-26
+Bill to: Aravali Fabrics  GSTIN 29EJKOX2182B6ZR
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 10,200.00
+IGST                Rs. 1,836.00
+Total       12036.00
+
+Thank you for your business

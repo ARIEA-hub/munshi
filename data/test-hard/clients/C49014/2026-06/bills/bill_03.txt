@@ -1,0 +1,12 @@
+TAX INVOICE
+LOTUS INDUSTRIES
+GST No: 07ZJTDK0235I2Z2
+Inv No. IP-7578   Date: 03-Jun-26
+Bill to : Deccan Electricals  GSTIN 27AKMSA6612R2ZI
+
+Description: Goods as per challan (assorted items)
+Taxable value      41700.00
+IGST                Rs. 7,506.00
+Grand T0tal       49206.00
+
+Thank you for your business

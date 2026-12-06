@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "001/26-27/119",
+  "date": "2026-04-05",
+  "customer": "Bluefin Pvt Ltd",
+  "customer_gstin": "29CJCBW5065C8ZL",
+  "place_of_supply": "29",
+  "taxable": "71000.00",
+  "rate": "18",
+  "igst": "12780.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "83780.00"
+ },
+ {
+  "invoice_no": "001/26-27/120",
+  "date": "2026-04-08",
+  "customer": "Garuda Industries",
+  "customer_gstin": "07UCVTC3365Q1Z3",
+  "place_of_supply": "07",
+  "taxable": "126500.00",
+  "rate": "18",
+  "igst": "22770.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "149270.00"
+ },
+ {
+  "invoice_no": "001/26-27/121",
+  "date": "2026-04-17",
+  "customer": "Meridian Solutions",
+  "customer_gstin": "07TPWWP6480R3ZJ",
+  "place_of_supply": "07",
+  "taxable": "111000.00",
+  "rate": "18",
+  "igst": "19980.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "130980.00"
+ },
+ {
+  "invoice_no": "001/26-27/122",
+  "date": "2026-04-16",
+  "customer": "Indus & Co",
+  "customer_gstin": "27SIRTR5273K5ZK",
+  "place_of_supply": "27",
+  "taxable": "37500.00",
+  "rate": "18",
+  "igst": "6750.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "44250.00"
+ }
+]

@@ -1,0 +1,12 @@
+Tax Invoice
+MERIDIAN PVT LTD
+GSTIN: 07GBLJF3756E3Z0
+Tax Invoice No: LC-8983   Date: 09-Apr-26
+Bill to: Sahyadri Electricals  GSTIN 33WBMPA7330F7ZB
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 32,400.00
+IGST                Rs. 5,832.00
+Amount Payable       38232.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 29FQJGN2768T5ZW
+Bill # SW-2447   Date: 02-Apr-26
+Bill to: Coromandel Fabrics  GSTIN 29PZTCP6195S1Z1
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 6,900.00
+CGST                172.50
+SGST                Rs. 172.50
+Amount Payable       Rs. 7,245.00
+
+Thank you for your business

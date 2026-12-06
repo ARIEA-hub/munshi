@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29KGKXZ3999W5ZJ
+Invoice No JP-7362   Date: 11/05/2026
+Bill to: Sahyadri Hardware Traders  GSTIN 33IEHNZ7833J1ZS
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      47,300.00
+IGST                8,514.00
+Grand Total       Rs. 55,814.00
+
+Thank you for your business

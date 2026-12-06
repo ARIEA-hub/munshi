@@ -1,0 +1,11 @@
+Tax Invoice
+ORCHID SOLUTIONS
+GSTIN: 24XGZTC8056J6ZV
+Tax Invoice No: TI-7017   Date: 10-May-26
+Bill to: Deccan Electricals  GSTIN 27AKMSA6612R2ZI
+
+Taxable value      72,300.00
+IGST                13,014.00
+Am0unt Payable       85,314.00
+
+Thank you for your business

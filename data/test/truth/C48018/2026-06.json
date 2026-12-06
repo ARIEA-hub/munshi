@@ -1,0 +1,328 @@
+{
+ "client": "C48018",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT SANA 5228",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 5987594",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "NEFT CR-HDFC0005179-JASMINE LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "46725.00",
+   "account": "1300",
+   "ref": "018/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "UPI/DR/913135450563/URJA DISCOM PORTAL/paytm",
+   "debit": "1700.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "NEFT DR-BLUEFIN PVT LTD-ADV",
+   "debit": "22700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "NEFT CR-SBIN0002818-SUMMIT & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "89250.00",
+   "account": "1300",
+   "ref": "018/26-27/156",
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "NEFT DR-GARUDA ENTERPRISES-ME-9185",
+   "debit": "48262.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ME-9185",
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/183402339226/CITYCAB RIDES/paytm",
+   "debit": "8850.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT DR-BLUEFIN PVT LTD-BM-5103",
+   "debit": "36108.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BM-5103",
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "UPI/DR/514837064198/ACCOUNTS SOFTWARE ANNUAL/ybl",
+   "debit": "6460.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "GST CHALLAN CPIN 45355727856777",
+   "debit": "13816.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "IMPS CR SUMMIT & CO 216213",
+   "debit": "0.00",
+   "credit": "157605.00",
+   "account": "1300",
+   "ref": "018/26-27/154",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "UPI/DR/245142562103/ZESTO FOODS/ybl",
+   "debit": "8180.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI/DR/829861249438/NETVISTA FIBRE/ybl",
+   "debit": "4340.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "UPI/DR/118954337935/WORKSUITE SUBSCRIPTION/paytm",
+   "debit": "5030.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "UPI/DR/402005453262/URJA DISCOM PORTAL/paytm",
+   "debit": "3610.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT CR-HDFC0008827-SUMMIT & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "108675.00",
+   "account": "1300",
+   "ref": "018/26-27/157",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "UPI CR ANITA@okbank 3543904890",
+   "debit": "0.00",
+   "credit": "17000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-GK-8143",
+   "debit": "109858.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GK-8143",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "ATM WDL 555908 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1199.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 7375",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 7677",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI/DR/659984255629/SRI BALAJI FILLING STN/ybl",
+   "debit": "4520.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Garuda Enterprises",
+   "gstin": "24IAUMI2151R3Z2",
+   "invoice_no": "ME-9185",
+   "date": "2026-06-16",
+   "taxable": "40900.00",
+   "igst": "7362.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "48262.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Bluefin Pvt Ltd",
+   "gstin": "27OYERP1128V5Z3",
+   "invoice_no": "BM-5103",
+   "date": "2026-06-03",
+   "taxable": "30600.00",
+   "igst": "0.00",
+   "cgst": "2754.00",
+   "sgst": "2754.00",
+   "total": "36108.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29YGRGZ1439C5ZN",
+   "invoice_no": "GK-8143",
+   "date": "2026-06-02",
+   "taxable": "93100.00",
+   "igst": "16758.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "109858.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "018/26-27/154"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "17000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "BM-5103"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "22700.00",
+   "vendor": "Bluefin Pvt Ltd"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "36000.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "24120.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "11880",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

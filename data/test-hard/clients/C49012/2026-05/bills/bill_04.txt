@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN : 29NMXOM4281L9ZI
+Tax Invoice No : WX-1310   Date: 21-May-26
+Bill to: Aravali Ethnic Wear  GSTIN 33WRJST6128V9ZR
+
+Description: Annual software licence - PixelForge Pro
+Taxab1e value      19200.00
+IGST                3,456.00
+Tota1       Rs. 22,656.00
+
+Thank you for your business

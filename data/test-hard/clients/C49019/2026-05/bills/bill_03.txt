@@ -1,0 +1,12 @@
+Tax Invoice
+ORCHID & CO
+GSTIN/UIN: 33JWDCF8914V4ZA
+Inv No. ML-2024   Date: 21/05/2026
+Bill to: Ganga Digital Works  GSTIN 33NWIRB4501E8ZM
+
+Taxable value      42900.00
+CGST                3861.00
+SGST                3861.00
+Total       50622.00
+
+Thank you for your business

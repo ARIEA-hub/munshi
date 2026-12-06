@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "012/26-27/156",
+  "date": "2026-06-19",
+  "customer": "Nova LLP",
+  "customer_gstin": "29RRJFC0932M1ZR",
+  "place_of_supply": "29",
+  "taxable": "79500.00",
+  "rate": "5",
+  "igst": "3975.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "83475.00"
+ },
+ {
+  "invoice_no": "012/26-27/157",
+  "date": "2026-06-03",
+  "customer": "Kestrel LLP",
+  "customer_gstin": "36IHGAO0980A1Z8",
+  "place_of_supply": "36",
+  "taxable": "127000.00",
+  "rate": "5",
+  "igst": "6350.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "133350.00"
+ },
+ {
+  "invoice_no": "012/26-27/158",
+  "date": "2026-06-12",
+  "customer": "Nova LLP",
+  "customer_gstin": "29RRJFC0932M1ZR",
+  "place_of_supply": "29",
+  "taxable": "47000.00",
+  "rate": "5",
+  "igst": "2350.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "49350.00"
+ },
+ {
+  "invoice_no": "012/26-27/159",
+  "date": "2026-06-06",
+  "customer": "Tulip & Co",
+  "customer_gstin": "36IHMFF9186C8ZA",
+  "place_of_supply": "36",
+  "taxable": "54000.00",
+  "rate": "5",
+  "igst": "2700.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "56700.00"
+ },
+ {
+  "invoice_no": "012/26-27/160",
+  "date": "2026-06-12",
+  "customer": "Nova LLP",
+  "customer_gstin": "29RRJFC0932M1ZR",
+  "place_of_supply": "29",
+  "taxable": "89000.00",
+  "rate": "5",
+  "igst": "4450.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "93450.00"
+ }
+]

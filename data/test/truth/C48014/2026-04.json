@@ -1,0 +1,323 @@
+{
+ "client": "C48014",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MRS S IYER-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-03",
+   "narration": "UPI/DR/588662721572/PIXELFORGE PRO/paytm",
+   "debit": "6460.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 3912625",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "UPI/DR/357285072122/CHAI POINT KIOSK/okaxis",
+   "debit": "1120.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "NEFT CR-HDFC0003013-BLUEFIN PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "93220.00",
+   "account": "1300",
+   "ref": "014/26-27/113",
+   "trap": null
+  },
+  {
+   "date": "2026-04-07",
+   "narration": "UPI/DR/564567050449/NETVISTA FIBRE/paytm",
+   "debit": "3080.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "ATM WDL 728967 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "UPI/DR/985980971160/ZESTO FOODS/okaxis",
+   "debit": "7240.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "NEFT CR-ICIC0009337-BLUEFIN PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "137470.00",
+   "account": "1300",
+   "ref": "014/26-27/116",
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "NEFT DR-BLUEFIN ENTERPRISES-GF-8754",
+   "debit": "107026.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GF-8754",
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "NEFT DR-MERIDIAN PVT LTD-ZL-9305",
+   "debit": "73750.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZL-9305",
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT CR-HDFC0003501-BLUEFIN PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "25960.00",
+   "account": "1300",
+   "ref": "014/26-27/115",
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT DR-MERIDIAN PVT LTD-LC-8983",
+   "debit": "38232.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LC-8983",
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT DR-PINNACLE LLP-ADV",
+   "debit": "27800.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "IMPS CR TULIP PVT LTD 225189",
+   "debit": "0.00",
+   "credit": "35577.00",
+   "account": "1300",
+   "ref": "014/26-27/114",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI/DR/180904117850/GOA HOLIDAY RESORT/okhdfc",
+   "debit": "53000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "UPI/DR/379468409278/URJA DISCOM PORTAL/ybl",
+   "debit": "4510.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "UPI/DR/902837098725/URJA DISCOM PORTAL/paytm",
+   "debit": "6610.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "UPI CR KIRAN@okbank 8772351840",
+   "debit": "0.00",
+   "credit": "32000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "NEFT CR-ICIC0005396-RIVERSIDE LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "94990.00",
+   "account": "1300",
+   "ref": "014/26-27/117",
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 4812",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 8959",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/353824697862/FUEL STATION/ybl",
+   "debit": "6210.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Meridian Pvt Ltd",
+   "gstin": "07GBLJF3756E3Z0",
+   "invoice_no": "LC-8983",
+   "date": "2026-04-09",
+   "taxable": "32400.00",
+   "igst": "5832.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "38232.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Bluefin Enterprises",
+   "gstin": "07ZOCPM9409X3Z5",
+   "invoice_no": "GF-8754",
+   "date": "2026-04-10",
+   "taxable": "90700.00",
+   "igst": "16326.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "107026.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Meridian Pvt Ltd",
+   "gstin": "07RKMPQ6788L7ZF",
+   "invoice_no": "ZL-9305",
+   "date": "2026-04-11",
+   "taxable": "62500.00",
+   "igst": "11250.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "73750.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "014/26-27/114"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "32000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "LC-8983"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "27800.00",
+   "vendor": "Pinnacle LLP"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "53000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "59670.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "27576.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "32094",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

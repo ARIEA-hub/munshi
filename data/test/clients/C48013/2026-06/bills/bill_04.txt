@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN: 29ZTNOU6398W1Z2
+Bill # WK-7910   Date: 19.06.2026
+Bill to: Krishna Digital Works  GSTIN 29NHFJJ5517L3ZX
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      7,650.00
+CGST                191.25
+SGST                Rs. 191.25
+Grand Total       Rs. 8,032.50
+
+Thank you for your business

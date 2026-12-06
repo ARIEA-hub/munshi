@@ -1,0 +1,13 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29HNKKU5984Q1ZL
+Invoice No TF-6291   Date: 12.05.2026
+Bill to: Vindhya Hardware Traders  GSTIN 29GMKEN1859A6ZA
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 57,800.00
+CGST                Rs. 5,202.00
+SGST                Rs. 5,202.00
+Grand Total       68204.00
+
+Thank you for your business

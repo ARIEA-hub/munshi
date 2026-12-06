@@ -1,0 +1,13 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29CRINC3298G6Z0
+Invoice No IP-1618   Date: 13.05.2026
+Bill to: Krishna Digital Works  GSTIN 29NHFJJ5517L3ZX
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      18800.00
+CGST                Rs. 1,692.00
+SGST                1,692.00
+Total       22,184.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29GKNGJ4799A5Z0
+Bill # FD-9747   Date: 18-Jun-26
+Bill to: Aravali Fabrics  GSTIN 29EJKOX2182B6ZR
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 69,300.00
+CGST                6,237.00
+SGST                6,237.00
+Amount Payable       Rs. 81,774.00
+
+Thank you for your business

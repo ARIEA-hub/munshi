@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "015/26-27/143",
+  "date": "2026-05-09",
+  "customer": "Summit LLP",
+  "customer_gstin": "29AOYDF1315Y7ZB",
+  "place_of_supply": "29",
+  "taxable": "38500.00",
+  "rate": "5",
+  "igst": "1925.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "40425.00"
+ },
+ {
+  "invoice_no": "015/26-27/144",
+  "date": "2026-05-13",
+  "customer": "Summit LLP",
+  "customer_gstin": "29AOYDF1315Y7ZB",
+  "place_of_supply": "29",
+  "taxable": "127500.00",
+  "rate": "5",
+  "igst": "6375.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "133875.00"
+ },
+ {
+  "invoice_no": "015/26-27/145",
+  "date": "2026-05-07",
+  "customer": "Riverside Solutions",
+  "customer_gstin": "29MCQNS1815S3Z9",
+  "place_of_supply": "29",
+  "taxable": "86000.00",
+  "rate": "5",
+  "igst": "4300.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "90300.00"
+ },
+ {
+  "invoice_no": "015/26-27/146",
+  "date": "2026-05-17",
+  "customer": "Riverside Solutions",
+  "customer_gstin": "29MCQNS1815S3Z9",
+  "place_of_supply": "29",
+  "taxable": "84000.00",
+  "rate": "5",
+  "igst": "4200.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "88200.00"
+ },
+ {
+  "invoice_no": "015/26-27/147",
+  "date": "2026-05-16",
+  "customer": "Meridian Solutions",
+  "customer_gstin": "36QJLKA6374E8ZW",
+  "place_of_supply": "36",
+  "taxable": "40000.00",
+  "rate": "5",
+  "igst": "2000.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "42000.00"
+ }
+]

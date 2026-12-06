@@ -1,0 +1,11 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29LOSKK8097D2Z5
+Bill # WC-3079   Date: 12/05/2026
+Bill to: Kosi Ethnic Wear  GSTIN 33LBAQC7257F4ZN
+
+Taxable value      70,800.00
+IGST                Rs. 12,744.00
+Grand T0tal       Rs. 83,544.00
+
+Thank you for your business

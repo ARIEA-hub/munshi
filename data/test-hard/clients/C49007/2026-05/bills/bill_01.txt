@@ -1,0 +1,11 @@
+Tax Invoice
+KESTREL PVT LTD
+GST No: 07WDTGA6388O7Z0
+Bill # GK-3147   Date: 04-May-26
+Bill to: Bhima Digital Works  GSTIN 33GZDQM5387M6ZI
+
+Taxable value      29,000.00
+IGST                5,220.00
+Total       34220.00
+
+Thank you for your business

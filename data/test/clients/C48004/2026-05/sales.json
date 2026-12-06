@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "004/26-27/112",
+  "date": "2026-05-09",
+  "customer": "Bluefin Enterprises",
+  "customer_gstin": "24HITWC4627J8ZB",
+  "place_of_supply": "24",
+  "taxable": "45500.00",
+  "rate": "18",
+  "igst": "8190.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "53690.00"
+ },
+ {
+  "invoice_no": "004/26-27/113",
+  "date": "2026-05-07",
+  "customer": "Quartz Industries",
+  "customer_gstin": "07WYAYW1146Z8Z3",
+  "place_of_supply": "07",
+  "taxable": "151500.00",
+  "rate": "18",
+  "igst": "27270.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "178770.00"
+ },
+ {
+  "invoice_no": "004/26-27/114",
+  "date": "2026-05-02",
+  "customer": "Nova & Co",
+  "customer_gstin": "33MHMAN1799X9ZB",
+  "place_of_supply": "33",
+  "taxable": "125000.00",
+  "rate": "18",
+  "igst": "22500.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "147500.00"
+ },
+ {
+  "invoice_no": "004/26-27/115",
+  "date": "2026-05-11",
+  "customer": "Nova & Co",
+  "customer_gstin": "33MHMAN1799X9ZB",
+  "place_of_supply": "33",
+  "taxable": "36000.00",
+  "rate": "18",
+  "igst": "6480.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "42480.00"
+ },
+ {
+  "invoice_no": "004/26-27/116",
+  "date": "2026-05-16",
+  "customer": "Orchid Solutions",
+  "customer_gstin": "29RLXRW6392U8ZB",
+  "place_of_supply": "29",
+  "taxable": "83000.00",
+  "rate": "18",
+  "igst": "14940.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "97940.00"
+ },
+ {
+  "invoice_no": "004/26-27/117",
+  "date": "2026-05-11",
+  "customer": "Nova & Co",
+  "customer_gstin": "33MHMAN1799X9ZB",
+  "place_of_supply": "33",
+  "taxable": "125000.00",
+  "rate": "18",
+  "igst": "22500.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "147500.00"
+ }
+]

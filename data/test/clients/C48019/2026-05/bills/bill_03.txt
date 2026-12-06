@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GST No: 29NWFAE1673S3ZB
+Inv No. AG-2459   Date: 13-May-26
+Bill to: Mahanadi Digital Works  GSTIN 29WFPZA1517P9ZP
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 4,450.00
+CGST                111.25
+SGST                Rs. 111.25
+Amount Payable       4,672.50
+
+Thank you for your business

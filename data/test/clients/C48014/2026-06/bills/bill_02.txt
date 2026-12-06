@@ -1,0 +1,12 @@
+TAX INVOICE
+PINNACLE LLP
+GSTIN/UIN: 24KMVSY1074M4ZN
+Invoice No DM-9971   Date: 07-Jun-26
+Bill to: Sahyadri Electricals  GSTIN 33WBMPA7330F7ZB
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 90,700.00
+IGST                16326.00
+Total       Rs. 107,026.00
+
+Thank you for your business

@@ -1,0 +1,410 @@
+{
+ "client": "C49003",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT RAHUL 4211",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "UPI/DR/930088798920/URJA DISCOM PORTAL/ybl",
+   "debit": "3140.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 8126654",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "UPI/DR/826201815990/CODEVAULT SEATS/paytm",
+   "debit": "4890.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "NEFT CR-SBIN0001246-RIVERSIDE & CO-INV 131",
+   "debit": "0.00",
+   "credit": "87150.00",
+   "account": "1300",
+   "ref": "003/26-27/131",
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N1207158*PINNACLE SOLUTIONS",
+   "debit": "0.00",
+   "credit": "116550.00",
+   "account": "1300",
+   "ref": "003/26-27/129",
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "UPI CR DEEPAK@okbank 9694550426",
+   "debit": "0.00",
+   "credit": "89000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N9391595*EVEREST ENTERPRISES",
+   "debit": "0.00",
+   "credit": "185325.00",
+   "account": "1300",
+   "ref": "003/26-27/128",
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "UPI/DR/655210375593/AIRWAVE MOBILE POSTPAID/okaxis",
+   "debit": "5040.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "NEFT CR-UTIB0003366-BLUEFIN PVT LTD-INV 130",
+   "debit": "0.00",
+   "credit": "50925.00",
+   "account": "1300",
+   "ref": "003/26-27/130",
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-MS-1042",
+   "debit": "6352.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "MS-1042",
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "IMPS CR BLUEFIN PVT LTD 366519",
+   "debit": "0.00",
+   "credit": "83863.50",
+   "account": "1300",
+   "ref": "003/26-27/127",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/576167616839/URJA DISCOM PORTAL/paytm",
+   "debit": "2000.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/753051503544/ST XAVIERS SCHOOL FEES/okhdfc",
+   "debit": "57000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*XN-4074*PINNACLE PVT LTD",
+   "debit": "66434.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XN-4074",
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*ADV*PINNACLE PVT LTD",
+   "debit": "10400.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "UPI/DR/845736170942/CITYCAB RIDES/paytm",
+   "debit": "8510.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "NEFT CR-UTIB0003861-PINNACLE SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "36750.00",
+   "account": "1300",
+   "ref": "003/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "UPI/DR/804478089788/ZESTO FOODS/ybl",
+   "debit": "5980.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "ATM WDL 951741 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "NEFT DR-JASMINE SOLUTIONS-FV-2989",
+   "debit": "69856.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FV-2989",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT SANA 7694",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT VIKRAM 1452",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*KL-2347*PINNACLE PVT LTD",
+   "debit": "38822.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "KL-2347",
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT MEERA 8631",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Pinnacle Pvt Ltd",
+   "gstin": "24PYZBT5533P8ZG",
+   "invoice_no": "XN-4074",
+   "date": "2026-05-11",
+   "taxable": "56300.00",
+   "igst": "10134.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "66434.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Pinnacle Pvt Ltd",
+   "gstin": "24PYZBT5533P8ZG",
+   "invoice_no": "KL-2347",
+   "date": "2026-05-17",
+   "taxable": "32900.00",
+   "igst": "5922.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "38822.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Jasmine Solutions",
+   "gstin": "27JZQPR1480J6ZC",
+   "invoice_no": "FV-2989",
+   "date": "2026-05-17",
+   "taxable": "59200.00",
+   "igst": "0.00",
+   "cgst": "5328.00",
+   "sgst": "5328.00",
+   "total": "69856.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Jasmine Solutions",
+   "gstin": "27JZQPR1480J6ZC",
+   "invoice_no": "OT-9542",
+   "date": "2026-05-06",
+   "taxable": "71800.00",
+   "igst": "0.00",
+   "cgst": "6462.00",
+   "sgst": "6462.00",
+   "total": "84724.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27UIIJX9503T2ZT",
+   "invoice_no": "MS-1042",
+   "date": "2026-05-22",
+   "taxable": "6050.00",
+   "igst": "0.00",
+   "cgst": "151.25",
+   "sgst": "151.25",
+   "total": "6352.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06_resent.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27UIIJX9503T2ZT",
+   "invoice_no": "MS-1042",
+   "date": "2026-05-22",
+   "taxable": "6050.00",
+   "igst": "0.00",
+   "cgst": "151.25",
+   "sgst": "151.25",
+   "total": "6352.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "003/26-27/127"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "89000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "FV-2989"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "MS-1042"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "MS-1042"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "10400.00",
+   "vendor": "Pinnacle Pvt Ltd"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "57000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "35075.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "16056.00",
+   "cgst": "6462.00",
+   "sgst": "6462.00"
+  },
+  "cash_payable": {
+   "igst": "6095",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

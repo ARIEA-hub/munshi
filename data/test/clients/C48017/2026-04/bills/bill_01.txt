@@ -1,0 +1,13 @@
+INVOICE
+RIVERSIDE ENTERPRISES
+GSTIN: 29LAGJX5935O9ZG
+Invoice No SL-2236   Date: 18-Apr-26
+Bill to: Vindhya Hardware Traders  GSTIN 29GMKEN1859A6ZA
+
+Description: Goods as per challan (assorted items)
+Taxable value      66900.00
+CGST                6,021.00
+SGST                6,021.00
+Grand Total       Rs. 78,942.00
+
+Thank you for your business

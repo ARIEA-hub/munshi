@@ -1,0 +1,176 @@
+[
+ {
+  "label": "Without learning",
+  "data": "data/test",
+  "learn": false,
+  "llm": false,
+  "client_months": 60,
+  "bank_lines": 1497,
+  "autonomy_rate": 0.8183032732130928,
+  "auto_accuracy": 1.0,
+  "false_auto_rate": 0.0,
+  "escalated_rate": 0.18169672678690715,
+  "suggestion_accuracy_on_escalated": 0.35661764705882354,
+  "trap_recall": 0.9964912280701754,
+  "trap_precision": 0.9964912280701754,
+  "traps": {
+   "BLOCKED_ITC": {
+    "found": 33,
+    "planted": 33
+   },
+   "DUPLICATE_BILL": {
+    "found": 16,
+    "planted": 16
+   },
+   "INVALID_GSTIN": {
+    "found": 32,
+    "planted": 32
+   },
+   "MISSING_BILL": {
+    "found": 29,
+    "planted": 29
+   },
+   "NOT_IN_GSTR2B": {
+    "found": 29,
+    "planted": 29
+   },
+   "PERSONAL_EXPENSE": {
+    "found": 26,
+    "planted": 26
+   },
+   "SHORT_PAYMENT": {
+    "found": 41,
+    "planted": 42
+   },
+   "TDS_NOT_DEDUCTED": {
+    "found": 45,
+    "planted": 45
+   },
+   "UNEXPLAINED_RECEIPT": {
+    "found": 33,
+    "planted": 33
+   }
+  },
+  "bill_field_accuracy": 1.0,
+  "itc_status_accuracy": 1.0,
+  "gst_exact_rate": 1.0,
+  "gst_exact_after_people": 1.0,
+  "gst_overstated_months": 0,
+  "gst_understated_months": 0,
+  "trap_recall_after_people": 0.9964912280701754,
+  "itc_status_after_people": 1.0,
+  "books_balanced_rate": 1.0,
+  "partner_checks_pass_rate": 1.0,
+  "signed_off_after_answers_rate": 1.0,
+  "questions_per_client_month": {
+   "Firm reviewer": 2.3666666666666667,
+   "Partner": 0.75,
+   "Client": 2.1666666666666665
+  },
+  "unknown_category_questions_by_month": {
+   "month 1": 2.95,
+   "month 2": 2.1,
+   "month 3": 2.05
+  },
+  "seconds_per_client_month": 0.09116666666666667,
+  "wall_seconds": 20.5,
+  "audit_chain_intact": true,
+  "llm_calls": 0,
+  "llm_tokens": [
+   0,
+   0
+  ],
+  "errors_sample": [
+   "C48018 2026-06 MISSED {'type': 'SHORT_PAYMENT', 'ref': '018/26-27/154'}",
+   "C48018 2026-06 FALSE ALARM SHORT_PAYMENT: Summit & Co paid 157605.00 against invoice 018/26-27/153 of 177450.00"
+  ],
+  "error_count": 2
+ },
+ {
+  "label": "Munshi (learns from answers)",
+  "data": "data/test",
+  "learn": true,
+  "llm": false,
+  "client_months": 60,
+  "bank_lines": 1497,
+  "autonomy_rate": 0.905811623246493,
+  "auto_accuracy": 1.0,
+  "false_auto_rate": 0.0,
+  "escalated_rate": 0.09418837675350701,
+  "suggestion_accuracy_on_escalated": 0.6879432624113475,
+  "trap_recall": 0.9964912280701754,
+  "trap_precision": 0.9964912280701754,
+  "traps": {
+   "BLOCKED_ITC": {
+    "found": 33,
+    "planted": 33
+   },
+   "DUPLICATE_BILL": {
+    "found": 16,
+    "planted": 16
+   },
+   "INVALID_GSTIN": {
+    "found": 32,
+    "planted": 32
+   },
+   "MISSING_BILL": {
+    "found": 29,
+    "planted": 29
+   },
+   "NOT_IN_GSTR2B": {
+    "found": 29,
+    "planted": 29
+   },
+   "PERSONAL_EXPENSE": {
+    "found": 26,
+    "planted": 26
+   },
+   "SHORT_PAYMENT": {
+    "found": 41,
+    "planted": 42
+   },
+   "TDS_NOT_DEDUCTED": {
+    "found": 45,
+    "planted": 45
+   },
+   "UNEXPLAINED_RECEIPT": {
+    "found": 33,
+    "planted": 33
+   }
+  },
+  "bill_field_accuracy": 1.0,
+  "itc_status_accuracy": 1.0,
+  "gst_exact_rate": 1.0,
+  "gst_exact_after_people": 1.0,
+  "gst_overstated_months": 0,
+  "gst_understated_months": 0,
+  "trap_recall_after_people": 0.9964912280701754,
+  "itc_status_after_people": 1.0,
+  "books_balanced_rate": 1.0,
+  "partner_checks_pass_rate": 1.0,
+  "signed_off_after_answers_rate": 1.0,
+  "questions_per_client_month": {
+   "Firm reviewer": 0.18333333333333332,
+   "Partner": 0.75,
+   "Client": 2.1666666666666665
+  },
+  "unknown_category_questions_by_month": {
+   "month 1": 0.25,
+   "month 2": 0.15,
+   "month 3": 0.15
+  },
+  "seconds_per_client_month": 0.011066666666666666,
+  "wall_seconds": 9.7,
+  "audit_chain_intact": true,
+  "llm_calls": 0,
+  "llm_tokens": [
+   0,
+   0
+  ],
+  "errors_sample": [
+   "C48018 2026-06 MISSED {'type': 'SHORT_PAYMENT', 'ref': '018/26-27/154'}",
+   "C48018 2026-06 FALSE ALARM SHORT_PAYMENT: Summit & Co paid 157605.00 against invoice 018/26-27/153 of 177450.00"
+  ],
+  "error_count": 2
+ }
+]

@@ -1,0 +1,12 @@
+TAX INVOICE
+APEX PVT LTD
+GST No: 07IRLPB3167T9Z0
+Bill # DS-7967   Date: 12-Jun-26
+Bill to: Konkan Steel Mart  GSTIN 29BFFST3699P1Z0
+
+Description: Goods as per challan (assorted items)
+Taxable value      31200.00
+IGST                5616.00
+Grand Total       36,816.00
+
+Thank you for your business

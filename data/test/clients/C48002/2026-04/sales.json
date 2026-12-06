@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "002/26-27/108",
+  "date": "2026-04-19",
+  "customer": "Tulip Solutions",
+  "customer_gstin": "36XBEAR1530S2ZE",
+  "place_of_supply": "36",
+  "taxable": "98000.00",
+  "rate": "18",
+  "igst": "17640.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "115640.00"
+ },
+ {
+  "invoice_no": "002/26-27/109",
+  "date": "2026-04-12",
+  "customer": "Crescent Pvt Ltd",
+  "customer_gstin": "24ZSHPM8662R7ZZ",
+  "place_of_supply": "24",
+  "taxable": "177500.00",
+  "rate": "18",
+  "igst": "31950.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "209450.00"
+ },
+ {
+  "invoice_no": "002/26-27/110",
+  "date": "2026-04-11",
+  "customer": "Tulip Solutions",
+  "customer_gstin": "36XBEAR1530S2ZE",
+  "place_of_supply": "36",
+  "taxable": "68500.00",
+  "rate": "18",
+  "igst": "12330.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "80830.00"
+ },
+ {
+  "invoice_no": "002/26-27/111",
+  "date": "2026-04-02",
+  "customer": "Apex & Co",
+  "customer_gstin": "07EYBIU8206S8ZP",
+  "place_of_supply": "07",
+  "taxable": "22500.00",
+  "rate": "18",
+  "igst": "4050.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "26550.00"
+ },
+ {
+  "invoice_no": "002/26-27/112",
+  "date": "2026-04-11",
+  "customer": "Tulip Solutions",
+  "customer_gstin": "36XBEAR1530S2ZE",
+  "place_of_supply": "36",
+  "taxable": "160500.00",
+  "rate": "18",
+  "igst": "28890.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "189390.00"
+ },
+ {
+  "invoice_no": "002/26-27/113",
+  "date": "2026-04-18",
+  "customer": "Tulip Solutions",
+  "customer_gstin": "36XBEAR1530S2ZE",
+  "place_of_supply": "36",
+  "taxable": "163000.00",
+  "rate": "18",
+  "igst": "29340.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "192340.00"
+ }
+]

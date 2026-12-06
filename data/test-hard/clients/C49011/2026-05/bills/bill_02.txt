@@ -1,0 +1,11 @@
+INVOICE
+SUMMIT ENTERPRISES
+GSTIN: 07JMXSS3080O8ZE
+Tax Invoice No: ZG-7007   Date: 21.05.2026
+Bill to: Krishna Steel Mart  GSTIN 33FHRYN6990Q3ZH
+
+Taxab1e value      Rs. 20,100.00
+IGST                3,618.00
+Grand Total       Rs. 23,718.00
+
+Thank you for your business

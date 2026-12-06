@@ -1,0 +1,346 @@
+{
+ "client": "C49002",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT PRIYA 6551",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/132352233410/FUEL STATION/okaxis",
+   "debit": "3890.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/540990806001/PETROL PUMP/paytm",
+   "debit": "7930.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 1245489",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI/DR/422707835777/CITYPOWER ELECTRICITY/ybl",
+   "debit": "7570.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N1008178*CRESCENT ENTERPRISES",
+   "debit": "0.00",
+   "credit": "164610.00",
+   "account": "1300",
+   "ref": "002/26-27/159",
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-EZ-5797",
+   "debit": "10132.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EZ-5797",
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "NEFT CR-SBIN0006405-CRESCENT ENTERPRISES-INV 156",
+   "debit": "0.00",
+   "credit": "90270.00",
+   "account": "1300",
+   "ref": "002/26-27/156",
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "ATM WDL 834562 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N6269296*EVEREST INDUSTRIES",
+   "debit": "0.00",
+   "credit": "113280.00",
+   "account": "1300",
+   "ref": "002/26-27/155",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/402783398196/BIRYANI HOUSE/ybl",
+   "debit": "4800.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT CR-SBIN0006176-SUMMIT INDUSTRIES-INV 161",
+   "debit": "0.00",
+   "credit": "52510.00",
+   "account": "1300",
+   "ref": "002/26-27/161",
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "GST CHALLAN CPIN 52499801282926",
+   "debit": "53838.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "UPI CR RAVI@okbank 6348860230",
+   "debit": "0.00",
+   "credit": "59000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-EK-6209",
+   "debit": "71272.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EK-6209",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI/DR/699672287639/AIRWAVE MOBILE POSTPAID/okaxis",
+   "debit": "520.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "NEFT DR-RIVERSIDE INDUSTRIES-FA-6093",
+   "debit": "41772.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FA-6093",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "POS 44765231XXXX3366 TASKGRID INC",
+   "debit": "2010.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2766.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 9494",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 4354",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 4349",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Riverside Industries",
+   "gstin": "33OHSNH9603D7ZY",
+   "invoice_no": "FA-6093",
+   "date": "2026-06-15",
+   "taxable": "35400.00",
+   "igst": "0.00",
+   "cgst": "3186.00",
+   "sgst": "3186.00",
+   "total": "41772.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Falcon Pvt Ltd",
+   "gstin": "07JETCU3425M9Z0",
+   "invoice_no": "IN-9967",
+   "date": "2026-06-05",
+   "taxable": "42100.00",
+   "igst": "7578.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "49678.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33MFHPB8834K9ZT",
+   "invoice_no": "EZ-5797",
+   "date": "2026-06-08",
+   "taxable": "9650.00",
+   "igst": "0.00",
+   "cgst": "241.25",
+   "sgst": "241.25",
+   "total": "10132.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29TSKEZ8614R9Z8",
+   "invoice_no": "EK-6209",
+   "date": "2026-06-09",
+   "taxable": "60400.00",
+   "igst": "10872.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "71272.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Riverside Industries",
+   "gstin": "33OHSNH9603D7ZY",
+   "invoice_no": "FA-6093",
+   "date": "2026-06-15",
+   "taxable": "35400.00",
+   "igst": "0.00",
+   "cgst": "3186.00",
+   "sgst": "3186.00",
+   "total": "41772.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "59000.00"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "EZ-5797"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "FA-6093"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "76590.00",
+   "cgst": "25695.00",
+   "sgst": "25695.00"
+  },
+  "itc": {
+   "igst": "18450.00",
+   "cgst": "3186.00",
+   "sgst": "3186.00"
+  },
+  "cash_payable": {
+   "igst": "58140",
+   "cgst": "22509",
+   "sgst": "22509"
+  }
+ }
+}

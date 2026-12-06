@@ -1,0 +1,12 @@
+Tax Invoice
+NOVA INDUSTRIES
+GSTIN/UIN: 24ZKEBS8294W2ZW
+Bill # SG-9342   Date: 17.05.2026
+Bill to: Coromandel Fabrics  GSTIN 29PZTCP6195S1Z1
+
+Description: Goods as per challan (assorted items)
+Taxable value      66,900.00
+IGST                12042.00
+Total       78942.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+Tax Invoice
+ORCHID & CO
+GSTIN/UIN: 33JWDCF8914V4ZA
+Tax Invoice No : TX-6797   Date: 11.05.2026
+Bill to: Ganga Digital Works  GSTIN 33NWIRB4501E8ZM
+
+Taxab1e value      49,800.00
+CGST                Rs. 4,482.00
+SGST                Rs. 4,482.00
+Tota1       Rs. 58,764.00
+
+Thank you for your business

@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "014/26-27/128",
+  "date": "2026-04-08",
+  "customer": "Apex Pvt Ltd",
+  "customer_gstin": "27VYXEX1522O2ZF",
+  "place_of_supply": "27",
+  "taxable": "31000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "2790.00",
+  "sgst": "2790.00",
+  "total": "36580.00"
+ },
+ {
+  "invoice_no": "014/26-27/129",
+  "date": "2026-04-10",
+  "customer": "Summit LLP",
+  "customer_gstin": "27KDVUQ6477I9ZQ",
+  "place_of_supply": "27",
+  "taxable": "31500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "2835.00",
+  "sgst": "2835.00",
+  "total": "37170.00"
+ },
+ {
+  "invoice_no": "014/26-27/130",
+  "date": "2026-04-15",
+  "customer": "Riverside LLP",
+  "customer_gstin": "33NLGLY1467K6ZD",
+  "place_of_supply": "33",
+  "taxable": "64000.00",
+  "rate": "18",
+  "igst": "11520.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "75520.00"
+ },
+ {
+  "invoice_no": "014/26-27/131",
+  "date": "2026-04-19",
+  "customer": "Apex Pvt Ltd",
+  "customer_gstin": "27VYXEX1522O2ZF",
+  "place_of_supply": "27",
+  "taxable": "39500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "3555.00",
+  "sgst": "3555.00",
+  "total": "46610.00"
+ },
+ {
+  "invoice_no": "014/26-27/132",
+  "date": "2026-04-14",
+  "customer": "Quartz & Co",
+  "customer_gstin": "07YKZKZ4362P4Z9",
+  "place_of_supply": "07",
+  "taxable": "143500.00",
+  "rate": "18",
+  "igst": "25830.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "169330.00"
+ }
+]

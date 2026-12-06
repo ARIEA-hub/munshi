@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29QPFZR1030U5Z5
+Invoice No NI-7181   Date: 10-May-26
+Bill to: Tungabhadra Creative Labs  GSTIN 29PWSEP2562B3ZE
+
+Taxable value      Rs. 61,400.00
+CGST                5526.00
+SGST                5,526.00
+Grand T0tal       Rs. 72,452.00
+
+Thank y0u for your business

@@ -1,0 +1,13 @@
+INVOICE
+BLUEFIN INDUSTRIES
+GSTIN/UIN: 33MUXTR0555W9ZK
+Inv No. GO-4772   Date : 08-Jun-26
+Bi1l to: Bhima Digital Works  GSTIN 33GZDQM5387M6ZI
+
+Description: Professional services - design / development work
+Taxab1e value      Rs. 50,000.00
+CGST                Rs. 4,500.00
+SGST                4500.00
+Total       Rs. 59,000.00
+
+Thank you for your business

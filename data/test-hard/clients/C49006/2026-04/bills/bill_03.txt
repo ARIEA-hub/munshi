@@ -1,0 +1,12 @@
+INVOICE
+FALCON ENTERPRISES
+GST No : 27QPWJP3635B7ZC
+Bill # AS-7328   Date: 18.04.2026
+Bill to: Chambal Boutique  GSTIN 27EXPKL4469R2ZF
+
+Taxable value      61,400.00
+CGST                5,526.00
+SGST                Rs. 5,526.00
+Tota1       72,452.00
+
+Thank you for your business

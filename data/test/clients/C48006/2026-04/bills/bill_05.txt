@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GST No: 33SOEDM2244N9ZV
+Bill # HZ-6539   Date: 07/04/2026
+Bill to: Narmada Ethnic Wear  GSTIN 33QIEYC5644H7ZH
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      10,700.00
+CGST                Rs. 267.50
+SGST                267.50
+Grand Total       11,235.00
+
+Thank you for your business

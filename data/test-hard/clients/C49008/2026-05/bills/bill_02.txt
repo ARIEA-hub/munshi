@@ -1,0 +1,12 @@
+Tax Inv0ice
+LOTUS SOLUTIONS
+GSTIN: 07HYJKS7473L1ZM
+Invoice No WU-6459   Date : 12/05/2026
+Bill to: Sahyadri Hardware Traders  GSTIN 33IEHNZ7833J1ZS
+
+Description: Goods as per challan (assorted items)
+Taxab1e value      75100.00
+IGST                13518.00
+Total       88,618.00
+
+Thank you for your business

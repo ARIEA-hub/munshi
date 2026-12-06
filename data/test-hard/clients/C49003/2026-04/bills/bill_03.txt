@@ -1,0 +1,12 @@
+TAX INVOICE
+ORCHID & CO
+GSTIN/UIN: 27OPUOG4621B2Z0
+Tax Invoice No: HI-7879   Date: 18/04/2026
+Bill t0: Saraswati Boutique  GSTIN 27QSYNO1606K8ZM
+
+Taxab1e value      35500.00
+CGST                Rs. 3,195.00
+SGST                3195.00
+Amount Payable       Rs. 41,890.00
+
+Thank you for your business

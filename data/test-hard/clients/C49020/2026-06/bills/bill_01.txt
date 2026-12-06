@@ -1,0 +1,12 @@
+TAX INVOICE
+CRESCENT SOLUTIONS
+GSTIN: 29AFIQB8280W4Z8
+Bill # TU-6813   Date: 03.06.2026
+Bill t0: Mahanadi Hardware Traders  GSTIN 29SNBJG5065A5Z4
+
+Taxable value      14,700.00
+CGST                Rs. 1,323.00
+SGST                1,323.00
+Total       17,346.00
+
+Thank you for your business

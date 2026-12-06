@@ -1,0 +1,12 @@
+TAX INVOICE
+JASMINE INDUSTRIES
+GSTIN/UIN: 07EFPTT2267H1ZM
+Inv No. NE-3489   Date: 09.06.2026
+Bill to: Deccan Fabrics  GSTIN 33RQUND0722Y8ZK
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 62,800.00
+IGST                Rs. 11,304.00
+Grand Total       Rs. 74,104.00
+
+Thank you for your business

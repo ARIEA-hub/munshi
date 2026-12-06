@@ -1,0 +1,13 @@
+TAX INVOICE
+SUMMIT LLP
+GSTIN: 29UBWCU3317I7ZX
+Inv No. BL-5013   Date: 15/04/2026
+Bill t0: Mahanadi Hardware Traders  GSTIN 29SNBJG5065A5Z4
+
+Description: Goods as per challan (assorted items)
+Taxable value      33,400.00
+CGST                3,006.00
+SGST                3,006.00
+Grand Total       39412.00
+
+Thank you for your business

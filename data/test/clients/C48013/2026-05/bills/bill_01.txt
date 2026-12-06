@@ -1,0 +1,12 @@
+INVOICE
+ORCHID PVT LTD
+GSTIN/UIN: 24AMNFV2659A1ZI
+Tax Invoice No: CH-1418   Date: 13/05/2026
+Bill to: Krishna Digital Works  GSTIN 29NHFJJ5517L3ZX
+
+Description: Professional services - design / development work
+Taxable value      Rs. 64,900.00
+IGST                Rs. 11,682.00
+Amount Payable       Rs. 76,582.00
+
+Thank you for your business

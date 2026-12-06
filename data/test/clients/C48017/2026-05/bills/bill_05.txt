@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN: 29IEWXU8090A4Z0
+Inv No. ZN-5758   Date: 08-May-26
+Bill to: Vindhya Hardware Traders  GSTIN 29GMKEN1859A6ZA
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 6,300.00
+CGST                Rs. 157.50
+SGST                157.50
+Total       6,615.00
+
+Thank you for your business

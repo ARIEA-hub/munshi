@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GST No: 33OHAPS2462I4ZY
+Tax Invoice No: TE-6099   Date: 10.05.2026
+Bill to: Nilgiri Digital Works  GSTIN 33MAHXE1665Y6Z4
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      5750.00
+CGST                143.75
+SGST                Rs. 143.75
+Total       Rs. 6,037.50
+
+Thank you for your business

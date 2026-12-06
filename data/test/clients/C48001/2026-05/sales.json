@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "001/26-27/151",
+  "date": "2026-05-20",
+  "customer": "Kestrel LLP",
+  "customer_gstin": "29KPRVK6105N7ZG",
+  "place_of_supply": "29",
+  "taxable": "47500.00",
+  "rate": "18",
+  "igst": "8550.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "56050.00"
+ },
+ {
+  "invoice_no": "001/26-27/152",
+  "date": "2026-05-16",
+  "customer": "Riverside LLP",
+  "customer_gstin": "33IUASJ2562G7ZH",
+  "place_of_supply": "33",
+  "taxable": "28500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "2565.00",
+  "sgst": "2565.00",
+  "total": "33630.00"
+ },
+ {
+  "invoice_no": "001/26-27/153",
+  "date": "2026-05-15",
+  "customer": "Tulip Enterprises",
+  "customer_gstin": "27ZSVUM7694E6ZR",
+  "place_of_supply": "27",
+  "taxable": "176000.00",
+  "rate": "18",
+  "igst": "31680.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "207680.00"
+ },
+ {
+  "invoice_no": "001/26-27/154",
+  "date": "2026-05-16",
+  "customer": "Jasmine Solutions",
+  "customer_gstin": "33ALDJS4971Y2Z8",
+  "place_of_supply": "33",
+  "taxable": "50500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "4545.00",
+  "sgst": "4545.00",
+  "total": "59590.00"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "018/26-27/104",
+  "date": "2026-04-17",
+  "customer": "Garuda Enterprises",
+  "customer_gstin": "33LLINH3962H1ZY",
+  "place_of_supply": "33",
+  "taxable": "32500.00",
+  "rate": "5",
+  "igst": "1625.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "34125.00"
+ },
+ {
+  "invoice_no": "018/26-27/105",
+  "date": "2026-04-01",
+  "customer": "Lotus LLP",
+  "customer_gstin": "33OOBRU5259R3ZM",
+  "place_of_supply": "33",
+  "taxable": "115500.00",
+  "rate": "5",
+  "igst": "5775.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "121275.00"
+ },
+ {
+  "invoice_no": "018/26-27/106",
+  "date": "2026-04-09",
+  "customer": "Meridian Enterprises",
+  "customer_gstin": "36RSEFQ1394U6ZQ",
+  "place_of_supply": "36",
+  "taxable": "48000.00",
+  "rate": "5",
+  "igst": "2400.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "50400.00"
+ },
+ {
+  "invoice_no": "018/26-27/107",
+  "date": "2026-04-08",
+  "customer": "Meridian Enterprises",
+  "customer_gstin": "36RSEFQ1394U6ZQ",
+  "place_of_supply": "36",
+  "taxable": "173000.00",
+  "rate": "5",
+  "igst": "8650.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "181650.00"
+ },
+ {
+  "invoice_no": "018/26-27/108",
+  "date": "2026-04-12",
+  "customer": "Garuda Enterprises",
+  "customer_gstin": "33LLINH3962H1ZY",
+  "place_of_supply": "33",
+  "taxable": "29500.00",
+  "rate": "5",
+  "igst": "1475.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "30975.00"
+ }
+]
