@@ -1,0 +1,12 @@
+TAX INVOICE
+HORIZON SOLUTIONS
+GSTIN: 07GLMNJ1696V6ZR
+Bill # JV-9009   Date: 21.05.2026
+Bill to: Sutlej Digital Works  GSTIN 27UEMJW4271X3ZR
+
+Description: Professional services - design / development work
+Taxable value      58,800.00
+IGST                Rs. 10,584.00
+Total       Rs. 69,384.00
+
+Thank you for your business

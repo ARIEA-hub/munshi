@@ -1,0 +1,12 @@
+INVOICE
+DHRUVA SOLUTIONS
+GST No: 24CAKDS1141C3ZQ
+Invoice No ZD-8233   Date: 01.06.2026
+Bill to: Sutlej Design Studio  GSTIN 27TOBWH7828S8Z3
+
+Description: Professiona1 services - design / development work
+Taxable value      85,600.00
+IGST                Rs. 15,408.00
+Grand Total       101,008.00
+
+Thank you for your business

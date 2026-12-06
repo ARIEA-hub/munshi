@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 27LQJWS2357X2ZU
+Inv N0. GE-2497   Date: 04.05.2026
+Bill t0: Kaveri Boutique  GSTIN 27WEPHL8102X3Z8
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      4550.00
+CGST                113.75
+SGST                113.75
+Tota1       4,777.50
+
+Thank you for your business

@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "009/26-27/118",
+  "date": "2026-04-04",
+  "customer": "Orchid Industries",
+  "customer_gstin": "24NAZLV2991P7Z1",
+  "place_of_supply": "24",
+  "taxable": "100500.00",
+  "rate": "5",
+  "igst": "5025.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "105525.00"
+ },
+ {
+  "invoice_no": "009/26-27/119",
+  "date": "2026-04-13",
+  "customer": "Orchid Industries",
+  "customer_gstin": "24NAZLV2991P7Z1",
+  "place_of_supply": "24",
+  "taxable": "61500.00",
+  "rate": "5",
+  "igst": "3075.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "64575.00"
+ },
+ {
+  "invoice_no": "009/26-27/120",
+  "date": "2026-04-19",
+  "customer": "Garuda Enterprises",
+  "customer_gstin": "27TKLHR1407H9ZT",
+  "place_of_supply": "27",
+  "taxable": "133500.00",
+  "rate": "5",
+  "igst": "6675.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "140175.00"
+ },
+ {
+  "invoice_no": "009/26-27/121",
+  "date": "2026-04-13",
+  "customer": "Orchid Industries",
+  "customer_gstin": "24NAZLV2991P7Z1",
+  "place_of_supply": "24",
+  "taxable": "144000.00",
+  "rate": "5",
+  "igst": "7200.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "151200.00"
+ },
+ {
+  "invoice_no": "009/26-27/122",
+  "date": "2026-04-07",
+  "customer": "Dhruva Solutions",
+  "customer_gstin": "24YMVIT6768D6ZW",
+  "place_of_supply": "24",
+  "taxable": "66000.00",
+  "rate": "5",
+  "igst": "3300.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "69300.00"
+ },
+ {
+  "invoice_no": "009/26-27/123",
+  "date": "2026-04-02",
+  "customer": "Horizon Solutions",
+  "customer_gstin": "24AYHVV2479I7ZE",
+  "place_of_supply": "24",
+  "taxable": "146000.00",
+  "rate": "5",
+  "igst": "7300.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "153300.00"
+ }
+]

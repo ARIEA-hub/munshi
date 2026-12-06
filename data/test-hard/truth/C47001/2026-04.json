@@ -1,0 +1,320 @@
+{
+ "client": "C47001",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-04",
+   "narration": "UPI-PETROL PUMP-petrol@okaxis-633660407151-PAYMENT FROM PHONE",
+   "debit": "7040.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 2790379",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-YO-6201",
+   "debit": "12180.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YO-6201",
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "IMPS CR LOTUS & CO 769024",
+   "debit": "0.00",
+   "credit": "190570.00",
+   "account": "1300",
+   "ref": "001/26-27/136",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "UPI-SKYLINK BROADBAND-skylink@paytm-510726760911-PAYMENT FROM PHONE",
+   "debit": "7990.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "UPI/DR/536359821703/MSEDCL BILL PAY/okaxis",
+   "debit": "2690.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "UPI/DR/583079884547/DESIGNHUB ANNUAL/paytm",
+   "debit": "7210.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "NEFT CR-HDFC0002786-KESTREL SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "35400.00",
+   "account": "1300",
+   "ref": "001/26-27/138",
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "NEFT DR-LOTUS & CO-BM-5389",
+   "debit": "40120.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BM-5389",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "ATM WDL 211033 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "NEFT DR-LOTUS & CO-KR-6900",
+   "debit": "22538.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "KR-6900",
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "IMPS CR HORIZON LLP 426838",
+   "debit": "0.00",
+   "credit": "159182.00",
+   "account": "1300",
+   "ref": "001/26-27/139",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "UPI/DR/297752303994/CITYPOWER ELECTRICITY/paytm",
+   "debit": "4260.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "UPI-ZESTO FOODS-zesto@paytm-651072539565-PAYMENT FROM PHONE",
+   "debit": "7700.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "IMPS CR GARUDA LLP 447193",
+   "debit": "0.00",
+   "credit": "166468.50",
+   "account": "1300",
+   "ref": "001/26-27/135",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 7214",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 5310",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 9246",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 1377",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/444441960259/ACCOUNTS SOFTWARE ANNUAL/ybl",
+   "debit": "8060.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Lotus & Co",
+   "gstin": "07WUZKA9335N3ZE",
+   "invoice_no": "KR-6900",
+   "date": "2026-04-03",
+   "taxable": "19100.00",
+   "igst": "3438.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "22538.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Lotus & Co",
+   "gstin": "07WUZKA9335N3ZE",
+   "invoice_no": "BM-5389",
+   "date": "2026-04-07",
+   "taxable": "34000.00",
+   "igst": "6120.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "40120.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27FERKU0930M2ZY",
+   "invoice_no": "YO-6201",
+   "date": "2026-04-02",
+   "taxable": "11600.00",
+   "igst": "0.00",
+   "cgst": "290.00",
+   "sgst": "290.00",
+   "total": "12180.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29ACJBR4398E9ZL",
+   "invoice_no": "OQ-8174",
+   "date": "2026-04-09",
+   "taxable": "70800.00",
+   "igst": "12744.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "83544.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "001/26-27/135"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "001/26-27/136"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "001/26-27/139"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "BM-5389"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "YO-6201"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "68670.00",
+   "cgst": "29970.00",
+   "sgst": "29970.00"
+  },
+  "itc": {
+   "igst": "22302.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "46368",
+   "cgst": "29970",
+   "sgst": "29970"
+  }
+ }
+}

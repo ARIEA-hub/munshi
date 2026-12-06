@@ -1,0 +1,12 @@
+TAX INVOICE
+FALCON ENTERPRISES
+GSTIN : 07WHTIO1263L7ZE
+Tax Invoice No : VX-5976   Date: 20.06.2026
+Bill to: Yamuna Fabrics  GSTIN 33JVYKB8394S7Z7
+
+Description: Goods as per cha1lan (assorted items)
+Taxab1e value      90200.00
+IGST                Rs. 16,236.00
+Amount Payable       106,436.00
+
+Thank you for your business

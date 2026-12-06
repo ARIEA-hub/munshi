@@ -1,0 +1,13 @@
+INVOICE
+APEX LLP
+GSTIN/UIN: 33ROWMY6687Q5ZU
+Tax Invoice No: MU-3241   Date: 01.05.2026
+Bill to: Chambal Ethnic Wear  GSTIN 33XNXFV8488U5ZW
+
+Description: Goods as per challan (assorted items)
+Taxable value      85000.00
+CGST                7650.00
+SGST                Rs. 7,650.00
+Amount Payable       100300.00
+
+Thank you for your business

@@ -1,0 +1,389 @@
+{
+ "client": "C46020",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT ARJUN 2008",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT VIKRAM 7214",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 1815322",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI/DR/469983443207/TELEDOT RECHARGE/okaxis",
+   "debit": "8480.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "UPI/DR/964188064744/SKYLINK BROADBAND/ybl",
+   "debit": "3950.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "ATM WDL 172003 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "NEFT CR-ICIC0002243-APEX SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "71980.00",
+   "account": "1300",
+   "ref": "020/26-27/140",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-JL-6324",
+   "debit": "8610.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "JL-6324",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT DR-EVEREST LLP-DA-3003",
+   "debit": "31506.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DA-3003",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/249233721419/BESCOM BILLPAY/paytm",
+   "debit": "6490.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "UPI/DR/826358016485/OFFICE CANTEEN/paytm",
+   "debit": "1560.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "IMPS CR FALCON ENTERPRISES 764536",
+   "debit": "0.00",
+   "credit": "146862.80",
+   "account": "1300",
+   "ref": "020/26-27/138",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-AU-5683",
+   "debit": "81420.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AU-5683",
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "UPI/DR/196852868085/SRI BALAJI FILLING STN/ybl",
+   "debit": "5040.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "UPI/DR/595766113433/TANISHKA JEWELLERS/okhdfc",
+   "debit": "36000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "GST CHALLAN CPIN 29140689806838",
+   "debit": "82836.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "IMPS CR APEX SOLUTIONS 621895",
+   "debit": "0.00",
+   "credit": "30798.00",
+   "account": "1300",
+   "ref": "020/26-27/141",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "UPI/DR/308133704260/ACCOUNTS SOFTWARE ANNUAL/paytm",
+   "debit": "3190.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT CR-ICIC0008641-NOVA INDUSTRIES-INV 139",
+   "debit": "0.00",
+   "credit": "98530.00",
+   "account": "1300",
+   "ref": "020/26-27/139",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI/DR/337064024637/CLOUDNEST HOSTING/ybl",
+   "debit": "8730.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/119124571331/SRI BALAJI FILLING STN/okaxis",
+   "debit": "7960.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1140.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 1881",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 6995",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI/DR/262761641093/MSEDCL BILL PAY/paytm",
+   "debit": "7660.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Tulip Industries",
+   "gstin": "33XYHAV3248W1ZK",
+   "invoice_no": "BB-2454",
+   "date": "2026-06-10",
+   "taxable": "84600.00",
+   "igst": "0.00",
+   "cgst": "7614.00",
+   "sgst": "7614.00",
+   "total": "99828.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Everest LLP",
+   "gstin": "24NPTUA7690U6Z0",
+   "invoice_no": "DA-3003",
+   "date": "2026-06-17",
+   "taxable": "26700.00",
+   "igst": "4806.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "31506.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33ZXZUV7767W2ZG",
+   "invoice_no": "JL-6324",
+   "date": "2026-06-20",
+   "taxable": "8200.00",
+   "igst": "0.00",
+   "cgst": "205.00",
+   "sgst": "205.00",
+   "total": "8610.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29IHRWP9600G8Z1",
+   "invoice_no": "AU-5683",
+   "date": "2026-06-14",
+   "taxable": "69000.00",
+   "igst": "12420.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "81420.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29IHRWP9600G8Z1",
+   "invoice_no": "AU-5683",
+   "date": "2026-06-14",
+   "taxable": "69000.00",
+   "igst": "12420.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "81420.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "020/26-27/138"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "020/26-27/141"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "JL-6324"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "AU-5683"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "AU-5683"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "36000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "64890.00",
+   "cgst": "16065.00",
+   "sgst": "16065.00"
+  },
+  "itc": {
+   "igst": "4806.00",
+   "cgst": "7614.00",
+   "sgst": "7614.00"
+  },
+  "cash_payable": {
+   "igst": "60084",
+   "cgst": "8451",
+   "sgst": "8451"
+  }
+ }
+}

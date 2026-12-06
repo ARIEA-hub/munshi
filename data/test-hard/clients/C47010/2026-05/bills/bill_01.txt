@@ -1,0 +1,13 @@
+Tax Invoice
+NOVA LLP
+GSTIN/UIN : 27YZHCI3191C8ZF
+Tax Invoice No: MK-2793   Date: 02-May-26
+Bill to: Malabar Creative Labs  GSTIN 27QGIFS9021Z5Z4
+
+Description: Professional services - design / development work
+Taxable value      76,100.00
+CGST                6849.00
+SGST                6,849.00
+Amount Payab1e       Rs. 89,798.00
+
+Thank you for your business

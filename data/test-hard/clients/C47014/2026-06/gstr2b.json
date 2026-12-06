@@ -1,0 +1,24 @@
+{
+ "gstin": "27PLUEG0409H3Z9",
+ "period": "062026",
+ "b2b": [
+  {
+   "supplier_gstin": "24SIKLE5935G2Z1",
+   "invoice_no": "LT-5430",
+   "date": "2026-06-21",
+   "taxable": "84200.00",
+   "igst": "15156.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  {
+   "supplier_gstin": "27EYEYZ5528T9ZD",
+   "invoice_no": "DU-1950",
+   "date": "2026-06-15",
+   "taxable": "33200.00",
+   "igst": "0.00",
+   "cgst": "2988.00",
+   "sgst": "2988.00"
+  }
+ ]
+}

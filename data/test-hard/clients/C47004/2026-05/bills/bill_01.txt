@@ -1,0 +1,12 @@
+Tax Invoice
+INDUS PVT LTD
+GSTIN: 33TURCS3589U9Z5
+Tax Invoice No : NF-1839   Date: 21.05.2026
+Bill to: Chambal Digital Works  GSTIN 33MVKVM9563A6ZQ
+
+Taxab1e value      41900.00
+CGST                Rs. 3,771.00
+SGST                3,771.00
+Amount Payable       Rs. 49,442.00
+
+Thank you for your business

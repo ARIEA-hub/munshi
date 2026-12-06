@@ -1,0 +1,12 @@
+TAX INVOICE
+MERIDIAN ENTERPRISES
+GST No: 33MPBSW3961I8ZY
+Bill # HX-8235   Date: 16/04/2026
+Bill to: Chambal Digital Works  GSTIN 33MVKVM9563A6ZQ
+
+Taxable value      84700.00
+CGST                7623.00
+SGST                7,623.00
+Grand T0tal       99,946.00
+
+Thank you for your business

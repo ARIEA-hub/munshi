@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "013/26-27/140",
+  "date": "2026-06-16",
+  "customer": "Everest Pvt Ltd",
+  "customer_gstin": "07QZVCO3390L4ZP",
+  "place_of_supply": "07",
+  "taxable": "79000.00",
+  "rate": "18",
+  "igst": "14220.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "93220.00"
+ },
+ {
+  "invoice_no": "013/26-27/141",
+  "date": "2026-06-17",
+  "customer": "Tulip Enterprises",
+  "customer_gstin": "29QBGTG2420Y2ZB",
+  "place_of_supply": "29",
+  "taxable": "97500.00",
+  "rate": "18",
+  "igst": "17550.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "115050.00"
+ },
+ {
+  "invoice_no": "013/26-27/142",
+  "date": "2026-06-06",
+  "customer": "Quartz Pvt Ltd",
+  "customer_gstin": "36WLMNX5108L7ZS",
+  "place_of_supply": "36",
+  "taxable": "113500.00",
+  "rate": "18",
+  "igst": "20430.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "133930.00"
+ },
+ {
+  "invoice_no": "013/26-27/143",
+  "date": "2026-06-17",
+  "customer": "Quartz Pvt Ltd",
+  "customer_gstin": "36WLMNX5108L7ZS",
+  "place_of_supply": "36",
+  "taxable": "73500.00",
+  "rate": "18",
+  "igst": "13230.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "86730.00"
+ }
+]

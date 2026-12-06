@@ -1,0 +1,323 @@
+{
+ "client": "C47019",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT ARJUN 2146",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT MEERA 4475",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT VIKRAM 7948",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "UPI/DR/991320785673/METRO SMART CARD TOPUP/okaxis",
+   "debit": "4970.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 5683387",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N5770350*APEX SOLUTIONS",
+   "debit": "0.00",
+   "credit": "189390.00",
+   "account": "1300",
+   "ref": "019/26-27/115",
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "POS 46583160XXXX4011 ACCOUNTS SOFTWARE ANNUAL",
+   "debit": "4380.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "POS 46946317XXXX4239 SHAKTI POWER CO",
+   "debit": "1810.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "UPI/DR/335624253679/CHAI POINT KIOSK/okaxis",
+   "debit": "8450.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI CR DEEPAK@okbank 8278435327",
+   "debit": "0.00",
+   "credit": "38000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI/DR/791952493194/ZOOMLINE ISP/okaxis",
+   "debit": "6040.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "NEFT CR-UTIB0008753-TULIP & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "133340.00",
+   "account": "1300",
+   "ref": "019/26-27/116",
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "ATM WDL 271042 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "GST CHALLAN CPIN 26440833472796",
+   "debit": "90288.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "IMPS CR TULIP & CO 836691",
+   "debit": "0.00",
+   "credit": "50445.00",
+   "account": "1300",
+   "ref": "019/26-27/118",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "UPI-ZOOMLINE ISP-zoomline@paytm-354646279800-PAYMENT FROM PHONE",
+   "debit": "7150.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "UPI/DR/211726871500/MSEDCL BILL PAY/paytm",
+   "debit": "4100.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N7124428*NOVA LLP",
+   "debit": "0.00",
+   "credit": "169330.00",
+   "account": "1300",
+   "ref": "019/26-27/117",
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "NEFT DR-MERIDIAN SOLUTIONS-ADV",
+   "debit": "22400.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "POS 48205626XXXX9384 PIXELFORGE PRO",
+   "debit": "2810.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT CR-UTIB0002446-NOVA LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "120950.00",
+   "account": "1300",
+   "ref": "019/26-27/119",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT DR-RIVERSIDE ENTERPRISES-YW-3171",
+   "debit": "22774.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YW-3171",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2402.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 4443",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*OO-6137*MERIDIAN SOLUTIONS",
+   "debit": "63248.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "OO-6137",
+   "trap": "TDS_NOT_DEDUCTED"
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Riverside Enterprises",
+   "gstin": "07FWBNY2556J1Z2",
+   "invoice_no": "YW-3171",
+   "date": "2026-06-05",
+   "taxable": "19300.00",
+   "igst": "3474.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "22774.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Meridian Solutions",
+   "gstin": "07RVGLN3460L3ZZ",
+   "invoice_no": "OO-6137",
+   "date": "2026-06-07",
+   "taxable": "53600.00",
+   "igst": "9648.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "63248.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "019/26-27/118"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "38000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "YW-3171"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "OO-6137"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "22400.00",
+   "vendor": "Meridian Solutions"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "112950.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "13122.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "99828",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+TAX INVOICE
+JASMINE ENTERPRISES
+GSTIN/UIN: 29SMIWD3969I5ZM
+Invoice No RN-8897   Date: 04-Apr-26
+Bill to: Kaveri Digital Works  GSTIN 29AKLUB4901S6Z8
+
+Description: Professional services - design / development work
+Taxable value      61300.00
+CGST                Rs. 5,517.00
+SGST                Rs. 5,517.00
+Amount Payable       72,334.00
+
+Thank you for your business

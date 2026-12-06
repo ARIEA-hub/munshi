@@ -1,0 +1,12 @@
+Tax Inv0ice
+JASMINE LLP
+GSTIN/UIN: 07BNNAI3552T8ZU
+Invoice No EF-7365   Date: 07.06.2026
+Bill to: Saraswati Fabrics  GSTIN 27TBBDN4766Z7ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      23,200.00
+IGST                Rs. 4,176.00
+T0tal       Rs. 27,376.00
+
+Thank you for your business

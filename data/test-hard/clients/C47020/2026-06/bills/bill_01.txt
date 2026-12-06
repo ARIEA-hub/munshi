@@ -1,0 +1,12 @@
+INVOICE
+DHRUVA INDUSTRIES
+GSTIN: 07EOILY8825W4Z0
+Inv No. EQ-9688   Date : 17.06.2026
+Bill t0: Aravali Electricals  GSTIN 33AOZYC4202F4ZN
+
+Description: Goods as per challan (assorted items)
+Taxable value      59,400.00
+IGST                Rs. 10,692.00
+Amount Payable       70092.00
+
+Thank you for your business

@@ -1,0 +1,355 @@
+{
+ "client": "C47016",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "UPI-ANNAPURNA CATERERS DAILY-annapurna@paytm-470036630962-PAYMENT FROM PHONE",
+   "debit": "3530.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-03",
+   "narration": "UPI/DR/776298077117/BESCOM BILLPAY/ybl",
+   "debit": "3940.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 9009007",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-07",
+   "narration": "ATM WDL 962513 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "NEFT CR-UTIB0007573-BLUEFIN INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "122720.00",
+   "account": "1300",
+   "ref": "016/26-27/127",
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "UPI/DR/320288316930/MSEDCL BILL PAY/paytm",
+   "debit": "6580.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*RD-1792*HORIZON & CO",
+   "debit": "47908.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "RD-1792",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "UPI/DR/523120110072/ZESTO FOODS/paytm",
+   "debit": "4350.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "NEFT CR-ICIC0001907-BLUEFIN INDUSTRIES-PAYMENT",
+   "debit": "0.00",
+   "credit": "128620.00",
+   "account": "1300",
+   "ref": "016/26-27/129",
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-NE-3435",
+   "debit": "7560.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "NE-3435",
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N8969508*CRESCENT PVT LTD",
+   "debit": "0.00",
+   "credit": "89090.00",
+   "account": "1300",
+   "ref": "016/26-27/131",
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*ZS-2530*GARUDA ENTERPRISES",
+   "debit": "37170.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZS-2530",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "NEFT DR-QUARTZ ENTERPRISES-ND-1262",
+   "debit": "63838.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ND-1262",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "IMPS CR NOVA LLP 548209",
+   "debit": "0.00",
+   "credit": "141659.00",
+   "account": "1300",
+   "ref": "016/26-27/130",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "UPI/DR/137274801327/TASKGRID INC/ybl",
+   "debit": "7650.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "UPI-ZOOMLINE ISP-zoomline@ybl-812683716267-PAYMENT FROM PHONE",
+   "debit": "3890.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "UPI/DR/745209075971/METRO SMART CARD TOPUP/paytm",
+   "debit": "2560.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "UPI-CODEVAULT SEATS-codevault@ybl-562566814853-PAYMENT FROM PHONE",
+   "debit": "7240.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "NEFT CR-UTIB0002907-CRESCENT PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "194110.00",
+   "account": "1300",
+   "ref": "016/26-27/126",
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*DU-7608*HORIZON & CO",
+   "debit": "84606.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DU-7608",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 8806",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 2885",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Horizon & Co",
+   "gstin": "29VCDCK4947Q4ZW",
+   "invoice_no": "RD-1792",
+   "date": "2026-04-16",
+   "taxable": "40600.00",
+   "igst": "0.00",
+   "cgst": "3654.00",
+   "sgst": "3654.00",
+   "total": "47908.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Garuda Enterprises",
+   "gstin": "29JTYRX0408N1Z9",
+   "invoice_no": "ZS-2530",
+   "date": "2026-04-14",
+   "taxable": "31500.00",
+   "igst": "0.00",
+   "cgst": "2835.00",
+   "sgst": "2835.00",
+   "total": "37170.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Horizon & Co",
+   "gstin": "29VCDCK4947Q4ZW",
+   "invoice_no": "DU-7608",
+   "date": "2026-04-08",
+   "taxable": "71700.00",
+   "igst": "0.00",
+   "cgst": "6453.00",
+   "sgst": "6453.00",
+   "total": "84606.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Quartz Enterprises",
+   "gstin": "29SGHZC9130A1ZR",
+   "invoice_no": "ND-1262",
+   "date": "2026-04-16",
+   "taxable": "54100.00",
+   "igst": "0.00",
+   "cgst": "4869.00",
+   "sgst": "4869.00",
+   "total": "63838.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29UIVTW2230P1ZG",
+   "invoice_no": "NE-3435",
+   "date": "2026-04-09",
+   "taxable": "7200.00",
+   "igst": "0.00",
+   "cgst": "180.00",
+   "sgst": "180.00",
+   "total": "7560.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "016/26-27/130"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "RD-1792"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "ZS-2530"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "DU-7608"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "DU-7608"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "ND-1262"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "NE-3435"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "142110.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "11358.00",
+   "sgst": "11358.00"
+  },
+  "cash_payable": {
+   "igst": "119394",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

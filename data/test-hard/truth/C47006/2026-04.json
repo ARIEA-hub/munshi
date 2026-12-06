@@ -1,0 +1,320 @@
+{
+ "client": "C47006",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 5448820",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-07",
+   "narration": "UPI/DR/645945828384/METRO SMART CARD TOPUP/paytm",
+   "debit": "620.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*SO-4818*NOVA ENTERPRISES",
+   "debit": "32332.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "SO-4818",
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "NEFT CR-SBIN0002192-NOVA ENTERPRISES-INV 108",
+   "debit": "0.00",
+   "credit": "112875.00",
+   "account": "1300",
+   "ref": "006/26-27/108",
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "UPI/DR/374686669499/GOA HOLIDAY RESORT/okhdfc",
+   "debit": "46500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "IMPS CR JASMINE ENTERPRISE 887146",
+   "debit": "0.00",
+   "credit": "85407.00",
+   "account": "1300",
+   "ref": "006/26-27/110",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*BA-3935*PIXELFORGE SOFTWARE",
+   "debit": "17936.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BA-3935",
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "UPI/DR/183569347511/WORKSUITE SUBSCRIPTION/okaxis",
+   "debit": "8430.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "IMPS CR DHRUVA PVT LTD 598356",
+   "debit": "0.00",
+   "credit": "39616.50",
+   "account": "1300",
+   "ref": "006/26-27/109",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT CR-HDFC0001171-PINNACLE ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "160125.00",
+   "account": "1300",
+   "ref": "006/26-27/112",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "UPI-SHAKTI POWER CO-shakti@paytm-859116309693-PAYMENT FROM PHONE",
+   "debit": "3700.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI/DR/761971584435/ANNAPURNA CATERERS DAILY/ybl",
+   "debit": "2560.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*AX-2188*GARUDA & CO",
+   "debit": "56994.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AX-2188",
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "NEFT DR-NOVA ENTERPRISES-EM-6672",
+   "debit": "20650.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EM-6672",
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "UPI/DR/436192857214/NETVISTA FIBRE/paytm",
+   "debit": "5280.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "ATM WDL 998671 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 6128",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 5160",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Garuda & Co",
+   "gstin": "29TTBGM8408V8ZH",
+   "invoice_no": "AX-2188",
+   "date": "2026-04-12",
+   "taxable": "48300.00",
+   "igst": "0.00",
+   "cgst": "4347.00",
+   "sgst": "4347.00",
+   "total": "56994.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Nova Enterprises",
+   "gstin": "07HVSKZ7101F9Z0",
+   "invoice_no": "SO-4818",
+   "date": "2026-04-10",
+   "taxable": "27400.00",
+   "igst": "4932.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "32332.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Meridian Enterprises",
+   "gstin": "29QHHXD2267P6ZU",
+   "invoice_no": "AB-8815",
+   "date": "2026-04-01",
+   "taxable": "10000.00",
+   "igst": "0.00",
+   "cgst": "900.00",
+   "sgst": "900.00",
+   "total": "11800.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Nova Enterprises",
+   "gstin": "07HVSKZ7101F9Z0",
+   "invoice_no": "EM-6672",
+   "date": "2026-04-01",
+   "taxable": "17500.00",
+   "igst": "3150.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "20650.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29UYSII5106Z4Z0",
+   "invoice_no": "BA-3935",
+   "date": "2026-04-20",
+   "taxable": "15200.00",
+   "igst": "0.00",
+   "cgst": "1368.00",
+   "sgst": "1368.00",
+   "total": "17936.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "006/26-27/109"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "006/26-27/110"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "AX-2188"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "BA-3935"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "46500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "16625.00",
+   "cgst": "3925.00",
+   "sgst": "3925.00"
+  },
+  "itc": {
+   "igst": "8082.00",
+   "cgst": "900.00",
+   "sgst": "900.00"
+  },
+  "cash_payable": {
+   "igst": "8543",
+   "cgst": "3025",
+   "sgst": "3025"
+  }
+ }
+}

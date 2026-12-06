@@ -1,0 +1,310 @@
+{
+ "client": "C46019",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 4129571",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "UPI/DR/870214204601/CLOUDNEST HOSTING/paytm",
+   "debit": "7800.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "NEFT DR-DHRUVA PVT LTD-WA-1228",
+   "debit": "72452.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WA-1228",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "ATM WDL 983186 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "UPI/DR/117715646610/GOA HOLIDAY RESORT/okhdfc",
+   "debit": "17500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "UPI/DR/419905294310/OFFICE CANTEEN/okaxis",
+   "debit": "4890.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "NEFT DR-BLUEFIN INDUSTRIES-EV-5644",
+   "debit": "105964.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EV-5644",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "NEFT CR-SBIN0009607-NOVA PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "84960.00",
+   "account": "1300",
+   "ref": "019/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "NEFT DR-BLUEFIN INDUSTRIES-GA-5280",
+   "debit": "34102.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GA-5280",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "NEFT CR-UTIB0008235-NOVA PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "178180.00",
+   "account": "1300",
+   "ref": "019/26-27/153",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "UPI/DR/908986265990/CITYCAB RIDES/paytm",
+   "debit": "3850.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "NEFT CR-SBIN0007885-NOVA PVT LTD-INV 152",
+   "debit": "0.00",
+   "credit": "202370.00",
+   "account": "1300",
+   "ref": "019/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "UPI/DR/337872723588/AIRWAVE MOBILE POSTPAID/okaxis",
+   "debit": "1620.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "UPI/DR/197307207340/BESCOM BILLPAY/paytm",
+   "debit": "5770.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 1961",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 3605",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 9795",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 7391",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/390273752741/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "7030.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Dhruva Pvt Ltd",
+   "gstin": "07IQNVK1445J6ZY",
+   "invoice_no": "WA-1228",
+   "date": "2026-04-17",
+   "taxable": "61400.00",
+   "igst": "11052.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "72452.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Bluefin Industries",
+   "gstin": "07CBTDZ1058M5Z9",
+   "invoice_no": "GA-5280",
+   "date": "2026-04-01",
+   "taxable": "28900.00",
+   "igst": "5202.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "34102.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Bluefin Industries",
+   "gstin": "07CBTDZ1058M5Z9",
+   "invoice_no": "EV-5644",
+   "date": "2026-04-18",
+   "taxable": "89800.00",
+   "igst": "16164.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "105964.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04_resent.txt",
+   "vendor": "Bluefin Industries",
+   "gstin": "07CBTDZ1058M5Z9",
+   "invoice_no": "EV-5644",
+   "date": "2026-04-18",
+   "taxable": "89800.00",
+   "igst": "16164.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "105964.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "WA-1228"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "GA-5280"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "EV-5644"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "EV-5644"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "EV-5644"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "17500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "50040.00",
+   "cgst": "40140.00",
+   "sgst": "40140.00"
+  },
+  "itc": {
+   "igst": "11052.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "38988",
+   "cgst": "40140",
+   "sgst": "40140"
+  }
+ }
+}

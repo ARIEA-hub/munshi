@@ -1,0 +1,287 @@
+{
+ "client": "C47020",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MRS S IYER-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-03",
+   "narration": "UPI-LIFESTYLE HOME DECOR PERSONAL-lifestyle@okhdfc-880176495342-PAYMENT FROM PHONE",
+   "debit": "57500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 3693207",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "UPI/DR/569269474172/SHAKTI POWER CO/ybl",
+   "debit": "700.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "IMPS CR SUMMIT LLP 764270",
+   "debit": "0.00",
+   "credit": "79213.40",
+   "account": "1300",
+   "ref": "020/26-27/132",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "POS 43282889XXXX4461 TELEDOT RECHARGE",
+   "debit": "2830.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "UPI/DR/864925078200/HIGHWAY TOLL TAG RECHARGE/ybl",
+   "debit": "1950.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N2853891*DHRUVA ENTERPRISES",
+   "debit": "0.00",
+   "credit": "85550.00",
+   "account": "1300",
+   "ref": "020/26-27/133",
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "UPI-TIFFIN WALA-tiffin@okaxis-725872630602-PAYMENT FROM PHONE",
+   "debit": "4780.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "UPI/DR/648736087989/OFFICE CANTEEN/okaxis",
+   "debit": "1290.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N3167263*TULIP ENTERPRISES",
+   "debit": "0.00",
+   "credit": "57230.00",
+   "account": "1300",
+   "ref": "020/26-27/134",
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "UPI/DR/133043072749/MSEDCL BILL PAY/okaxis",
+   "debit": "8510.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "POS 43167089XXXX7052 SKYLINK BROADBAND",
+   "debit": "6500.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "NEFT DR-LOTUS LLP-ZI-9275",
+   "debit": "46964.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZI-9275",
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "UPI/DR/218253852617/TASKGRID INC/okaxis",
+   "debit": "7550.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "UPI CR RAVI@okbank 8300963325",
+   "debit": "0.00",
+   "credit": "64000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "ATM WDL 417143 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "POS 41448294XXXX2993 WORKSUITE SUBSCRIPTION",
+   "debit": "3610.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 5857",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 2549",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 9218",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 2627",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Dhruva Industries",
+   "gstin": "07JMBBL4004C5Z8",
+   "invoice_no": "DS-2608",
+   "date": "2026-04-13",
+   "taxable": "43900.00",
+   "igst": "7902.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "51802.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Lotus LLP",
+   "gstin": "33GISGH3828X8ZD",
+   "invoice_no": "ZI-9275",
+   "date": "2026-04-10",
+   "taxable": "39800.00",
+   "igst": "0.00",
+   "cgst": "3582.00",
+   "sgst": "3582.00",
+   "total": "46964.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "020/26-27/132"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "64000.00"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "57500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "95580.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "7902.00",
+   "cgst": "3582.00",
+   "sgst": "3582.00"
+  },
+  "cash_payable": {
+   "igst": "80514",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+INVOICE
+MERIDIAN ENTERPRISES
+GSTIN: 29QHHXD2267P6ZU
+Inv N0. FV-5724   Date: 10.06.2026
+Bill to: Kosi Boutique  GSTIN 29CPEKF3590I6ZS
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 94,900.00
+CGST                Rs. 8,541.00
+SGST                8541.00
+Grand Tota1       111,982.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+QUARTZ ENTERPRISES
+GST No: 29SGHZC9130A1ZR
+Inv No. PO-4682   Date: 15/06/2026
+Bill to: Sahyadri Creative Labs  GSTIN 29QXSYK4765Q4Z6
+
+Description : Professiona1 services - design / development work
+Taxable value      Rs. 82,000.00
+CGST                Rs. 7,380.00
+SGST                Rs. 7,380.00
+Total       96,760.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN/UIN: 29CTJCV2658L8Z9
+Tax Invoice No: HU-2354   Date: 08/05/2026
+Bill to: Deccan Fabrics  GSTIN 29VATXG4277O5ZL
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      10,800.00
+CGST                Rs. 270.00
+SGST                270.00
+Amount Payable       11340.00
+
+Thank you for your business

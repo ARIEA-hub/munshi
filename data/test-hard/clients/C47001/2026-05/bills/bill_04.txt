@@ -1,0 +1,12 @@
+INVOICE
+BLUEFIN LLP
+GSTIN/UIN: 07GEDEX9586D5Z9
+Bill # PP-7685   Date: 12/05/2026
+Bill to: Shivalik Digital Works  GSTIN 27SNHHQ8573B9ZG
+
+Description: Professional services - design / development work
+Taxable value      43100.00
+IGST                Rs. 7,758.00
+Total       50858.00
+
+Thank you for your business

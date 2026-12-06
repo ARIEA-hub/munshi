@@ -1,0 +1,12 @@
+INVOICE
+QUARTZ ENTERPRISES
+GSTIN/UIN: 29SGHZC9130A1ZR
+Invoice No SP-9225   Date: 17/05/2026
+Bill to: Sahyadri Creative Labs  GSTIN 29QXSYK4765Q4Z6
+
+Taxable value      Rs. 48,000.00
+CGST                Rs. 4,320.00
+SGST                4320.00
+Amount Payable       Rs. 56,640.00
+
+Thank you for your business

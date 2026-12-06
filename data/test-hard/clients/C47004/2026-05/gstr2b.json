@@ -1,0 +1,24 @@
+{
+ "gstin": "33MVKVM9563A6ZQ",
+ "period": "052026",
+ "b2b": [
+  {
+   "supplier_gstin": "33TURCS3589U9Z5",
+   "invoice_no": "AK-5816",
+   "date": "2026-05-16",
+   "taxable": "42500.00",
+   "igst": "0.00",
+   "cgst": "3825.00",
+   "sgst": "3825.00"
+  },
+  {
+   "supplier_gstin": "33MPBSW3961I8ZY",
+   "invoice_no": "LY-6053",
+   "date": "2026-05-22",
+   "taxable": "47400.00",
+   "igst": "0.00",
+   "cgst": "4266.00",
+   "sgst": "4266.00"
+  }
+ ]
+}

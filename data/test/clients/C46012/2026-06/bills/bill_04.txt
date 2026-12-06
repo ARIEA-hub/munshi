@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 33RGJMF0274N7ZW
+Bill # ZS-1528   Date: 06-Jun-26
+Bill to: Krishna Boutique  GSTIN 33WNCLB0937H2Z5
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      4,700.00
+CGST                Rs. 117.50
+SGST                Rs. 117.50
+Total       Rs. 4,935.00
+
+Thank you for your business

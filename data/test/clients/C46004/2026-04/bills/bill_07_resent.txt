@@ -1,0 +1,13 @@
+Tax Invoice
+GARUDA PVT LTD
+GSTIN/UIN: 33DUYGA4593P2Z7
+Invoice No MA-8012   Date: 06/04/2026
+Bill to: Kosi Design Studio  GSTIN 33TXMIK9556M9ZC
+
+Description: Professional services - design / development work
+Taxable value      Rs. 69,200.00
+CGST                6,228.00
+SGST                6,228.00
+Grand Total       81,656.00
+
+Thank you for your business

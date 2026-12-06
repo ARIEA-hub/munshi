@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 33RVEOE0810M7ZF
+Inv No. DC-4380   Date: 05.06.2026
+Bill to: Mahanadi Ethnic Wear  GSTIN 33TJVGN9970L1Z5
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 6,500.00
+CGST                162.50
+SGST                Rs. 162.50
+Grand Total       6825.00
+
+Thank you for your business

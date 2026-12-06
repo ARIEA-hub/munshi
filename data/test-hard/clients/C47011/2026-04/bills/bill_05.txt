@@ -1,0 +1,13 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29XIWPV5901E5Z0
+Tax Invoice No: OD-7887   Date: 16-Apr-26
+Bill to: Narmada Steel Mart  GSTIN 29RANJO2230U9ZI
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      69800.00
+CGST                6282.00
+SGST                Rs. 6,282.00
+Grand Total       82364.00
+
+Thank you for your business

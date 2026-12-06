@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 29CTJCV2658L8Z9
+Invoice No WX-4481   Date: 11-Apr-26
+Bill to: Deccan Fabrics  GSTIN 29VATXG4277O5ZL
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 10,450.00
+CGST                261.25
+SGST                261.25
+Grand Total       Rs. 10,972.50
+
+Thank you for your business

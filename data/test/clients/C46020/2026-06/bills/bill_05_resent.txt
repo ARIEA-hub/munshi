@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29IHRWP9600G8Z1
+Bill # AU-5683   Date: 14-Jun-26
+Bill to: Malabar Steel Mart  GSTIN 33TCUJA2819N9ZX
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      69,000.00
+IGST                12,420.00
+Amount Payable       81,420.00
+
+Thank you for your business

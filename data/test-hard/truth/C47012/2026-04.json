@@ -1,0 +1,365 @@
+{
+ "client": "C47012",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 9067603",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "UPI/DR/980992763499/TELEDOT RECHARGE/paytm",
+   "debit": "6370.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "NEFT DR-APEX PVT LTD-IG-7734",
+   "debit": "105256.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "IG-7734",
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "NEFT CR-SBIN0003767-INDUS ENTERPRISES-INV 151",
+   "debit": "0.00",
+   "credit": "30975.00",
+   "account": "1300",
+   "ref": "012/26-27/151",
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "ATM WDL 755907 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "UPI-OFFICE CANTEEN-office@okaxis-582204055743-PAYMENT FROM PHONE",
+   "debit": "8850.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N1432034*EVEREST LLP",
+   "debit": "0.00",
+   "credit": "35700.00",
+   "account": "1300",
+   "ref": "012/26-27/153",
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "UPI/DR/667315219097/FUEL STATION/ybl",
+   "debit": "740.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "IMPS CR RIVERSIDE PVT LTD 293922",
+   "debit": "0.00",
+   "credit": "92095.50",
+   "account": "1300",
+   "ref": "012/26-27/152",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "UPI/DR/551019775466/TELEDOT RECHARGE/ybl",
+   "debit": "3880.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*HT-1234*GARUDA INDUSTRIES",
+   "debit": "102542.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HT-1234",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*DG-3181*HORIZON SOLUTIONS",
+   "debit": "67142.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DG-3181",
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N2245718*INDUS ENTERPRISES",
+   "debit": "0.00",
+   "credit": "64050.00",
+   "account": "1300",
+   "ref": "012/26-27/155",
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*PV-4135*FALCON SOLUTIONS",
+   "debit": "53572.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PV-4135",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "UPI CR RAVI@okbank 8564171592",
+   "debit": "0.00",
+   "credit": "38000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "UPI/DR/200226372602/SHAKTI POWER CO/ybl",
+   "debit": "3910.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI/DR/180171589332/TANISHKA JEWELLERS/okhdfc",
+   "debit": "41500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "POS 42688685XXXX1962 METRO SMART CARD TOPUP",
+   "debit": "5970.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "UPI/DR/769002741019/DESIGNHUB ANNUAL/ybl",
+   "debit": "8320.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*LD-6239*PIXELFORGE SOFTWARE",
+   "debit": "57112.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LD-6239",
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 5950",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 2757",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 4050",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Apex Pvt Ltd",
+   "gstin": "07OWDZE4813B2Z7",
+   "invoice_no": "IG-7734",
+   "date": "2026-04-08",
+   "taxable": "89200.00",
+   "igst": "16056.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "105256.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Horizon Solutions",
+   "gstin": "24IZDOX0298P6ZA",
+   "invoice_no": "DG-3181",
+   "date": "2026-04-08",
+   "taxable": "56900.00",
+   "igst": "10242.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "67142.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Garuda Industries",
+   "gstin": "07LYDOW6245D5ZX",
+   "invoice_no": "HT-1234",
+   "date": "2026-04-19",
+   "taxable": "86900.00",
+   "igst": "15642.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "102542.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Falcon Solutions",
+   "gstin": "27KSLWO7767U6ZF",
+   "invoice_no": "PV-4135",
+   "date": "2026-04-13",
+   "taxable": "45400.00",
+   "igst": "0.00",
+   "cgst": "4086.00",
+   "sgst": "4086.00",
+   "total": "53572.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29PQNQE4278H8ZR",
+   "invoice_no": "LD-6239",
+   "date": "2026-04-01",
+   "taxable": "48400.00",
+   "igst": "8712.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "57112.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "012/26-27/152"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "38000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "IG-7734"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "HT-1234"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "41500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "18075.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "18954.00",
+   "cgst": "4086.00",
+   "sgst": "4086.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

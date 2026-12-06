@@ -1,0 +1,11 @@
+INVOICE
+MERIDIAN & CO
+GSTIN: 24BDIKV3505H4Z0
+Inv No. MB-6969   Date: 21.04.2026
+Bill to: Nilgiri Electricals  GSTIN 33HPFSN6305B4ZZ
+
+Taxab1e value      66,100.00
+IGST                11,898.00
+Total       77998.00
+
+Thank you for your business

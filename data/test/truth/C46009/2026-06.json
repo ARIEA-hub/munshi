@@ -1,0 +1,359 @@
+{
+ "client": "C46009",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "UPI/DR/325685997508/TASKGRID INC/okaxis",
+   "debit": "1670.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "UPI/DR/486870946175/OFFICE CANTEEN/paytm",
+   "debit": "4700.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 5985961",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "ATM WDL 592450 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "NEFT CR-UTIB0008570-GARUDA ENTERPRISES-INV 133",
+   "debit": "0.00",
+   "credit": "134925.00",
+   "account": "1300",
+   "ref": "009/26-27/133",
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "NEFT CR-ICIC0003889-EVEREST & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "67200.00",
+   "account": "1300",
+   "ref": "009/26-27/132",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "NEFT DR-SUMMIT ENTERPRISES-IF-2462",
+   "debit": "100772.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "IF-2462",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI/DR/201611880910/TELEDOT RECHARGE/okaxis",
+   "debit": "4320.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI/DR/811528396971/METRO SMART CARD TOPUP/paytm",
+   "debit": "1490.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT CR-HDFC0009186-EVEREST & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "117075.00",
+   "account": "1300",
+   "ref": "009/26-27/131",
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "GST CHALLAN CPIN 12938737849462",
+   "debit": "26225.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "UPI/DR/733457499671/PETROL PUMP/okaxis",
+   "debit": "4900.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "NEFT CR-SBIN0004798-DHRUVA SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "43050.00",
+   "account": "1300",
+   "ref": "009/26-27/135",
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-DX-5733",
+   "debit": "74812.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DX-5733",
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "IMPS CR DHRUVA SOLUTIONS 442094",
+   "debit": "0.00",
+   "credit": "58138.50",
+   "account": "1300",
+   "ref": "009/26-27/134",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "NEFT DR-PINNACLE PVT LTD-WX-3062",
+   "debit": "79060.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WX-3062",
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "UPI/DR/220198449701/TELEDOT RECHARGE/ybl",
+   "debit": "4450.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT CR-ICIC0001051-EVEREST & CO-INV 136",
+   "debit": "0.00",
+   "credit": "39375.00",
+   "account": "1300",
+   "ref": "009/26-27/136",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT DR-PINNACLE PVT LTD-ADV",
+   "debit": "37100.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2014.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 5103",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 9909",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI/DR/651969567846/BESCOM BILLPAY/okaxis",
+   "debit": "7500.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Pinnacle Pvt Ltd",
+   "gstin": "33JSNSF7274V3Z9",
+   "invoice_no": "WX-3062",
+   "date": "2026-06-21",
+   "taxable": "67000.00",
+   "igst": "0.00",
+   "cgst": "6030.00",
+   "sgst": "6030.00",
+   "total": "79060.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Bluefin Pvt Ltd",
+   "gstin": "24TENVA4148H2ZT",
+   "invoice_no": "AI-8787",
+   "date": "2026-06-21",
+   "taxable": "35400.00",
+   "igst": "6372.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "41772.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Summit Enterprises",
+   "gstin": "24WMHOB5602H1Z0",
+   "invoice_no": "IF-2462",
+   "date": "2026-06-11",
+   "taxable": "85400.00",
+   "igst": "15372.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "100772.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33RVEOE0810M7ZF",
+   "invoice_no": "DC-4380",
+   "date": "2026-06-05",
+   "taxable": "6500.00",
+   "igst": "0.00",
+   "cgst": "162.50",
+   "sgst": "162.50",
+   "total": "6825.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29LFCFO4293L6Z0",
+   "invoice_no": "DX-5733",
+   "date": "2026-06-15",
+   "taxable": "63400.00",
+   "igst": "11412.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "74812.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "009/26-27/134"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "WX-3062"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "AI-8787"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "DC-4380"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "37100.00",
+   "vendor": "Pinnacle Pvt Ltd"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "21950.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "26784.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

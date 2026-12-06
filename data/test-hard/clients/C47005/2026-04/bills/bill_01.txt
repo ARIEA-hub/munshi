@@ -1,0 +1,13 @@
+INVOICE
+JASMINE & CO
+GST No: 27ZJFGH3097T7Z2
+Tax Invoice No: KI-1526   Date: 10.04.2026
+Bill to: Ganga Electricals  GSTIN 27VVDBQ3427J7ZF
+
+Description : Goods as per challan (assorted items)
+Taxable value      Rs. 33,800.00
+CGST                3042.00
+SGST                3042.00
+Total       39884.00
+
+Thank you for your business

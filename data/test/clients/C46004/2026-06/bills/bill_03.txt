@@ -1,0 +1,13 @@
+TAX INVOICE
+BLUEFIN SOLUTIONS
+GST No: 33XUDEE1438H2Z0
+Invoice No ZL-7993   Date: 20.06.2026
+Bill to: Kosi Design Studio  GSTIN 33TXMIK9556M9ZC
+
+Description: Professional services - design / development work
+Taxable value      89,400.00
+CGST                8,046.00
+SGST                Rs. 8,046.00
+Total       105492.00
+
+Thank you for your business

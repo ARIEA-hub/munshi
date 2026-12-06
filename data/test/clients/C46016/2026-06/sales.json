@@ -1,0 +1,93 @@
+[
+ {
+  "invoice_no": "016/26-27/130",
+  "date": "2026-06-06",
+  "customer": "Tulip LLP",
+  "customer_gstin": "29UBLGQ8340L9ZN",
+  "place_of_supply": "29",
+  "taxable": "121500.00",
+  "rate": "18",
+  "igst": "21870.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "143370.00"
+ },
+ {
+  "invoice_no": "016/26-27/131",
+  "date": "2026-06-11",
+  "customer": "Kestrel Industries",
+  "customer_gstin": "27TXXHT6677R1ZM",
+  "place_of_supply": "27",
+  "taxable": "151500.00",
+  "rate": "18",
+  "igst": "27270.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "178770.00"
+ },
+ {
+  "invoice_no": "016/26-27/132",
+  "date": "2026-06-04",
+  "customer": "Tulip LLP",
+  "customer_gstin": "29UBLGQ8340L9ZN",
+  "place_of_supply": "29",
+  "taxable": "131000.00",
+  "rate": "18",
+  "igst": "23580.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "154580.00"
+ },
+ {
+  "invoice_no": "016/26-27/133",
+  "date": "2026-06-07",
+  "customer": "Tulip LLP",
+  "customer_gstin": "29UBLGQ8340L9ZN",
+  "place_of_supply": "29",
+  "taxable": "33000.00",
+  "rate": "18",
+  "igst": "5940.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "38940.00"
+ },
+ {
+  "invoice_no": "016/26-27/134",
+  "date": "2026-06-20",
+  "customer": "Garuda LLP",
+  "customer_gstin": "36XNDGD8350S6Z8",
+  "place_of_supply": "36",
+  "taxable": "107500.00",
+  "rate": "18",
+  "igst": "19350.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "126850.00"
+ },
+ {
+  "invoice_no": "016/26-27/135",
+  "date": "2026-06-09",
+  "customer": "Garuda LLP",
+  "customer_gstin": "36XNDGD8350S6Z8",
+  "place_of_supply": "36",
+  "taxable": "147500.00",
+  "rate": "18",
+  "igst": "26550.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "174050.00"
+ },
+ {
+  "invoice_no": "016/26-27/136",
+  "date": "2026-06-11",
+  "customer": "Tulip LLP",
+  "customer_gstin": "29UBLGQ8340L9ZN",
+  "place_of_supply": "29",
+  "taxable": "70500.00",
+  "rate": "18",
+  "igst": "12690.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "83190.00"
+ }
+]

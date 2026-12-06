@@ -1,0 +1,13 @@
+Tax Invoice
+HORIZON SOLUTIONS
+GSTIN: 33CJUQA6126V8Z6
+Tax Invoice No: CX-4961   Date: 20.06.2026
+Bill to: Tapti Electricals  GSTIN 33OSQKA2107Q7ZE
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 37,500.00
+CGST                3375.00
+SGST                3,375.00
+Amount Payable       Rs. 44,250.00
+
+Thank you for your business

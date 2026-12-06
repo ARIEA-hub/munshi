@@ -1,0 +1,13 @@
+Tax Invoice
+INDUS PVT LTD
+GSTIN: 33TURCS3589U9Z5
+Tax Invoice No: MF-3157   Date: 22.06.2026
+Bill to: Chambal Digital Works  GSTIN 33MVKVM9563A6ZQ
+
+Description: Professional services - design / development work
+Taxable value      22,800.00
+CGST                Rs. 2,052.00
+SGST                2052.00
+Total       Rs. 26,904.00
+
+Thank you for your business

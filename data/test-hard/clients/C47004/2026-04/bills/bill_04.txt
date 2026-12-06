@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GST N0: 33EUJTS8880O8Z2
+Bill # SJ-9963   Date : 20/04/2026
+Bill to: Chambal Digital Works  GSTIN 33MVKVM9563A6ZQ
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 10,350.00
+CGST                258.75
+SGST                258.75
+Grand Tota1       Rs. 10,867.50
+
+Thank you for your business

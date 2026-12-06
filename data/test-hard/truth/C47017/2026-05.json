@@ -1,0 +1,247 @@
+{
+ "client": "C47017",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT ARJUN 9438",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "UPI/DR/504762479329/URJA DISCOM PORTAL/ybl",
+   "debit": "4310.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "POS 49513236XXXX1283 BIRYANI HOUSE",
+   "debit": "3370.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 9712664",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "UPI/DR/270576871665/SKYLINK BROADBAND/paytm",
+   "debit": "3360.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "ATM WDL 550639 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "UPI/DR/175105850577/TELEDOT RECHARGE/ybl",
+   "debit": "4650.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "UPI/DR/253945840029/OFFICE CANTEEN/okaxis",
+   "debit": "6760.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "POS 46210126XXXX9680 SRI BALAJI FILLING STN",
+   "debit": "7060.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "NEFT CR-HDFC0007981-QUARTZ LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "209450.00",
+   "account": "1300",
+   "ref": "017/26-27/138",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "NEFT CR-ICIC0007011-RIVERSIDE LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "111510.00",
+   "account": "1300",
+   "ref": "017/26-27/140",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "UPI/DR/781871159798/BESCOM BILLPAY/okaxis",
+   "debit": "4070.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "GST CHALLAN CPIN 79718513315170",
+   "debit": "80802.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "UPI/DR/698944822214/CODEVAULT SEATS/paytm",
+   "debit": "1800.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*QA-5281*TULIP ENTERPRISES",
+   "debit": "63602.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QA-5281",
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "NEFT CR-HDFC0002689-KESTREL INDUSTRIES-INV 141",
+   "debit": "0.00",
+   "credit": "169330.00",
+   "account": "1300",
+   "ref": "017/26-27/141",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "NEFT CR-ICIC0004970-APEX LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "193520.00",
+   "account": "1300",
+   "ref": "017/26-27/139",
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT PRIYA 2725",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Tulip Enterprises",
+   "gstin": "29PKMWQ4291O2ZA",
+   "invoice_no": "QA-5281",
+   "date": "2026-05-08",
+   "taxable": "53900.00",
+   "igst": "0.00",
+   "cgst": "4851.00",
+   "sgst": "4851.00",
+   "total": "63602.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Orchid Solutions",
+   "gstin": "07EPQSE5125E9ZK",
+   "invoice_no": "ID-6011",
+   "date": "2026-05-16",
+   "taxable": "18000.00",
+   "igst": "3240.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "21240.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [],
+ "gst": {
+  "output": {
+   "igst": "125100.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "3240.00",
+   "cgst": "4851.00",
+   "sgst": "4851.00"
+  },
+  "cash_payable": {
+   "igst": "112158",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

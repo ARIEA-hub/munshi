@@ -1,0 +1,281 @@
+{
+ "client": "C47017",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-01",
+   "narration": "UPI/DR/735855234822/PIXELFORGE PRO/okaxis",
+   "debit": "1990.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6968545",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N5462830*QUARTZ LLP",
+   "debit": "0.00",
+   "credit": "99710.00",
+   "account": "1300",
+   "ref": "017/26-27/132",
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "UPI/DR/362640051478/PIXELFORGE PRO/okaxis",
+   "debit": "5540.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "ATM WDL 817817 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "NEFT DR-GARUDA & CO-ER-4987",
+   "debit": "44604.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ER-4987",
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*BF-3596*ORCHID SOLUTIONS",
+   "debit": "74104.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BF-3596",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N3547823*FALCON SOLUTIONS",
+   "debit": "0.00",
+   "credit": "140420.00",
+   "account": "1300",
+   "ref": "017/26-27/134",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*RW-9676*GARUDA & CO",
+   "debit": "48498.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "RW-9676",
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "UPI/DR/487720076262/URJA DISCOM PORTAL/paytm",
+   "debit": "4930.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N3210400*KESTREL INDUSTRIES",
+   "debit": "0.00",
+   "credit": "27730.00",
+   "account": "1300",
+   "ref": "017/26-27/131",
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N2400123*KESTREL INDUSTRIES",
+   "debit": "0.00",
+   "credit": "92630.00",
+   "account": "1300",
+   "ref": "017/26-27/136",
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "UPI/DR/324303713332/ANNAPURNA CATERERS DAILY/ybl",
+   "debit": "2320.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "UPI/DR/374476383607/PETROL PUMP/paytm",
+   "debit": "1850.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "UPI/DR/465184521447/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "5630.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "NEFT CR-SBIN0009321-FALCON SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "106790.00",
+   "account": "1300",
+   "ref": "017/26-27/135",
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 8462",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 8312",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Garuda & Co",
+   "gstin": "07XOCXS1880T4Z0",
+   "invoice_no": "RW-9676",
+   "date": "2026-04-17",
+   "taxable": "41100.00",
+   "igst": "7398.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "48498.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Garuda & Co",
+   "gstin": "07DNADG1403P8ZN",
+   "invoice_no": "ER-4987",
+   "date": "2026-04-14",
+   "taxable": "37800.00",
+   "igst": "6804.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "44604.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Orchid Solutions",
+   "gstin": "07EPQSE5125E9ZK",
+   "invoice_no": "BF-3596",
+   "date": "2026-04-18",
+   "taxable": "62800.00",
+   "igst": "11304.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "74104.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04_resent.txt",
+   "vendor": "Orchid Solutions",
+   "gstin": "07EPQSE5125E9ZK",
+   "invoice_no": "BF-3596",
+   "date": "2026-04-18",
+   "taxable": "62800.00",
+   "igst": "11304.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "74104.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "RW-9676"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "BF-3596"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "98910.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "18108.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "80802",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

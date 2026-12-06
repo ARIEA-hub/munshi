@@ -1,0 +1,11 @@
+TAX INVOICE
+EVEREST LLP
+GST No : 24NJNYV7021N4ZO
+Inv No. MD-3865   Date: 16/05/2026
+Bill to: Godavari Creative Labs  GSTIN 33NPASA6270P1ZD
+
+Taxable value      72,800.00
+IGST                13,104.00
+Amount Payable       85,904.00
+
+Thank you for your business

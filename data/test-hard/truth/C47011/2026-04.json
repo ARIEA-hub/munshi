@@ -1,0 +1,394 @@
+{
+ "client": "C47011",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-01",
+   "narration": "UPI/DR/666877333008/BIRYANI HOUSE/ybl",
+   "debit": "3750.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT APR26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 7112664",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "NEFT CR-HDFC0008780-GARUDA PVT LTD-INV 113",
+   "debit": "0.00",
+   "credit": "61360.00",
+   "account": "1300",
+   "ref": "011/26-27/113",
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "NEFT CR-SBIN0008831-PINNACLE LLP-INV 112",
+   "debit": "0.00",
+   "credit": "205320.00",
+   "account": "1300",
+   "ref": "011/26-27/112",
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "UPI-CLOUDNEST HOSTING-cloudnest@paytm-569970840393-PAYMENT FROM PHONE",
+   "debit": "8710.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "UPI/DR/382932144137/PIXELFORGE PRO/okaxis",
+   "debit": "3460.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "NEFT CR-SBIN0001542-GARUDA PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "109740.00",
+   "account": "1300",
+   "ref": "011/26-27/107",
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "UPI CR RAVI@okbank 5243586912",
+   "debit": "0.00",
+   "credit": "62000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "UPI-ZESTO FOODS-zesto@ybl-413715977610-PAYMENT FROM PHONE",
+   "debit": "6040.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "UPI/DR/942606329786/TELEDOT RECHARGE/paytm",
+   "debit": "5430.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "NEFT CR-UTIB0009674-TULIP INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "110920.00",
+   "account": "1300",
+   "ref": "011/26-27/111",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N3079575*APEX PVT LTD",
+   "debit": "0.00",
+   "credit": "73750.00",
+   "account": "1300",
+   "ref": "011/26-27/109",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "POS 46477097XXXX8563 SWIFTMOVE TAXI",
+   "debit": "3910.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N2243160*PINNACLE LLP",
+   "debit": "0.00",
+   "credit": "101480.00",
+   "account": "1300",
+   "ref": "011/26-27/110",
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "NEFT CR-SBIN0009350-TULIP INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "175820.00",
+   "account": "1300",
+   "ref": "011/26-27/108",
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "ATM WDL 285545 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*LE-5422*MERIDIAN INDUSTRIES",
+   "debit": "83780.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LE-5422",
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*OA-1842*SUMMIT INDUSTRIES",
+   "debit": "87202.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "OA-1842",
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "POS 48011704XXXX2245 AIRWAVE MOBILE POSTPAID",
+   "debit": "8920.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 6748",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 5384",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 7912",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 3817",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI-BESCOM BILLPAY-bescom@okaxis-456397145313-PAYMENT FROM PHONE",
+   "debit": "7420.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Summit Industries",
+   "gstin": "07MIMWX7498E8Z0",
+   "invoice_no": "OA-1842",
+   "date": "2026-04-03",
+   "taxable": "73900.00",
+   "igst": "13302.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "87202.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Meridian Industries",
+   "gstin": "24CTRJE4369H3ZN",
+   "invoice_no": "SU-2126",
+   "date": "2026-04-11",
+   "taxable": "41300.00",
+   "igst": "7434.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "48734.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Jasmine Industries",
+   "gstin": "07WXVLP1434W6Z0",
+   "invoice_no": "BK-2532",
+   "date": "2026-04-15",
+   "taxable": "71600.00",
+   "igst": "12888.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "84488.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Meridian Industries",
+   "gstin": "24CTRJE4369H3ZN",
+   "invoice_no": "LE-5422",
+   "date": "2026-04-11",
+   "taxable": "71000.00",
+   "igst": "12780.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "83780.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29XIWPV5901E5Z0",
+   "invoice_no": "OD-7887",
+   "date": "2026-04-16",
+   "taxable": "69800.00",
+   "igst": "0.00",
+   "cgst": "6282.00",
+   "sgst": "6282.00",
+   "total": "82364.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06_resent.txt",
+   "vendor": "Summit Industries",
+   "gstin": "07MIMWX7498E8Z0",
+   "invoice_no": "OA-1842",
+   "date": "2026-04-03",
+   "taxable": "73900.00",
+   "igst": "13302.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "87202.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "62000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "OA-1842"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "BK-2532"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "OD-7887"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "OA-1842"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "127890.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "20214.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "107676",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

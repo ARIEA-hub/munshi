@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "006/26-27/107",
+  "date": "2026-04-07",
+  "customer": "Nova Enterprises",
+  "customer_gstin": "29MUYXA6753W1ZD",
+  "place_of_supply": "29",
+  "taxable": "49500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "1237.50",
+  "sgst": "1237.50",
+  "total": "51975.00"
+ },
+ {
+  "invoice_no": "006/26-27/108",
+  "date": "2026-04-17",
+  "customer": "Nova Enterprises",
+  "customer_gstin": "29MUYXA6753W1ZD",
+  "place_of_supply": "29",
+  "taxable": "107500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "2687.50",
+  "sgst": "2687.50",
+  "total": "112875.00"
+ },
+ {
+  "invoice_no": "006/26-27/109",
+  "date": "2026-04-19",
+  "customer": "Dhruva Pvt Ltd",
+  "customer_gstin": "07PYIWR2610K5ZD",
+  "place_of_supply": "07",
+  "taxable": "38500.00",
+  "rate": "5",
+  "igst": "1925.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "40425.00"
+ },
+ {
+  "invoice_no": "006/26-27/110",
+  "date": "2026-04-01",
+  "customer": "Jasmine Enterprises",
+  "customer_gstin": "33BRRWC0756U3ZN",
+  "place_of_supply": "33",
+  "taxable": "83000.00",
+  "rate": "5",
+  "igst": "4150.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "87150.00"
+ },
+ {
+  "invoice_no": "006/26-27/111",
+  "date": "2026-04-14",
+  "customer": "Jasmine Enterprises",
+  "customer_gstin": "33BRRWC0756U3ZN",
+  "place_of_supply": "33",
+  "taxable": "58500.00",
+  "rate": "5",
+  "igst": "2925.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "61425.00"
+ },
+ {
+  "invoice_no": "006/26-27/112",
+  "date": "2026-04-14",
+  "customer": "Pinnacle Enterprises",
+  "customer_gstin": "36CZLRK5293S7ZY",
+  "place_of_supply": "36",
+  "taxable": "152500.00",
+  "rate": "5",
+  "igst": "7625.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "160125.00"
+ }
+]

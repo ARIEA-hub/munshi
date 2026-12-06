@@ -1,0 +1,13 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN: 29LROED2484A1Z7
+Tax Invoice No: WJ-1674   Date: 07/05/2026
+Bill to: Sahyadri Boutique  GSTIN 29AEXAX7497C4Z2
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      72200.00
+CGST                6498.00
+SGST                6,498.00
+Total       85196.00
+
+Thank you for your business

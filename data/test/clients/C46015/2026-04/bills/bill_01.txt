@@ -1,0 +1,12 @@
+Tax Invoice
+QUARTZ SOLUTIONS
+GSTIN: 24VJSPY3463G6ZX
+Tax Invoice No: IS-3935   Date: 10.04.2026
+Bill to: Ganga Fabrics  GSTIN 33PZGSJ3518Q1ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      90700.00
+IGST                16,326.00
+Amount Payable       Rs. 107,026.00
+
+Thank you for your business

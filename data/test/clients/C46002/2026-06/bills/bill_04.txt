@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GST No: 27YEHSO5193J5Z1
+Bill # LK-2982   Date: 16/06/2026
+Bill to: Coromandel Hardware Traders  GSTIN 27CDTUW3634Z3ZH
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 5,750.00
+CGST                143.75
+SGST                143.75
+Amount Payable       6037.50
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 27EPCGC9768W5Z1
+Invoice No MH-6676   Date : 01-Apr-26
+Bill to: Coromandel Ethnic Wear  GSTIN 27TXVMA6713X7ZT
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 4,400.00
+CGST                110.00
+SGST                110.00
+Grand Total       4,620.00
+
+Thank you for your business

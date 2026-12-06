@@ -1,0 +1,11 @@
+INVOICE
+LOTUS & CO
+GSTIN/UIN: 24SIKLE5935G2Z1
+Invoice No LT-5430   Date: 21-Jun-26
+Bill to : Pennar Steel Mart  GSTIN 27PLUEG0409H3Z9
+
+Taxable value      84200.00
+IGST                15,156.00
+Amount Payable       Rs. 99,356.00
+
+Thank you for your business

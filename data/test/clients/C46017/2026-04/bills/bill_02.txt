@@ -1,0 +1,12 @@
+Tax Invoice
+APEX & CO
+GST No: 24GCSBV1043E9Z0
+Tax Invoice No: TD-4977   Date: 16/04/2026
+Bill to: Tungabhadra Hardware Traders  GSTIN 33XMNMO8705G2ZC
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 53,400.00
+IGST                Rs. 9,612.00
+Grand Total       63012.00
+
+Thank you for your business

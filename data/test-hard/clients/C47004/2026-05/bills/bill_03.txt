@@ -1,0 +1,13 @@
+Tax Invoice
+FALCON & CO
+GSTIN: 33TPOCV7263Q8ZT
+Invoice No CB-8342   Date : 18/05/2026
+Bill t0 : Chambal Digital Works  GSTIN 33MVKVM9563A6ZQ
+
+Description: Professional services - design / development work
+Taxable value      Rs. 61,600.00
+CGST                Rs. 5,544.00
+SGST                Rs. 5,544.00
+Total       72,688.00
+
+Thank you for your business

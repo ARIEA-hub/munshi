@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29ALKOT0370V8ZU
+Invoice No QD-8318   Date: 20.06.2026
+Bill to: Sutlej Design Studio  GSTIN 27TOBWH7828S8Z3
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      69,000.00
+IGST                12,420.00
+Amount Payable       Rs. 81,420.00
+
+Thank you for your business

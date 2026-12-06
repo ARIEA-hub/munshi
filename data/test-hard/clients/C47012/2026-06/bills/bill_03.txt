@@ -1,0 +1,12 @@
+INVOICE
+ANNAPURNA CATERERS
+GST No: 27LQJWS2357X2ZU
+Invoice No BW-9241   Date: 10/06/2026
+Bill to: Kaveri Boutique  GSTIN 27WEPHL8102X3Z8
+
+Taxable value      Rs. 9,500.00
+CGST                Rs. 237.50
+SGST                Rs. 237.50
+Grand Total       9,975.00
+
+Thank y0u for your business

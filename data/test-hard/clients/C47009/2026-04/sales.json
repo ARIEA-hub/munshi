@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "009/26-27/136",
+  "date": "2026-04-18",
+  "customer": "Crescent Pvt Ltd",
+  "customer_gstin": "33WTHMQ5050W1ZF",
+  "place_of_supply": "33",
+  "taxable": "39000.00",
+  "rate": "5",
+  "igst": "1950.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "40950.00"
+ },
+ {
+  "invoice_no": "009/26-27/137",
+  "date": "2026-04-05",
+  "customer": "Crescent Pvt Ltd",
+  "customer_gstin": "33WTHMQ5050W1ZF",
+  "place_of_supply": "33",
+  "taxable": "91500.00",
+  "rate": "5",
+  "igst": "4575.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "96075.00"
+ },
+ {
+  "invoice_no": "009/26-27/138",
+  "date": "2026-04-01",
+  "customer": "Lotus Industries",
+  "customer_gstin": "24NNRAH2116Y2ZP",
+  "place_of_supply": "24",
+  "taxable": "104000.00",
+  "rate": "5",
+  "igst": "5200.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "109200.00"
+ },
+ {
+  "invoice_no": "009/26-27/139",
+  "date": "2026-04-13",
+  "customer": "Lotus Industries",
+  "customer_gstin": "24NNRAH2116Y2ZP",
+  "place_of_supply": "24",
+  "taxable": "121000.00",
+  "rate": "5",
+  "igst": "6050.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "127050.00"
+ },
+ {
+  "invoice_no": "009/26-27/140",
+  "date": "2026-04-11",
+  "customer": "Bluefin LLP",
+  "customer_gstin": "24OGMVQ0982N1Z1",
+  "place_of_supply": "24",
+  "taxable": "35000.00",
+  "rate": "5",
+  "igst": "1750.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "36750.00"
+ }
+]

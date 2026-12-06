@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GST No: 29CPUZU4813T4ZR
+Invoice No VU-2291   Date: 18-May-26
+Bill to: Kaveri Digital Works  GSTIN 29AKLUB4901S6Z8
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      4,150.00
+CGST                103.75
+SGST                103.75
+Amount Payable       4,357.50
+
+Thank you for your business

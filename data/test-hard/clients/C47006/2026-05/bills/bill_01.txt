@@ -1,0 +1,13 @@
+Tax Invoice
+GARUDA & CO
+GST N0: 29TTBGM8408V8ZH
+Bill # HZ-3978   Date : 22/05/2026
+Bi1l to: Kosi Boutique  GSTIN 29CPEKF3590I6ZS
+
+Description: Goods as per cha1lan (assorted items)
+Taxable value      9800.00
+CGST                882.00
+SGST                882.00
+Tota1       11,564.00
+
+Thank y0u for your business

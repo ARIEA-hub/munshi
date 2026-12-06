@@ -1,0 +1,366 @@
+{
+ "client": "C47019",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "POS 48999970XXXX1435 CHAI POINT KIOSK",
+   "debit": "2970.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT ARJUN 6226",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT VIKRAM 8882",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "UPI/DR/369632841175/SWIFTMOVE TAXI/ybl",
+   "debit": "1780.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "UPI/DR/683307243827/DESIGNHUB ANNUAL/ybl",
+   "debit": "2890.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 4569444",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "ATM WDL 402045 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "UPI/DR/458583899733/NETVISTA FIBRE/paytm",
+   "debit": "8610.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "IMPS CR ORCHID SOLUTIONS 272240",
+   "debit": "0.00",
+   "credit": "64180.20",
+   "account": "1300",
+   "ref": "019/26-27/112",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "NEFT DR-EVEREST LLP-ZW-7531",
+   "debit": "21476.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZW-7531",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*MD-3865*EVEREST LLP",
+   "debit": "85904.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "MD-3865",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "GST CHALLAN CPIN 68469153706131",
+   "debit": "75564.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*ADV*GARUDA SOLUTIONS",
+   "debit": "11200.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "POS 41222238XXXX7180 SHAKTI POWER CO",
+   "debit": "3040.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "POS 46267804XXXX2128 METRO SMART CARD TOPUP",
+   "debit": "1120.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N2539150*APEX SOLUTIONS",
+   "debit": "0.00",
+   "credit": "201780.00",
+   "account": "1300",
+   "ref": "019/26-27/110",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "POS 47040963XXXX9177 ST XAVIERS SCHOOL FEES",
+   "debit": "44000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-GE-5313",
+   "debit": "73278.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GE-5313",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT SANA 2601",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT MEERA 4428",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*SN-5830*MERIDIAN SOLUTIONS",
+   "debit": "37878.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "SN-5830",
+   "trap": "TDS_NOT_DEDUCTED"
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Meridian Solutions",
+   "gstin": "07RVGLN3460L3ZZ",
+   "invoice_no": "SN-5830",
+   "date": "2026-05-16",
+   "taxable": "32100.00",
+   "igst": "5778.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "37878.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Everest LLP",
+   "gstin": "24NJNYV7021N4ZO",
+   "invoice_no": "ZW-7531",
+   "date": "2026-05-18",
+   "taxable": "18200.00",
+   "igst": "3276.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "21476.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Everest LLP",
+   "gstin": "24NJNYV7021N4ZO",
+   "invoice_no": "MD-3865",
+   "date": "2026-05-16",
+   "taxable": "72800.00",
+   "igst": "13104.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "85904.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29VZTBC9354W6ZY",
+   "invoice_no": "GE-5313",
+   "date": "2026-05-06",
+   "taxable": "62100.00",
+   "igst": "11178.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "73278.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Meridian Solutions",
+   "gstin": "07RVGLN3460L3ZZ",
+   "invoice_no": "SN-5830",
+   "date": "2026-05-16",
+   "taxable": "32100.00",
+   "igst": "5778.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "37878.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "019/26-27/112"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "SN-5830"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "SN-5830"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "ZW-7531"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "ZW-7531"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "MD-3865"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "SN-5830"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "11200.00",
+   "vendor": "Garuda Solutions"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "44000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "114570.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "24282.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "90288",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

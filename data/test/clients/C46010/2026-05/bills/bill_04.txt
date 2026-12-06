@@ -1,0 +1,12 @@
+Tax Invoice
+CRESCENT & CO
+GSTIN/UIN: 24NPSQY9873T8Z0
+Invoice No DX-2824   Date: 21.05.2026
+Bill to: Kaveri Digital Works  GSTIN 29AKLUB4901S6Z8
+
+Description: Professional services - design / development work
+Taxable value      15,800.00
+IGST                2844.00
+Total       18644.00
+
+Thank you for your business

@@ -1,0 +1,11 @@
+INVOICE
+RIVERSIDE PVT LTD
+GST No: 24AXXLT9876N6ZY
+Invoice No MQ-1669   Date : 18.05.2026
+Bill to : Aravali Electricals  GSTIN 33AOZYC4202F4ZN
+
+Taxable value      Rs. 27,200.00
+IGST                Rs. 4,896.00
+Grand T0tal       32,096.00
+
+Thank you for your business

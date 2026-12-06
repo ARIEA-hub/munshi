@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "014/26-27/139",
+  "date": "2026-06-03",
+  "customer": "Crescent & Co",
+  "customer_gstin": "36NLRPR1502S1Z0",
+  "place_of_supply": "36",
+  "taxable": "66500.00",
+  "rate": "18",
+  "igst": "11970.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "78470.00"
+ },
+ {
+  "invoice_no": "014/26-27/140",
+  "date": "2026-06-15",
+  "customer": "Nova Industries",
+  "customer_gstin": "07VRWYM8489L7Z7",
+  "place_of_supply": "07",
+  "taxable": "178500.00",
+  "rate": "18",
+  "igst": "32130.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "210630.00"
+ },
+ {
+  "invoice_no": "014/26-27/141",
+  "date": "2026-06-13",
+  "customer": "Dhruva Solutions",
+  "customer_gstin": "24XWDEP8162B3ZN",
+  "place_of_supply": "24",
+  "taxable": "147000.00",
+  "rate": "18",
+  "igst": "26460.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "173460.00"
+ },
+ {
+  "invoice_no": "014/26-27/142",
+  "date": "2026-06-06",
+  "customer": "Garuda Pvt Ltd",
+  "customer_gstin": "27JOQFH7806A5Z7",
+  "place_of_supply": "27",
+  "taxable": "75000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "6750.00",
+  "sgst": "6750.00",
+  "total": "88500.00"
+ }
+]

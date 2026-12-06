@@ -1,0 +1,12 @@
+TAX INVOICE
+MERIDIAN INDUSTRIES
+GSTIN/UIN: 24CTRJE4369H3ZN
+Inv No. SU-2126   Date: 11-Apr-26
+Bill to : Narmada Steel Mart  GSTIN 29RANJO2230U9ZI
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 41,300.00
+IGST                Rs. 7,434.00
+Total       Rs. 48,734.00
+
+Thank you for your business

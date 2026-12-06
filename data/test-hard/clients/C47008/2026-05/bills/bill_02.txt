@@ -1,0 +1,13 @@
+Tax Invoice
+GARUDA & CO
+GSTIN/UIN: 29VZLLF9988O6ZI
+Tax Invoice No: FW-9823   Date: 10.05.2026
+Bill t0: Vindhya Electricals  GSTIN 29DOLPA3400M6ZS
+
+Description: Goods as per cha1lan (assorted items)
+Taxab1e value      65800.00
+CGST                Rs. 5,922.00
+SGST                5922.00
+Total       77,644.00
+
+Thank you for your business

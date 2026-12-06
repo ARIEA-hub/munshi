@@ -1,0 +1,13 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN: 29HSNEQ1386U4ZQ
+Inv No. RN-7013   Date: 19/06/2026
+Bill to: Kosi Boutique  GSTIN 29CPEKF3590I6ZS
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 70,500.00
+CGST                6345.00
+SGST                Rs. 6,345.00
+Grand Total       83,190.00
+
+Thank you for your business

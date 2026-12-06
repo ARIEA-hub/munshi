@@ -1,0 +1,13 @@
+TAX INVOICE
+JASMINE SOLUTIONS
+GST No: 29IRTWC0073V5Z5
+Inv No. IN-4391   Date: 20.06.2026
+Bill to: Pennar Electricals  GSTIN 29LMKAA3388U2ZL
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 18,700.00
+CGST                1,683.00
+SGST                Rs. 1,683.00
+Amount Payable       22066.00
+
+Thank you for your business

@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "018/26-27/156",
+  "date": "2026-05-08",
+  "customer": "Indus Industries",
+  "customer_gstin": "29JCQEO1283E2ZN",
+  "place_of_supply": "29",
+  "taxable": "29500.00",
+  "rate": "5",
+  "igst": "1475.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "30975.00"
+ },
+ {
+  "invoice_no": "018/26-27/157",
+  "date": "2026-05-04",
+  "customer": "Crescent Pvt Ltd",
+  "customer_gstin": "36UUZPW0397X3Z3",
+  "place_of_supply": "36",
+  "taxable": "35000.00",
+  "rate": "5",
+  "igst": "1750.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "36750.00"
+ },
+ {
+  "invoice_no": "018/26-27/158",
+  "date": "2026-05-16",
+  "customer": "Dhruva Enterprises",
+  "customer_gstin": "24WRBIJ8246F7ZK",
+  "place_of_supply": "24",
+  "taxable": "105500.00",
+  "rate": "5",
+  "igst": "5275.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "110775.00"
+ },
+ {
+  "invoice_no": "018/26-27/159",
+  "date": "2026-05-07",
+  "customer": "Indus Industries",
+  "customer_gstin": "29JCQEO1283E2ZN",
+  "place_of_supply": "29",
+  "taxable": "90500.00",
+  "rate": "5",
+  "igst": "4525.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "95025.00"
+ },
+ {
+  "invoice_no": "018/26-27/160",
+  "date": "2026-05-04",
+  "customer": "Dhruva Enterprises",
+  "customer_gstin": "24WRBIJ8246F7ZK",
+  "place_of_supply": "24",
+  "taxable": "24000.00",
+  "rate": "5",
+  "igst": "1200.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "25200.00"
+ }
+]

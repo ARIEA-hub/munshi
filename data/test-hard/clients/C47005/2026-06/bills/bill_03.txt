@@ -1,0 +1,12 @@
+INVOICE
+INDUS PVT LTD
+GSTIN/UIN: 07HDKHO4784M3ZZ
+Inv No. EX-3654   Date: 12.06.2026
+Bill to: Ganga Electricals  GSTIN 27VVDBQ3427J7ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      37,800.00
+IGST                Rs. 6,804.00
+Total       44604.00
+
+Thank you for your business

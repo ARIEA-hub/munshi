@@ -1,0 +1,11 @@
+TAX INVOICE
+ORCHID SOLUTIONS
+GST No: 07EPQSE5125E9ZK
+Tax Invoice No: BF-3596   Date: 18.04.2026
+Bill to: Mahanadi Steel Mart  GSTIN 29SPZBG9450H2ZD
+
+Taxable value      62,800.00
+IGST                Rs. 11,304.00
+Grand Total       74,104.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+TAX INVOICE
+MERIDIAN ENTERPRISES
+GST No: 33MPBSW3961I8ZY
+Inv No. SZ-4723   Date: 17-Apr-26
+Bill to: Chambal Digital Works  GSTIN 33MVKVM9563A6ZQ
+
+Description : Professiona1 services - design / development work
+Taxable value      Rs. 36,500.00
+CGST                Rs. 3,285.00
+SGST                Rs. 3,285.00
+Amount Payable       43,070.00
+
+Thank you for your business

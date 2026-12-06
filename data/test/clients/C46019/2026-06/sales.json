@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "019/26-27/160",
+  "date": "2026-06-11",
+  "customer": "Nova Pvt Ltd",
+  "customer_gstin": "27YELAT9368C5ZZ",
+  "place_of_supply": "27",
+  "taxable": "179500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "16155.00",
+  "sgst": "16155.00",
+  "total": "211810.00"
+ },
+ {
+  "invoice_no": "019/26-27/161",
+  "date": "2026-06-04",
+  "customer": "Nova Pvt Ltd",
+  "customer_gstin": "27YELAT9368C5ZZ",
+  "place_of_supply": "27",
+  "taxable": "112500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "10125.00",
+  "sgst": "10125.00",
+  "total": "132750.00"
+ },
+ {
+  "invoice_no": "019/26-27/162",
+  "date": "2026-06-17",
+  "customer": "Lotus Solutions",
+  "customer_gstin": "33OHLGX4275P2ZI",
+  "place_of_supply": "33",
+  "taxable": "152000.00",
+  "rate": "18",
+  "igst": "27360.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "179360.00"
+ },
+ {
+  "invoice_no": "019/26-27/163",
+  "date": "2026-06-09",
+  "customer": "Nova Pvt Ltd",
+  "customer_gstin": "27YELAT9368C5ZZ",
+  "place_of_supply": "27",
+  "taxable": "103000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "9270.00",
+  "sgst": "9270.00",
+  "total": "121540.00"
+ },
+ {
+  "invoice_no": "019/26-27/164",
+  "date": "2026-06-01",
+  "customer": "Nova Pvt Ltd",
+  "customer_gstin": "27YELAT9368C5ZZ",
+  "place_of_supply": "27",
+  "taxable": "147500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "13275.00",
+  "sgst": "13275.00",
+  "total": "174050.00"
+ },
+ {
+  "invoice_no": "019/26-27/165",
+  "date": "2026-06-11",
+  "customer": "Garuda & Co",
+  "customer_gstin": "27WSIHL8911Z4Z8",
+  "place_of_supply": "27",
+  "taxable": "64000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "5760.00",
+  "sgst": "5760.00",
+  "total": "75520.00"
+ }
+]

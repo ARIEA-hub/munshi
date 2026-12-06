@@ -1,0 +1,13 @@
+Tax Invoice
+MERIDIAN PVT LTD
+GSTIN : 27EYEYZ5528T9ZD
+Inv No. FX-9812   Date: 04.04.2026
+Bill to: Pennar Steel Mart  GSTIN 27PLUEG0409H3Z9
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 16,100.00
+CGST                1449.00
+SGST                1449.00
+Total       18,998.00
+
+Thank you for your business

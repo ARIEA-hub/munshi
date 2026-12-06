@@ -1,0 +1,13 @@
+TAX INVOICE
+CRESCENT ENTERPRISES
+GSTIN: 29IJKHM7261Z9ZR
+Bi1l # FI-9601   Date : 22/06/2026
+Bill to: Sahyadri Creative Labs  GSTIN 29QXSYK4765Q4Z6
+
+Description: Professional services - design / development work
+Taxable value      76,500.00
+CGST                6,885.00
+SGST                6,885.00
+Amount Payable       90,270.00
+
+Thank you for your business

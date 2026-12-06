@@ -1,0 +1,13 @@
+TAX INVOICE
+JASMINE LLP
+GSTIN: 33CSOSB6458U7ZH
+Invoice No ZJ-3844   Date: 02.06.2026
+Bill to: Aravali Electricals  GSTIN 33AOZYC4202F4ZN
+
+Description: Goods as per challan (assorted items)
+Taxab1e value      29,100.00
+CGST                2,619.00
+SGST                2,619.00
+Grand Total       34338.00
+
+Thank you for your business

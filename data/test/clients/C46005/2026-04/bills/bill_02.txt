@@ -1,0 +1,12 @@
+Tax Invoice
+LOTUS SOLUTIONS
+GST No: 24RTZTV1809U9ZF
+Invoice No CM-9113   Date: 10-Apr-26
+Bill to: Pennar Electricals  GSTIN 29LMKAA3388U2ZL
+
+Description: Goods as per challan (assorted items)
+Taxable value      19,700.00
+IGST                3546.00
+Amount Payable       23,246.00
+
+Thank you for your business

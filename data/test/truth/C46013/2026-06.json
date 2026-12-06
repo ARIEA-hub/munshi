@@ -1,0 +1,342 @@
+{
+ "client": "C46013",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "ATM WDL 526964 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT PRIYA 1951",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/274028367498/TELEDOT RECHARGE/paytm",
+   "debit": "3240.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "UPI/DR/859499491055/CHAI POINT KIOSK/okaxis",
+   "debit": "6640.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 7954373",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "UPI/DR/372011477326/BESCOM BILLPAY/ybl",
+   "debit": "4470.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI/DR/920034859371/PETROL PUMP/paytm",
+   "debit": "1520.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "UPI/DR/318231089129/BESCOM BILLPAY/ybl",
+   "debit": "5510.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/673736381757/TANISHKA JEWELLERS/okhdfc",
+   "debit": "44500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/799746857916/TASKGRID INC/ybl",
+   "debit": "2300.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "NEFT DR-PINNACLE ENTERPRISES-RF-6282",
+   "debit": "97468.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "RF-6282",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT DR-HORIZON INDUSTRIES-BK-1269",
+   "debit": "21122.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BK-1269",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "GST CHALLAN CPIN 86338940556641",
+   "debit": "137790.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "NEFT DR-DHRUVA ENTERPRISES-BR-3980",
+   "debit": "95108.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BR-3980",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "NEFT DR-DHRUVA ENTERPRISES-OT-6584",
+   "debit": "35636.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "OT-6584",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT CR-ICIC0008791-TULIP ENTERPRISES-INV 141",
+   "debit": "0.00",
+   "credit": "115050.00",
+   "account": "1300",
+   "ref": "013/26-27/141",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "IMPS CR EVEREST PVT LTD 106505",
+   "debit": "0.00",
+   "credit": "91355.60",
+   "account": "1300",
+   "ref": "013/26-27/140",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2556.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 1501",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Dhruva Enterprises",
+   "gstin": "24VWTNQ5518O7Z1",
+   "invoice_no": "BR-3980",
+   "date": "2026-06-02",
+   "taxable": "80600.00",
+   "igst": "14508.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "95108.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Pinnacle Enterprises",
+   "gstin": "27BTXGS6177H1Z5",
+   "invoice_no": "RF-6282",
+   "date": "2026-06-18",
+   "taxable": "82600.00",
+   "igst": "0.00",
+   "cgst": "7434.00",
+   "sgst": "7434.00",
+   "total": "97468.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Dhruva Enterprises",
+   "gstin": "24TBOLP9510G6Z0",
+   "invoice_no": "OT-6584",
+   "date": "2026-06-17",
+   "taxable": "30200.00",
+   "igst": "5436.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "35636.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Horizon Industries",
+   "gstin": "27AERLZ7087G5ZK",
+   "invoice_no": "BK-1269",
+   "date": "2026-06-21",
+   "taxable": "17900.00",
+   "igst": "0.00",
+   "cgst": "1611.00",
+   "sgst": "1611.00",
+   "total": "21122.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Horizon Industries",
+   "gstin": "27AERLZ7087G5ZK",
+   "invoice_no": "BK-1269",
+   "date": "2026-06-21",
+   "taxable": "17900.00",
+   "igst": "0.00",
+   "cgst": "1611.00",
+   "sgst": "1611.00",
+   "total": "21122.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "013/26-27/140"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "BR-3980"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "BR-3980"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "RF-6282"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "RF-6282"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "OT-6584"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "OT-6584"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "BK-1269"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "BK-1269"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "44500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "65430.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "1611.00",
+   "sgst": "1611.00"
+  },
+  "cash_payable": {
+   "igst": "62208",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

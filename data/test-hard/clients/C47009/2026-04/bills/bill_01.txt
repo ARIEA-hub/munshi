@@ -1,0 +1,12 @@
+INVOICE
+INDUS PVT LTD
+GSTIN: 27WOUQB6122E6Z0
+Tax Invoice No: NW-8712   Date: 22.04.2026
+Bill to: Coromandel Ethnic Wear  GSTIN 27TXVMA6713X7ZT
+
+Taxable value      84,400.00
+CGST                7,596.00
+SGST                7,596.00
+Total       99592.00
+
+Thank you for your business

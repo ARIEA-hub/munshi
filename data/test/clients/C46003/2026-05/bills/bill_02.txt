@@ -1,0 +1,12 @@
+TAX INVOICE
+APEX PVT LTD
+GSTIN: 07PVFHH6285R1ZU
+Invoice No EL-9415   Date: 03-May-26
+Bill to: Sahyadri Boutique  GSTIN 29AEXAX7497C4Z2
+
+Description: Goods as per challan (assorted items)
+Taxable value      19,100.00
+IGST                3,438.00
+Grand Total       22538.00
+
+Thank you for your business

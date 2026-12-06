@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "004/26-27/141",
+  "date": "2026-05-10",
+  "customer": "Quartz & Co",
+  "customer_gstin": "27DDXHH6319T4ZP",
+  "place_of_supply": "27",
+  "taxable": "64500.00",
+  "rate": "18",
+  "igst": "11610.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "76110.00"
+ },
+ {
+  "invoice_no": "004/26-27/142",
+  "date": "2026-05-10",
+  "customer": "Meridian Enterprises",
+  "customer_gstin": "27NQXKO5059G5ZX",
+  "place_of_supply": "27",
+  "taxable": "80500.00",
+  "rate": "18",
+  "igst": "14490.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "94990.00"
+ },
+ {
+  "invoice_no": "004/26-27/143",
+  "date": "2026-05-13",
+  "customer": "Meridian Enterprises",
+  "customer_gstin": "27NQXKO5059G5ZX",
+  "place_of_supply": "27",
+  "taxable": "176000.00",
+  "rate": "18",
+  "igst": "31680.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "207680.00"
+ },
+ {
+  "invoice_no": "004/26-27/144",
+  "date": "2026-05-16",
+  "customer": "Meridian Enterprises",
+  "customer_gstin": "27NQXKO5059G5ZX",
+  "place_of_supply": "27",
+  "taxable": "107000.00",
+  "rate": "18",
+  "igst": "19260.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "126260.00"
+ },
+ {
+  "invoice_no": "004/26-27/145",
+  "date": "2026-05-03",
+  "customer": "Meridian Enterprises",
+  "customer_gstin": "27NQXKO5059G5ZX",
+  "place_of_supply": "27",
+  "taxable": "117000.00",
+  "rate": "18",
+  "igst": "21060.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "138060.00"
+ }
+]

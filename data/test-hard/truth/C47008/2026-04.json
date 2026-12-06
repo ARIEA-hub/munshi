@@ -1,0 +1,320 @@
+{
+ "client": "C47008",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MRS S IYER-RENT APR26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-04",
+   "narration": "UPI-TIFFIN WALA-tiffin@okaxis-671857370588-PAYMENT FROM PHONE",
+   "debit": "2070.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6362970",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "UPI-AIRWAVE MOBILE POSTPAID-airwave@ybl-375649080950-PAYMENT FROM PHONE",
+   "debit": "1970.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-VD-4899",
+   "debit": "103604.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VD-4899",
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*GT-8142*RIVERSIDE PVT LTD",
+   "debit": "43424.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GT-8142",
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "POS 46373954XXXX5238 PETROL PUMP",
+   "debit": "1990.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*ADV*RIVERSIDE PVT LTD",
+   "debit": "35900.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "IMPS CR INDUS & CO 150597",
+   "debit": "0.00",
+   "credit": "146851.00",
+   "account": "1300",
+   "ref": "008/26-27/116",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "ATM WDL 501026 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "UPI/DR/842164470005/ZESTO FOODS/ybl",
+   "debit": "4420.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "UPI/DR/950778707679/TASKGRID INC/paytm",
+   "debit": "2180.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "NEFT CR-ICIC0001154-INDUS & CO-INV 114",
+   "debit": "0.00",
+   "credit": "112100.00",
+   "account": "1300",
+   "ref": "008/26-27/114",
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "POS 48740953XXXX1096 GOA HOLIDAY RESORT",
+   "debit": "27000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "UPI CR ANITA@okbank 8383862351",
+   "debit": "0.00",
+   "credit": "22000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "UPI-HIGHWAY TOLL TAG RECHARGE-highway@ybl-787544233946-PAYMENT FROM PHONE",
+   "debit": "4450.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "NEFT DR-EVEREST SOLUTIONS-LX-4588",
+   "debit": "16638.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LX-4588",
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 1708",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 6569",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 8613",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI-ZOOMLINE ISP-zoomline@okaxis-258398294324-PAYMENT FROM PHONE",
+   "debit": "2760.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/722983272378/BESCOM BILLPAY/okaxis",
+   "debit": "6520.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Riverside Pvt Ltd",
+   "gstin": "24INERC7560Q9Z4",
+   "invoice_no": "GT-8142",
+   "date": "2026-04-08",
+   "taxable": "36800.00",
+   "igst": "6624.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "43424.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Everest Solutions",
+   "gstin": "29GGRDI4748V5ZF",
+   "invoice_no": "LX-4588",
+   "date": "2026-04-09",
+   "taxable": "14100.00",
+   "igst": "0.00",
+   "cgst": "1269.00",
+   "sgst": "1269.00",
+   "total": "16638.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29SYPRI7323M8ZX",
+   "invoice_no": "VD-4899",
+   "date": "2026-04-02",
+   "taxable": "87800.00",
+   "igst": "0.00",
+   "cgst": "7902.00",
+   "sgst": "7902.00",
+   "total": "103604.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "008/26-27/116"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "22000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "LX-4588"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "VD-4899"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "35900.00",
+   "vendor": "Riverside Pvt Ltd"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "27000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "109890.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "6624.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "103266",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

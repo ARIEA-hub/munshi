@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN: 29LFCFO4293L6Z0
+Inv No. DX-5733   Date: 15/06/2026
+Bill to: Mahanadi Ethnic Wear  GSTIN 33TJVGN9970L1Z5
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      63,400.00
+IGST                Rs. 11,412.00
+Amount Payable       74812.00
+
+Thank you for your business

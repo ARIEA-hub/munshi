@@ -1,0 +1,12 @@
+Tax Invoice
+LOTUS & CO
+GST N0: 24SIKLE5935G2Z1
+Invoice No XQ-9667   Date: 09.05.2026
+Bill to: Pennar Steel Mart  GSTIN 27PLUEG0409H3Z9
+
+Description: Goods as per challan (assorted items)
+Taxable value      25300.00
+IGST                4,554.00
+T0tal       29,854.00
+
+Thank you for your business

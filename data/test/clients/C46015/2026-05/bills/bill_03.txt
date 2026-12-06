@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29TLMZA6679V9ZH
+Invoice No KH-2513   Date: 08-May-26
+Bill to: Ganga Fabrics  GSTIN 33PZGSJ3518Q1ZH
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      32,400.00
+IGST                5832.00
+Grand Total       38232.00
+
+Thank you for your business

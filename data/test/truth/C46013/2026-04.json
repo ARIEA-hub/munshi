@@ -1,0 +1,323 @@
+{
+ "client": "C46013",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MRS S IYER-RENT APR26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-03",
+   "narration": "UPI/DR/993625299477/TELEDOT RECHARGE/paytm",
+   "debit": "3930.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 8074272",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "NEFT CR-ICIC0007479-TULIP ENTERPRISES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "71980.00",
+   "account": "1300",
+   "ref": "013/26-27/133",
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "NEFT CR-SBIN0001328-QUARTZ PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "202960.00",
+   "account": "1300",
+   "ref": "013/26-27/132",
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "NEFT DR-DHRUVA ENTERPRISES-SC-5190",
+   "debit": "16638.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "SC-5190",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "UPI/DR/640211426800/MSEDCL BILL PAY/paytm",
+   "debit": "5560.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "NEFT CR-SBIN0009612-CRESCENT & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "87910.00",
+   "account": "1300",
+   "ref": "013/26-27/130",
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-BC-5984",
+   "debit": "7402.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BC-5984",
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "UPI/DR/910565396269/CHAI POINT KIOSK/okaxis",
+   "debit": "2480.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "NEFT DR-HORIZON INDUSTRIES-ADV",
+   "debit": "28800.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "NEFT DR-PINNACLE ENTERPRISES-LU-1653",
+   "debit": "111746.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LU-1653",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "UPI/DR/948701001022/FUEL STATION/okaxis",
+   "debit": "5300.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT DR-TULIP LLP-RG-8876",
+   "debit": "18526.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "RG-8876",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "ATM WDL 733578 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "UPI/DR/120668013379/TELEDOT RECHARGE/paytm",
+   "debit": "3920.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "UPI/DR/278164604587/ZESTO FOODS/okaxis",
+   "debit": "7930.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 7294",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 9514",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/478573695418/WORKSUITE SUBSCRIPTION/paytm",
+   "debit": "8500.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Pinnacle Enterprises",
+   "gstin": "27BTXGS6177H1Z5",
+   "invoice_no": "LU-1653",
+   "date": "2026-04-14",
+   "taxable": "94700.00",
+   "igst": "0.00",
+   "cgst": "8523.00",
+   "sgst": "8523.00",
+   "total": "111746.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Tulip LLP",
+   "gstin": "07TBSGV6731O5ZH",
+   "invoice_no": "RG-8876",
+   "date": "2026-04-04",
+   "taxable": "15700.00",
+   "igst": "2826.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "18526.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Dhruva Enterprises",
+   "gstin": "24BTRFC5467G7ZW",
+   "invoice_no": "SC-5190",
+   "date": "2026-04-07",
+   "taxable": "14100.00",
+   "igst": "2538.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "16638.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27NBXEG4886F2Z9",
+   "invoice_no": "BC-5984",
+   "date": "2026-04-03",
+   "taxable": "7050.00",
+   "igst": "0.00",
+   "cgst": "176.25",
+   "sgst": "176.25",
+   "total": "7402.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Pinnacle Enterprises",
+   "gstin": "27BTXGS6177H1Z5",
+   "invoice_no": "LU-1653",
+   "date": "2026-04-14",
+   "taxable": "94700.00",
+   "igst": "0.00",
+   "cgst": "8523.00",
+   "sgst": "8523.00",
+   "total": "111746.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "LU-1653"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "RG-8876"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "SC-5190"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "BC-5984"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "LU-1653"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "28800.00",
+   "vendor": "Horizon Industries"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "80910.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "5364.00",
+   "cgst": "8523.00",
+   "sgst": "8523.00"
+  },
+  "cash_payable": {
+   "igst": "58500",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

@@ -1,0 +1,323 @@
+{
+ "client": "C47005",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT VIKRAM 4331",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 6548191",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "POS 42071628XXXX7617 SKYLINK BROADBAND",
+   "debit": "2210.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*SQ-9886*INDUS PVT LTD",
+   "debit": "63484.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "SQ-9886",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT DR-INDUS PVT LTD-EX-3654",
+   "debit": "44604.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EX-3654",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "GST CHALLAN CPIN 72650057039927",
+   "debit": "86130.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "ATM WDL 105188 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "NEFT CR-SBIN0007217-PINNACLE PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "152220.00",
+   "account": "1300",
+   "ref": "005/26-27/133",
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "UPI/DR/450599060951/MSEDCL BILL PAY/paytm",
+   "debit": "4880.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "NEFT CR-UTIB0001179-SUMMIT & CO-INV 136",
+   "debit": "0.00",
+   "credit": "156350.00",
+   "account": "1300",
+   "ref": "005/26-27/136",
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT DR-QUARTZ LLP-VZ-6114",
+   "debit": "71036.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VZ-6114",
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "POS 47046858XXXX1988 CLOUDNEST HOSTING",
+   "debit": "5690.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "NEFT CR-ICIC0006934-SUMMIT & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "40120.00",
+   "account": "1300",
+   "ref": "005/26-27/135",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N3538720*RIVERSIDE & CO",
+   "debit": "0.00",
+   "credit": "44840.00",
+   "account": "1300",
+   "ref": "005/26-27/134",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI/DR/718286400155/ZESTO FOODS/ybl",
+   "debit": "6320.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "NEFT DR-INDUS PVT LTD-YE-3065",
+   "debit": "48144.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YE-3065",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/969683814945/FUEL STATION/paytm",
+   "debit": "4590.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2073.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 5554",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Indus Pvt Ltd",
+   "gstin": "07HDKHO4784M3ZZ",
+   "invoice_no": "SQ-9886",
+   "date": "2026-06-02",
+   "taxable": "53800.00",
+   "igst": "9684.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "63484.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Indus Pvt Ltd",
+   "gstin": "07HDKHO4784M3ZZ",
+   "invoice_no": "YE-3065",
+   "date": "2026-06-19",
+   "taxable": "40800.00",
+   "igst": "7344.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "48144.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Indus Pvt Ltd",
+   "gstin": "07HDKHO4784M3ZZ",
+   "invoice_no": "EX-3654",
+   "date": "2026-06-12",
+   "taxable": "37800.00",
+   "igst": "6804.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "44604.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Quartz LLP",
+   "gstin": "07SMYQV6003T2Z8",
+   "invoice_no": "VZ-6114",
+   "date": "2026-06-17",
+   "taxable": "60200.00",
+   "igst": "10836.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "71036.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Indus Pvt Ltd",
+   "gstin": "07HDKHO4784M3ZZ",
+   "invoice_no": "EX-3654",
+   "date": "2026-06-12",
+   "taxable": "37800.00",
+   "igst": "6804.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "44604.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "YE-3065"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "EX-3654"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "EX-3654"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "60030.00",
+   "cgst": "8550.00",
+   "sgst": "8550.00"
+  },
+  "itc": {
+   "igst": "20520.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "39510",
+   "cgst": "8550",
+   "sgst": "8550"
+  }
+ }
+}

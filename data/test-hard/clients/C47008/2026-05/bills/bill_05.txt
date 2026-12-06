@@ -1,0 +1,13 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN : 29SYPRI7323M8ZX
+Bill # ZM-7330   Date: 13/05/2026
+Bill to: Vindhya Electricals  GSTIN 29DOLPA3400M6ZS
+
+Description : Annual software licence - PixelForge Pro
+Taxable value      Rs. 32,300.00
+CGST                2907.00
+SGST                Rs. 2,907.00
+Total       38,114.00
+
+Thank you for your business

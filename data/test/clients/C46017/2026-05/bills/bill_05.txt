@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29XETHA3794J1ZO
+Invoice No NN-2494   Date: 18-May-26
+Bill to: Tungabhadra Hardware Traders  GSTIN 33XMNMO8705G2ZC
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      73600.00
+IGST                13,248.00
+Amount Payable       86848.00
+
+Thank you for your business

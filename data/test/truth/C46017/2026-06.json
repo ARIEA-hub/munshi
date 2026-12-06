@@ -1,0 +1,277 @@
+{
+ "client": "C46017",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT ARJUN 9735",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT VIKRAM 6415",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "UPI/DR/222744216392/CHAI POINT KIOSK/paytm",
+   "debit": "1160.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 6581119",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "ATM WDL 267891 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "NEFT CR-HDFC0004820-APEX INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "68440.00",
+   "account": "1300",
+   "ref": "017/26-27/126",
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "UPI/DR/334860573762/CLOUDNEST HOSTING/paytm",
+   "debit": "1680.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "UPI/DR/909765944948/PETROL PUMP/okaxis",
+   "debit": "480.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "UPI/DR/942793421127/CHAI POINT KIOSK/ybl",
+   "debit": "2530.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "NEFT DR-QUARTZ PVT LTD-ZE-1330",
+   "debit": "111510.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZE-1330",
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI/DR/798286950174/BESCOM BILLPAY/ybl",
+   "debit": "2880.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT CR-HDFC0009772-ORCHID SOLUTIONS-INV 125",
+   "debit": "0.00",
+   "credit": "126260.00",
+   "account": "1300",
+   "ref": "017/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT DR-APEX & CO-IW-2857",
+   "debit": "28556.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "IW-2857",
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT DR-CRESCENT INDUSTRIES-ADV",
+   "debit": "19300.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "GST CHALLAN CPIN 59562797266064",
+   "debit": "68904.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "NEFT CR-SBIN0009414-QUARTZ LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "70210.00",
+   "account": "1300",
+   "ref": "017/26-27/129",
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "UPI/DR/383568489284/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "1410.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT CR-SBIN0001210-BLUEFIN ENTERPRISES-INV 128",
+   "debit": "0.00",
+   "credit": "151040.00",
+   "account": "1300",
+   "ref": "017/26-27/128",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/174491374012/CITYCAB RIDES/okaxis",
+   "debit": "7300.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2673.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Apex & Co",
+   "gstin": "24GCSBV1043E9Z0",
+   "invoice_no": "IW-2857",
+   "date": "2026-06-16",
+   "taxable": "24200.00",
+   "igst": "4356.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "28556.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Quartz Pvt Ltd",
+   "gstin": "07ZCEWV7746M2ZO",
+   "invoice_no": "ZE-1330",
+   "date": "2026-06-18",
+   "taxable": "94500.00",
+   "igst": "17010.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "111510.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "IW-2857"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "19300.00",
+   "vendor": "Crescent Industries"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "70380.00",
+   "cgst": "11520.00",
+   "sgst": "11520.00"
+  },
+  "itc": {
+   "igst": "17010.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "53370",
+   "cgst": "11520",
+   "sgst": "11520"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+INVOICE
+APEX PVT LTD
+GST No: 07OWDZE4813B2Z7
+Inv No. BN-6247   Date: 14-Jun-26
+Bi1l to: Kaveri Boutique  GSTIN 27WEPHL8102X3Z8
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 47,600.00
+IGST                8568.00
+Grand Total       56168.00
+
+Thank you for your business

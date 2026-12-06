@@ -1,0 +1,12 @@
+INVOICE
+INDUS PVT LTD
+GSTIN/UIN : 07GPTLK5131D3Z0
+Inv No. AO-3179   Date: 22-Apr-26
+Bill to : Ganga Electricals  GSTIN 27VVDBQ3427J7ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      57,600.00
+IGST                Rs. 10,368.00
+Grand Total       67,968.00
+
+Thank you for your business

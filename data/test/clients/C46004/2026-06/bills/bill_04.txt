@@ -1,0 +1,13 @@
+TAX INVOICE
+BLUEFIN SOLUTIONS
+GSTIN: 33HRXED5992I9ZD
+Bill # OI-2301   Date: 16/06/2026
+Bill to: Kosi Design Studio  GSTIN 33TXMIK9556M9ZC
+
+Description: Professional services - design / development work
+Taxable value      Rs. 57,700.00
+CGST                5193.00
+SGST                5,193.00
+Amount Payable       68,086.00
+
+Thank you for your business

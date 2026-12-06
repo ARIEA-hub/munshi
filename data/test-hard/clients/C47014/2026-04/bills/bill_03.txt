@@ -1,0 +1,13 @@
+TAX INVOICE
+NOVA SOLUTIONS
+GSTIN/UIN: 27QPJGO3076B9ZS
+Inv N0. WB-7090   Date: 08/04/2026
+Bill to : Pennar Steel Mart  GSTIN 27PLUEG0409H3Z9
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 43,200.00
+CGST                Rs. 3,888.00
+SGST                3888.00
+Total       50,976.00
+
+Thank you for your business

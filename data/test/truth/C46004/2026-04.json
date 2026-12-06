@@ -1,0 +1,433 @@
+{
+ "client": "C46004",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-01",
+   "narration": "UPI/DR/329426789814/TASKGRID INC/okaxis",
+   "debit": "4860.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MRS S IYER-RENT APR26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 7549714",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "UPI/DR/180123612007/ANNAPURNA CATERERS DAILY/ybl",
+   "debit": "5890.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "ATM WDL 120367 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "NEFT DR-NOVA SOLUTIONS-CA-5776",
+   "debit": "29854.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "CA-5776",
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "UPI/DR/448198267359/MSEDCL BILL PAY/okaxis",
+   "debit": "7960.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "UPI/DR/589189386289/ZESTO FOODS/okaxis",
+   "debit": "680.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "NEFT CR-ICIC0009453-CRESCENT ENTERPRISES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "27730.00",
+   "account": "1300",
+   "ref": "004/26-27/130",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "NEFT CR-SBIN0002136-INDUS SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "187030.00",
+   "account": "1300",
+   "ref": "004/26-27/131",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "NEFT DR-SUMMIT PVT LTD-GZ-6760",
+   "debit": "66670.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GZ-6760",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "UPI/DR/738819581821/FUEL STATION/ybl",
+   "debit": "700.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "NEFT DR-GARUDA PVT LTD-MA-8012",
+   "debit": "81656.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "MA-8012",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "UPI/DR/812535236887/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "6780.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "UPI/DR/315832646575/BESCOM BILLPAY/ybl",
+   "debit": "2980.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT CR-SBIN0005617-DHRUVA INDUSTRIES-INV 127",
+   "debit": "0.00",
+   "credit": "181130.00",
+   "account": "1300",
+   "ref": "004/26-27/127",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "UPI/DR/714611718689/TELEDOT RECHARGE/okaxis",
+   "debit": "3340.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-QI-6087",
+   "debit": "47082.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QI-6087",
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-GV-8886",
+   "debit": "10710.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GV-8886",
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "NEFT CR-ICIC0004104-DHRUVA INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "51330.00",
+   "account": "1300",
+   "ref": "004/26-27/128",
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "NEFT DR-NOVA SOLUTIONS-RK-3400",
+   "debit": "40710.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "RK-3400",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "UPI/DR/843081974806/GOA HOLIDAY RESORT/okhdfc",
+   "debit": "50000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 7339",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 2054",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI CR DEEPAK@okbank 5597841729",
+   "debit": "0.00",
+   "credit": "33000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/747406019534/METRO SMART CARD TOPUP/paytm",
+   "debit": "1890.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Nova Solutions",
+   "gstin": "33LIUJN4106W1ZD",
+   "invoice_no": "CA-5776",
+   "date": "2026-04-03",
+   "taxable": "25300.00",
+   "igst": "0.00",
+   "cgst": "2277.00",
+   "sgst": "2277.00",
+   "total": "29854.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Garuda Pvt Ltd",
+   "gstin": "33DUYGA4593P2Z7",
+   "invoice_no": "MA-8012",
+   "date": "2026-04-06",
+   "taxable": "69200.00",
+   "igst": "0.00",
+   "cgst": "6228.00",
+   "sgst": "6228.00",
+   "total": "81656.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Nova Solutions",
+   "gstin": "33NEOIV6173Z3Z0",
+   "invoice_no": "RK-3400",
+   "date": "2026-04-09",
+   "taxable": "34500.00",
+   "igst": "0.00",
+   "cgst": "3105.00",
+   "sgst": "3105.00",
+   "total": "40710.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Summit Pvt Ltd",
+   "gstin": "24ADWFE8642V4Z0",
+   "invoice_no": "GZ-6760",
+   "date": "2026-04-07",
+   "taxable": "56500.00",
+   "igst": "10170.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "66670.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33HRREO9023Q7Z8",
+   "invoice_no": "GV-8886",
+   "date": "2026-04-01",
+   "taxable": "10200.00",
+   "igst": "0.00",
+   "cgst": "255.00",
+   "sgst": "255.00",
+   "total": "10710.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29RGVBD5938O6ZK",
+   "invoice_no": "QI-6087",
+   "date": "2026-04-09",
+   "taxable": "39900.00",
+   "igst": "7182.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "47082.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_07_resent.txt",
+   "vendor": "Garuda Pvt Ltd",
+   "gstin": "33DUYGA4593P2Z7",
+   "invoice_no": "MA-8012",
+   "date": "2026-04-06",
+   "taxable": "69200.00",
+   "igst": "0.00",
+   "cgst": "6228.00",
+   "sgst": "6228.00",
+   "total": "81656.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "33000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "MA-8012"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "RK-3400"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "RK-3400"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "GZ-6760"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "GZ-6760"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "GV-8886"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "MA-8012"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "50000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "39690.00",
+   "cgst": "29295.00",
+   "sgst": "29295.00"
+  },
+  "itc": {
+   "igst": "7182.00",
+   "cgst": "8505.00",
+   "sgst": "8505.00"
+  },
+  "cash_payable": {
+   "igst": "32508",
+   "cgst": "20790",
+   "sgst": "20790"
+  }
+ }
+}

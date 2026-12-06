@@ -1,0 +1,12 @@
+INVOICE
+INDUS PVT LTD
+GST No : 27RCVUJ4035I9ZA
+Inv No. MC-2938   Date: 01/04/2026
+Bill to: Coromandel Ethnic Wear  GSTIN 27TXVMA6713X7ZT
+
+Taxable value      78600.00
+CGST                7074.00
+SGST                7,074.00
+Grand Total       92748.00
+
+Thank you for your business

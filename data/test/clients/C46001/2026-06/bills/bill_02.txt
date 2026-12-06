@@ -1,0 +1,13 @@
+INVOICE
+INDUS ENTERPRISES
+GST No: 29TXQPB5468A2ZT
+Tax Invoice No: NJ-3191   Date: 03-Jun-26
+Bill to: Nilgiri Creative Labs  GSTIN 29YCMWP5277C8ZY
+
+Description: Professional services - design / development work
+Taxable value      61,000.00
+CGST                Rs. 5,490.00
+SGST                5,490.00
+Grand Total       71,980.00
+
+Thank you for your business

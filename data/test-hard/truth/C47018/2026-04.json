@@ -1,0 +1,269 @@
+{
+ "client": "C47018",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-01",
+   "narration": "POS 44228598XXXX9192 SWIFTMOVE TAXI",
+   "debit": "7710.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "UPI/DR/613858481559/ANNAPURNA CATERERS DAILY/paytm",
+   "debit": "2310.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6360742",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "NEFT DR-GARUDA SOLUTIONS-ADV",
+   "debit": "7800.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "ATM WDL 962481 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "NEFT CR-SBIN0001697-INDUS INDUSTRIES-INV 152",
+   "debit": "0.00",
+   "credit": "81900.00",
+   "account": "1300",
+   "ref": "018/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "NEFT DR-GARUDA SOLUTIONS-BO-9089",
+   "debit": "13452.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BO-9089",
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N8832907*JASMINE INDUSTRIES",
+   "debit": "0.00",
+   "credit": "104475.00",
+   "account": "1300",
+   "ref": "018/26-27/151",
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "POS 41047969XXXX1640 NETVISTA FIBRE",
+   "debit": "5260.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*II-2046*KESTREL PVT LTD",
+   "debit": "104076.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "II-2046",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "UPI/DR/482208535344/SHAKTI POWER CO/okaxis",
+   "debit": "8830.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "UPI/DR/640783648372/CODEVAULT SEATS/paytm",
+   "debit": "3900.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "NEFT CR-HDFC0002153-JASMINE INDUSTRIES-PAYMENT",
+   "debit": "0.00",
+   "credit": "54075.00",
+   "account": "1300",
+   "ref": "018/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "NEFT CR-HDFC0003397-INDUS INDUSTRIES-PAYMENT",
+   "debit": "0.00",
+   "credit": "135450.00",
+   "account": "1300",
+   "ref": "018/26-27/154",
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "UPI-MSEDCL BILL PAY-msedcl@okaxis-890496360646-PAYMENT FROM PHONE",
+   "debit": "8080.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 1536",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 8753",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 1459",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Dhruva Solutions",
+   "gstin": "24DGPLU4259Q7ZB",
+   "invoice_no": "PQ-3771",
+   "date": "2026-04-11",
+   "taxable": "54200.00",
+   "igst": "9756.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "63956.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Kestrel Pvt Ltd",
+   "gstin": "27YFLNV1127H6ZK",
+   "invoice_no": "II-2046",
+   "date": "2026-04-13",
+   "taxable": "88200.00",
+   "igst": "0.00",
+   "cgst": "7938.00",
+   "sgst": "7938.00",
+   "total": "104076.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Garuda Solutions",
+   "gstin": "27KJLRM4992J8ZW",
+   "invoice_no": "BO-9089",
+   "date": "2026-04-04",
+   "taxable": "11400.00",
+   "igst": "0.00",
+   "cgst": "1026.00",
+   "sgst": "1026.00",
+   "total": "13452.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "MISSING_BILL",
+   "amount": "7800.00",
+   "vendor": "Garuda Solutions"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "30975.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "9756.00",
+   "cgst": "8964.00",
+   "sgst": "8964.00"
+  },
+  "cash_payable": {
+   "igst": "3291",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

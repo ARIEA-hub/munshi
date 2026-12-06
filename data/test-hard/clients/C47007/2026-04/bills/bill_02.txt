@@ -1,0 +1,13 @@
+INVOICE
+KESTREL & CO
+GST No: 27QHFFG0248X7ZO
+Bill # HN-5025   Date: 04-Apr-26
+Bill to : Tapti Creative Labs  GSTIN 27FTZAR2441K8ZF
+
+Description : Professional services - design / development work
+Taxable value      60,600.00
+CGST                5,454.00
+SGST                Rs. 5,454.00
+Grand Total       71508.00
+
+Thank you for your business

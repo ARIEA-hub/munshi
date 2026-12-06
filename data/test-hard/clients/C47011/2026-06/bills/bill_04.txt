@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN/UIN: 29APBEZ2110X2ZM
+Invoice No PH-9986   Date: 22-Jun-26
+Bill to: Narmada Steel Mart  GSTIN 29RANJO2230U9ZI
+
+Description : Lunch catering for staff - 22 plates
+Taxab1e value      10000.00
+CGST                250.00
+SGST                250.00
+Total       10500.00
+
+Thank you for your business

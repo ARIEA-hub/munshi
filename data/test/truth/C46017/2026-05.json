@@ -1,0 +1,362 @@
+{
+ "client": "C46017",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT VIKRAM 6684",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6924864",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "NEFT DR-QUARTZ PVT LTD-ADV",
+   "debit": "24000.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI/DR/827789526172/ACCOUNTS SOFTWARE ANNUAL/paytm",
+   "debit": "4050.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "ATM WDL 975508 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "UPI/DR/189467985247/SKYLINK BROADBAND/okaxis",
+   "debit": "2500.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "NEFT DR-RIVERSIDE & CO-RA-8655",
+   "debit": "12626.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "RA-8655",
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "NEFT DR-CRESCENT INDUSTRIES-CV-6335",
+   "debit": "45312.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "CV-6335",
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "UPI/DR/646764925752/TANISHKA JEWELLERS/okhdfc",
+   "debit": "27500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "GST CHALLAN CPIN 70245038553558",
+   "debit": "48834.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "IMPS CR QUARTZ LLP 307890",
+   "debit": "0.00",
+   "credit": "63897.00",
+   "account": "1300",
+   "ref": "017/26-27/121",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "NEFT CR-SBIN0007221-QUARTZ LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "123310.00",
+   "account": "1300",
+   "ref": "017/26-27/118",
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "UPI/DR/537950220502/MSEDCL BILL PAY/paytm",
+   "debit": "1000.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "NEFT CR-ICIC0004263-ORCHID SOLUTIONS-INV 122",
+   "debit": "0.00",
+   "credit": "26550.00",
+   "account": "1300",
+   "ref": "017/26-27/122",
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI CR DEEPAK@okbank 4346734708",
+   "debit": "0.00",
+   "credit": "88000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI/DR/373392785589/PETROL PUMP/paytm",
+   "debit": "4480.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "IMPS CR BLUEFIN ENTERPRISE 622224",
+   "debit": "0.00",
+   "credit": "84075.00",
+   "account": "1300",
+   "ref": "017/26-27/120",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "UPI/DR/911004338112/OFFICE CANTEEN/ybl",
+   "debit": "2480.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "UPI/DR/283666743057/FUEL STATION/paytm",
+   "debit": "1680.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "NEFT DR-CRESCENT INDUSTRIES-HZ-8695",
+   "debit": "15458.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HZ-8695",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "NEFT CR-SBIN0009699-BLUEFIN ENTERPRISES-INV 124",
+   "debit": "0.00",
+   "credit": "75520.00",
+   "account": "1300",
+   "ref": "017/26-27/124",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "NEFT CR-UTIB0009751-ORCHID SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "164610.00",
+   "account": "1300",
+   "ref": "017/26-27/119",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT ARJUN 2450",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "UPI/DR/573437638769/TASKGRID INC/ybl",
+   "debit": "4190.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Crescent Industries",
+   "gstin": "33YTOPX1378O2Z1",
+   "invoice_no": "HZ-8695",
+   "date": "2026-05-21",
+   "taxable": "13100.00",
+   "igst": "0.00",
+   "cgst": "1179.00",
+   "sgst": "1179.00",
+   "total": "15458.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Riverside & Co",
+   "gstin": "33YDMRC7774D3ZR",
+   "invoice_no": "RA-8655",
+   "date": "2026-05-16",
+   "taxable": "10700.00",
+   "igst": "0.00",
+   "cgst": "963.00",
+   "sgst": "963.00",
+   "total": "12626.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Crescent Industries",
+   "gstin": "33YTOPX1378O2Z1",
+   "invoice_no": "CV-6335",
+   "date": "2026-05-18",
+   "taxable": "38400.00",
+   "igst": "0.00",
+   "cgst": "3456.00",
+   "sgst": "3456.00",
+   "total": "45312.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Quartz Pvt Ltd",
+   "gstin": "07ZCEWV7746M2ZO",
+   "invoice_no": "IL-6612",
+   "date": "2026-05-18",
+   "taxable": "30400.00",
+   "igst": "5472.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "35872.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29XETHA3794J1ZO",
+   "invoice_no": "NN-2494",
+   "date": "2026-05-18",
+   "taxable": "73600.00",
+   "igst": "13248.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "86848.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "017/26-27/120"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "017/26-27/121"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "88000.00"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "24000.00",
+   "vendor": "Quartz Pvt Ltd"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "27500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "73800.00",
+   "cgst": "12510.00",
+   "sgst": "12510.00"
+  },
+  "itc": {
+   "igst": "18720.00",
+   "cgst": "5598.00",
+   "sgst": "5598.00"
+  },
+  "cash_payable": {
+   "igst": "55080",
+   "cgst": "6912",
+   "sgst": "6912"
+  }
+ }
+}

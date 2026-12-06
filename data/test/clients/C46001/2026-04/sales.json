@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "001/26-27/111",
+  "date": "2026-04-08",
+  "customer": "Dhruva Industries",
+  "customer_gstin": "29MJLYY3193T6ZR",
+  "place_of_supply": "29",
+  "taxable": "104000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "9360.00",
+  "sgst": "9360.00",
+  "total": "122720.00"
+ },
+ {
+  "invoice_no": "001/26-27/112",
+  "date": "2026-04-16",
+  "customer": "Kestrel Solutions",
+  "customer_gstin": "36XBGYH5116O3ZA",
+  "place_of_supply": "36",
+  "taxable": "41000.00",
+  "rate": "18",
+  "igst": "7380.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "48380.00"
+ },
+ {
+  "invoice_no": "001/26-27/113",
+  "date": "2026-04-14",
+  "customer": "Horizon LLP",
+  "customer_gstin": "27MDXKF9024M1ZS",
+  "place_of_supply": "27",
+  "taxable": "143000.00",
+  "rate": "18",
+  "igst": "25740.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "168740.00"
+ },
+ {
+  "invoice_no": "001/26-27/114",
+  "date": "2026-04-06",
+  "customer": "Kestrel Solutions",
+  "customer_gstin": "36XBGYH5116O3ZA",
+  "place_of_supply": "36",
+  "taxable": "130500.00",
+  "rate": "18",
+  "igst": "23490.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "153990.00"
+ }
+]

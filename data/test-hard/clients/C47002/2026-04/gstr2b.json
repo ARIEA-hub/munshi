@@ -1,0 +1,24 @@
+{
+ "gstin": "33HPFSN6305B4ZZ",
+ "period": "042026",
+ "b2b": [
+  {
+   "supplier_gstin": "24MZWLV3258A8ZQ",
+   "invoice_no": "MB-6969",
+   "date": "2026-04-21",
+   "taxable": "66100.00",
+   "igst": "11898.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  {
+   "supplier_gstin": "33WZWQR4280U9Z5",
+   "invoice_no": "HM-1981",
+   "date": "2026-04-04",
+   "taxable": "76000.00",
+   "igst": "0.00",
+   "cgst": "6840.00",
+   "sgst": "6840.00"
+  }
+ ]
+}

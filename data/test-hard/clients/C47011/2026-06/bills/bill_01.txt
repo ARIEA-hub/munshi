@@ -1,0 +1,11 @@
+Tax Invoice
+JASMINE INDUSTRIES
+GSTIN/UIN: 07RSYJF4184Y1Z4
+Invoice No XX-4682   Date: 13.06.2026
+Bill to: Narmada Steel Mart  GSTIN 29RANJO2230U9ZI
+
+Taxable value      Rs. 12,800.00
+IGST                2304.00
+Total       15,104.00
+
+Thank you for your business

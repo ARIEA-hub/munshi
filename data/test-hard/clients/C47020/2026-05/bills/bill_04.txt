@@ -1,0 +1,11 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN : 29AXGSR4609A8Z5
+Inv No. XP-8150   Date: 21/05/2026
+Bill to: Aravali Electricals  GSTIN 33AOZYC4202F4ZN
+
+Taxable value      62300.00
+IGST                Rs. 11,214.00
+Amount Payable       73,514.00
+
+Thank you for your business

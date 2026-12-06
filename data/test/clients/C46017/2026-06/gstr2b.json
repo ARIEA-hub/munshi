@@ -1,0 +1,15 @@
+{
+ "gstin": "33XMNMO8705G2ZC",
+ "period": "062026",
+ "b2b": [
+  {
+   "supplier_gstin": "07ZCEWV7746M2ZO",
+   "invoice_no": "ZE-1330",
+   "date": "2026-06-18",
+   "taxable": "94500.00",
+   "igst": "17010.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+TAX INVOICE
+LOTUS LLP
+GST No : 33EUTBD0574T9Z0
+Bill # OE-2140   Date: 11.05.2026
+Bill to : Aravali Electricals  GSTIN 33AOZYC4202F4ZN
+
+Description: Goods as per challan (assorted items)
+Taxable value      9400.00
+CGST                Rs. 846.00
+SGST                846.00
+Total       Rs. 11,092.00
+
+Thank you for your business

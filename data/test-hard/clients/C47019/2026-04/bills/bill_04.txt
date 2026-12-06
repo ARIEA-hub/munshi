@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN: 29VZTBC9354W6ZY
+Invoice No NJ-2855   Date : 12-Apr-26
+Bill t0: Godavari Creative Labs  GSTIN 33NPASA6270P1ZD
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      50400.00
+IGST                Rs. 9,072.00
+Total       Rs. 59,472.00
+
+Thank you for your business

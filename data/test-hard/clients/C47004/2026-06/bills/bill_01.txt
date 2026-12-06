@@ -1,0 +1,12 @@
+INVOICE
+SUMMIT ENTERPRISES
+GST No: 24YQAIU8284Y3Z5
+Tax Invoice No: DO-3512   Date: 06.06.2026
+Bill to: Chambal Digital Works  GSTIN 33MVKVM9563A6ZQ
+
+Description: Professional services - design / development work
+Taxab1e value      85,600.00
+IGST                Rs. 15,408.00
+Amount Payable       101,008.00
+
+Thank you for your business

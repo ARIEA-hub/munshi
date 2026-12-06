@@ -1,0 +1,11 @@
+TAX INVOICE
+INDUS PVT LTD
+GSTIN: 07HDKHO4784M3ZZ
+Inv No. YE-3065   Date: 19-Jun-26
+Bill to: Ganga Electricals  GSTIN 27VVDBQ3427J7ZF
+
+Taxable value      40800.00
+IGST                Rs. 7,344.00
+Total       48,144.00
+
+Thank you for your business

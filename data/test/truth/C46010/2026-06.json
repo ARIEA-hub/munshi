@@ -1,0 +1,408 @@
+{
+ "client": "C46010",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/771824006849/ANNAPURNA CATERERS DAILY/okaxis",
+   "debit": "940.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "UPI/DR/300981469335/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "7510.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 2833981",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "NEFT DR-APEX SOLUTIONS-ADV",
+   "debit": "6800.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "ATM WDL 424841 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-XB-8781",
+   "debit": "9975.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XB-8781",
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI/DR/236818665926/CLOUDNEST HOSTING/paytm",
+   "debit": "4010.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI/DR/705226733228/CITYCAB RIDES/paytm",
+   "debit": "970.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "GST CHALLAN CPIN 22119816918320",
+   "debit": "53748.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI CR KIRAN@okbank 3062227732",
+   "debit": "0.00",
+   "credit": "82000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "NEFT DR-CRESCENT & CO-UB-8146",
+   "debit": "105610.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UB-8146",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "UPI/DR/169995153365/MSEDCL BILL PAY/okaxis",
+   "debit": "6570.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT CR-SBIN0004207-LOTUS & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "177590.00",
+   "account": "1300",
+   "ref": "010/26-27/118",
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "NEFT CR-UTIB0008676-TULIP LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "117410.00",
+   "account": "1300",
+   "ref": "010/26-27/119",
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "UPI/DR/880304112789/ANNAPURNA CATERERS DAILY/ybl",
+   "debit": "6740.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "NEFT CR-UTIB0001898-LOTUS & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "206500.00",
+   "account": "1300",
+   "ref": "010/26-27/115",
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "NEFT CR-ICIC0008500-FALCON SOLUTIONS-INV 117",
+   "debit": "0.00",
+   "credit": "23600.00",
+   "account": "1300",
+   "ref": "010/26-27/117",
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "NEFT DR-JASMINE ENTERPRISES-HJ-4618",
+   "debit": "68794.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HJ-4618",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI/DR/795523483999/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "6710.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI/DR/802297166797/MSEDCL BILL PAY/okaxis",
+   "debit": "7320.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI/DR/695351831338/METRO SMART CARD TOPUP/okaxis",
+   "debit": "3930.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI/DR/754923879199/WORKSUITE SUBSCRIPTION/okaxis",
+   "debit": "4990.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "NEFT DR-CRESCENT & CO-TU-8717",
+   "debit": "35164.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "TU-8717",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2771.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 1521",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 4862",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 4485",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Jasmine Enterprises",
+   "gstin": "29SMIWD3969I5ZM",
+   "invoice_no": "HJ-4618",
+   "date": "2026-06-13",
+   "taxable": "58300.00",
+   "igst": "0.00",
+   "cgst": "5247.00",
+   "sgst": "5247.00",
+   "total": "68794.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Crescent & Co",
+   "gstin": "24CFFER4086N2ZG",
+   "invoice_no": "TU-8717",
+   "date": "2026-06-07",
+   "taxable": "29800.00",
+   "igst": "5364.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "35164.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Crescent & Co",
+   "gstin": "24CFFER4086N2ZG",
+   "invoice_no": "UB-8146",
+   "date": "2026-06-03",
+   "taxable": "89500.00",
+   "igst": "16110.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "105610.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29CPUZU4813T4ZR",
+   "invoice_no": "XB-8781",
+   "date": "2026-06-20",
+   "taxable": "9500.00",
+   "igst": "0.00",
+   "cgst": "237.50",
+   "sgst": "237.50",
+   "total": "9975.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Jasmine Enterprises",
+   "gstin": "29SMIWD3969I5ZM",
+   "invoice_no": "HJ-4618",
+   "date": "2026-06-13",
+   "taxable": "58300.00",
+   "igst": "0.00",
+   "cgst": "5247.00",
+   "sgst": "5247.00",
+   "total": "68794.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "82000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "HJ-4618"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "TU-8717"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "UB-8146"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "XB-8781"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "HJ-4618"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "6800.00",
+   "vendor": "Apex Solutions"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "89730.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "21474.00",
+   "cgst": "5247.00",
+   "sgst": "5247.00"
+  },
+  "cash_payable": {
+   "igst": "57762",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

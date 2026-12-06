@@ -1,0 +1,13 @@
+TAX INVOICE
+PINNACLE ENTERPRISES
+GST No: 27BTXGS6177H1Z5
+Invoice No LD-9820   Date: 13.05.2026
+Bill to: Konkan Design Studio  GSTIN 27UIBPB0894Z2ZU
+
+Description: Professional services - design / development work
+Taxable value      69,700.00
+CGST                6,273.00
+SGST                Rs. 6,273.00
+Grand Total       82,246.00
+
+Thank you for your business

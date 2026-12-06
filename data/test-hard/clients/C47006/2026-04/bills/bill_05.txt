@@ -1,0 +1,13 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GST No: 29UYSII5106Z4Z0
+Invoice No BA-3935   Date : 20.04.2026
+Bill t0: Kosi Boutique  GSTIN 29CPEKF3590I6ZS
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      15,200.00
+CGST                1368.00
+SGST                1,368.00
+Amount Payab1e       17936.00
+
+Thank you for your business

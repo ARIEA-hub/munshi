@@ -1,0 +1,271 @@
+{
+ "client": "C46008",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT RAHUL 3260",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "UPI/DR/456532205467/ANNAPURNA CATERERS DAILY/ybl",
+   "debit": "3290.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "UPI/DR/892042182759/TASKGRID INC/ybl",
+   "debit": "4580.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "UPI/DR/385826606552/REDLINE TRAVELS/paytm",
+   "debit": "3770.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 8017392",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "NEFT CR-ICIC0003184-APEX LLP-INV 118",
+   "debit": "0.00",
+   "credit": "134520.00",
+   "account": "1300",
+   "ref": "008/26-27/118",
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "UPI/DR/848994306934/URJA DISCOM PORTAL/ybl",
+   "debit": "6510.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "NEFT DR-HORIZON SOLUTIONS-ADV",
+   "debit": "20200.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "UPI/DR/302261094284/SKYLINK BROADBAND/ybl",
+   "debit": "3580.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "NEFT CR-HDFC0003040-RIVERSIDE PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "193520.00",
+   "account": "1300",
+   "ref": "008/26-27/121",
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "NEFT CR-UTIB0006641-RIVERSIDE PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "142190.00",
+   "account": "1300",
+   "ref": "008/26-27/115",
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "ATM WDL 176338 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "GST CHALLAN CPIN 34792481569096",
+   "debit": "42624.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "UPI/DR/843849557366/REDLINE TRAVELS/paytm",
+   "debit": "4660.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "NEFT DR-BLUEFIN SOLUTIONS-PU-4570",
+   "debit": "53690.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PU-4570",
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI/DR/164665846155/TELEDOT RECHARGE/okaxis",
+   "debit": "5680.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI/DR/289897837492/ACCOUNTS SOFTWARE ANNUAL/okaxis",
+   "debit": "8970.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "NEFT CR-ICIC0005327-QUARTZ & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "178180.00",
+   "account": "1300",
+   "ref": "008/26-27/116",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT MEERA 8899",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT SANA 1253",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT VIKRAM 8994",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Crescent Industries",
+   "gstin": "29PVBCZ2738S4ZP",
+   "invoice_no": "UZ-8311",
+   "date": "2026-05-18",
+   "taxable": "26800.00",
+   "igst": "0.00",
+   "cgst": "2412.00",
+   "sgst": "2412.00",
+   "total": "31624.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Bluefin Solutions",
+   "gstin": "07PQDPE3553I7ZF",
+   "invoice_no": "PU-4570",
+   "date": "2026-05-22",
+   "taxable": "45500.00",
+   "igst": "8190.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "53690.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "MISSING_BILL",
+   "amount": "20200.00",
+   "vendor": "Horizon Solutions"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "109170.00",
+   "cgst": "19530.00",
+   "sgst": "19530.00"
+  },
+  "itc": {
+   "igst": "8190.00",
+   "cgst": "2412.00",
+   "sgst": "2412.00"
+  },
+  "cash_payable": {
+   "igst": "100980",
+   "cgst": "17118",
+   "sgst": "17118"
+  }
+ }
+}

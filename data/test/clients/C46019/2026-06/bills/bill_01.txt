@@ -1,0 +1,12 @@
+Tax Invoice
+BLUEFIN INDUSTRIES
+GSTIN: 07CBTDZ1058M5Z9
+Bill # WD-9926   Date: 20/06/2026
+Bill to: Sutlej Digital Works  GSTIN 27UEMJW4271X3ZR
+
+Description: Professional services - design / development work
+Taxable value      Rs. 88,500.00
+IGST                Rs. 15,930.00
+Grand Total       104430.00
+
+Thank you for your business

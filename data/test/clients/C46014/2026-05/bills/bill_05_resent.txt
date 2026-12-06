@@ -1,0 +1,12 @@
+INVOICE
+DHRUVA PVT LTD
+GSTIN/UIN: 24IOEIG7681U4Z7
+Tax Invoice No: EO-1864   Date: 06-May-26
+Bill to: Tapti Electricals  GSTIN 33OSQKA2107Q7ZE
+
+Description: Goods as per challan (assorted items)
+Taxable value      21,300.00
+IGST                3,834.00
+Grand Total       25134.00
+
+Thank you for your business

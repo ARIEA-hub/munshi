@@ -1,0 +1,323 @@
+{
+ "client": "C47010",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-04",
+   "narration": "UPI-ZOOMLINE ISP-zoomline@ybl-105989679465-PAYMENT FROM PHONE",
+   "debit": "3220.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-04",
+   "narration": "UPI/DR/497844629401/CHAI POINT KIOSK/ybl",
+   "debit": "8230.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 7902945",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "POS 48624524XXXX4770 URJA DISCOM PORTAL",
+   "debit": "590.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "NEFT CR-UTIB0001511-EVEREST PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "70210.00",
+   "account": "1300",
+   "ref": "010/26-27/104",
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "NEFT DR-BLUEFIN INDUSTRIES-KL-3032",
+   "debit": "110330.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "KL-3032",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*PC-7723*ANNAPURNA CATERERS",
+   "debit": "10185.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PC-7723",
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "UPI/DR/603613138597/FUEL STATION/ybl",
+   "debit": "3470.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N5492812*NOVA LLP",
+   "debit": "0.00",
+   "credit": "179360.00",
+   "account": "1300",
+   "ref": "010/26-27/103",
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "UPI/DR/817869224910/CLOUDNEST HOSTING/okaxis",
+   "debit": "6410.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "UPI/DR/721957108562/WORKSUITE SUBSCRIPTION/ybl",
+   "debit": "1950.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "UPI CR DEEPAK@okbank 8501487219",
+   "debit": "0.00",
+   "credit": "88000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI/DR/864392780607/CHAI POINT KIOSK/paytm",
+   "debit": "3420.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N9555231*EVEREST PVT LTD",
+   "debit": "0.00",
+   "credit": "103250.00",
+   "account": "1300",
+   "ref": "010/26-27/102",
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "UPI/DR/597932734839/REDLINE TRAVELS/paytm",
+   "debit": "2420.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "ATM WDL 248030 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "NEFT CR-ICIC0005079-RIVERSIDE INDUSTRIES-INV 101",
+   "debit": "0.00",
+   "credit": "205320.00",
+   "account": "1300",
+   "ref": "010/26-27/101",
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 4861",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 2047",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI-URJA DISCOM PORTAL-urja@ybl-208831314361-PAYMENT FROM PHONE",
+   "debit": "5950.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Nova LLP",
+   "gstin": "27YZHCI3191C8ZF",
+   "invoice_no": "LF-5353",
+   "date": "2026-04-05",
+   "taxable": "61900.00",
+   "igst": "0.00",
+   "cgst": "5571.00",
+   "sgst": "5571.00",
+   "total": "73042.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Crescent Enterprises",
+   "gstin": "07LBTAX3474X8ZB",
+   "invoice_no": "HF-7772",
+   "date": "2026-04-17",
+   "taxable": "77000.00",
+   "igst": "13860.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "90860.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Bluefin Industries",
+   "gstin": "27AJFKS6945A8Z6",
+   "invoice_no": "KL-3032",
+   "date": "2026-04-05",
+   "taxable": "93500.00",
+   "igst": "0.00",
+   "cgst": "8415.00",
+   "sgst": "8415.00",
+   "total": "110330.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27IHSWM8322L6ZW",
+   "invoice_no": "PC-7723",
+   "date": "2026-04-04",
+   "taxable": "9700.00",
+   "igst": "0.00",
+   "cgst": "242.50",
+   "sgst": "242.50",
+   "total": "10185.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Crescent Enterprises",
+   "gstin": "07LBTAX3474X8ZB",
+   "invoice_no": "HF-7772",
+   "date": "2026-04-17",
+   "taxable": "77000.00",
+   "igst": "13860.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "90860.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "88000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "KL-3032"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "PC-7723"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "HF-7772"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "85140.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "13860.00",
+   "cgst": "13986.00",
+   "sgst": "13986.00"
+  },
+  "cash_payable": {
+   "igst": "43308",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

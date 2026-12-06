@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "007/26-27/116",
+  "date": "2026-06-08",
+  "customer": "Riverside Industries",
+  "customer_gstin": "27YOGTS2603W6Z3",
+  "place_of_supply": "27",
+  "taxable": "126500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "11385.00",
+  "sgst": "11385.00",
+  "total": "149270.00"
+ },
+ {
+  "invoice_no": "007/26-27/117",
+  "date": "2026-06-15",
+  "customer": "Lotus Enterprises",
+  "customer_gstin": "07KKCSE0549Y9ZV",
+  "place_of_supply": "07",
+  "taxable": "149000.00",
+  "rate": "18",
+  "igst": "26820.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "175820.00"
+ },
+ {
+  "invoice_no": "007/26-27/118",
+  "date": "2026-06-10",
+  "customer": "Garuda Solutions",
+  "customer_gstin": "24XAFCO3073A2ZA",
+  "place_of_supply": "24",
+  "taxable": "165500.00",
+  "rate": "18",
+  "igst": "29790.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "195290.00"
+ },
+ {
+  "invoice_no": "007/26-27/119",
+  "date": "2026-06-13",
+  "customer": "Riverside Industries",
+  "customer_gstin": "27YOGTS2603W6Z3",
+  "place_of_supply": "27",
+  "taxable": "126500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "11385.00",
+  "sgst": "11385.00",
+  "total": "149270.00"
+ },
+ {
+  "invoice_no": "007/26-27/120",
+  "date": "2026-06-13",
+  "customer": "Lotus Enterprises",
+  "customer_gstin": "07KKCSE0549Y9ZV",
+  "place_of_supply": "07",
+  "taxable": "68000.00",
+  "rate": "18",
+  "igst": "12240.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "80240.00"
+ }
+]

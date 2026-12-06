@@ -1,0 +1,12 @@
+INVOICE
+BLUEFIN PVT LTD
+GST No: 24TENVA4148H2ZT
+Bill # CY-3039   Date: 21-Apr-26
+Bill to: Mahanadi Ethnic Wear  GSTIN 33TJVGN9970L1Z5
+
+Description: Goods as per challan (assorted items)
+Taxable value      43400.00
+IGST                7,812.00
+Amount Payable       51,212.00
+
+Thank you for your business

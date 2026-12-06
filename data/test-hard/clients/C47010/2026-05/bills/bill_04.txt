@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GST No: 27IHSWM8322L6ZW
+Tax Invoice No: GD-7793   Date: 05/05/2026
+Bill t0: Malabar Creative Labs  GSTIN 27QGIFS9021Z5Z4
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      5950.00
+CGST                Rs. 148.75
+SGST                148.75
+Am0unt Payable       6247.50
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 33EUJTS8880O8Z2
+Tax Invoice No: IF-7139   Date: 03-May-26
+Bill to: Chambal Digital Works  GSTIN 33MVKVM9563A6ZQ
+
+Description : Lunch catering for staff - 22 plates
+Taxable value      8300.00
+CGST                Rs. 207.50
+SGST                Rs. 207.50
+Total       8,715.00
+
+Thank you for your business

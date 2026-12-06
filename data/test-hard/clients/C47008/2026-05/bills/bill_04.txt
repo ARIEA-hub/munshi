@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN: 29DZVRH9151C3ZP
+Bill # ZQ-7589   Date : 03.05.2026
+Bill to: Vindhya Electricals  GSTIN 29DOLPA3400M6ZS
+
+Description: Lunch catering for staff - 22 p1ates
+Taxable value      4,550.00
+CGST                113.75
+SGST                Rs. 113.75
+Grand T0tal       4,777.50
+
+Thank y0u for your business

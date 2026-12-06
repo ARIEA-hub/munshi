@@ -1,0 +1,12 @@
+TAX INVOICE
+DHRUVA INDUSTRIES
+GST No: 07JMBBL4004C5Z8
+Tax Invoice No: DS-2608   Date: 13-Apr-26
+Bill to: Aravali Electricals  GSTIN 33AOZYC4202F4ZN
+
+Descripti0n: Goods as per challan (assorted items)
+Taxable value      43900.00
+IGST                7,902.00
+Grand Total       Rs. 51,802.00
+
+Thank you for your business

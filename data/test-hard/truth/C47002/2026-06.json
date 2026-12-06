@@ -1,0 +1,361 @@
+{
+ "client": "C47002",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT ARJUN 5604",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "POS 47135195XXXX6311 HIGHWAY TOLL TAG RECHARGE",
+   "debit": "920.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 4521675",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "IMPS CR CRESCENT INDUSTRIE 129016",
+   "debit": "0.00",
+   "credit": "103132.00",
+   "account": "1300",
+   "ref": "002/26-27/128",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "NEFT CR-UTIB0007199-HORIZON LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "87320.00",
+   "account": "1300",
+   "ref": "002/26-27/124",
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI CR ANITA@okbank 6024824690",
+   "debit": "0.00",
+   "credit": "17000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI/DR/637667259900/URJA DISCOM PORTAL/ybl",
+   "debit": "3420.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI/DR/997338794660/MSEDCL BILL PAY/paytm",
+   "debit": "5670.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "NEFT CR-ICIC0009452-INDUS SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "59000.00",
+   "account": "1300",
+   "ref": "002/26-27/123",
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "NEFT DR-DHRUVA SOLUTIONS-ADV",
+   "debit": "27600.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "UPI/DR/970740539665/AIRWAVE MOBILE POSTPAID/okaxis",
+   "debit": "8210.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "POS 49794037XXXX9276 TELEDOT RECHARGE",
+   "debit": "7660.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI/DR/581783573758/ZESTO FOODS/paytm",
+   "debit": "5380.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "IMPS CR HORIZON LLP 320367",
+   "debit": "0.00",
+   "credit": "71183.50",
+   "account": "1300",
+   "ref": "002/26-27/126",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "UPI/DR/647729691164/TASKGRID INC/paytm",
+   "debit": "5030.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "ATM WDL 207126 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/389537287580/PETROL PUMP/paytm",
+   "debit": "2890.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "GST CHALLAN CPIN 60449447070858",
+   "debit": "91134.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT DR-KESTREL LLP-NO-9870",
+   "debit": "42008.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "NO-9870",
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT DR-MERIDIAN & CO-RH-5279",
+   "debit": "16520.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "RH-5279",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1448.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "NEFT CR-SBIN0002182-PINNACLE SOLUTIONS-INV 125",
+   "debit": "0.00",
+   "credit": "182900.00",
+   "account": "1300",
+   "ref": "002/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 8253",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Meridian & Co",
+   "gstin": "24MZWLV3258A8ZQ",
+   "invoice_no": "RH-5279",
+   "date": "2026-06-01",
+   "taxable": "14000.00",
+   "igst": "2520.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "16520.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Kestrel LLP",
+   "gstin": "24MCCCR6822F8ZY",
+   "invoice_no": "VQ-2578",
+   "date": "2026-06-05",
+   "taxable": "85900.00",
+   "igst": "15462.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "101362.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Kestrel LLP",
+   "gstin": "24MCCCR6822F8ZY",
+   "invoice_no": "KO-6978",
+   "date": "2026-06-15",
+   "taxable": "83200.00",
+   "igst": "14976.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "98176.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Kestrel LLP",
+   "gstin": "24MCCCR6822F8ZY",
+   "invoice_no": "NO-9870",
+   "date": "2026-06-04",
+   "taxable": "35600.00",
+   "igst": "6408.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "42008.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Kestrel LLP",
+   "gstin": "24MCCCR6822F8ZY",
+   "invoice_no": "NO-9870",
+   "date": "2026-06-04",
+   "taxable": "35600.00",
+   "igst": "6408.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "42008.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "002/26-27/126"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "002/26-27/128"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "17000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "NO-9870"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "NO-9870"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "27600.00",
+   "vendor": "Dhruva Solutions"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "99540.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "32958.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "66582",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

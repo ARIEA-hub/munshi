@@ -1,0 +1,12 @@
+TAX INVOICE
+CRESCENT & CO
+GST N0: 07XSESH1365Z8ZW
+Invoice No XP-1420   Date: 15-Jun-26
+Bi1l to: Mahanadi Steel Mart  GSTIN 29SPZBG9450H2ZD
+
+Description: Goods as per cha1lan (assorted items)
+Taxable value      36000.00
+IGST                Rs. 6,480.00
+Total       42480.00
+
+Thank you for your business

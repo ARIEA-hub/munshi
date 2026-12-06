@@ -1,0 +1,13 @@
+Tax Invoice
+HORIZON PVT LTD
+GSTIN: 29LMEYY1528P9Z7
+Bill # KH-7219   Date: 14.05.2026
+Bi1l to: Vindhya Electricals  GSTIN 29DOLPA3400M6ZS
+
+Description : Goods as per challan (assorted items)
+Taxable value      70,900.00
+CGST                Rs. 6,381.00
+SGST                6,381.00
+Grand Total       83,662.00
+
+Thank you for your business

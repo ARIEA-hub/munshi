@@ -1,0 +1,363 @@
+{
+ "client": "C47008",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT MEERA 4045",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT RAHUL 3610",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 1837017",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "IMPS CR TULIP & CO 167248",
+   "debit": "0.00",
+   "credit": "66493.00",
+   "account": "1300",
+   "ref": "008/26-27/123",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "UPI/DR/236071221955/DESIGNHUB ANNUAL/ybl",
+   "debit": "3300.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N8428184*PINNACLE SOLUTIONS",
+   "debit": "0.00",
+   "credit": "33630.00",
+   "account": "1300",
+   "ref": "008/26-27/128",
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "UPI-PETROL PUMP-petrol@paytm-725892371355-PAYMENT FROM PHONE",
+   "debit": "5020.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "UPI/DR/685756986519/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "4720.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI-URJA DISCOM PORTAL-urja@okaxis-197503360773-PAYMENT FROM PHONE",
+   "debit": "3020.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N5267162*PINNACLE SOLUTIONS",
+   "debit": "0.00",
+   "credit": "137470.00",
+   "account": "1300",
+   "ref": "008/26-27/127",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "GST CHALLAN CPIN 84594321338960",
+   "debit": "38610.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT DR-EVEREST SOLUTIONS-QC-3418",
+   "debit": "24780.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QC-3418",
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "ATM WDL 553879 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "UPI/DR/440385337576/FUEL STATION/okaxis",
+   "debit": "5750.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT DR-EVEREST SOLUTIONS-VP-3239",
+   "debit": "74576.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VP-3239",
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "NEFT CR-ICIC0007999-TULIP & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "50150.00",
+   "account": "1300",
+   "ref": "008/26-27/129",
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI/DR/177617247664/BIRYANI HOUSE/okaxis",
+   "debit": "1240.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "UPI/DR/625470283327/DESIGNHUB ANNUAL/paytm",
+   "debit": "5070.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT CR-ICIC0004020-PINNACLE SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "66670.00",
+   "account": "1300",
+   "ref": "008/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "POS 43506249XXXX5791 ZESTO FOODS",
+   "debit": "3520.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*WA-1384*RIVERSIDE PVT LTD",
+   "debit": "69738.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WA-1384",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "UPI/DR/725861399825/MSEDCL BILL PAY/paytm",
+   "debit": "2980.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1202.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 9542",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Riverside Pvt Ltd",
+   "gstin": "24INERC7560Q9Z4",
+   "invoice_no": "WA-1384",
+   "date": "2026-06-08",
+   "taxable": "59100.00",
+   "igst": "10638.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "69738.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Everest Solutions",
+   "gstin": "29GGRDI4748V5ZF",
+   "invoice_no": "VP-3239",
+   "date": "2026-06-13",
+   "taxable": "63200.00",
+   "igst": "0.00",
+   "cgst": "5688.00",
+   "sgst": "5688.00",
+   "total": "74576.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Everest Solutions",
+   "gstin": "29GGRDI4748V5ZF",
+   "invoice_no": "QC-3418",
+   "date": "2026-06-14",
+   "taxable": "21000.00",
+   "igst": "0.00",
+   "cgst": "1890.00",
+   "sgst": "1890.00",
+   "total": "24780.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Garuda & Co",
+   "gstin": "29VZLLF9988O6ZI",
+   "invoice_no": "EN-1953",
+   "date": "2026-06-02",
+   "taxable": "21200.00",
+   "igst": "0.00",
+   "cgst": "1908.00",
+   "sgst": "1908.00",
+   "total": "25016.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29DZVRH9151C3ZP",
+   "invoice_no": "VA-6297",
+   "date": "2026-06-04",
+   "taxable": "4600.00",
+   "igst": "0.00",
+   "cgst": "115.00",
+   "sgst": "115.00",
+   "total": "4830.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "008/26-27/123"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "WA-1384"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "QC-3418"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "VA-6297"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "98460.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "7596.00",
+   "sgst": "7596.00"
+  },
+  "cash_payable": {
+   "igst": "83268",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

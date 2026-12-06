@@ -1,0 +1,12 @@
+TAX INVOICE
+NOVA ENTERPRISES
+GSTIN: 07HVSKZ7101F9Z0
+Tax Invoice No: SO-4818   Date: 10.04.2026
+Bill to: Kosi Boutique  GSTIN 29CPEKF3590I6ZS
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 27,400.00
+IGST                4932.00
+Total       32,332.00
+
+Thank you for your business

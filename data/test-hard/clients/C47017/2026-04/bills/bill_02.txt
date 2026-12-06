@@ -1,0 +1,11 @@
+TAX INVOICE
+GARUDA & CO
+GST N0 : 07DNADG1403P8ZN
+Tax Invoice No: ER-4987   Date: 14-Apr-26
+Bill to: Mahanadi Steel Mart  GSTIN 29SPZBG9450H2ZD
+
+Taxable value      37,800.00
+IGST                Rs. 6,804.00
+Amount Payable       44604.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+LOTUS LLP
+GSTIN: 27KHGNT3103Q3ZP
+Bill # FG-9769   Date: 03-May-26
+Bill to: Yamuna Steel Mart  GSTIN 27BMBEQ5313F6ZQ
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 9,100.00
+CGST                819.00
+SGST                819.00
+Amount Payable       10,738.00
+
+Thank you for your business

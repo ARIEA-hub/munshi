@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "019/26-27/149",
+  "date": "2026-04-04",
+  "customer": "Falcon Solutions",
+  "customer_gstin": "07MUGAM6047V3Z5",
+  "place_of_supply": "07",
+  "taxable": "124500.00",
+  "rate": "18",
+  "igst": "22410.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "146910.00"
+ },
+ {
+  "invoice_no": "019/26-27/150",
+  "date": "2026-04-05",
+  "customer": "Nova Pvt Ltd",
+  "customer_gstin": "27YELAT9368C5ZZ",
+  "place_of_supply": "27",
+  "taxable": "72000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "6480.00",
+  "sgst": "6480.00",
+  "total": "84960.00"
+ },
+ {
+  "invoice_no": "019/26-27/151",
+  "date": "2026-04-12",
+  "customer": "Nova Pvt Ltd",
+  "customer_gstin": "27YELAT9368C5ZZ",
+  "place_of_supply": "27",
+  "taxable": "51500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "4635.00",
+  "sgst": "4635.00",
+  "total": "60770.00"
+ },
+ {
+  "invoice_no": "019/26-27/152",
+  "date": "2026-04-15",
+  "customer": "Nova Pvt Ltd",
+  "customer_gstin": "27YELAT9368C5ZZ",
+  "place_of_supply": "27",
+  "taxable": "171500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "15435.00",
+  "sgst": "15435.00",
+  "total": "202370.00"
+ },
+ {
+  "invoice_no": "019/26-27/153",
+  "date": "2026-04-09",
+  "customer": "Nova Pvt Ltd",
+  "customer_gstin": "27YELAT9368C5ZZ",
+  "place_of_supply": "27",
+  "taxable": "151000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "13590.00",
+  "sgst": "13590.00",
+  "total": "178180.00"
+ },
+ {
+  "invoice_no": "019/26-27/154",
+  "date": "2026-04-11",
+  "customer": "Falcon Solutions",
+  "customer_gstin": "07MUGAM6047V3Z5",
+  "place_of_supply": "07",
+  "taxable": "153500.00",
+  "rate": "18",
+  "igst": "27630.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "181130.00"
+ }
+]

@@ -1,0 +1,11 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN : 29BAKRG6028V7ZH
+Bill # CH-6013   Date: 15-May-26
+Bill t0 : Nilgiri Electricals  GSTIN 33HPFSN6305B4ZZ
+
+Taxable value      45500.00
+IGST                8190.00
+Grand Total       53,690.00
+
+Thank you for your business

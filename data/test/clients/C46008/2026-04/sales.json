@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "008/26-27/111",
+  "date": "2026-04-13",
+  "customer": "Quartz & Co",
+  "customer_gstin": "29OHGFH1020S7Z6",
+  "place_of_supply": "29",
+  "taxable": "73000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "6570.00",
+  "sgst": "6570.00",
+  "total": "86140.00"
+ },
+ {
+  "invoice_no": "008/26-27/112",
+  "date": "2026-04-19",
+  "customer": "Riverside Pvt Ltd",
+  "customer_gstin": "33ZTPAU3903W3ZP",
+  "place_of_supply": "33",
+  "taxable": "76500.00",
+  "rate": "18",
+  "igst": "13770.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "90270.00"
+ },
+ {
+  "invoice_no": "008/26-27/113",
+  "date": "2026-04-06",
+  "customer": "Lotus Solutions",
+  "customer_gstin": "36DKONT4599Z3Z6",
+  "place_of_supply": "36",
+  "taxable": "161500.00",
+  "rate": "18",
+  "igst": "29070.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "190570.00"
+ },
+ {
+  "invoice_no": "008/26-27/114",
+  "date": "2026-04-15",
+  "customer": "Riverside Pvt Ltd",
+  "customer_gstin": "33ZTPAU3903W3ZP",
+  "place_of_supply": "33",
+  "taxable": "106500.00",
+  "rate": "18",
+  "igst": "19170.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "125670.00"
+ }
+]

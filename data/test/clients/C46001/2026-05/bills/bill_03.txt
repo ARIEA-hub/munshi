@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GST No: 29EUZTT3054F1ZK
+Tax Invoice No: KM-3902   Date: 14.05.2026
+Bill to: Nilgiri Creative Labs  GSTIN 29YCMWP5277C8ZY
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      10300.00
+CGST                Rs. 257.50
+SGST                Rs. 257.50
+Total       Rs. 10,815.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+TAX INVOICE
+NOVA LLP
+GSTIN/UIN: 29ZXGKY6799N6ZD
+Tax Invoice No: DI-7586   Date: 16-Jun-26
+Bill to: Deccan Fabrics  GSTIN 29VATXG4277O5ZL
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 53,300.00
+CGST                4797.00
+SGST                4,797.00
+Total       62,894.00
+
+Thank you for your business

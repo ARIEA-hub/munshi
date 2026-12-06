@@ -1,0 +1,13 @@
+INVOICE
+RIVERSIDE & CO
+GSTIN/UIN: 33YDMRC7774D3ZR
+Tax Invoice No: VP-7743   Date: 01.04.2026
+Bill to: Tungabhadra Hardware Traders  GSTIN 33XMNMO8705G2ZC
+
+Description: Goods as per challan (assorted items)
+Taxable value      44500.00
+CGST                Rs. 4,005.00
+SGST                4005.00
+Total       52510.00
+
+Thank you for your business

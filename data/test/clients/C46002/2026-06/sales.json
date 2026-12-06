@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "002/26-27/119",
+  "date": "2026-06-05",
+  "customer": "Apex & Co",
+  "customer_gstin": "27DFACG0751O1Z4",
+  "place_of_supply": "27",
+  "taxable": "127000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "11430.00",
+  "sgst": "11430.00",
+  "total": "149860.00"
+ },
+ {
+  "invoice_no": "002/26-27/120",
+  "date": "2026-06-16",
+  "customer": "Riverside Solutions",
+  "customer_gstin": "24ZNMPP7246A1ZC",
+  "place_of_supply": "24",
+  "taxable": "93500.00",
+  "rate": "18",
+  "igst": "16830.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "110330.00"
+ },
+ {
+  "invoice_no": "002/26-27/121",
+  "date": "2026-06-01",
+  "customer": "Pinnacle Industries",
+  "customer_gstin": "07CUPOM7689M7Z9",
+  "place_of_supply": "07",
+  "taxable": "40500.00",
+  "rate": "18",
+  "igst": "7290.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "47790.00"
+ },
+ {
+  "invoice_no": "002/26-27/122",
+  "date": "2026-06-05",
+  "customer": "Pinnacle Industries",
+  "customer_gstin": "07CUPOM7689M7Z9",
+  "place_of_supply": "07",
+  "taxable": "173000.00",
+  "rate": "18",
+  "igst": "31140.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "204140.00"
+ }
+]

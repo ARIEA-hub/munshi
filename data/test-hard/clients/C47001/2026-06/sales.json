@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "001/26-27/145",
+  "date": "2026-06-18",
+  "customer": "Tulip & Co",
+  "customer_gstin": "33GPXDY6954Y4ZC",
+  "place_of_supply": "33",
+  "taxable": "31000.00",
+  "rate": "18",
+  "igst": "5580.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "36580.00"
+ },
+ {
+  "invoice_no": "001/26-27/146",
+  "date": "2026-06-20",
+  "customer": "Kestrel Solutions",
+  "customer_gstin": "33LRSBP4964X9ZK",
+  "place_of_supply": "33",
+  "taxable": "94500.00",
+  "rate": "18",
+  "igst": "17010.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "111510.00"
+ },
+ {
+  "invoice_no": "001/26-27/147",
+  "date": "2026-06-13",
+  "customer": "Horizon LLP",
+  "customer_gstin": "24UZYCC4898P7Z8",
+  "place_of_supply": "24",
+  "taxable": "173000.00",
+  "rate": "18",
+  "igst": "31140.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "204140.00"
+ },
+ {
+  "invoice_no": "001/26-27/148",
+  "date": "2026-06-18",
+  "customer": "Tulip & Co",
+  "customer_gstin": "33GPXDY6954Y4ZC",
+  "place_of_supply": "33",
+  "taxable": "155500.00",
+  "rate": "18",
+  "igst": "27990.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "183490.00"
+ },
+ {
+  "invoice_no": "001/26-27/149",
+  "date": "2026-06-05",
+  "customer": "Garuda LLP",
+  "customer_gstin": "24DUGMP4982O1ZY",
+  "place_of_supply": "24",
+  "taxable": "131000.00",
+  "rate": "18",
+  "igst": "23580.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "154580.00"
+ },
+ {
+  "invoice_no": "001/26-27/150",
+  "date": "2026-06-10",
+  "customer": "Garuda LLP",
+  "customer_gstin": "24DUGMP4982O1ZY",
+  "place_of_supply": "24",
+  "taxable": "156000.00",
+  "rate": "18",
+  "igst": "28080.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "184080.00"
+ }
+]

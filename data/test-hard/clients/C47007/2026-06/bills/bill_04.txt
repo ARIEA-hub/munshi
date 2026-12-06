@@ -1,0 +1,12 @@
+TAX INVOICE
+DHRUVA ENTERPRISES
+GSTIN/UIN: 07SHZOP9268Z9ZK
+Bill # XF-5823   Date: 21.06.2026
+Bill to: Tapti Creative Labs  GSTIN 27FTZAR2441K8ZF
+
+Description: Professional services - design / development work
+Taxab1e value      60,500.00
+IGST                10,890.00
+Total       Rs. 71,390.00
+
+Thank you for your business

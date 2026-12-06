@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "005/26-27/158",
+  "date": "2026-06-10",
+  "customer": "Riverside Solutions",
+  "customer_gstin": "24MPWTC1560U5ZI",
+  "place_of_supply": "24",
+  "taxable": "144000.00",
+  "rate": "18",
+  "igst": "25920.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "169920.00"
+ },
+ {
+  "invoice_no": "005/26-27/159",
+  "date": "2026-06-18",
+  "customer": "Meridian Pvt Ltd",
+  "customer_gstin": "33YEELG7329G3Z8",
+  "place_of_supply": "33",
+  "taxable": "126000.00",
+  "rate": "18",
+  "igst": "22680.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "148680.00"
+ },
+ {
+  "invoice_no": "005/26-27/160",
+  "date": "2026-06-05",
+  "customer": "Riverside Solutions",
+  "customer_gstin": "24MPWTC1560U5ZI",
+  "place_of_supply": "24",
+  "taxable": "157000.00",
+  "rate": "18",
+  "igst": "28260.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "185260.00"
+ },
+ {
+  "invoice_no": "005/26-27/161",
+  "date": "2026-06-18",
+  "customer": "Meridian Pvt Ltd",
+  "customer_gstin": "33YEELG7329G3Z8",
+  "place_of_supply": "33",
+  "taxable": "105000.00",
+  "rate": "18",
+  "igst": "18900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "123900.00"
+ },
+ {
+  "invoice_no": "005/26-27/162",
+  "date": "2026-06-11",
+  "customer": "Dhruva Industries",
+  "customer_gstin": "27MWCFR3030Y7ZT",
+  "place_of_supply": "27",
+  "taxable": "174500.00",
+  "rate": "18",
+  "igst": "31410.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "205910.00"
+ }
+]

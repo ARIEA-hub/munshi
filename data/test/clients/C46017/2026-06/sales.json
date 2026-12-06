@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "017/26-27/125",
+  "date": "2026-06-17",
+  "customer": "Orchid Solutions",
+  "customer_gstin": "24VROQZ3742O1Z8",
+  "place_of_supply": "24",
+  "taxable": "107000.00",
+  "rate": "18",
+  "igst": "19260.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "126260.00"
+ },
+ {
+  "invoice_no": "017/26-27/126",
+  "date": "2026-06-06",
+  "customer": "Apex Industries",
+  "customer_gstin": "27ZLLME9104A4ZW",
+  "place_of_supply": "27",
+  "taxable": "58000.00",
+  "rate": "18",
+  "igst": "10440.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "68440.00"
+ },
+ {
+  "invoice_no": "017/26-27/127",
+  "date": "2026-06-10",
+  "customer": "Apex Industries",
+  "customer_gstin": "27ZLLME9104A4ZW",
+  "place_of_supply": "27",
+  "taxable": "166500.00",
+  "rate": "18",
+  "igst": "29970.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "196470.00"
+ },
+ {
+  "invoice_no": "017/26-27/128",
+  "date": "2026-06-16",
+  "customer": "Bluefin Enterprises",
+  "customer_gstin": "33YINEX6833Y1ZQ",
+  "place_of_supply": "33",
+  "taxable": "128000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "11520.00",
+  "sgst": "11520.00",
+  "total": "151040.00"
+ },
+ {
+  "invoice_no": "017/26-27/129",
+  "date": "2026-06-20",
+  "customer": "Quartz LLP",
+  "customer_gstin": "24ZZXZF1709F7ZZ",
+  "place_of_supply": "24",
+  "taxable": "59500.00",
+  "rate": "18",
+  "igst": "10710.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "70210.00"
+ }
+]

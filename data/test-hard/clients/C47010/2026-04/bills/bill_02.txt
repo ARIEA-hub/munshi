@@ -1,0 +1,12 @@
+Tax Invoice
+CRESCENT ENTERPRISES
+GSTIN/UIN : 07LBTAX3474X8ZB
+Invoice No HF-7772   Date: 17.04.2026
+Bill to: Malabar Creative Labs  GSTIN 27QGIFS9021Z5Z4
+
+Description : Professional services - design / development work
+Taxable value      Rs. 77,000.00
+IGST                Rs. 13,860.00
+Grand Total       90,860.00
+
+Thank you for your business

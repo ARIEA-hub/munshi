@@ -1,0 +1,13 @@
+INVOICE
+JASMINE ENTERPRISES
+GST No: 29SMIWD3969I5ZM
+Bill # HJ-4618   Date: 13-Jun-26
+Bill to: Kaveri Digital Works  GSTIN 29AKLUB4901S6Z8
+
+Description: Professional services - design / development work
+Taxable value      Rs. 58,300.00
+CGST                Rs. 5,247.00
+SGST                Rs. 5,247.00
+Amount Payable       68794.00
+
+Thank you for your business

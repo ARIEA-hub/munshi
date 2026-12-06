@@ -1,0 +1,337 @@
+{
+ "client": "C47007",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MRS S IYER-RENT APR26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-03",
+   "narration": "UPI-HIGHWAY TOLL TAG RECHARGE-highway@okaxis-133767785064-PAYMENT FROM PHONE",
+   "debit": "3630.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 4995353",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-07",
+   "narration": "UPI/DR/329954142717/TELEDOT RECHARGE/paytm",
+   "debit": "3710.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*ADV*BLUEFIN & CO",
+   "debit": "18400.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "UPI CR RAVI@okbank 1229445917",
+   "debit": "0.00",
+   "credit": "55000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "NEFT CR-UTIB0005604-ORCHID SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "123900.00",
+   "account": "1300",
+   "ref": "007/26-27/109",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "ATM WDL 904877 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*HN-5025*KESTREL & CO",
+   "debit": "71508.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HN-5025",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "IMPS CR CRESCENT SOLUTIONS 726563",
+   "debit": "0.00",
+   "credit": "69962.20",
+   "account": "1300",
+   "ref": "007/26-27/105",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "UPI/DR/571740405528/LIFESTYLE HOME DECOR PERSONAL/okhdfc",
+   "debit": "15000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "NEFT CR-ICIC0001765-LOTUS ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "42480.00",
+   "account": "1300",
+   "ref": "007/26-27/107",
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N6795667*ORCHID SOLUTIONS",
+   "debit": "0.00",
+   "credit": "73160.00",
+   "account": "1300",
+   "ref": "007/26-27/106",
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*BM-6580*ANNAPURNA CATERERS",
+   "debit": "8452.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BM-6580",
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "POS 48697679XXXX7319 CODEVAULT SEATS",
+   "debit": "7070.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*FG-6520*BLUEFIN & CO",
+   "debit": "53572.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FG-6520",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "UPI/DR/410274742650/ZESTO FOODS/okaxis",
+   "debit": "3290.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "POS 46586302XXXX7836 SHAKTI POWER CO",
+   "debit": "6650.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 8479",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 7459",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Bluefin & Co",
+   "gstin": "27CBKMW9818K7ZM",
+   "invoice_no": "HI-4231",
+   "date": "2026-04-01",
+   "taxable": "79200.00",
+   "igst": "0.00",
+   "cgst": "7128.00",
+   "sgst": "7128.00",
+   "total": "93456.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Kestrel & Co",
+   "gstin": "27QHFFG0248X7ZO",
+   "invoice_no": "HN-5025",
+   "date": "2026-04-04",
+   "taxable": "60600.00",
+   "igst": "0.00",
+   "cgst": "5454.00",
+   "sgst": "5454.00",
+   "total": "71508.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Bluefin & Co",
+   "gstin": "27CBKMW9818K7ZM",
+   "invoice_no": "FG-6520",
+   "date": "2026-04-06",
+   "taxable": "45400.00",
+   "igst": "0.00",
+   "cgst": "4086.00",
+   "sgst": "4086.00",
+   "total": "53572.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27HAGRZ5636A9Z1",
+   "invoice_no": "BM-6580",
+   "date": "2026-04-16",
+   "taxable": "8050.00",
+   "igst": "0.00",
+   "cgst": "201.25",
+   "sgst": "201.25",
+   "total": "8452.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Kestrel & Co",
+   "gstin": "27QHFFG0248X7ZO",
+   "invoice_no": "HN-5025",
+   "date": "2026-04-04",
+   "taxable": "60600.00",
+   "igst": "0.00",
+   "cgst": "5454.00",
+   "sgst": "5454.00",
+   "total": "71508.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "007/26-27/105"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "55000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "HN-5025"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "FG-6520"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "FG-6520"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "BM-6580"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "HN-5025"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "18400.00",
+   "vendor": "Bluefin & Co"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "15000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "65430.00",
+   "cgst": "4680.00",
+   "sgst": "4680.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "12582.00",
+   "sgst": "12582.00"
+  },
+  "cash_payable": {
+   "igst": "49626",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "015/26-27/154",
+  "date": "2026-06-04",
+  "customer": "Summit Industries",
+  "customer_gstin": "07OYYJD3773O2ZF",
+  "place_of_supply": "07",
+  "taxable": "144500.00",
+  "rate": "5",
+  "igst": "7225.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "151725.00"
+ },
+ {
+  "invoice_no": "015/26-27/155",
+  "date": "2026-06-11",
+  "customer": "Kestrel Pvt Ltd",
+  "customer_gstin": "29KWSWR6195H2ZS",
+  "place_of_supply": "29",
+  "taxable": "107000.00",
+  "rate": "5",
+  "igst": "5350.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "112350.00"
+ },
+ {
+  "invoice_no": "015/26-27/156",
+  "date": "2026-06-02",
+  "customer": "Indus Enterprises",
+  "customer_gstin": "36LPASP2089M3ZX",
+  "place_of_supply": "36",
+  "taxable": "138500.00",
+  "rate": "5",
+  "igst": "6925.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "145425.00"
+ },
+ {
+  "invoice_no": "015/26-27/157",
+  "date": "2026-06-02",
+  "customer": "Kestrel Pvt Ltd",
+  "customer_gstin": "29KWSWR6195H2ZS",
+  "place_of_supply": "29",
+  "taxable": "75000.00",
+  "rate": "5",
+  "igst": "3750.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "78750.00"
+ },
+ {
+  "invoice_no": "015/26-27/158",
+  "date": "2026-06-14",
+  "customer": "Kestrel Pvt Ltd",
+  "customer_gstin": "29KWSWR6195H2ZS",
+  "place_of_supply": "29",
+  "taxable": "66000.00",
+  "rate": "5",
+  "igst": "3300.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "69300.00"
+ }
+]

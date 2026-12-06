@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29YOPBE9120D2Z2
+Tax Invoice No: SQ-9911   Date: 11-Jun-26
+Bill to: Yamuna Steel Mart  GSTIN 27BMBEQ5313F6ZQ
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 40,200.00
+IGST                7,236.00
+Amount Payable       47436.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+INVOICE
+KESTREL LLP
+GSTIN: 24CNHXD4538P7Z2
+Invoice No GE-9833   Date: 21/06/2026
+Bill to: Coromandel Hardware Traders  GSTIN 27CDTUW3634Z3ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 56,100.00
+IGST                10098.00
+Amount Payable       Rs. 66,198.00
+
+Thank you for your business

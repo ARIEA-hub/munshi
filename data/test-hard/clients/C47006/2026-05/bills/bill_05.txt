@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 29XWSAG1774D1ZH
+Bill # EV-8991   Date: 11.05.2026
+Bi1l to: Kosi Boutique  GSTIN 29CPEKF3590I6ZS
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      11100.00
+CGST                Rs. 277.50
+SGST                Rs. 277.50
+Amount Payable       Rs. 11,655.00
+
+Thank you for your business

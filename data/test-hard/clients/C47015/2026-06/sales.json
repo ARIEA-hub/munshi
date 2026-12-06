@@ -1,0 +1,93 @@
+[
+ {
+  "invoice_no": "015/26-27/143",
+  "date": "2026-06-07",
+  "customer": "Indus Enterprises",
+  "customer_gstin": "27DPOEH1889I1ZV",
+  "place_of_supply": "27",
+  "taxable": "102500.00",
+  "rate": "5",
+  "igst": "5125.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "107625.00"
+ },
+ {
+  "invoice_no": "015/26-27/144",
+  "date": "2026-06-14",
+  "customer": "Kestrel Pvt Ltd",
+  "customer_gstin": "07ZHNOJ3228V9ZN",
+  "place_of_supply": "07",
+  "taxable": "96500.00",
+  "rate": "5",
+  "igst": "4825.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "101325.00"
+ },
+ {
+  "invoice_no": "015/26-27/145",
+  "date": "2026-06-17",
+  "customer": "Horizon & Co",
+  "customer_gstin": "07YOYWS6463C7Z3",
+  "place_of_supply": "07",
+  "taxable": "35000.00",
+  "rate": "5",
+  "igst": "1750.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "36750.00"
+ },
+ {
+  "invoice_no": "015/26-27/146",
+  "date": "2026-06-01",
+  "customer": "Falcon LLP",
+  "customer_gstin": "36IHESI7177I1ZN",
+  "place_of_supply": "36",
+  "taxable": "103000.00",
+  "rate": "5",
+  "igst": "5150.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "108150.00"
+ },
+ {
+  "invoice_no": "015/26-27/147",
+  "date": "2026-06-06",
+  "customer": "Jasmine & Co",
+  "customer_gstin": "29HVPVF2796F7ZE",
+  "place_of_supply": "29",
+  "taxable": "39000.00",
+  "rate": "5",
+  "igst": "1950.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "40950.00"
+ },
+ {
+  "invoice_no": "015/26-27/148",
+  "date": "2026-06-13",
+  "customer": "Falcon LLP",
+  "customer_gstin": "36IHESI7177I1ZN",
+  "place_of_supply": "36",
+  "taxable": "41000.00",
+  "rate": "5",
+  "igst": "2050.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "43050.00"
+ },
+ {
+  "invoice_no": "015/26-27/149",
+  "date": "2026-06-01",
+  "customer": "Indus Enterprises",
+  "customer_gstin": "27DPOEH1889I1ZV",
+  "place_of_supply": "27",
+  "taxable": "58500.00",
+  "rate": "5",
+  "igst": "2925.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "61425.00"
+ }
+]

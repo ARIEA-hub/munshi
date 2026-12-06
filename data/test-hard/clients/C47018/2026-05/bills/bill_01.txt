@@ -1,0 +1,12 @@
+INVOICE
+DHRUVA SOLUTIONS
+GST No: 24DGPLU4259Q7ZB
+Invoice No ZD-1768   Date : 20/05/2026
+Bill to: Krishna Boutique  GSTIN 27IKSRJ4387V7Z8
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 84,100.00
+IGST                Rs. 15,138.00
+Total       Rs. 99,238.00
+
+Thank you for your business

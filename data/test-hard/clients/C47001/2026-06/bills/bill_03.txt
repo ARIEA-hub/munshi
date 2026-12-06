@@ -1,0 +1,12 @@
+TAX INVOICE
+INDUS INDUSTRIES
+GSTIN/UIN: 27UDNCL0402F9ZW
+Tax Invoice No: HZ-3918   Date: 10.06.2026
+Bill to : Shivalik Digital Works  GSTIN 27SNHHQ8573B9ZG
+
+Taxable value      16,800.00
+CGST                1512.00
+SGST                1512.00
+Grand T0tal       19,824.00
+
+Thank you for your business

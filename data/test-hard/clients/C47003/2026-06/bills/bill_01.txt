@@ -1,0 +1,13 @@
+Tax Invoice
+BLUEFIN ENTERPRISES
+GST N0: 27UOFGI0885L5ZG
+Tax Invoice No : TM-3210   Date: 15-Jun-26
+Bill to: Saraswati Fabrics  GSTIN 27TBBDN4766Z7ZF
+
+Description: Goods as per cha1lan (assorted items)
+Taxable value      Rs. 38,000.00
+CGST                3,420.00
+SGST                3420.00
+Grand Total       44840.00
+
+Thank you for your business

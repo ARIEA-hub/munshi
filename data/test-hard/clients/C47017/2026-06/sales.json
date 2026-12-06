@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "017/26-27/142",
+  "date": "2026-06-03",
+  "customer": "Riverside LLP",
+  "customer_gstin": "36JDZZH5804W9ZA",
+  "place_of_supply": "36",
+  "taxable": "108000.00",
+  "rate": "18",
+  "igst": "19440.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "127440.00"
+ },
+ {
+  "invoice_no": "017/26-27/143",
+  "date": "2026-06-15",
+  "customer": "Quartz LLP",
+  "customer_gstin": "07MKHIY3049D4ZZ",
+  "place_of_supply": "07",
+  "taxable": "173000.00",
+  "rate": "18",
+  "igst": "31140.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "204140.00"
+ },
+ {
+  "invoice_no": "017/26-27/144",
+  "date": "2026-06-13",
+  "customer": "Kestrel Industries",
+  "customer_gstin": "07LTUJT7657T9ZS",
+  "place_of_supply": "07",
+  "taxable": "78000.00",
+  "rate": "18",
+  "igst": "14040.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "92040.00"
+ },
+ {
+  "invoice_no": "017/26-27/145",
+  "date": "2026-06-07",
+  "customer": "Riverside LLP",
+  "customer_gstin": "36JDZZH5804W9ZA",
+  "place_of_supply": "36",
+  "taxable": "142500.00",
+  "rate": "18",
+  "igst": "25650.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "168150.00"
+ },
+ {
+  "invoice_no": "017/26-27/146",
+  "date": "2026-06-08",
+  "customer": "Apex LLP",
+  "customer_gstin": "24OEKNZ2070G7ZW",
+  "place_of_supply": "24",
+  "taxable": "74500.00",
+  "rate": "18",
+  "igst": "13410.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "87910.00"
+ }
+]

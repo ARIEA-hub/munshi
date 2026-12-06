@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN: 27NBXEG4886F2Z9
+Invoice No EJ-3871   Date: 13-May-26
+Bill to: Konkan Design Studio  GSTIN 27UIBPB0894Z2ZU
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      10,100.00
+CGST                252.50
+SGST                Rs. 252.50
+Amount Payable       10,605.00
+
+Thank you for your business

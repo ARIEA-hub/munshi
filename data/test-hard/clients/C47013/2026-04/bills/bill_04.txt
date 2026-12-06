@@ -1,0 +1,12 @@
+TAX INVOICE
+DHRUVA SOLUTIONS
+GST N0 : 24CAKDS1141C3ZQ
+Bill # FE-3637   Date: 16/04/2026
+Bill to: Sutlej Design Studio  GSTIN 27TOBWH7828S8Z3
+
+Description: Professional services - design / development work
+Taxable value      63200.00
+IGST                Rs. 11,376.00
+Grand Total       74,576.00
+
+Thank you for your business

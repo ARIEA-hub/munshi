@@ -1,0 +1,15 @@
+{
+ "gstin": "29DOLPA3400M6ZS",
+ "period": "042026",
+ "b2b": [
+  {
+   "supplier_gstin": "24INERC7560Q9Z4",
+   "invoice_no": "GT-8142",
+   "date": "2026-04-08",
+   "taxable": "36800.00",
+   "igst": "6624.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  }
+ ]
+}

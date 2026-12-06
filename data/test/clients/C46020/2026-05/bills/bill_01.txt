@@ -1,0 +1,13 @@
+TAX INVOICE
+KESTREL LLP
+GST No: 33HHIYB4087E2ZY
+Inv No. TQ-3534   Date: 06-May-26
+Bill to: Malabar Steel Mart  GSTIN 33TCUJA2819N9ZX
+
+Description: Goods as per challan (assorted items)
+Taxable value      77500.00
+CGST                6,975.00
+SGST                Rs. 6,975.00
+Total       91450.00
+
+Thank you for your business

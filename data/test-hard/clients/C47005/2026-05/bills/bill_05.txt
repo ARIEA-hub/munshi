@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29AWBGS1481N4ZD
+Tax Invoice No: SZ-2883   Date: 18/05/2026
+Bill to: Ganga Electricals  GSTIN 27VVDBQ3427J7ZF
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      94900.00
+IGST                17082.00
+Grand Total       111,982.00
+
+Thank you for your business

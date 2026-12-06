@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GST No: 27LBBDR9377C1ZR
+Invoice No KY-3906   Date: 04.05.2026
+Bill to: Yamuna Steel Mart  GSTIN 27BMBEQ5313F6ZQ
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 4,650.00
+CGST                116.25
+SGST                Rs. 116.25
+Amount Payable       4,882.50
+
+Thank you for your business

@@ -1,0 +1,12 @@
+TAX INVOICE
+SUMMIT LLP
+GSTIN: 07EWDDM3326F7Z7
+Invoice No DW-4026   Date: 11-Jun-26
+Bill to: Coromandel Hardware Traders  GSTIN 27CDTUW3634Z3ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      40,800.00
+IGST                7344.00
+Grand Total       Rs. 48,144.00
+
+Thank you for your business

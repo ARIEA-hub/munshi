@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "002/26-27/114",
+  "date": "2026-05-20",
+  "customer": "Pinnacle Industries",
+  "customer_gstin": "07CUPOM7689M7Z9",
+  "place_of_supply": "07",
+  "taxable": "92000.00",
+  "rate": "18",
+  "igst": "16560.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "108560.00"
+ },
+ {
+  "invoice_no": "002/26-27/115",
+  "date": "2026-05-11",
+  "customer": "Apex & Co",
+  "customer_gstin": "27DFACG0751O1Z4",
+  "place_of_supply": "27",
+  "taxable": "140000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "12600.00",
+  "sgst": "12600.00",
+  "total": "165200.00"
+ },
+ {
+  "invoice_no": "002/26-27/116",
+  "date": "2026-05-10",
+  "customer": "Lotus & Co",
+  "customer_gstin": "07WTUOJ8456B2ZQ",
+  "place_of_supply": "07",
+  "taxable": "169000.00",
+  "rate": "18",
+  "igst": "30420.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "199420.00"
+ },
+ {
+  "invoice_no": "002/26-27/117",
+  "date": "2026-05-10",
+  "customer": "Kestrel Enterprises",
+  "customer_gstin": "24YKBVV4803T5ZG",
+  "place_of_supply": "24",
+  "taxable": "116500.00",
+  "rate": "18",
+  "igst": "20970.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "137470.00"
+ },
+ {
+  "invoice_no": "002/26-27/118",
+  "date": "2026-05-06",
+  "customer": "Pinnacle Industries",
+  "customer_gstin": "07CUPOM7689M7Z9",
+  "place_of_supply": "07",
+  "taxable": "69500.00",
+  "rate": "18",
+  "igst": "12510.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "82010.00"
+ }
+]

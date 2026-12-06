@@ -1,0 +1,12 @@
+Tax Invoice
+TULIP SOLUTIONS
+GSTIN: 24FYAZM4030V2ZD
+Bill # FE-5446   Date: 13.04.2026
+Bill to: Tapti Electricals  GSTIN 33OSQKA2107Q7ZE
+
+Description: Goods as per challan (assorted items)
+Taxable value      47,100.00
+IGST                Rs. 8,478.00
+Amount Payable       Rs. 55,578.00
+
+Thank you for your business

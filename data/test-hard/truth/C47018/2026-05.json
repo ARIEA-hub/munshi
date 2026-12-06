@@ -1,0 +1,301 @@
+{
+ "client": "C47018",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 3192824",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "UPI/DR/343172382048/BESCOM BILLPAY/okaxis",
+   "debit": "8920.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "UPI/DR/228470755273/OFFICE CANTEEN/okaxis",
+   "debit": "6380.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N1937849*CRESCENT PVT LTD",
+   "debit": "0.00",
+   "credit": "36750.00",
+   "account": "1300",
+   "ref": "018/26-27/157",
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "NEFT DR-KESTREL PVT LTD-IR-3954",
+   "debit": "43070.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "IR-3954",
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N7783597*DHRUVA ENTERPRISES",
+   "debit": "0.00",
+   "credit": "110775.00",
+   "account": "1300",
+   "ref": "018/26-27/158",
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "UPI CR DEEPAK@okbank 2259305751",
+   "debit": "0.00",
+   "credit": "61000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "UPI/DR/177101479988/URJA DISCOM PORTAL/ybl",
+   "debit": "1120.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "UPI/DR/718847324535/TANISHKA JEWELLERS/okhdfc",
+   "debit": "8500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "ATM WDL 939351 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N9468399*DHRUVA ENTERPRISES",
+   "debit": "0.00",
+   "credit": "25200.00",
+   "account": "1300",
+   "ref": "018/26-27/160",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "GST CHALLAN CPIN 56176767681744",
+   "debit": "3291.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "NEFT DR-GARUDA SOLUTIONS-ADV",
+   "debit": "32200.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "POS 47970971XXXX5276 ZOOMLINE ISP",
+   "debit": "480.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "POS 45747543XXXX7742 SRI BALAJI FILLING STN",
+   "debit": "5600.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "UPI-ACCOUNTS SOFTWARE ANNUAL-accounts@paytm-628689923983-PAYMENT FROM PHONE",
+   "debit": "3690.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "NEFT DR-DHRUVA SOLUTIONS-ZD-1768",
+   "debit": "99238.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZD-1768",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT PRIYA 9647",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT MEERA 7408",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT RAHUL 9569",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*LT-6734*ANNAPURNA CATERERS",
+   "debit": "3832.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LT-6734",
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Dhruva Solutions",
+   "gstin": "24DGPLU4259Q7ZB",
+   "invoice_no": "ZD-1768",
+   "date": "2026-05-20",
+   "taxable": "84100.00",
+   "igst": "15138.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "99238.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Kestrel Pvt Ltd",
+   "gstin": "27YFLNV1127H6ZK",
+   "invoice_no": "IR-3954",
+   "date": "2026-05-17",
+   "taxable": "36500.00",
+   "igst": "0.00",
+   "cgst": "3285.00",
+   "sgst": "3285.00",
+   "total": "43070.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27LCSEF2948E5ZN",
+   "invoice_no": "LT-6734",
+   "date": "2026-05-21",
+   "taxable": "3650.00",
+   "igst": "0.00",
+   "cgst": "91.25",
+   "sgst": "91.25",
+   "total": "3832.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "61000.00"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "LT-6734"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "32200.00",
+   "vendor": "Garuda Solutions"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "8500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "14225.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "15138.00",
+   "cgst": "3285.00",
+   "sgst": "3285.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

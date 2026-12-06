@@ -1,0 +1,13 @@
+INVOICE
+HORIZON & CO
+GST No : 29VCDCK4947Q4ZW
+Tax Invoice No : RD-1792   Date: 16-Apr-26
+Bill t0: Sahyadri Creative Labs  GSTIN 29QXSYK4765Q4Z6
+
+Description: Professional services - design / development work
+Taxable value      40,600.00
+CGST                3,654.00
+SGST                Rs. 3,654.00
+Am0unt Payable       47,908.00
+
+Thank you for your business

@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "009/26-27/141",
+  "date": "2026-05-16",
+  "customer": "Meridian Pvt Ltd",
+  "customer_gstin": "07ICOUF3422B1ZM",
+  "place_of_supply": "07",
+  "taxable": "50000.00",
+  "rate": "5",
+  "igst": "2500.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "52500.00"
+ },
+ {
+  "invoice_no": "009/26-27/142",
+  "date": "2026-05-05",
+  "customer": "Kestrel Industries",
+  "customer_gstin": "07IZBPD8943Y5Z1",
+  "place_of_supply": "07",
+  "taxable": "57000.00",
+  "rate": "5",
+  "igst": "2850.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "59850.00"
+ },
+ {
+  "invoice_no": "009/26-27/143",
+  "date": "2026-05-20",
+  "customer": "Crescent Pvt Ltd",
+  "customer_gstin": "33WTHMQ5050W1ZF",
+  "place_of_supply": "33",
+  "taxable": "60000.00",
+  "rate": "5",
+  "igst": "3000.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "63000.00"
+ },
+ {
+  "invoice_no": "009/26-27/144",
+  "date": "2026-05-16",
+  "customer": "Bluefin LLP",
+  "customer_gstin": "24OGMVQ0982N1Z1",
+  "place_of_supply": "24",
+  "taxable": "106500.00",
+  "rate": "5",
+  "igst": "5325.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "111825.00"
+ }
+]

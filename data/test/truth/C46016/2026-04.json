@@ -1,0 +1,286 @@
+{
+ "client": "C46016",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT APR26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "UPI/DR/823520198834/ZESTO FOODS/ybl",
+   "debit": "4910.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 4205628",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "UPI/DR/554211553454/ST XAVIERS SCHOOL FEES/okhdfc",
+   "debit": "16000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "UPI/DR/434540559476/NETVISTA FIBRE/ybl",
+   "debit": "2680.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "NEFT DR-INDUS PVT LTD-ADV",
+   "debit": "7700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "NEFT DR-NOVA SOLUTIONS-OZ-1210",
+   "debit": "63838.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "OZ-1210",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "NEFT CR-ICIC0003461-ORCHID PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "56050.00",
+   "account": "1300",
+   "ref": "016/26-27/121",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "NEFT CR-UTIB0008490-ORCHID PVT LTD-INV 122",
+   "debit": "0.00",
+   "credit": "206500.00",
+   "account": "1300",
+   "ref": "016/26-27/122",
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "ATM WDL 730562 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT DR-KESTREL PVT LTD-IW-5923",
+   "debit": "28674.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "IW-5923",
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "UPI/DR/764064382011/ACCOUNTS SOFTWARE ANNUAL/okaxis",
+   "debit": "7700.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "NEFT CR-ICIC0007355-ORCHID PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "135110.00",
+   "account": "1300",
+   "ref": "016/26-27/119",
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI/DR/132827882093/SRI BALAJI FILLING STN/paytm",
+   "debit": "3460.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "UPI/DR/656261549098/URJA DISCOM PORTAL/ybl",
+   "debit": "7450.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 9950",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 1054",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 8647",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 4133",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Kestrel Pvt Ltd",
+   "gstin": "24KTNCQ3783W6ZO",
+   "invoice_no": "IW-5923",
+   "date": "2026-04-22",
+   "taxable": "24300.00",
+   "igst": "4374.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "28674.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Nova Solutions",
+   "gstin": "07CXBPU1463M7ZV",
+   "invoice_no": "RA-8067",
+   "date": "2026-04-05",
+   "taxable": "83700.00",
+   "igst": "15066.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "98766.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Nova Solutions",
+   "gstin": "07CXBPU1463M7ZV",
+   "invoice_no": "OZ-1210",
+   "date": "2026-04-15",
+   "taxable": "54100.00",
+   "igst": "9738.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "63838.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "IW-5923"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "RA-8067"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "OZ-1210"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "OZ-1210"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "7700.00",
+   "vendor": "Indus Pvt Ltd"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "16000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "83520.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "83520",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

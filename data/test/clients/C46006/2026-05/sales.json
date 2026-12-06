@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "006/26-27/120",
+  "date": "2026-05-11",
+  "customer": "Meridian Enterprises",
+  "customer_gstin": "07OBCOL2930I6ZD",
+  "place_of_supply": "07",
+  "taxable": "80500.00",
+  "rate": "5",
+  "igst": "4025.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "84525.00"
+ },
+ {
+  "invoice_no": "006/26-27/121",
+  "date": "2026-05-08",
+  "customer": "Apex Solutions",
+  "customer_gstin": "24XKKUI5578T4Z6",
+  "place_of_supply": "24",
+  "taxable": "53500.00",
+  "rate": "5",
+  "igst": "2675.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "56175.00"
+ },
+ {
+  "invoice_no": "006/26-27/122",
+  "date": "2026-05-20",
+  "customer": "Pinnacle Enterprises",
+  "customer_gstin": "07LCFZH6916I1ZO",
+  "place_of_supply": "07",
+  "taxable": "178500.00",
+  "rate": "5",
+  "igst": "8925.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "187425.00"
+ },
+ {
+  "invoice_no": "006/26-27/123",
+  "date": "2026-05-02",
+  "customer": "Pinnacle Enterprises",
+  "customer_gstin": "07LCFZH6916I1ZO",
+  "place_of_supply": "07",
+  "taxable": "43500.00",
+  "rate": "5",
+  "igst": "2175.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "45675.00"
+ },
+ {
+  "invoice_no": "006/26-27/124",
+  "date": "2026-05-20",
+  "customer": "Pinnacle Enterprises",
+  "customer_gstin": "07LCFZH6916I1ZO",
+  "place_of_supply": "07",
+  "taxable": "117500.00",
+  "rate": "5",
+  "igst": "5875.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "123375.00"
+ }
+]

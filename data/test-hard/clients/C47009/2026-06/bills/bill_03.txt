@@ -1,0 +1,13 @@
+INVOICE
+APEX ENTERPRISES
+GST N0: 27RZLQT0258P7ZU
+Inv0ice No VX-2171   Date: 10/06/2026
+Bill t0: Coromandel Ethnic Wear  GSTIN 27TXVMA6713X7ZT
+
+Description: Goods as per cha1lan (assorted items)
+Taxable value      42200.00
+CGST                3,798.00
+SGST                3,798.00
+Total       49796.00
+
+Thank you for your business

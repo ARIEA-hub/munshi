@@ -1,0 +1,12 @@
+TAX INVOICE
+NOVA SOLUTIONS
+GST No: 07CXBPU1463M7ZV
+Tax Invoice No: GY-2688   Date: 10.05.2026
+Bill to: Narmada Design Studio  GSTIN 33OHHHX3722S5ZL
+
+Description: Professional services - design / development work
+Taxable value      Rs. 86,200.00
+IGST                15516.00
+Grand Total       Rs. 101,716.00
+
+Thank you for your business

@@ -1,0 +1,363 @@
+{
+ "client": "C47010",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT ARJUN 1912",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 4543562",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "NEFT CR-HDFC0006629-NOVA LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "198830.00",
+   "account": "1300",
+   "ref": "010/26-27/107",
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "UPI/DR/956158845121/SKYLINK BROADBAND/okaxis",
+   "debit": "7360.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI-SWIFTMOVE TAXI-swiftmove@okaxis-194293694331-PAYMENT FROM PHONE",
+   "debit": "3720.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "ATM WDL 400351 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "NEFT CR-SBIN0007226-NOVA LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "142780.00",
+   "account": "1300",
+   "ref": "010/26-27/108",
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "NEFT DR-CRESCENT ENTERPRISES-ADV",
+   "debit": "23700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "UPI CR DEEPAK@okbank 3490783361",
+   "debit": "0.00",
+   "credit": "57000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "NEFT CR-ICIC0007428-RIVERSIDE INDUSTRIES-PAYMENT",
+   "debit": "0.00",
+   "credit": "38350.00",
+   "account": "1300",
+   "ref": "010/26-27/109",
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-GD-7793",
+   "debit": "6247.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GD-7793",
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "POS 43915580XXXX7702 BESCOM BILLPAY",
+   "debit": "7110.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "POS 48234255XXXX3414 OFFICE CANTEEN",
+   "debit": "1950.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*NZ-6187*BLUEFIN INDUSTRIES",
+   "debit": "57348.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "NZ-6187",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "IMPS CR RIVERSIDE INDUSTRI 269956",
+   "debit": "0.00",
+   "credit": "45677.80",
+   "account": "1300",
+   "ref": "010/26-27/110",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "POS 43804054XXXX1289 CITYCAB RIDES",
+   "debit": "4730.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "GST CHALLAN CPIN 44156933252602",
+   "debit": "43308.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-XJ-6112",
+   "debit": "91922.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XJ-6112",
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "NEFT DR-NOVA LLP-MK-2793",
+   "debit": "89798.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "MK-2793",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N2288955*RIVERSIDE INDUSTRIES",
+   "debit": "0.00",
+   "credit": "131570.00",
+   "account": "1300",
+   "ref": "010/26-27/106",
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "NEFT DR-BLUEFIN INDUSTRIES-PD-5955",
+   "debit": "73986.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PD-5955",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "POS 47493345XXXX3567 TASKGRID INC",
+   "debit": "6150.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT MEERA 3501",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Nova LLP",
+   "gstin": "27YZHCI3191C8ZF",
+   "invoice_no": "MK-2793",
+   "date": "2026-05-02",
+   "taxable": "76100.00",
+   "igst": "0.00",
+   "cgst": "6849.00",
+   "sgst": "6849.00",
+   "total": "89798.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Bluefin Industries",
+   "gstin": "27AJFKS6945A8Z6",
+   "invoice_no": "PD-5955",
+   "date": "2026-05-13",
+   "taxable": "62700.00",
+   "igst": "0.00",
+   "cgst": "5643.00",
+   "sgst": "5643.00",
+   "total": "73986.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Bluefin Industries",
+   "gstin": "27AJFKS6945A8Z6",
+   "invoice_no": "NZ-6187",
+   "date": "2026-05-21",
+   "taxable": "48600.00",
+   "igst": "0.00",
+   "cgst": "4374.00",
+   "sgst": "4374.00",
+   "total": "57348.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27IHSWM8322L6ZW",
+   "invoice_no": "GD-7793",
+   "date": "2026-05-05",
+   "taxable": "5950.00",
+   "igst": "0.00",
+   "cgst": "148.75",
+   "sgst": "148.75",
+   "total": "6247.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29APENC8488E9ZI",
+   "invoice_no": "XJ-6112",
+   "date": "2026-05-14",
+   "taxable": "77900.00",
+   "igst": "14022.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "91922.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "010/26-27/110"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "57000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "MK-2793"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "PD-5955"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "NZ-6187"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "GD-7793"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "23700.00",
+   "vendor": "Crescent Enterprises"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "111600.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "14022.00",
+   "cgst": "16866.00",
+   "sgst": "16866.00"
+  },
+  "cash_payable": {
+   "igst": "63846",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "006/26-27/113",
+  "date": "2026-05-13",
+  "customer": "Dhruva Pvt Ltd",
+  "customer_gstin": "07PYIWR2610K5ZD",
+  "place_of_supply": "07",
+  "taxable": "158000.00",
+  "rate": "5",
+  "igst": "7900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "165900.00"
+ },
+ {
+  "invoice_no": "006/26-27/114",
+  "date": "2026-05-17",
+  "customer": "Dhruva Pvt Ltd",
+  "customer_gstin": "07PYIWR2610K5ZD",
+  "place_of_supply": "07",
+  "taxable": "110000.00",
+  "rate": "5",
+  "igst": "5500.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "115500.00"
+ },
+ {
+  "invoice_no": "006/26-27/115",
+  "date": "2026-05-03",
+  "customer": "Nova Enterprises",
+  "customer_gstin": "29MUYXA6753W1ZD",
+  "place_of_supply": "29",
+  "taxable": "88000.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "2200.00",
+  "sgst": "2200.00",
+  "total": "92400.00"
+ },
+ {
+  "invoice_no": "006/26-27/116",
+  "date": "2026-05-12",
+  "customer": "Dhruva Pvt Ltd",
+  "customer_gstin": "07PYIWR2610K5ZD",
+  "place_of_supply": "07",
+  "taxable": "28000.00",
+  "rate": "5",
+  "igst": "1400.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "29400.00"
+ }
+]

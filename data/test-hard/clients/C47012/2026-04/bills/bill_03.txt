@@ -1,0 +1,12 @@
+INVOICE
+GARUDA INDUSTRIES
+GSTIN/UIN: 07LYDOW6245D5ZX
+Tax Invoice No : HT-1234   Date: 19.04.2026
+Bill to: Kaveri Boutique  GSTIN 27WEPHL8102X3Z8
+
+Description: Goods as per cha1lan (assorted items)
+Taxable value      Rs. 86,900.00
+IGST                Rs. 15,642.00
+Tota1       102542.00
+
+Thank you for your business

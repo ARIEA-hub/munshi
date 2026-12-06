@@ -1,0 +1,13 @@
+Tax Invoice
+NOVA SOLUTIONS
+GSTIN: 33NEOIV6173Z3Z0
+Inv No. RK-3400   Date: 09.04.2026
+Bill to: Kosi Design Studio  GSTIN 33TXMIK9556M9ZC
+
+Description: Professional services - design / development work
+Taxable value      34,500.00
+CGST                3,105.00
+SGST                3,105.00
+Total       40,710.00
+
+Thank you for your business

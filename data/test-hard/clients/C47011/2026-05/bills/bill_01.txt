@@ -1,0 +1,12 @@
+INVOICE
+JASMINE INDUSTRIES
+GST No : 07RSYJF4184Y1Z4
+Invoice No ET-5894   Date: 16/05/2026
+Bill to : Narmada Steel Mart  GSTIN 29RANJO2230U9ZI
+
+Description : Goods as per cha1lan (assorted items)
+Taxab1e value      Rs. 56,500.00
+IGST                10,170.00
+Grand T0tal       Rs. 66,670.00
+
+Thank you for your business

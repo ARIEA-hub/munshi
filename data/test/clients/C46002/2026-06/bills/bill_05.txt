@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29UYQAA5998T8Z2
+Tax Invoice No: FL-9572   Date: 10.06.2026
+Bill to: Coromandel Hardware Traders  GSTIN 27CDTUW3634Z3ZH
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      28,900.00
+IGST                Rs. 5,202.00
+Amount Payable       34,102.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+Tax Invoice
+TULIP & CO
+GST No: 27NEFJA0346X1Z1
+Invoice No GD-7562   Date: 20-Jun-26
+Bill to: Sutlej Digital Works  GSTIN 27UEMJW4271X3ZR
+
+Description: Professional services - design / development work
+Taxable value      58,400.00
+CGST                5256.00
+SGST                Rs. 5,256.00
+Amount Payable       Rs. 68,912.00
+
+Thank you for your business

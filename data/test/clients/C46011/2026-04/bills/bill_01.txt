@@ -1,0 +1,13 @@
+Tax Invoice
+TULIP PVT LTD
+GST No: 27USKQC8993V2ZQ
+Inv No. HA-8245   Date: 02-Apr-26
+Bill to: Yamuna Steel Mart  GSTIN 27BMBEQ5313F6ZQ
+
+Description: Goods as per challan (assorted items)
+Taxable value      63,900.00
+CGST                5,751.00
+SGST                Rs. 5,751.00
+Amount Payable       75,402.00
+
+Thank you for your business

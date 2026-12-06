@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "003/26-27/155",
+  "date": "2026-05-08",
+  "customer": "Jasmine LLP",
+  "customer_gstin": "29ZQYEV6811R1Z9",
+  "place_of_supply": "29",
+  "taxable": "137500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "3437.50",
+  "sgst": "3437.50",
+  "total": "144375.00"
+ },
+ {
+  "invoice_no": "003/26-27/156",
+  "date": "2026-05-02",
+  "customer": "Riverside LLP",
+  "customer_gstin": "24KMWIT5356T4ZO",
+  "place_of_supply": "24",
+  "taxable": "97000.00",
+  "rate": "5",
+  "igst": "4850.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "101850.00"
+ },
+ {
+  "invoice_no": "003/26-27/157",
+  "date": "2026-05-14",
+  "customer": "Dhruva LLP",
+  "customer_gstin": "36NLJVG9056B6ZC",
+  "place_of_supply": "36",
+  "taxable": "111000.00",
+  "rate": "5",
+  "igst": "5550.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "116550.00"
+ },
+ {
+  "invoice_no": "003/26-27/158",
+  "date": "2026-05-12",
+  "customer": "Dhruva LLP",
+  "customer_gstin": "36NLJVG9056B6ZC",
+  "place_of_supply": "36",
+  "taxable": "126500.00",
+  "rate": "5",
+  "igst": "6325.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "132825.00"
+ },
+ {
+  "invoice_no": "003/26-27/159",
+  "date": "2026-05-01",
+  "customer": "Jasmine LLP",
+  "customer_gstin": "29ZQYEV6811R1Z9",
+  "place_of_supply": "29",
+  "taxable": "81500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "2037.50",
+  "sgst": "2037.50",
+  "total": "85575.00"
+ },
+ {
+  "invoice_no": "003/26-27/160",
+  "date": "2026-05-17",
+  "customer": "Indus Industries",
+  "customer_gstin": "33QFZEP8125C4ZA",
+  "place_of_supply": "33",
+  "taxable": "111500.00",
+  "rate": "5",
+  "igst": "5575.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "117075.00"
+ }
+]

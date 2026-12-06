@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 27FERKU0930M2ZY
+Inv No. EO-7428   Date: 22/05/2026
+Bill to: Shivalik Digital Works  GSTIN 27SNHHQ8573B9ZG
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      4,250.00
+CGST                106.25
+SGST                106.25
+Amount Payable       Rs. 4,462.50
+
+Thank you for your business

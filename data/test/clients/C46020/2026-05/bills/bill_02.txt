@@ -1,0 +1,13 @@
+INVOICE
+TULIP INDUSTRIES
+GST No: 33XYHAV3248W1ZK
+Bill # GY-9774   Date: 17.05.2026
+Bill to: Malabar Steel Mart  GSTIN 33TCUJA2819N9ZX
+
+Description: Goods as per challan (assorted items)
+Taxable value      68,300.00
+CGST                Rs. 6,147.00
+SGST                6147.00
+Amount Payable       Rs. 80,594.00
+
+Thank you for your business

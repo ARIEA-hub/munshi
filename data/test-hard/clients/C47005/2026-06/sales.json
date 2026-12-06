@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "005/26-27/133",
+  "date": "2026-06-09",
+  "customer": "Pinnacle Pvt Ltd",
+  "customer_gstin": "33ALTEV2648F4Z7",
+  "place_of_supply": "33",
+  "taxable": "129000.00",
+  "rate": "18",
+  "igst": "23220.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "152220.00"
+ },
+ {
+  "invoice_no": "005/26-27/134",
+  "date": "2026-06-01",
+  "customer": "Riverside & Co",
+  "customer_gstin": "24ULKPJ0543U3Z0",
+  "place_of_supply": "24",
+  "taxable": "38000.00",
+  "rate": "18",
+  "igst": "6840.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "44840.00"
+ },
+ {
+  "invoice_no": "005/26-27/135",
+  "date": "2026-06-08",
+  "customer": "Summit & Co",
+  "customer_gstin": "07RTVVZ4391B8Z0",
+  "place_of_supply": "07",
+  "taxable": "34000.00",
+  "rate": "18",
+  "igst": "6120.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "40120.00"
+ },
+ {
+  "invoice_no": "005/26-27/136",
+  "date": "2026-06-14",
+  "customer": "Summit & Co",
+  "customer_gstin": "07RTVVZ4391B8Z0",
+  "place_of_supply": "07",
+  "taxable": "132500.00",
+  "rate": "18",
+  "igst": "23850.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "156350.00"
+ },
+ {
+  "invoice_no": "005/26-27/137",
+  "date": "2026-06-03",
+  "customer": "Apex LLP",
+  "customer_gstin": "27RSOJG2774D3ZG",
+  "place_of_supply": "27",
+  "taxable": "95000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "8550.00",
+  "sgst": "8550.00",
+  "total": "112100.00"
+ }
+]

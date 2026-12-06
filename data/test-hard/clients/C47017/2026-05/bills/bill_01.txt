@@ -1,0 +1,13 @@
+INVOICE
+TULIP ENTERPRISES
+GSTIN: 29PKMWQ4291O2ZA
+Invoice No QA-5281   Date: 08/05/2026
+Bill t0: Mahanadi Steel Mart  GSTIN 29SPZBG9450H2ZD
+
+Description : Goods as per cha1lan (assorted items)
+Taxable value      53900.00
+CGST                4,851.00
+SGST                Rs. 4,851.00
+Grand Total       63,602.00
+
+Thank y0u for your business

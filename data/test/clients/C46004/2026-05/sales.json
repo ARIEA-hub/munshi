@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "004/26-27/132",
+  "date": "2026-05-09",
+  "customer": "Crescent Enterprises",
+  "customer_gstin": "29ETEFQ8618M5Z8",
+  "place_of_supply": "29",
+  "taxable": "54500.00",
+  "rate": "18",
+  "igst": "9810.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "64310.00"
+ },
+ {
+  "invoice_no": "004/26-27/133",
+  "date": "2026-05-15",
+  "customer": "Lotus Solutions",
+  "customer_gstin": "07CXEDZ0601D9Z7",
+  "place_of_supply": "07",
+  "taxable": "100500.00",
+  "rate": "18",
+  "igst": "18090.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "118590.00"
+ },
+ {
+  "invoice_no": "004/26-27/134",
+  "date": "2026-05-15",
+  "customer": "Dhruva Industries",
+  "customer_gstin": "07RZKWV2670U2ZA",
+  "place_of_supply": "07",
+  "taxable": "106500.00",
+  "rate": "18",
+  "igst": "19170.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "125670.00"
+ },
+ {
+  "invoice_no": "004/26-27/135",
+  "date": "2026-05-20",
+  "customer": "Lotus Solutions",
+  "customer_gstin": "07CXEDZ0601D9Z7",
+  "place_of_supply": "07",
+  "taxable": "77000.00",
+  "rate": "18",
+  "igst": "13860.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "90860.00"
+ },
+ {
+  "invoice_no": "004/26-27/136",
+  "date": "2026-05-19",
+  "customer": "Indus Solutions",
+  "customer_gstin": "33PHSSC2222X8Z1",
+  "place_of_supply": "33",
+  "taxable": "161000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "14490.00",
+  "sgst": "14490.00",
+  "total": "189980.00"
+ },
+ {
+  "invoice_no": "004/26-27/137",
+  "date": "2026-05-15",
+  "customer": "Dhruva Industries",
+  "customer_gstin": "07RZKWV2670U2ZA",
+  "place_of_supply": "07",
+  "taxable": "172000.00",
+  "rate": "18",
+  "igst": "30960.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "202960.00"
+ }
+]

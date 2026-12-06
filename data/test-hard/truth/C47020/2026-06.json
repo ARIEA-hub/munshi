@@ -1,0 +1,330 @@
+{
+ "client": "C47020",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT PRIYA 2740",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT RAHUL 1349",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/835236644154/TELEDOT RECHARGE/okaxis",
+   "debit": "4760.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 8728828",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI CR DEEPAK@okbank 8778879705",
+   "debit": "0.00",
+   "credit": "80000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N2503806*PINNACLE LLP",
+   "debit": "0.00",
+   "credit": "126850.00",
+   "account": "1300",
+   "ref": "020/26-27/147",
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "IMPS CR DHRUVA ENTERPRISES 869777",
+   "debit": "0.00",
+   "credit": "90240.50",
+   "account": "1300",
+   "ref": "020/26-27/149",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "NEFT DR-DHRUVA INDUSTRIES-EQ-9688",
+   "debit": "70092.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EQ-9688",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N1963974*CRESCENT LLP",
+   "debit": "0.00",
+   "credit": "61950.00",
+   "account": "1300",
+   "ref": "020/26-27/148",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "IMPS CR CRESCENT LLP 907313",
+   "debit": "0.00",
+   "credit": "28585.50",
+   "account": "1300",
+   "ref": "020/26-27/146",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-KY-1410",
+   "debit": "9345.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "KY-1410",
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "UPI/DR/927725161894/METRO SMART CARD TOPUP/okaxis",
+   "debit": "5360.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "GST CHALLAN CPIN 67390941284568",
+   "debit": "86850.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "POS 46852750XXXX4854 URJA DISCOM PORTAL",
+   "debit": "4390.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N3077904*DHRUVA ENTERPRISES",
+   "debit": "0.00",
+   "credit": "158710.00",
+   "account": "1300",
+   "ref": "020/26-27/145",
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "POS 41835301XXXX6521 ACCOUNTS SOFTWARE ANNUAL",
+   "debit": "7720.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "UPI/DR/663869008271/OFFICE CANTEEN/paytm",
+   "debit": "5290.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT CR-HDFC0002894-SUMMIT LLP-INV 144",
+   "debit": "0.00",
+   "credit": "198240.00",
+   "account": "1300",
+   "ref": "020/26-27/144",
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT DR-JASMINE LLP-ZJ-3844",
+   "debit": "34338.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZJ-3844",
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "ATM WDL 540453 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1944.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 4305",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 2777",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Dhruva Industries",
+   "gstin": "07EOILY8825W4Z0",
+   "invoice_no": "EQ-9688",
+   "date": "2026-06-17",
+   "taxable": "59400.00",
+   "igst": "10692.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "70092.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Jasmine LLP",
+   "gstin": "33CSOSB6458U7ZH",
+   "invoice_no": "ZJ-3844",
+   "date": "2026-06-02",
+   "taxable": "29100.00",
+   "igst": "0.00",
+   "cgst": "2619.00",
+   "sgst": "2619.00",
+   "total": "34338.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33BTOOU7815Y3Z6",
+   "invoice_no": "KY-1410",
+   "date": "2026-06-03",
+   "taxable": "8900.00",
+   "igst": "0.00",
+   "cgst": "222.50",
+   "sgst": "222.50",
+   "total": "9345.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "020/26-27/146"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "020/26-27/149"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "80000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "EQ-9688"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "ZJ-3844"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "KY-1410"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "102330.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "102330",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

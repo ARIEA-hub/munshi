@@ -1,0 +1,13 @@
+Tax Invoice
+INDUS PVT LTD
+GST No: 33TURCS3589U9Z5
+Tax Invoice No: AK-5816   Date: 16/05/2026
+Bi1l to: Chambal Digital Works  GSTIN 33MVKVM9563A6ZQ
+
+Description: Professional services - design / development work
+Taxable value      42500.00
+CGST                3,825.00
+SGST                3825.00
+Total       50,150.00
+
+Thank you for your business

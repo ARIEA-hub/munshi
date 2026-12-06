@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 33KLQCY0554A6ZG
+Tax Invoice No: BJ-9088   Date: 09/04/2026
+Bill to: Yamuna Fabrics  GSTIN 33JVYKB8394S7Z7
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 7,950.00
+CGST                Rs. 198.75
+SGST                198.75
+Total       Rs. 8,347.50
+
+Thank you for your business

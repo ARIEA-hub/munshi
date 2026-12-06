@@ -1,0 +1,13 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29UBDYV5710H7Z8
+Invoice No GS-8378   Date: 20/05/2026
+Bill to: Bhima Design Studio  GSTIN 29TUXFU6388T1ZN
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 25,200.00
+CGST                2268.00
+SGST                Rs. 2,268.00
+Amount Payable       Rs. 29,736.00
+
+Thank you for your business

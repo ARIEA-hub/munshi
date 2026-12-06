@@ -1,0 +1,12 @@
+Tax Invoice
+INDUS PVT LTD
+GSTIN/UIN : 07HDKHO4784M3ZZ
+Invoice No SQ-9886   Date : 02/06/2026
+Bill to: Ganga Electricals  GSTIN 27VVDBQ3427J7ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      53,800.00
+IGST                9,684.00
+Amount Payab1e       63,484.00
+
+Thank you for your business

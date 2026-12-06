@@ -1,0 +1,13 @@
+INVOICE
+PINNACLE PVT LTD
+GSTIN/UIN: 33LDOOB0639U3Z0
+Tax Invoice No: RT-8095   Date: 19-May-26
+Bill to: Mahanadi Ethnic Wear  GSTIN 33TJVGN9970L1Z5
+
+Description: Goods as per challan (assorted items)
+Taxable value      36,000.00
+CGST                3,240.00
+SGST                Rs. 3,240.00
+Total       42480.00
+
+Thank you for your business

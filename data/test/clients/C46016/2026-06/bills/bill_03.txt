@@ -1,0 +1,12 @@
+Tax Invoice
+KESTREL PVT LTD
+GST No: 24KTNCQ3783W6ZO
+Invoice No QX-5472   Date: 22/06/2026
+Bill to: Narmada Design Studio  GSTIN 33OHHHX3722S5ZL
+
+Description: Professional services - design / development work
+Taxable value      Rs. 49,900.00
+IGST                8,982.00
+Total       58,882.00
+
+Thank you for your business

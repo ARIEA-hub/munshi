@@ -1,0 +1,355 @@
+{
+ "client": "C46016",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/485911571419/CITYPOWER ELECTRICITY/okaxis",
+   "debit": "3990.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/547366708627/FUEL STATION/paytm",
+   "debit": "7810.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "UPI/DR/487228775709/SKYLINK BROADBAND/okaxis",
+   "debit": "5580.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 9162824",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "NEFT CR-ICIC0008424-TULIP LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "83190.00",
+   "account": "1300",
+   "ref": "016/26-27/136",
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "UPI/DR/911728021415/ZESTO FOODS/paytm",
+   "debit": "8780.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "NEFT CR-SBIN0009858-TULIP LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "38940.00",
+   "account": "1300",
+   "ref": "016/26-27/133",
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "ATM WDL 790605 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "NEFT DR-KESTREL PVT LTD-HH-5861",
+   "debit": "59354.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HH-5861",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "NEFT CR-SBIN0002005-GARUDA LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "126850.00",
+   "account": "1300",
+   "ref": "016/26-27/134",
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "NEFT CR-UTIB0008795-KESTREL INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "178770.00",
+   "account": "1300",
+   "ref": "016/26-27/131",
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "NEFT DR-KESTREL PVT LTD-QX-5472",
+   "debit": "58882.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QX-5472",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "UPI CR ANITA@okbank 7621612122",
+   "debit": "0.00",
+   "credit": "31000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "GST CHALLAN CPIN 34735697773767",
+   "debit": "74340.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT DR-INDUS PVT LTD-QK-3652",
+   "debit": "90506.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QK-3652",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "UPI/DR/202992776379/ZESTO FOODS/paytm",
+   "debit": "1540.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT CR-ICIC0001614-TULIP LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "143370.00",
+   "account": "1300",
+   "ref": "016/26-27/130",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT CR-UTIB0003057-GARUDA LLP-INV 135",
+   "debit": "0.00",
+   "credit": "174050.00",
+   "account": "1300",
+   "ref": "016/26-27/135",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI/DR/945624712431/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "7470.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/551270602134/CLOUDNEST HOSTING/ybl",
+   "debit": "1790.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1990.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 9112",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 6661",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 6390",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 9614",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Kestrel Pvt Ltd",
+   "gstin": "24KTNCQ3783W6ZO",
+   "invoice_no": "HH-5861",
+   "date": "2026-06-13",
+   "taxable": "50300.00",
+   "igst": "9054.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "59354.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Indus Pvt Ltd",
+   "gstin": "24IPOGL1733X9Z3",
+   "invoice_no": "QK-3652",
+   "date": "2026-06-15",
+   "taxable": "76700.00",
+   "igst": "13806.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "90506.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Kestrel Pvt Ltd",
+   "gstin": "24KTNCQ3783W6ZO",
+   "invoice_no": "QX-5472",
+   "date": "2026-06-22",
+   "taxable": "49900.00",
+   "igst": "8982.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "58882.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "31000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "HH-5861"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "QK-3652"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "QK-3652"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "QX-5472"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "QX-5472"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "137250.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "9054.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "128196",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

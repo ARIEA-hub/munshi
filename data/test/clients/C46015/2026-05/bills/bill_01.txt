@@ -1,0 +1,13 @@
+Tax Invoice
+KESTREL INDUSTRIES
+GST No: 33GAHCU2612U4ZM
+Invoice No DO-8841   Date: 15/05/2026
+Bill to: Ganga Fabrics  GSTIN 33PZGSJ3518Q1ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 35,700.00
+CGST                Rs. 3,213.00
+SGST                Rs. 3,213.00
+Total       Rs. 42,126.00
+
+Thank you for your business

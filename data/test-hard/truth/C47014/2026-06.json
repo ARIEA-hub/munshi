@@ -1,0 +1,331 @@
+{
+ "client": "C47014",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT MEERA 6518",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT PRIYA 6074",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT RAHUL 8624",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT SANA 5634",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "ATM WDL 761767 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 3508465",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI-CITYCAB RIDES-citycab@paytm-459568135113-PAYMENT FROM PHONE",
+   "debit": "5580.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "IMPS CR NOVA INDUSTRIES 814012",
+   "debit": "0.00",
+   "credit": "206417.40",
+   "account": "1300",
+   "ref": "014/26-27/140",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N4374679*CRESCENT & CO",
+   "debit": "0.00",
+   "credit": "78470.00",
+   "account": "1300",
+   "ref": "014/26-27/139",
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI-MSEDCL BILL PAY-msedcl@okaxis-239933408129-PAYMENT FROM PHONE",
+   "debit": "8740.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI/DR/225067109618/ACCOUNTS SOFTWARE ANNUAL/paytm",
+   "debit": "8720.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "GST CHALLAN CPIN 61523713434456",
+   "debit": "92736.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "NEFT CR-SBIN0004664-DHRUVA SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "173460.00",
+   "account": "1300",
+   "ref": "014/26-27/141",
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT DR-MERIDIAN PVT LTD-DU-1950",
+   "debit": "39176.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DU-1950",
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "UPI CR KIRAN@okbank 4402725501",
+   "debit": "0.00",
+   "credit": "54000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "UPI-TANISHKA JEWELLERS-tanishka@okhdfc-540121496631-PAYMENT FROM PHONE",
+   "debit": "26000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "UPI/DR/801108699445/CHAI POINT KIOSK/ybl",
+   "debit": "490.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI/DR/551734219467/SKYLINK BROADBAND/paytm",
+   "debit": "7300.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT DR-LOTUS & CO-LT-5430",
+   "debit": "99356.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LT-5430",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/482083314493/BIRYANI HOUSE/okaxis",
+   "debit": "2220.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1233.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI/DR/189587745994/MSEDCL BILL PAY/okaxis",
+   "debit": "5590.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Lotus & Co",
+   "gstin": "24SIKLE5935G2Z1",
+   "invoice_no": "LT-5430",
+   "date": "2026-06-21",
+   "taxable": "84200.00",
+   "igst": "15156.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "99356.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Meridian Pvt Ltd",
+   "gstin": "27EYEYZ5528T9ZD",
+   "invoice_no": "DU-1950",
+   "date": "2026-06-15",
+   "taxable": "33200.00",
+   "igst": "0.00",
+   "cgst": "2988.00",
+   "sgst": "2988.00",
+   "total": "39176.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Nova Solutions",
+   "gstin": "27QPJGO3076B9ZS",
+   "invoice_no": "DD-1834",
+   "date": "2026-06-16",
+   "taxable": "76400.00",
+   "igst": "0.00",
+   "cgst": "6876.00",
+   "sgst": "6876.00",
+   "total": "90152.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04_resent.txt",
+   "vendor": "Nova Solutions",
+   "gstin": "27QPJGO3076B9ZS",
+   "invoice_no": "DD-1834",
+   "date": "2026-06-16",
+   "taxable": "76400.00",
+   "igst": "0.00",
+   "cgst": "6876.00",
+   "sgst": "6876.00",
+   "total": "90152.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "014/26-27/140"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "54000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "DD-1834"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "DD-1834"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "26000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "70560.00",
+   "cgst": "6750.00",
+   "sgst": "6750.00"
+  },
+  "itc": {
+   "igst": "15156.00",
+   "cgst": "2988.00",
+   "sgst": "2988.00"
+  },
+  "cash_payable": {
+   "igst": "55404",
+   "cgst": "3762",
+   "sgst": "3762"
+  }
+ }
+}

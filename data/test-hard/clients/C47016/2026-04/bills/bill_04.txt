@@ -1,0 +1,13 @@
+Tax Invoice
+QUARTZ ENTERPRISES
+GST No: 29SGHZC9130A1ZR
+Invoice No ND-1262   Date: 16.04.2026
+Bill to: Sahyadri Creative Labs  GSTIN 29QXSYK4765Q4Z6
+
+Description : Professional services - design / development work
+Taxable value      54,100.00
+CGST                Rs. 4,869.00
+SGST                Rs. 4,869.00
+Grand Total       63838.00
+
+Thank you for your business

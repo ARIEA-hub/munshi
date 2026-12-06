@@ -1,0 +1,429 @@
+{
+ "client": "C47004",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-01",
+   "narration": "POS 42844688XXXX8856 ANNAPURNA CATERERS DAILY",
+   "debit": "1300.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-01",
+   "narration": "UPI-SHAKTI POWER CO-shakti@okaxis-543026754484-PAYMENT FROM PHONE",
+   "debit": "5820.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT APR26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-04",
+   "narration": "UPI-SKYLINK BROADBAND-skylink@paytm-256880399795-PAYMENT FROM PHONE",
+   "debit": "6880.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 2578262",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "UPI/DR/835658820355/SKYLINK BROADBAND/paytm",
+   "debit": "7370.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-07",
+   "narration": "POS 48102024XXXX7384 SHAKTI POWER CO",
+   "debit": "4590.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "NEFT CR-ICIC0005196-QUARTZ & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "111510.00",
+   "account": "1300",
+   "ref": "004/26-27/134",
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "NEFT CR-UTIB0009236-MERIDIAN ENTERPRISES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "35990.00",
+   "account": "1300",
+   "ref": "004/26-27/135",
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "NEFT CR-UTIB0009765-MERIDIAN ENTERPRISES-INV 137",
+   "debit": "0.00",
+   "credit": "189390.00",
+   "account": "1300",
+   "ref": "004/26-27/137",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-OM-8092",
+   "debit": "27612.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "OM-8092",
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N2562815*LOTUS LLP",
+   "debit": "0.00",
+   "credit": "70210.00",
+   "account": "1300",
+   "ref": "004/26-27/138",
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "NEFT DR-SUMMIT ENTERPRISES-GF-2372",
+   "debit": "104194.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GF-2372",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N2242390*HORIZON PVT LTD",
+   "debit": "0.00",
+   "credit": "129210.00",
+   "account": "1300",
+   "ref": "004/26-27/140",
+   "trap": null
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "NEFT DR-MERIDIAN ENTERPRISES-HX-8235",
+   "debit": "99946.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HX-8235",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "UPI/DR/223771713490/PETROL PUMP/okaxis",
+   "debit": "5790.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-18",
+   "narration": "UPI CR ANITA@okbank 5335480431",
+   "debit": "0.00",
+   "credit": "15000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "IMPS CR QUARTZ & CO 697194",
+   "debit": "0.00",
+   "credit": "38674.50",
+   "account": "1300",
+   "ref": "004/26-27/136",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "UPI/DR/187016658572/ZESTO FOODS/ybl",
+   "debit": "660.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI/DR/794421136575/LIFESTYLE HOME DECOR PERSONAL/okhdfc",
+   "debit": "37500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "ATM WDL 476542 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*SJ-9963*ANNAPURNA CATERERS",
+   "debit": "10867.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "SJ-9963",
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "POS 49189250XXXX9748 ACCOUNTS SOFTWARE ANNUAL",
+   "debit": "3190.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "UPI-ACCOUNTS SOFTWARE ANNUAL-accounts@paytm-148710543975-PAYMENT FROM PHONE",
+   "debit": "6820.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 7852",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 4523",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 6100",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 4773",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Summit Enterprises",
+   "gstin": "24YQAIU8284Y3Z5",
+   "invoice_no": "GF-2372",
+   "date": "2026-04-20",
+   "taxable": "88300.00",
+   "igst": "15894.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "104194.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Meridian Enterprises",
+   "gstin": "33MPBSW3961I8ZY",
+   "invoice_no": "HX-8235",
+   "date": "2026-04-16",
+   "taxable": "84700.00",
+   "igst": "0.00",
+   "cgst": "7623.00",
+   "sgst": "7623.00",
+   "total": "99946.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Meridian Enterprises",
+   "gstin": "33MPBSW3961I8ZY",
+   "invoice_no": "SZ-4723",
+   "date": "2026-04-17",
+   "taxable": "36500.00",
+   "igst": "0.00",
+   "cgst": "3285.00",
+   "sgst": "3285.00",
+   "total": "43070.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33EUJTS8880O8Z2",
+   "invoice_no": "SJ-9963",
+   "date": "2026-04-20",
+   "taxable": "10350.00",
+   "igst": "0.00",
+   "cgst": "258.75",
+   "sgst": "258.75",
+   "total": "10867.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29ZQIJJ0347Q9ZP",
+   "invoice_no": "OM-8092",
+   "date": "2026-04-18",
+   "taxable": "23400.00",
+   "igst": "4212.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "27612.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06_resent.txt",
+   "vendor": "Meridian Enterprises",
+   "gstin": "33MPBSW3961I8ZY",
+   "invoice_no": "SZ-4723",
+   "date": "2026-04-17",
+   "taxable": "36500.00",
+   "igst": "0.00",
+   "cgst": "3285.00",
+   "sgst": "3285.00",
+   "total": "43070.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "004/26-27/136"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "15000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "GF-2372"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "HX-8235"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "SJ-9963"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "OM-8092"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "SZ-4723"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "37500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "118440.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "15894.00",
+   "cgst": "10908.00",
+   "sgst": "10908.00"
+  },
+  "cash_payable": {
+   "igst": "80730",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

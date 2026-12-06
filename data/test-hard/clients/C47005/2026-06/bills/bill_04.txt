@@ -1,0 +1,12 @@
+INVOICE
+QUARTZ LLP
+GSTIN/UIN : 07SMYQV6003T2Z8
+Invoice No VZ-6114   Date: 17/06/2026
+Bill t0: Ganga Electricals  GSTIN 27VVDBQ3427J7ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      60200.00
+IGST                10,836.00
+Total       71036.00
+
+Thank you for your business

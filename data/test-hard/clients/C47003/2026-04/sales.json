@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "003/26-27/134",
+  "date": "2026-04-05",
+  "customer": "Summit Enterprises",
+  "customer_gstin": "27JPPFY9270H9Z1",
+  "place_of_supply": "27",
+  "taxable": "34000.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "850.00",
+  "sgst": "850.00",
+  "total": "35700.00"
+ },
+ {
+  "invoice_no": "003/26-27/135",
+  "date": "2026-04-01",
+  "customer": "Jasmine Industries",
+  "customer_gstin": "07QRIMO5881U6Z5",
+  "place_of_supply": "07",
+  "taxable": "95000.00",
+  "rate": "5",
+  "igst": "4750.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "99750.00"
+ },
+ {
+  "invoice_no": "003/26-27/136",
+  "date": "2026-04-08",
+  "customer": "Everest Industries",
+  "customer_gstin": "33DRYRT7297E9ZG",
+  "place_of_supply": "33",
+  "taxable": "73500.00",
+  "rate": "5",
+  "igst": "3675.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "77175.00"
+ },
+ {
+  "invoice_no": "003/26-27/137",
+  "date": "2026-04-06",
+  "customer": "Everest Industries",
+  "customer_gstin": "33DRYRT7297E9ZG",
+  "place_of_supply": "33",
+  "taxable": "23000.00",
+  "rate": "5",
+  "igst": "1150.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "24150.00"
+ },
+ {
+  "invoice_no": "003/26-27/138",
+  "date": "2026-04-09",
+  "customer": "Riverside Enterprises",
+  "customer_gstin": "27ZKBZQ4119M9ZF",
+  "place_of_supply": "27",
+  "taxable": "145500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "3637.50",
+  "sgst": "3637.50",
+  "total": "152775.00"
+ },
+ {
+  "invoice_no": "003/26-27/139",
+  "date": "2026-04-11",
+  "customer": "Indus LLP",
+  "customer_gstin": "29XMWLO7775S4ZR",
+  "place_of_supply": "29",
+  "taxable": "118000.00",
+  "rate": "5",
+  "igst": "5900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "123900.00"
+ }
+]

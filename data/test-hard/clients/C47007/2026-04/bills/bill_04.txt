@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN: 27HAGRZ5636A9Z1
+Bi1l # BM-6580   Date: 16-Apr-26
+Bill to: Tapti Creative Labs  GSTIN 27FTZAR2441K8ZF
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      8,050.00
+CGST                201.25
+SGST                Rs. 201.25
+Total       Rs. 8,452.50
+
+Thank you for your business

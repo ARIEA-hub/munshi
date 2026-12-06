@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN: 29YKBAX0452N5ZQ
+Invoice No TA-7956   Date: 03.04.2026
+Bill to: Pennar Electricals  GSTIN 29LMKAA3388U2ZL
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      9000.00
+CGST                225.00
+SGST                225.00
+Total       9450.00
+
+Thank you for your business

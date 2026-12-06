@@ -1,0 +1,342 @@
+{
+ "client": "C46012",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "UPI/DR/990156365518/TELEDOT RECHARGE/ybl",
+   "debit": "6020.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "UPI/DR/105260583817/ACCOUNTS SOFTWARE ANNUAL/okaxis",
+   "debit": "2810.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "UPI/DR/508186093909/BESCOM BILLPAY/okaxis",
+   "debit": "2550.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "UPI/DR/279495670651/LIFESTYLE HOME DECOR PERSONAL/okhdfc",
+   "debit": "26000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 3621140",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "NEFT CR-ICIC0002313-RIVERSIDE INDUSTRIES-INV 121",
+   "debit": "0.00",
+   "credit": "122850.00",
+   "account": "1300",
+   "ref": "012/26-27/121",
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "NEFT DR-ORCHID SOLUTIONS-JU-8639",
+   "debit": "23010.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "JU-8639",
+   "trap": null
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "IMPS CR BLUEFIN SOLUTIONS 140611",
+   "debit": "0.00",
+   "credit": "63315.00",
+   "account": "1300",
+   "ref": "012/26-27/117",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "IMPS CR KESTREL LLP 194235",
+   "debit": "0.00",
+   "credit": "23940.00",
+   "account": "1300",
+   "ref": "012/26-27/120",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "ATM WDL 518812 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "UPI/DR/291165721732/ZESTO FOODS/paytm",
+   "debit": "2280.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "NEFT DR-MERIDIAN & CO-FV-2203",
+   "debit": "71390.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FV-2203",
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "GST CHALLAN CPIN 93098729587082",
+   "debit": "22554.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "UPI/DR/436003080332/URJA DISCOM PORTAL/ybl",
+   "debit": "7080.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-LA-6831",
+   "debit": "23836.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LA-6831",
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "UPI/DR/872814940085/TELEDOT RECHARGE/okaxis",
+   "debit": "1310.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-TW-4844",
+   "debit": "9817.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "TW-4844",
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "NEFT CR-SBIN0004685-BLUEFIN SOLUTIONS-INV 118",
+   "debit": "0.00",
+   "credit": "183750.00",
+   "account": "1300",
+   "ref": "012/26-27/118",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT ARJUN 7378",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT RAHUL 4140",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "UPI/DR/930984780555/CITYCAB RIDES/okaxis",
+   "debit": "7330.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Meridian & Co",
+   "gstin": "24SJMZD5512M7ZZ",
+   "invoice_no": "FV-2203",
+   "date": "2026-05-05",
+   "taxable": "60500.00",
+   "igst": "10890.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "71390.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Orchid Solutions",
+   "gstin": "24JUWMU0136M6ZS",
+   "invoice_no": "JU-8639",
+   "date": "2026-05-03",
+   "taxable": "19500.00",
+   "igst": "3510.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "23010.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33RGJMF0274N7ZW",
+   "invoice_no": "TW-4844",
+   "date": "2026-05-04",
+   "taxable": "9350.00",
+   "igst": "0.00",
+   "cgst": "233.75",
+   "sgst": "233.75",
+   "total": "9817.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29SQAHZ4952G4Z8",
+   "invoice_no": "LA-6831",
+   "date": "2026-05-02",
+   "taxable": "20200.00",
+   "igst": "3636.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "23836.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Meridian & Co",
+   "gstin": "24SJMZD5512M7ZZ",
+   "invoice_no": "FV-2203",
+   "date": "2026-05-05",
+   "taxable": "60500.00",
+   "igst": "10890.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "71390.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "012/26-27/117"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "012/26-27/120"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "TW-4844"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "LA-6831"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "FV-2203"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "26000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "13300.00",
+   "cgst": "7387.50",
+   "sgst": "7387.50"
+  },
+  "itc": {
+   "igst": "14400.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "6288",
+   "sgst": "7388"
+  }
+ }
+}

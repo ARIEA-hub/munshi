@@ -1,0 +1,12 @@
+TAX INVOICE
+HORIZON SOLUTIONS
+GSTIN: 07GLMNJ1696V6ZR
+Tax Invoice No: KE-7128   Date: 05-May-26
+Bill to: Sutlej Digital Works  GSTIN 27UEMJW4271X3ZR
+
+Description: Professional services - design / development work
+Taxable value      69200.00
+IGST                12456.00
+Total       Rs. 81,656.00
+
+Thank you for your business

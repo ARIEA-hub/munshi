@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "008/26-27/119",
+  "date": "2026-05-14",
+  "customer": "Horizon Enterprises",
+  "customer_gstin": "24RWHTC8809M5ZG",
+  "place_of_supply": "24",
+  "taxable": "35500.00",
+  "rate": "18",
+  "igst": "6390.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "41890.00"
+ },
+ {
+  "invoice_no": "008/26-27/120",
+  "date": "2026-05-03",
+  "customer": "Horizon Enterprises",
+  "customer_gstin": "24RWHTC8809M5ZG",
+  "place_of_supply": "24",
+  "taxable": "142500.00",
+  "rate": "18",
+  "igst": "25650.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "168150.00"
+ },
+ {
+  "invoice_no": "008/26-27/121",
+  "date": "2026-05-05",
+  "customer": "Tulip & Co",
+  "customer_gstin": "33OBNVY3978G9Z0",
+  "place_of_supply": "33",
+  "taxable": "30000.00",
+  "rate": "18",
+  "igst": "5400.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "35400.00"
+ },
+ {
+  "invoice_no": "008/26-27/122",
+  "date": "2026-05-03",
+  "customer": "Horizon Enterprises",
+  "customer_gstin": "24RWHTC8809M5ZG",
+  "place_of_supply": "24",
+  "taxable": "175500.00",
+  "rate": "18",
+  "igst": "31590.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "207090.00"
+ }
+]

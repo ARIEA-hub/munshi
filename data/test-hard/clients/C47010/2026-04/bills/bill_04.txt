@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 27IHSWM8322L6ZW
+Inv N0. PC-7723   Date: 04-Apr-26
+Bill to : Malabar Creative Labs  GSTIN 27QGIFS9021Z5Z4
+
+Description: Lunch catering for staff - 22 plates
+Taxab1e value      9,700.00
+CGST                Rs. 242.50
+SGST                242.50
+Grand Total       10,185.00
+
+Thank you for your business

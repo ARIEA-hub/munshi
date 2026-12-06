@@ -1,0 +1,13 @@
+TAX INVOICE
+GARUDA SOLUTIONS
+GSTIN: 27KJLRM4992J8ZW
+Inv0ice No BO-9089   Date: 04-Apr-26
+Bill to: Krishna Boutique  GSTIN 27IKSRJ4387V7Z8
+
+Description: Goods as per challan (assorted items)
+Taxable value      11400.00
+CGST                1,026.00
+SGST                1,026.00
+Total       Rs. 13,452.00
+
+Thank you for your business

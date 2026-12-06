@@ -1,0 +1,13 @@
+TAX INVOICE
+GARUDA & CO
+GSTIN : 29TTBGM8408V8ZH
+Bill # AX-2188   Date: 12.04.2026
+Bill to: Kosi Boutique  GSTIN 29CPEKF3590I6ZS
+
+Description : Goods as per challan (assorted items)
+Taxable value      Rs. 48,300.00
+CGST                Rs. 4,347.00
+SGST                4347.00
+Grand Total       56994.00
+
+Thank you for your business

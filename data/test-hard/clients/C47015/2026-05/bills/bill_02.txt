@@ -1,0 +1,12 @@
+TAX INVOICE
+APEX LLP
+GSTIN: 07SQNZB8591T3ZN
+Bill # OT-2097   Date: 14-May-26
+Bill to : Yamuna Fabrics  GSTIN 33JVYKB8394S7Z7
+
+Description: Goods as per challan (assorted items)
+Taxable value      74,000.00
+IGST                13320.00
+Grand Total       87320.00
+
+Thank you for your business

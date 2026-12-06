@@ -1,0 +1,24 @@
+{
+ "gstin": "33XNXFV8488U5ZW",
+ "period": "042026",
+ "b2b": [
+  {
+   "supplier_gstin": "33KRCKP0198A8Z0",
+   "invoice_no": "NC-1080",
+   "date": "2026-04-11",
+   "taxable": "92800.00",
+   "igst": "0.00",
+   "cgst": "8352.00",
+   "sgst": "8352.00"
+  },
+  {
+   "supplier_gstin": "33ROWMY6687Q5ZU",
+   "invoice_no": "DG-3663",
+   "date": "2026-04-04",
+   "taxable": "59500.00",
+   "igst": "0.00",
+   "cgst": "5355.00",
+   "sgst": "5355.00"
+  }
+ ]
+}

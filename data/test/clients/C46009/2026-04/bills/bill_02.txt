@@ -1,0 +1,12 @@
+INVOICE
+TULIP & CO
+GST No: 07QGEWF1556B5Z0
+Bill # OU-7345   Date: 06/04/2026
+Bill to: Mahanadi Ethnic Wear  GSTIN 33TJVGN9970L1Z5
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 94,300.00
+IGST                Rs. 16,974.00
+Grand Total       Rs. 111,274.00
+
+Thank you for your business

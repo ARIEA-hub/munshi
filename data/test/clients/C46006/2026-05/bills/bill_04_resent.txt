@@ -1,0 +1,13 @@
+INVOICE
+JASMINE & CO
+GSTIN: 29WDJFG3126X8ZI
+Bill # YK-1889   Date: 16-May-26
+Bill to: Deccan Fabrics  GSTIN 29VATXG4277O5ZL
+
+Description: Goods as per challan (assorted items)
+Taxable value      13700.00
+CGST                1,233.00
+SGST                1233.00
+Amount Payable       Rs. 16,166.00
+
+Thank you for your business

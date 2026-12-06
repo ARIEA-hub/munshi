@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 33QQHFQ2343N6ZL
+Inv No. XX-7023   Date: 03.05.2026
+Bill to: Tapti Electricals  GSTIN 33OSQKA2107Q7ZE
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      8600.00
+CGST                215.00
+SGST                215.00
+Total       9030.00
+
+Thank you for your business

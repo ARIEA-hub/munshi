@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN: 29SQAHZ4952G4Z8
+Inv No. PI-9132   Date: 04/06/2026
+Bill to: Krishna Boutique  GSTIN 33WNCLB0937H2Z5
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      8,600.00
+IGST                1548.00
+Grand Total       10,148.00
+
+Thank you for your business

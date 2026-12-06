@@ -1,0 +1,12 @@
+INVOICE
+CRESCENT & CO
+GSTIN: 24CKSUH1109A4ZC
+Invoice No II-6144   Date: 04/06/2026
+Bill to: Krishna Boutique  GSTIN 33WNCLB0937H2Z5
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 85,100.00
+IGST                15,318.00
+Total       100418.00
+
+Thank you for your business

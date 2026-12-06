@@ -1,0 +1,24 @@
+{
+ "gstin": "33AOZYC4202F4ZN",
+ "period": "042026",
+ "b2b": [
+  {
+   "supplier_gstin": "07JMBBL4004C5Z8",
+   "invoice_no": "DS-2608",
+   "date": "2026-04-13",
+   "taxable": "43900.00",
+   "igst": "7902.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  {
+   "supplier_gstin": "33GISGH3828X8ZD",
+   "invoice_no": "ZI-9275",
+   "date": "2026-04-10",
+   "taxable": "39800.00",
+   "igst": "0.00",
+   "cgst": "3582.00",
+   "sgst": "3582.00"
+  }
+ ]
+}

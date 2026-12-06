@@ -1,0 +1,12 @@
+Tax Invoice
+ORCHID PVT LTD
+GST No: 07ZAFYA1529N2ZL
+Inv No. FH-2915   Date: 01/05/2026
+Bill to: Bhima Design Studio  GSTIN 29TUXFU6388T1ZN
+
+Description: Professional services - design / development work
+Taxable value      43,900.00
+IGST                7,902.00
+Grand Total       51,802.00
+
+Thank you for your business

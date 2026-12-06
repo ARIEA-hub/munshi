@@ -1,0 +1,12 @@
+TAX INVOICE
+CRESCENT & CO
+GSTIN/UIN: 07YHCME4568R8Z4
+Inv No. DR-9770   Date: 07.06.2026
+Bill to: Pennar Electricals  GSTIN 29LMKAA3388U2ZL
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 43,100.00
+IGST                7,758.00
+Total       50858.00
+
+Thank you for your business

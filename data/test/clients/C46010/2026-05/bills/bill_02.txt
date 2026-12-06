@@ -1,0 +1,13 @@
+INVOICE
+APEX SOLUTIONS
+GSTIN: 29JCDDI8040R1ZH
+Invoice No OA-9139   Date: 01-May-26
+Bill to: Kaveri Digital Works  GSTIN 29AKLUB4901S6Z8
+
+Description: Professional services - design / development work
+Taxable value      Rs. 34,600.00
+CGST                Rs. 3,114.00
+SGST                3,114.00
+Amount Payable       40,828.00
+
+Thank you for your business

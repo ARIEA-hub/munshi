@@ -1,0 +1,12 @@
+INVOICE
+TULIP PVT LTD
+GSTIN: 07DYBNH0577T6ZR
+Inv No. CP-6357   Date: 03/05/2026
+Bill to: Bhima Design Studio  GSTIN 29TUXFU6388T1ZN
+
+Description: Professional services - design / development work
+Taxable value      28,400.00
+IGST                Rs. 5,112.00
+Grand Total       33,512.00
+
+Thank you for your business

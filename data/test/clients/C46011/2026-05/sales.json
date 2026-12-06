@@ -1,0 +1,93 @@
+[
+ {
+  "invoice_no": "011/26-27/114",
+  "date": "2026-05-17",
+  "customer": "Falcon Solutions",
+  "customer_gstin": "29GXZVK5106M7ZZ",
+  "place_of_supply": "29",
+  "taxable": "91000.00",
+  "rate": "18",
+  "igst": "16380.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "107380.00"
+ },
+ {
+  "invoice_no": "011/26-27/115",
+  "date": "2026-05-19",
+  "customer": "Summit Enterprises",
+  "customer_gstin": "07NGLCP0427A7Z0",
+  "place_of_supply": "07",
+  "taxable": "166500.00",
+  "rate": "18",
+  "igst": "29970.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "196470.00"
+ },
+ {
+  "invoice_no": "011/26-27/116",
+  "date": "2026-05-16",
+  "customer": "Indus Solutions",
+  "customer_gstin": "24ZCLQX5685N4ZP",
+  "place_of_supply": "24",
+  "taxable": "26000.00",
+  "rate": "18",
+  "igst": "4680.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "30680.00"
+ },
+ {
+  "invoice_no": "011/26-27/117",
+  "date": "2026-05-18",
+  "customer": "Indus Solutions",
+  "customer_gstin": "24ZCLQX5685N4ZP",
+  "place_of_supply": "24",
+  "taxable": "99500.00",
+  "rate": "18",
+  "igst": "17910.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "117410.00"
+ },
+ {
+  "invoice_no": "011/26-27/118",
+  "date": "2026-05-07",
+  "customer": "Indus Solutions",
+  "customer_gstin": "24ZCLQX5685N4ZP",
+  "place_of_supply": "24",
+  "taxable": "64500.00",
+  "rate": "18",
+  "igst": "11610.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "76110.00"
+ },
+ {
+  "invoice_no": "011/26-27/119",
+  "date": "2026-05-02",
+  "customer": "Falcon Solutions",
+  "customer_gstin": "29GXZVK5106M7ZZ",
+  "place_of_supply": "29",
+  "taxable": "115000.00",
+  "rate": "18",
+  "igst": "20700.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "135700.00"
+ },
+ {
+  "invoice_no": "011/26-27/120",
+  "date": "2026-05-08",
+  "customer": "Indus Solutions",
+  "customer_gstin": "24ZCLQX5685N4ZP",
+  "place_of_supply": "24",
+  "taxable": "166500.00",
+  "rate": "18",
+  "igst": "29970.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "196470.00"
+ }
+]

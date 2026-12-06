@@ -1,0 +1,362 @@
+{
+ "client": "C46016",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "UPI/DR/506632128861/ZESTO FOODS/okaxis",
+   "debit": "7170.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "UPI/DR/747993825639/PIXELFORGE PRO/paytm",
+   "debit": "7920.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 5881206",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "NEFT CR-ICIC0004709-INDUS ENTERPRISES-INV 123",
+   "debit": "0.00",
+   "credit": "44840.00",
+   "account": "1300",
+   "ref": "016/26-27/123",
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI/DR/258578017962/CITYCAB RIDES/okaxis",
+   "debit": "3020.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "NEFT CR-ICIC0002326-GARUDA LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "142780.00",
+   "account": "1300",
+   "ref": "016/26-27/127",
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "UPI/DR/351355533178/BESCOM BILLPAY/okaxis",
+   "debit": "600.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "NEFT CR-UTIB0004955-GARUDA LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "70210.00",
+   "account": "1300",
+   "ref": "016/26-27/126",
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "GST CHALLAN CPIN 86464345279913",
+   "debit": "83520.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "NEFT DR-QUARTZ ENTERPRISES-PF-9748",
+   "debit": "102306.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PF-9748",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "NEFT CR-SBIN0003876-TULIP LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "53100.00",
+   "account": "1300",
+   "ref": "016/26-27/129",
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "NEFT CR-ICIC0009370-GARUDA LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "57230.00",
+   "account": "1300",
+   "ref": "016/26-27/128",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "NEFT CR-SBIN0006348-KESTREL INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "176410.00",
+   "account": "1300",
+   "ref": "016/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "NEFT DR-INDUS PVT LTD-RC-6086",
+   "debit": "33394.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "RC-6086",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "UPI CR DEEPAK@okbank 7276589080",
+   "debit": "0.00",
+   "credit": "43000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "ATM WDL 787798 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT ARJUN 3393",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT MEERA 7576",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT RAHUL 4023",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT VIKRAM 8588",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "UPI/DR/170374732785/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "8310.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "UPI/DR/713562190571/ACCOUNTS SOFTWARE ANNUAL/okaxis",
+   "debit": "5630.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "UPI/DR/926301409026/OFFICE CANTEEN/paytm",
+   "debit": "5890.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Nova Solutions",
+   "gstin": "07CXBPU1463M7ZV",
+   "invoice_no": "GY-2688",
+   "date": "2026-05-10",
+   "taxable": "86200.00",
+   "igst": "15516.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "101716.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Indus Pvt Ltd",
+   "gstin": "24IPOGL1733X9Z3",
+   "invoice_no": "RC-6086",
+   "date": "2026-05-07",
+   "taxable": "28300.00",
+   "igst": "5094.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "33394.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Kestrel Pvt Ltd",
+   "gstin": "24KTNCQ3783W6ZO",
+   "invoice_no": "GM-3595",
+   "date": "2026-05-16",
+   "taxable": "61400.00",
+   "igst": "11052.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "72452.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Quartz Enterprises",
+   "gstin": "07YRGLD2668G2ZE",
+   "invoice_no": "PF-9748",
+   "date": "2026-05-20",
+   "taxable": "86700.00",
+   "igst": "15606.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "102306.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Quartz Enterprises",
+   "gstin": "07YRGLD2668G2ZE",
+   "invoice_no": "PF-9748",
+   "date": "2026-05-20",
+   "taxable": "86700.00",
+   "igst": "15606.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "102306.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "43000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "RC-6086"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "GM-3595"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "PF-9748"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "PF-9748"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "PF-9748"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "94950.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "20610.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "74340",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

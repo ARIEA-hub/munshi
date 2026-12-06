@@ -1,0 +1,13 @@
+TAX INVOICE
+CRESCENT INDUSTRIES
+GSTIN: 33YTOPX1378O2Z1
+Bill # CV-6335   Date: 18.05.2026
+Bill to: Tungabhadra Hardware Traders  GSTIN 33XMNMO8705G2ZC
+
+Description: Goods as per challan (assorted items)
+Taxable value      38400.00
+CGST                3456.00
+SGST                3,456.00
+Amount Payable       Rs. 45,312.00
+
+Thank you for your business

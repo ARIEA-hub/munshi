@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GST No: 27EPCGC9768W5Z1
+Invoice No MH-6676   Date: 01-Apr-26
+Bi1l to: Coromandel Ethnic Wear  GSTIN 27TXVMA6713X7ZT
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      4,400.00
+CGST                Rs. 110.00
+SGST                110.00
+Amount Payable       4620.00
+
+Thank you for your business

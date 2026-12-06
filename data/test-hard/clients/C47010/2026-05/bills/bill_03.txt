@@ -1,0 +1,13 @@
+TAX INVOICE
+BLUEFIN INDUSTRIES
+GSTIN : 27AJFKS6945A8Z6
+Tax Invoice No: NZ-6187   Date: 21/05/2026
+Bill to: Malabar Creative Labs  GSTIN 27QGIFS9021Z5Z4
+
+Description: Professional services - design / development work
+Taxable value      Rs. 48,600.00
+CGST                Rs. 4,374.00
+SGST                4374.00
+Am0unt Payable       Rs. 57,348.00
+
+Thank y0u for your business

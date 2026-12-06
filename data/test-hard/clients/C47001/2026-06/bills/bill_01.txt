@@ -1,0 +1,12 @@
+Tax Invoice
+LOTUS & CO
+GSTIN/UIN: 07WUZKA9335N3ZE
+Invoice No GB-5267   Date: 08-Jun-26
+Bill t0: Shivalik Digital Works  GSTIN 27SNHHQ8573B9ZG
+
+Description: Professional services - design / development work
+Taxable value      57,800.00
+IGST                Rs. 10,404.00
+Amount Payable       68204.00
+
+Thank y0u for your business

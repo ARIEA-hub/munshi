@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "013/26-27/134",
+  "date": "2026-05-11",
+  "customer": "Tulip Enterprises",
+  "customer_gstin": "29QBGTG2420Y2ZB",
+  "place_of_supply": "29",
+  "taxable": "170500.00",
+  "rate": "18",
+  "igst": "30690.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "201190.00"
+ },
+ {
+  "invoice_no": "013/26-27/135",
+  "date": "2026-05-12",
+  "customer": "Horizon Enterprises",
+  "customer_gstin": "29MGZUF5355Q2ZL",
+  "place_of_supply": "29",
+  "taxable": "127500.00",
+  "rate": "18",
+  "igst": "22950.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "150450.00"
+ },
+ {
+  "invoice_no": "013/26-27/136",
+  "date": "2026-05-16",
+  "customer": "Crescent & Co",
+  "customer_gstin": "33KXWWH5275G9Z7",
+  "place_of_supply": "33",
+  "taxable": "138000.00",
+  "rate": "18",
+  "igst": "24840.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "162840.00"
+ },
+ {
+  "invoice_no": "013/26-27/137",
+  "date": "2026-05-13",
+  "customer": "Horizon Enterprises",
+  "customer_gstin": "29MGZUF5355Q2ZL",
+  "place_of_supply": "29",
+  "taxable": "135500.00",
+  "rate": "18",
+  "igst": "24390.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "159890.00"
+ },
+ {
+  "invoice_no": "013/26-27/138",
+  "date": "2026-05-01",
+  "customer": "Horizon Enterprises",
+  "customer_gstin": "29MGZUF5355Q2ZL",
+  "place_of_supply": "29",
+  "taxable": "163500.00",
+  "rate": "18",
+  "igst": "29430.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "192930.00"
+ },
+ {
+  "invoice_no": "013/26-27/139",
+  "date": "2026-05-06",
+  "customer": "Quartz Pvt Ltd",
+  "customer_gstin": "36WLMNX5108L7ZS",
+  "place_of_supply": "36",
+  "taxable": "124000.00",
+  "rate": "18",
+  "igst": "22320.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "146320.00"
+ }
+]

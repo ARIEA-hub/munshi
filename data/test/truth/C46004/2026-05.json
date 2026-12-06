@@ -1,0 +1,336 @@
+{
+ "client": "C46004",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 5024599",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "UPI/DR/770176755218/AIRWAVE MOBILE POSTPAID/okaxis",
+   "debit": "1300.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "UPI/DR/958711255900/CITYCAB RIDES/paytm",
+   "debit": "5930.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "ATM WDL 212161 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "NEFT CR-SBIN0004369-CRESCENT ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "64310.00",
+   "account": "1300",
+   "ref": "004/26-27/132",
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "GST CHALLAN CPIN 97532612190560",
+   "debit": "74088.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-SS-2292",
+   "debit": "8872.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "SS-2292",
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "NEFT DR-BLUEFIN SOLUTIONS-XT-2628",
+   "debit": "13924.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XT-2628",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "NEFT CR-UTIB0007091-INDUS SOLUTIONS-INV 136",
+   "debit": "0.00",
+   "credit": "189980.00",
+   "account": "1300",
+   "ref": "004/26-27/136",
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "UPI/DR/505810776791/CLOUDNEST HOSTING/paytm",
+   "debit": "1990.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "NEFT CR-SBIN0003696-DHRUVA INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "202960.00",
+   "account": "1300",
+   "ref": "004/26-27/137",
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "NEFT DR-BLUEFIN SOLUTIONS-ADV",
+   "debit": "14400.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "IMPS CR LOTUS SOLUTIONS 193472",
+   "debit": "0.00",
+   "credit": "89042.80",
+   "account": "1300",
+   "ref": "004/26-27/135",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "NEFT DR-NOVA SOLUTIONS-AS-8794",
+   "debit": "58764.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AS-8794",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI/DR/772265654552/TASKGRID INC/paytm",
+   "debit": "6090.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI/DR/826288766918/ZESTO FOODS/okaxis",
+   "debit": "850.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "IMPS CR LOTUS SOLUTIONS 578250",
+   "debit": "0.00",
+   "credit": "106731.00",
+   "account": "1300",
+   "ref": "004/26-27/133",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "NEFT CR-ICIC0002471-DHRUVA INDUSTRIES-INV 134",
+   "debit": "0.00",
+   "credit": "125670.00",
+   "account": "1300",
+   "ref": "004/26-27/134",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "UPI/DR/460247363122/METRO SMART CARD TOPUP/ybl",
+   "debit": "4160.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "UPI/DR/163654034307/ZESTO FOODS/okaxis",
+   "debit": "6370.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "UPI/DR/122779901354/MSEDCL BILL PAY/paytm",
+   "debit": "5220.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT SANA 7116",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT VIKRAM 9216",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Bluefin Solutions",
+   "gstin": "33HRXED5992I9ZD",
+   "invoice_no": "XT-2628",
+   "date": "2026-05-05",
+   "taxable": "11800.00",
+   "igst": "0.00",
+   "cgst": "1062.00",
+   "sgst": "1062.00",
+   "total": "13924.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Nova Solutions",
+   "gstin": "33LIUJN4106W1ZD",
+   "invoice_no": "AS-8794",
+   "date": "2026-05-08",
+   "taxable": "49800.00",
+   "igst": "0.00",
+   "cgst": "4482.00",
+   "sgst": "4482.00",
+   "total": "58764.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33HRREO9023Q7Z8",
+   "invoice_no": "SS-2292",
+   "date": "2026-05-22",
+   "taxable": "8450.00",
+   "igst": "0.00",
+   "cgst": "211.25",
+   "sgst": "211.25",
+   "total": "8872.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "004/26-27/133"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "004/26-27/135"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "XT-2628"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "AS-8794"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "SS-2292"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "14400.00",
+   "vendor": "Bluefin Solutions"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "91890.00",
+   "cgst": "14490.00",
+   "sgst": "14490.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "5544.00",
+   "sgst": "5544.00"
+  },
+  "cash_payable": {
+   "igst": "91890",
+   "cgst": "8946",
+   "sgst": "8946"
+  }
+ }
+}

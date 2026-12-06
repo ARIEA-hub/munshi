@@ -1,0 +1,11 @@
+TAX INVOICE
+RIVERSIDE ENTERPRISES
+GST No: 07FWBNY2556J1Z2
+Inv No. YW-3171   Date: 05-Jun-26
+Bill t0: Godavari Creative Labs  GSTIN 33NPASA6270P1ZD
+
+Taxable value      19,300.00
+IGST                3,474.00
+Amount Payable       22774.00
+
+Thank you for your business

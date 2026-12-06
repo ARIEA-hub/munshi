@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "007/26-27/109",
+  "date": "2026-04-12",
+  "customer": "Crescent Industries",
+  "customer_gstin": "07TOSNS5821S2ZC",
+  "place_of_supply": "07",
+  "taxable": "35000.00",
+  "rate": "18",
+  "igst": "6300.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "41300.00"
+ },
+ {
+  "invoice_no": "007/26-27/110",
+  "date": "2026-04-03",
+  "customer": "Crescent Industries",
+  "customer_gstin": "07TOSNS5821S2ZC",
+  "place_of_supply": "07",
+  "taxable": "48500.00",
+  "rate": "18",
+  "igst": "8730.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "57230.00"
+ },
+ {
+  "invoice_no": "007/26-27/111",
+  "date": "2026-04-09",
+  "customer": "Horizon LLP",
+  "customer_gstin": "27PLZOL1097H1Z2",
+  "place_of_supply": "27",
+  "taxable": "114000.00",
+  "rate": "18",
+  "igst": "20520.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "134520.00"
+ },
+ {
+  "invoice_no": "007/26-27/112",
+  "date": "2026-04-14",
+  "customer": "Riverside Pvt Ltd",
+  "customer_gstin": "36ZRYMP2133W9ZS",
+  "place_of_supply": "36",
+  "taxable": "155000.00",
+  "rate": "18",
+  "igst": "27900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "182900.00"
+ }
+]

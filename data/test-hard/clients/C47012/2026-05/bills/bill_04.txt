@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29PQNQE4278H8ZR
+Bi1l # WF-6157   Date: 21-May-26
+Bill to: Kaveri Boutique  GSTIN 27WEPHL8102X3Z8
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 75,800.00
+IGST                13,644.00
+Grand Tota1       89444.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 27THRMT4179S6ZE
+Invoice No AR-9271   Date: 19.04.2026
+Bill to : Sutlej Design Studio  GSTIN 27TOBWH7828S8Z3
+
+Descripti0n: Lunch catering for staff - 22 plates
+Taxable value      5400.00
+CGST                135.00
+SGST                Rs. 135.00
+Amount Payab1e       Rs. 5,670.00
+
+Thank you for your business

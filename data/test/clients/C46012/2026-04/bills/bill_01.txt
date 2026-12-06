@@ -1,0 +1,12 @@
+Tax Invoice
+ORCHID SOLUTIONS
+GSTIN/UIN: 24JUWMU0136M6ZS
+Tax Invoice No: LV-9113   Date: 10-Apr-26
+Bill to: Krishna Boutique  GSTIN 33WNCLB0937H2Z5
+
+Description: Goods as per challan (assorted items)
+Taxable value      14700.00
+IGST                2646.00
+Grand Total       17,346.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+Tax Invoice
+NOVA LLP
+GST No: 27YZHCI3191C8ZF
+Tax Invoice No: QW-3545   Date: 09.06.2026
+Bill to: Malabar Creative Labs  GSTIN 27QGIFS9021Z5Z4
+
+Description: Professiona1 services - design / development work
+Taxable value      58,500.00
+CGST                Rs. 5,265.00
+SGST                Rs. 5,265.00
+Total       69,030.00
+
+Thank you for your business

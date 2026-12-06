@@ -1,0 +1,13 @@
+Tax Invoice
+HORIZON & CO
+GSTIN: 29VCDCK4947Q4ZW
+Inv No. DU-7608   Date: 08-Apr-26
+Bill to: Sahyadri Creative Labs  GSTIN 29QXSYK4765Q4Z6
+
+Description : Professional services - design / development work
+Taxable value      71700.00
+CGST                Rs. 6,453.00
+SGST                6,453.00
+Amount Payable       84,606.00
+
+Thank you for your business

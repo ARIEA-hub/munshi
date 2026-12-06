@@ -1,0 +1,391 @@
+{
+ "client": "C46003",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT RAHUL 3613",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT MAY26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "UPI/DR/921688088684/NETVISTA FIBRE/paytm",
+   "debit": "2200.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "UPI/DR/445666066069/TASKGRID INC/paytm",
+   "debit": "3920.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 9288239",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "NEFT CR-SBIN0001676-JASMINE LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "144375.00",
+   "account": "1300",
+   "ref": "003/26-27/155",
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "UPI/DR/215531128506/PETROL PUMP/okaxis",
+   "debit": "2650.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-BA-3673",
+   "debit": "3885.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BA-3673",
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "NEFT CR-UTIB0006907-RIVERSIDE LLP-INV 156",
+   "debit": "0.00",
+   "credit": "101850.00",
+   "account": "1300",
+   "ref": "003/26-27/156",
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "NEFT DR-KESTREL ENTERPRISES-ADV",
+   "debit": "16000.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "IMPS CR DHRUVA LLP 858507",
+   "debit": "0.00",
+   "credit": "119542.50",
+   "account": "1300",
+   "ref": "003/26-27/158",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "IMPS CR INDUS INDUSTRIES 432818",
+   "debit": "0.00",
+   "credit": "105367.50",
+   "account": "1300",
+   "ref": "003/26-27/160",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "NEFT CR-ICIC0007863-DHRUVA LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "116550.00",
+   "account": "1300",
+   "ref": "003/26-27/157",
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "GST CHALLAN CPIN 90097098973772",
+   "debit": "2353.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "NEFT DR-APEX PVT LTD-XX-8367",
+   "debit": "27730.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XX-8367",
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/264109119200/TASKGRID INC/ybl",
+   "debit": "7060.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "NEFT CR-HDFC0001300-JASMINE LLP-INV 159",
+   "debit": "0.00",
+   "credit": "85575.00",
+   "account": "1300",
+   "ref": "003/26-27/159",
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "UPI/DR/416017109484/URJA DISCOM PORTAL/okaxis",
+   "debit": "6180.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "UPI/DR/603459290311/URJA DISCOM PORTAL/ybl",
+   "debit": "6760.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "UPI/DR/628956737340/CHAI POINT KIOSK/okaxis",
+   "debit": "6830.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "UPI/DR/684542582363/CITYCAB RIDES/okaxis",
+   "debit": "7350.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "ATM WDL 295424 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "NEFT DR-APEX PVT LTD-EL-9415",
+   "debit": "22538.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EL-9415",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT SANA 6442",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "NEFT DR-KESTREL ENTERPRISES-YM-2243",
+   "debit": "50032.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YM-2243",
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT ARJUN 4683",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Meridian Industries",
+   "gstin": "24XTWFZ0199J5ZI",
+   "invoice_no": "KV-9362",
+   "date": "2026-05-06",
+   "taxable": "11700.00",
+   "igst": "2106.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "13806.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Apex Pvt Ltd",
+   "gstin": "07PVFHH6285R1ZU",
+   "invoice_no": "EL-9415",
+   "date": "2026-05-03",
+   "taxable": "19100.00",
+   "igst": "3438.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "22538.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Kestrel Enterprises",
+   "gstin": "07ZWDHV5559B3Z2",
+   "invoice_no": "YM-2243",
+   "date": "2026-05-05",
+   "taxable": "42400.00",
+   "igst": "7632.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "50032.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Apex Pvt Ltd",
+   "gstin": "07PVFHH6285R1ZU",
+   "invoice_no": "XX-8367",
+   "date": "2026-05-08",
+   "taxable": "23500.00",
+   "igst": "4230.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "27730.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29ODLLA9264W8Z0",
+   "invoice_no": "BA-3673",
+   "date": "2026-05-01",
+   "taxable": "3700.00",
+   "igst": "0.00",
+   "cgst": "92.50",
+   "sgst": "92.50",
+   "total": "3885.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29LROED2484A1Z7",
+   "invoice_no": "WJ-1674",
+   "date": "2026-05-07",
+   "taxable": "72200.00",
+   "igst": "0.00",
+   "cgst": "6498.00",
+   "sgst": "6498.00",
+   "total": "85196.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "003/26-27/158"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "003/26-27/160"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "BA-3673"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "WJ-1674"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "16000.00",
+   "vendor": "Kestrel Enterprises"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "22300.00",
+   "cgst": "5475.00",
+   "sgst": "5475.00"
+  },
+  "itc": {
+   "igst": "17406.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "4894",
+   "cgst": "5475",
+   "sgst": "5475"
+  }
+ }
+}

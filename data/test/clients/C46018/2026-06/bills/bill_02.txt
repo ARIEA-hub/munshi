@@ -1,0 +1,13 @@
+TAX INVOICE
+GARUDA LLP
+GSTIN/UIN: 33KRCKP0198A8Z0
+Bill # CG-1047   Date: 21.06.2026
+Bill to: Chambal Ethnic Wear  GSTIN 33XNXFV8488U5ZW
+
+Description: Goods as per challan (assorted items)
+Taxable value      82,400.00
+CGST                7,416.00
+SGST                7,416.00
+Amount Payable       97232.00
+
+Thank you for your business

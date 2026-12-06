@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GST No: 29APENC8488E9ZI
+Tax Invoice No: XJ-6112   Date: 14.05.2026
+Bill to : Malabar Creative Labs  GSTIN 27QGIFS9021Z5Z4
+
+Description : Annua1 software licence - PixelForge Pro
+Taxable value      Rs. 77,900.00
+IGST                Rs. 14,022.00
+Amount Payable       91922.00
+
+Thank you for your business

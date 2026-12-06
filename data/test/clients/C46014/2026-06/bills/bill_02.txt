@@ -1,0 +1,12 @@
+INVOICE
+DHRUVA PVT LTD
+GSTIN: 24IOEIG7681U4Z7
+Inv No. TS-1438   Date: 16-Jun-26
+Bill to: Tapti Electricals  GSTIN 33OSQKA2107Q7ZE
+
+Description: Goods as per challan (assorted items)
+Taxable value      41,000.00
+IGST                Rs. 7,380.00
+Amount Payable       Rs. 48,380.00
+
+Thank you for your business

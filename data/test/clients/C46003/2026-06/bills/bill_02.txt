@@ -1,0 +1,12 @@
+INVOICE
+KESTREL ENTERPRISES
+GSTIN: 07ZWDHV5559B3Z2
+Invoice No MC-5463   Date: 17-Jun-26
+Bill to: Sahyadri Boutique  GSTIN 29AEXAX7497C4Z2
+
+Description: Goods as per challan (assorted items)
+Taxable value      36700.00
+IGST                Rs. 6,606.00
+Amount Payable       43,306.00
+
+Thank you for your business

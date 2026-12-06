@@ -1,0 +1,13 @@
+Tax Invoice
+CRESCENT SOLUTIONS
+GSTIN/UIN: 27JRAES6144F7ZZ
+Tax Invoice No: VW-8562   Date: 20/06/2026
+Bill to: Yamuna Steel Mart  GSTIN 27BMBEQ5313F6ZQ
+
+Description: Goods as per challan (assorted items)
+Taxable value      84,200.00
+CGST                7,578.00
+SGST                7578.00
+Grand Total       Rs. 99,356.00
+
+Thank you for your business

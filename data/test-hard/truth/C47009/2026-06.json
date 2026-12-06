@@ -1,0 +1,357 @@
+{
+ "client": "C47009",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI-SKYLINK BROADBAND-skylink@paytm-919939827705-PAYMENT FROM PHONE",
+   "debit": "5670.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/465609488073/FUEL STATION/paytm",
+   "debit": "3760.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 4747264",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "NEFT CR-ICIC0001785-LOTUS INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "131775.00",
+   "account": "1300",
+   "ref": "009/26-27/146",
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*VD-2685*GARUDA LLP",
+   "debit": "75166.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VD-2685",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "ATM WDL 751280 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "IMPS CR MERIDIAN PVT LTD 404579",
+   "debit": "0.00",
+   "credit": "132300.00",
+   "account": "1300",
+   "ref": "009/26-27/147",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*VX-2171*APEX ENTERPRISES",
+   "debit": "49796.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VX-2171",
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "NEFT DR-APEX ENTERPRISES-AO-3273",
+   "debit": "75756.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AO-3273",
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI/DR/514662808183/OFFICE CANTEEN/paytm",
+   "debit": "2320.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI/DR/803400516013/CODEVAULT SEATS/ybl",
+   "debit": "4570.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N9846390*BLUEFIN LLP",
+   "debit": "0.00",
+   "credit": "130725.00",
+   "account": "1300",
+   "ref": "009/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*ADV*MERIDIAN ENTERPRISES",
+   "debit": "6800.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT CR-HDFC0002995-LOTUS INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "148050.00",
+   "account": "1300",
+   "ref": "009/26-27/149",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT DR-GARUDA LLP-GX-2006",
+   "debit": "70682.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GX-2006",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "NEFT CR-HDFC0007463-KESTREL INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "100800.00",
+   "account": "1300",
+   "ref": "009/26-27/148",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "UPI CR DEEPAK@okbank 1049649495",
+   "debit": "0.00",
+   "credit": "72000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "UPI/DR/393319086389/SHAKTI POWER CO/paytm",
+   "debit": "5800.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI-CITYPOWER ELECTRICITY-citypower@paytm-201023698005-PAYMENT FROM PHONE",
+   "debit": "2290.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1533.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 2820",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 9797",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 4756",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Garuda LLP",
+   "gstin": "07UQTVS2264Q8ZP",
+   "invoice_no": "GX-2006",
+   "date": "2026-06-08",
+   "taxable": "59900.00",
+   "igst": "10782.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "70682.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Apex Enterprises",
+   "gstin": "27RZLQT0258P7ZU",
+   "invoice_no": "AO-3273",
+   "date": "2026-06-02",
+   "taxable": "64200.00",
+   "igst": "0.00",
+   "cgst": "5778.00",
+   "sgst": "5778.00",
+   "total": "75756.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Apex Enterprises",
+   "gstin": "27RZLQT0258P7ZU",
+   "invoice_no": "VX-2171",
+   "date": "2026-06-10",
+   "taxable": "42200.00",
+   "igst": "0.00",
+   "cgst": "3798.00",
+   "sgst": "3798.00",
+   "total": "49796.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Garuda LLP",
+   "gstin": "07UQTVS2264Q8ZP",
+   "invoice_no": "VD-2685",
+   "date": "2026-06-01",
+   "taxable": "63700.00",
+   "igst": "11466.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "75166.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27EPCGC9768W5Z1",
+   "invoice_no": "CX-1481",
+   "date": "2026-06-18",
+   "taxable": "7800.00",
+   "igst": "0.00",
+   "cgst": "195.00",
+   "sgst": "195.00",
+   "total": "8190.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "009/26-27/147"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "72000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "VX-2171"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "CX-1481"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "6800.00",
+   "vendor": "Meridian Enterprises"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "37550.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "22248.00",
+   "cgst": "5778.00",
+   "sgst": "5778.00"
+  },
+  "cash_payable": {
+   "igst": "3746",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

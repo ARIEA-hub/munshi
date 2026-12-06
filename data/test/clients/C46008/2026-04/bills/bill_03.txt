@@ -1,0 +1,13 @@
+INVOICE
+CRESCENT INDUSTRIES
+GSTIN: 29PVBCZ2738S4ZP
+Invoice No GZ-3338   Date: 19-Apr-26
+Bill to: Aravali Electricals  GSTIN 29WQXZE4786Q5Z7
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 10,800.00
+CGST                Rs. 972.00
+SGST                Rs. 972.00
+Total       12744.00
+
+Thank you for your business

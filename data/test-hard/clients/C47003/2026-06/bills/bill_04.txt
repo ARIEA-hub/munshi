@@ -1,0 +1,12 @@
+Tax Invoice
+INDUS SOLUTIONS
+GST No : 07SVJKT5890P8Z0
+Inv No. QM-7627   Date: 22.06.2026
+Bill to: Saraswati Fabrics  GSTIN 27TBBDN4766Z7ZF
+
+Description: Goods as per challan (assorted items)
+Taxable value      86,900.00
+IGST                Rs. 15,642.00
+T0tal       102542.00
+
+Thank you for your business

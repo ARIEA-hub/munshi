@@ -1,0 +1,272 @@
+{
+ "client": "C46003",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "UPI/DR/783543371376/MSEDCL BILL PAY/ybl",
+   "debit": "7940.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 3455381",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "UPI/DR/949700242969/CHAI POINT KIOSK/paytm",
+   "debit": "2830.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "UPI/DR/542060555657/URJA DISCOM PORTAL/paytm",
+   "debit": "3110.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI/DR/567815297819/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "7560.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "NEFT CR-UTIB0001091-DHRUVA LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "88725.00",
+   "account": "1300",
+   "ref": "003/26-27/161",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "NEFT CR-SBIN0001285-RIVERSIDE LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "132300.00",
+   "account": "1300",
+   "ref": "003/26-27/163",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/205783175501/METRO SMART CARD TOPUP/ybl",
+   "debit": "6220.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "ATM WDL 754871 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "GST CHALLAN CPIN 38625462466365",
+   "debit": "15844.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "UPI/DR/542926213757/ST XAVIERS SCHOOL FEES/okhdfc",
+   "debit": "25500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI/DR/974768273626/TASKGRID INC/ybl",
+   "debit": "2890.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "UPI/DR/167011565949/PETROL PUMP/okaxis",
+   "debit": "5930.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT CR-UTIB0008053-ORCHID PVT LTD-INV 164",
+   "debit": "0.00",
+   "credit": "137025.00",
+   "account": "1300",
+   "ref": "003/26-27/164",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT DR-KESTREL ENTERPRISES-ADV",
+   "debit": "39700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2625.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 9464",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 4827",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 1000",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Lotus LLP",
+   "gstin": "29UAENA8117O2ZZ",
+   "invoice_no": "HC-7914",
+   "date": "2026-06-15",
+   "taxable": "86200.00",
+   "igst": "0.00",
+   "cgst": "7758.00",
+   "sgst": "7758.00",
+   "total": "101716.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Kestrel Enterprises",
+   "gstin": "07ZWDHV5559B3Z2",
+   "invoice_no": "MC-5463",
+   "date": "2026-06-17",
+   "taxable": "36700.00",
+   "igst": "6606.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "43306.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "HC-7914"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "39700.00",
+   "vendor": "Kestrel Enterprises"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "25500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "28625.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "6606.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "22019",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

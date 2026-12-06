@@ -1,0 +1,13 @@
+TAX INVOICE
+CRESCENT SOLUTIONS
+GST No: 27JRAES6144F7ZZ
+Tax Invoice No: MO-2088   Date: 20/05/2026
+Bill to: Yamuna Steel Mart  GSTIN 27BMBEQ5313F6ZQ
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 63,600.00
+CGST                Rs. 5,724.00
+SGST                5,724.00
+Grand Total       Rs. 75,048.00
+
+Thank you for your business

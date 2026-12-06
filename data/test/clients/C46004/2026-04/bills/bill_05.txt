@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN: 33HRREO9023Q7Z8
+Bill # GV-8886   Date: 01.04.2026
+Bill to: Kosi Design Studio  GSTIN 33TXMIK9556M9ZC
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 10,200.00
+CGST                Rs. 255.00
+SGST                Rs. 255.00
+Grand Total       10710.00
+
+Thank you for your business

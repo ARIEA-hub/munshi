@@ -1,0 +1,11 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29VZTBC9354W6ZY
+Inv0ice No GE-5313   Date: 06/05/2026
+Bill to: Godavari Creative Labs  GSTIN 33NPASA6270P1ZD
+
+Taxable value      62100.00
+IGST                11178.00
+Am0unt Payable       Rs. 73,278.00
+
+Thank you for your business

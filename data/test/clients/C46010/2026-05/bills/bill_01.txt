@@ -1,0 +1,13 @@
+TAX INVOICE
+APEX SOLUTIONS
+GSTIN/UIN: 29CIRSJ7024J9Z0
+Inv No. GX-1180   Date: 22-May-26
+Bill to: Kaveri Digital Works  GSTIN 29AKLUB4901S6Z8
+
+Description: Professional services - design / development work
+Taxable value      42,400.00
+CGST                3,816.00
+SGST                3816.00
+Total       50,032.00
+
+Thank you for your business

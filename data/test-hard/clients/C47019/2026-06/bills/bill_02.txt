@@ -1,0 +1,11 @@
+Tax Invoice
+MERIDIAN SOLUTIONS
+GST No : 07RVGLN3460L3ZZ
+Inv No. OO-6137   Date: 07/06/2026
+Bill to: Godavari Creative Labs  GSTIN 33NPASA6270P1ZD
+
+Taxable value      53,600.00
+IGST                Rs. 9,648.00
+Amount Payab1e       63248.00
+
+Thank you for your business

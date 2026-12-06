@@ -1,0 +1,12 @@
+TAX INVOICE
+QUARTZ ENTERPRISES
+GSTIN: 07YRGLD2668G2ZE
+Tax Invoice No: PF-9748   Date: 20/05/2026
+Bill to: Narmada Design Studio  GSTIN 33OHHHX3722S5ZL
+
+Description: Professional services - design / development work
+Taxable value      86700.00
+IGST                15,606.00
+Amount Payable       102,306.00
+
+Thank you for your business

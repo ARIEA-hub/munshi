@@ -1,0 +1,12 @@
+Tax Invoice
+SUMMIT ENTERPRISES
+GSTIN/UIN: 24WMHOB5602H1Z0
+Tax Invoice No: IF-2462   Date: 11-Jun-26
+Bill to: Mahanadi Ethnic Wear  GSTIN 33TJVGN9970L1Z5
+
+Description: Goods as per challan (assorted items)
+Taxable value      85,400.00
+IGST                Rs. 15,372.00
+Total       Rs. 100,772.00
+
+Thank you for your business

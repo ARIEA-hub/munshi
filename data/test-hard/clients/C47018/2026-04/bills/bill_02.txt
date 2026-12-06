@@ -1,0 +1,13 @@
+Tax Invoice
+KESTREL PVT LTD
+GSTIN: 27YFLNV1127H6ZK
+Inv No. II-2046   Date : 13/04/2026
+Bill to: Krishna Boutique  GSTIN 27IKSRJ4387V7Z8
+
+Description : Goods as per challan (assorted items)
+Taxable value      88200.00
+CGST                Rs. 7,938.00
+SGST                Rs. 7,938.00
+Grand Total       104,076.00
+
+Thank you for your business

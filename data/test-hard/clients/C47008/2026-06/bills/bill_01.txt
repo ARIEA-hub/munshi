@@ -1,0 +1,12 @@
+Tax Invoice
+RIVERSIDE PVT LTD
+GST No: 24INERC7560Q9Z4
+Inv No. WA-1384   Date : 08/06/2026
+Bill t0 : Vindhya Electricals  GSTIN 29DOLPA3400M6ZS
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 59,100.00
+IGST                10,638.00
+Total       69738.00
+
+Thank you for your business

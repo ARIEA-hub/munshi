@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GST No: 33EUYSL9084W8ZI
+Tax Invoice No: ZS-9135   Date: 12-May-26
+Bill to: Chambal Ethnic Wear  GSTIN 33XNXFV8488U5ZW
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      11,600.00
+CGST                290.00
+SGST                Rs. 290.00
+Grand Total       12,180.00
+
+Thank you for your business

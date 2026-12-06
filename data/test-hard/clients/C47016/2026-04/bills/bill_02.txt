@@ -1,0 +1,13 @@
+Tax Invoice
+GARUDA ENTERPRISES
+GSTIN/UIN : 29JTYRX0408N1Z9
+Tax Invoice No: ZS-2530   Date: 14-Apr-26
+Bill to: Sahyadri Creative Labs  GSTIN 29QXSYK4765Q4Z6
+
+Description: Professional services - design / development work
+Taxable value      Rs. 31,500.00
+CGST                Rs. 2,835.00
+SGST                2,835.00
+Total       Rs. 37,170.00
+
+Thank you for your business
