@@ -67,7 +67,7 @@ def classify_bills(bills, gstr2b, memory, cid, period, answers):
             else:
                 b["itc"] = "HOLD"
                 questions.append(question("NOT_IN_GSTR2B", b["file"], f"{b['vendor']} has not reported bill {b['invoice_no']} in GSTR-2B" if not r else
-                                          f"GSTR-2B amounts differ for bill {b['invoice_no']}", "Credit can only be claimed once the supplier files. Held, and claimed in the month it appears.",
+                                          f"GSTR-2B amounts differ for bill {b['invoice_no']}", "Credit can only be claimed once the supplier files, so it is held for now.",
                                           NAME, ref=b["invoice_no"], amount=sum(tax.values())))
     return questions
 

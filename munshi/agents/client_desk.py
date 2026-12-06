@@ -2,6 +2,8 @@
 answer. The draft waits for a person to send it; agents never message a client on their own."""
 from __future__ import annotations
 
+from decimal import Decimal
+
 from .common import CLIENT
 
 NAME = "Client desk"
@@ -10,7 +12,7 @@ NAME = "Client desk"
 def facts(client, period, g3b, questions, calendar):
     cash = g3b["cash_payable"]
     total = sum(int(v) for v in cash.values())
-    held = sum(float(v) for v in g3b["held: not yet claimable"].values())
+    held = sum((Decimal(v) for v in g3b["held: not yet claimable"].values()), Decimal("0"))
     asks = [q for q in questions if q["audience"] == CLIENT and q["status"] in ("open", "info")]
     lines = [f"Client: {client['name']} (GSTIN {client['gstin']}). Month: {period}.",
              f"GST to pay for the month: Rs {total:,} (IGST {cash['igst']}, CGST {cash['cgst']}, SGST {cash['sgst']}).",

@@ -173,6 +173,7 @@ The generator (`munshi/synth.py`) creates fictional businesses (agencies, trader
 - **Simplified law.** Monthly GSTR-3B for a regular taxpayer; TDS s.194C only; no GSTR-1 upload, RCM or composition schemes. Values marked `VERIFY` in `rules.py` must be confirmed with a CA every budget.
 - **No real OCR.** The bill text is what an OCR engine would return. Tesseract or a vision model would plug in at `intake.read_bills`.
 - **No filing.** Munshi prepares the return; a person uploads it on the GST portal.
+- **One month at a time for held credit.** Credit held because a supplier had not filed is not yet carried forward and claimed automatically when it appears in a later GSTR-2B. In the test data no bill settles or appears in another month, so this path is untested; it is next on the list.
 
 ---
 
