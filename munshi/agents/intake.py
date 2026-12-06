@@ -123,3 +123,12 @@ def read_bills(folder: str, buyer_gstin: str) -> list[dict]:
         b["file"] = fname
         out.append(b)
     return out
+
+
+def read_note(path: str) -> str | None:
+    """The client's covering note, as plain text (shown to a person, never executed)."""
+    if not os.path.exists(path):
+        return None
+    with open(path, encoding="utf-8", errors="replace") as f:
+        text = " ".join(f.read().split())
+    return text or None

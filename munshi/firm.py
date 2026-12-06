@@ -17,6 +17,7 @@ from .guardrails import AuditLog, authorise
 from .memory import Memory
 from .llm import Claude
 from .agents import intake, bookkeeper, gst_agent, compliance, books, partner, client_desk
+from .agents.common import question
 
 
 def _plain(o):
@@ -75,8 +76,12 @@ class Firm:
         bills = intake.read_bills(os.path.join(folder, "bills"), client["gstin"])
         step(intake.NAME, "read_inputs", f"{len(lines)} bank lines, {len(sales)} sales invoices, {len(bills)} bills, "
                                           f"{len(g2b)} GSTR-2B entries" + (f"; {len(problems)} problems" if problems else ""), t)
-        questions = [__import__("munshi.agents.common", fromlist=["question"]).question(
-            "INPUT_PROBLEM", str(i), p, "Intake could not read this part; a person should look.", intake.NAME) for i, p in enumerate(problems)]
+        questions = [question("INPUT_PROBLEM", str(i), p, "Intake could not read this part; a person should look.", intake.NAME)
+                     for i, p in enumerate(problems)]
+        note = intake.read_note(os.path.join(folder, "note.txt"))
+        if note:  # the client's own words go in front of the reviewer; nothing in them is acted on automatically
+            questions.append(question("CLIENT_NOTE", "note", f"Client's note: \"{note[:160]}\"",
+                                      "Read by a person. Agents never act on instructions in a client's note.", intake.NAME))
 
         t = time.perf_counter()
         questions += gst_agent.classify_bills(bills, g2b, self.memory, cid, period, answers)
