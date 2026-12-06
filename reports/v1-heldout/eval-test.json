@@ -1,0 +1,200 @@
+[
+ {
+  "label": "Without learning",
+  "data": "data/test",
+  "learn": false,
+  "llm": false,
+  "client_months": 60,
+  "bank_lines": 1507,
+  "autonomy_rate": 0.7982747179827472,
+  "auto_accuracy": 1.0,
+  "false_auto_rate": 0.0,
+  "escalated_rate": 0.20172528201725282,
+  "suggestion_accuracy_on_escalated": 0.3355263157894737,
+  "trap_recall": 0.9894736842105263,
+  "trap_precision": 0.9559322033898305,
+  "traps": {
+   "BLOCKED_ITC": {
+    "found": 31,
+    "planted": 31
+   },
+   "DUPLICATE_BILL": {
+    "found": 26,
+    "planted": 26
+   },
+   "INVALID_GSTIN": {
+    "found": 21,
+    "planted": 21
+   },
+   "MISSING_BILL": {
+    "found": 25,
+    "planted": 25
+   },
+   "NOT_IN_GSTR2B": {
+    "found": 31,
+    "planted": 31
+   },
+   "PERSONAL_EXPENSE": {
+    "found": 26,
+    "planted": 26
+   },
+   "SHORT_PAYMENT": {
+    "found": 45,
+    "planted": 48
+   },
+   "TDS_NOT_DEDUCTED": {
+    "found": 46,
+    "planted": 46
+   },
+   "UNEXPLAINED_RECEIPT": {
+    "found": 31,
+    "planted": 31
+   }
+  },
+  "bill_field_accuracy": 1.0,
+  "itc_status_accuracy": 1.0,
+  "gst_exact_rate": 1.0,
+  "gst_exact_after_people": 1.0,
+  "trap_recall_after_people": 0.9894736842105263,
+  "itc_status_after_people": 1.0,
+  "books_balanced_rate": 1.0,
+  "partner_checks_pass_rate": 1.0,
+  "signed_off_after_answers_rate": 1.0,
+  "questions_per_client_month": {
+   "Client": 2.3333333333333335,
+   "Firm reviewer": 2.7333333333333334,
+   "Partner": 0.7666666666666667
+  },
+  "unknown_category_questions_by_month": {
+   "month 1": 2.75,
+   "month 2": 2.9,
+   "month 3": 2.55
+  },
+  "seconds_per_client_month": 0.15226666666666666,
+  "wall_seconds": 36.9,
+  "audit_chain_intact": true,
+  "llm_calls": 0,
+  "llm_tokens": [
+   0,
+   0
+  ],
+  "errors_sample": [
+   "C42004 2026-04 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 66670.00 on 2026-04-14",
+   "C42004 2026-04 FALSE ALARM SHORT_PAYMENT: Indus & Co paid 149270.00 against invoice 004/26-27/135 of 175230.00",
+   "C42004 2026-04 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 175230.00 on 2026-04-28",
+   "C42004 2026-06 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 42480.00 on 2026-06-22",
+   "C42009 2026-06 FALSE ALARM SHORT_PAYMENT: Quartz Industries paid 163485.00 against invoice 009/26-27/157 of 179025.00",
+   "C42013 2026-05 FALSE ALARM SHORT_PAYMENT: Horizon & Co paid 89208.00 against invoice 013/26-27/131 of 95580.00",
+   "C42014 2026-06 FALSE ALARM MISSING_BILL: Paid 27966.00 to Quartz Industries with no bill",
+   "C42017 2026-04 FALSE ALARM SHORT_PAYMENT: Indus Industries paid 129800.00 against invoice 017/26-27/141 of 138060.00",
+   "C42017 2026-04 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 138060.00 on 2026-04-06",
+   "C42018 2026-04 MISSED {'type': 'SHORT_PAYMENT', 'ref': '018/26-27/114'}",
+   "C42018 2026-04 MISSED {'type': 'SHORT_PAYMENT', 'ref': '018/26-27/115'}",
+   "C42018 2026-04 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 46383.75 on 2026-04-09",
+   "C42018 2026-04 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 57645.00 on 2026-04-11",
+   "C42018 2026-04 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 30975.00 on 2026-04-25",
+   "C42018 2026-05 MISSED {'type': 'SHORT_PAYMENT', 'ref': '018/26-27/121'}",
+   "C42018 2026-05 FALSE ALARM SHORT_PAYMENT: Kestrel Industries paid 166792.50 against invoice 018/26-27/119 of 174300.00"
+  ],
+  "error_count": 16
+ },
+ {
+  "label": "Munshi (learns from answers)",
+  "data": "data/test",
+  "learn": true,
+  "llm": false,
+  "client_months": 60,
+  "bank_lines": 1507,
+  "autonomy_rate": 0.8998009289980093,
+  "auto_accuracy": 1.0,
+  "false_auto_rate": 0.0,
+  "escalated_rate": 0.10019907100199071,
+  "suggestion_accuracy_on_escalated": 0.6754966887417219,
+  "trap_recall": 0.9894736842105263,
+  "trap_precision": 0.9559322033898305,
+  "traps": {
+   "BLOCKED_ITC": {
+    "found": 31,
+    "planted": 31
+   },
+   "DUPLICATE_BILL": {
+    "found": 26,
+    "planted": 26
+   },
+   "INVALID_GSTIN": {
+    "found": 21,
+    "planted": 21
+   },
+   "MISSING_BILL": {
+    "found": 25,
+    "planted": 25
+   },
+   "NOT_IN_GSTR2B": {
+    "found": 31,
+    "planted": 31
+   },
+   "PERSONAL_EXPENSE": {
+    "found": 26,
+    "planted": 26
+   },
+   "SHORT_PAYMENT": {
+    "found": 45,
+    "planted": 48
+   },
+   "TDS_NOT_DEDUCTED": {
+    "found": 46,
+    "planted": 46
+   },
+   "UNEXPLAINED_RECEIPT": {
+    "found": 31,
+    "planted": 31
+   }
+  },
+  "bill_field_accuracy": 1.0,
+  "itc_status_accuracy": 1.0,
+  "gst_exact_rate": 1.0,
+  "gst_exact_after_people": 1.0,
+  "trap_recall_after_people": 0.9894736842105263,
+  "itc_status_after_people": 1.0,
+  "books_balanced_rate": 1.0,
+  "partner_checks_pass_rate": 1.0,
+  "signed_off_after_answers_rate": 1.0,
+  "questions_per_client_month": {
+   "Client": 2.3333333333333335,
+   "Firm reviewer": 0.18333333333333332,
+   "Partner": 0.7666666666666667
+  },
+  "unknown_category_questions_by_month": {
+   "month 1": 0.3,
+   "month 2": 0.2,
+   "month 3": 0.05
+  },
+  "seconds_per_client_month": 0.02105,
+  "wall_seconds": 17.7,
+  "audit_chain_intact": true,
+  "llm_calls": 0,
+  "llm_tokens": [
+   0,
+   0
+  ],
+  "errors_sample": [
+   "C42004 2026-04 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 66670.00 on 2026-04-14",
+   "C42004 2026-04 FALSE ALARM SHORT_PAYMENT: Indus & Co paid 149270.00 against invoice 004/26-27/135 of 175230.00",
+   "C42004 2026-04 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 175230.00 on 2026-04-28",
+   "C42004 2026-06 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 42480.00 on 2026-06-22",
+   "C42009 2026-06 FALSE ALARM SHORT_PAYMENT: Quartz Industries paid 163485.00 against invoice 009/26-27/157 of 179025.00",
+   "C42013 2026-05 FALSE ALARM SHORT_PAYMENT: Horizon & Co paid 89208.00 against invoice 013/26-27/131 of 95580.00",
+   "C42014 2026-06 FALSE ALARM MISSING_BILL: Paid 27966.00 to Quartz Industries with no bill",
+   "C42017 2026-04 FALSE ALARM SHORT_PAYMENT: Indus Industries paid 129800.00 against invoice 017/26-27/141 of 138060.00",
+   "C42017 2026-04 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 138060.00 on 2026-04-06",
+   "C42018 2026-04 MISSED {'type': 'SHORT_PAYMENT', 'ref': '018/26-27/114'}",
+   "C42018 2026-04 MISSED {'type': 'SHORT_PAYMENT', 'ref': '018/26-27/115'}",
+   "C42018 2026-04 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 46383.75 on 2026-04-09",
+   "C42018 2026-04 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 57645.00 on 2026-04-11",
+   "C42018 2026-04 FALSE ALARM UNEXPLAINED_RECEIPT: Money received with no invoice: 30975.00 on 2026-04-25",
+   "C42018 2026-05 MISSED {'type': 'SHORT_PAYMENT', 'ref': '018/26-27/121'}",
+   "C42018 2026-05 FALSE ALARM SHORT_PAYMENT: Kestrel Industries paid 166792.50 against invoice 018/26-27/119 of 174300.00"
+  ],
+  "error_count": 16
+ }
+]
