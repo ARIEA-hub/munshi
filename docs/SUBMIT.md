@@ -5,7 +5,7 @@ The hackathon asks for four things. Status:
 | Required | Where |
 |---|---|
 | Public GitHub repo with a README and setup steps | This folder. Push it to a **new public** repo (steps below). |
-| Demo video link (required) | Record with `docs/demo-script.md`; upload as Unlisted on YouTube, or to Loom or Drive with link sharing on. |
+| Demo video link (required) | Ready: `munshi-demo.mp4` (3:33, 1080p, narrated) and `munshi-demo.srt`, built by `tools/video/make_video.py`. Upload as Unlisted on YouTube and add the .srt as subtitles (or Drive with link sharing on). `docs/demo-script.md` is there if you'd rather record yourself. |
 | Pitch deck link (required) | `docs/Munshi-pitch-deck.pdf`. Upload to Google Drive and set it to "Anyone with the link". Fill in the team name and repo URL on slides 1 and 10 first (`docs/deck.html`, then re-export, or edit the PDF). |
 | Deployed link (optional) | Skip, or run it locally in the video. The app needs no server setup. |
 
