@@ -14,8 +14,9 @@ from .rules import ACCOUNTS
 from .guardrails import AuditLog
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "data", "demo")
-WORK = os.path.join(ROOT, "work", "demo")
+# MUNSHI_DATA picks another dataset, e.g. a held-out test set: MUNSHI_DATA=data/test python -m munshi.server
+DATA = os.path.abspath(os.environ.get("MUNSHI_DATA") or os.path.join(ROOT, "data", "demo"))
+WORK = os.path.join(ROOT, "work", os.path.basename(DATA.rstrip("/\\")))
 STATIC = os.path.join(ROOT, "static")
 LOCK = threading.Lock()
 FIRM: Firm | None = None
