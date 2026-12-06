@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Munshi pitch deck</title>
+<style>
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box}html,body{margin:0;background:#ddd}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:#1d2327}
+.s{width:1280px;height:720px;background:#f6f5f1;position:relative;overflow:hidden;page-break-after:always;padding:64px 80px;margin:0 auto 20px}
+@media print{.s{margin:0}}
+.k{color:#0f6b5b;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:15px}
+h1{font-size:64px;line-height:1.05;margin:18px 0 18px;letter-spacing:-.02em}
+h2{font-size:42px;line-height:1.12;margin:12px 0 26px;letter-spacing:-.01em;max-width:1050px}
+p,li{font-size:22px;line-height:1.45;color:#3a4248}.mut{color:#65707a}
+ul{padding-left:26px;margin:0}li{margin:8px 0}
+.foot{position:absolute;bottom:28px;left:80px;right:80px;display:flex;justify-content:space-between;color:#8a949b;font-size:14px}
+.logo{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:16px;background:#0f6b5b;color:#fff;font-size:30px;font-weight:700}
+.big{font-size:84px;font-weight:800;color:#0f6b5b;letter-spacing:-.02em;line-height:1}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.cols2{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.card{background:#fff;border:1px solid #e3e0d8;border-radius:18px;padding:24px}.card b{display:block;font-size:40px;color:#0f6b5b;line-height:1.1}.card span{font-size:18px;color:#3a4248}
+.flow{display:flex;gap:10px;align-items:stretch;margin-top:10px}.ag{flex:1;background:#fff;border:1px solid #e3e0d8;border-radius:14px;padding:14px 12px;font-size:15px;color:#3a4248}
+.ag b{display:block;font-size:17px;color:#1d2327;margin-bottom:4px}.arrow{align-self:center;color:#0f6b5b;font-size:22px}
+table{border-collapse:collapse;width:100%;font-size:19px}td,th{padding:9px 12px;border-bottom:1px solid #e3e0d8;text-align:left}th{color:#65707a;font-size:15px}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.hl{background:#e2f1ec}.pill{display:inline-block;background:#e2f1ec;color:#0f6b5b;border-radius:999px;padding:4px 14px;font-size:16px;font-weight:600}
+.people{display:flex;gap:16px;margin-top:22px}.person{flex:1;border-radius:14px;padding:16px;background:#fff;border:2px solid #0f6b5b}
+.person b{font-size:19px}.person p{font-size:16px;margin:6px 0 0}
+</style></head><body>
+
+<section class="s">
+  <div class="logo">मु</div>
+  <h1>Munshi<br><span style="color:#0f6b5b">an accounting firm run by agents</span></h1>
+  <p style="font-size:26px;max-width:980px">Small businesses send the papers they already send their accountant. Seven agents close the month: books, reconciliation, input credit, TDS, the GSTR-3B and the client letter. People only decide what needs judgment.</p>
+  <p class="mut" style="margin-top:40px">Homingo Hackathon · Edition 01 · Agents track · A2: The full-stack AI firm</p>
+  <div class="foot"><span>Team: ____________</span><span>github.com/____/munshi</span></div>
+</section>
+
+<section class="s">
+  <div class="k">The problem</div>
+  <h2>India's small businesses are waiting on a credential</h2>
+  <div class="cols">
+    <div class="card"><b>1.67 crore</b><span>active GST taxpayers (GSTN, June 2026)</span></div>
+    <div class="card"><b>~1.6 lakh</b><span>chartered accountants in practice (ICAI)</span></div>
+    <div class="card"><b>~100</b><span>businesses per practising CA, every single month</span></div>
+  </div>
+  <ul style="margin-top:34px">
+    <li>The work is monthly and repetitive: match the bank to invoices and bills, check every bill's input credit against GSTR-2B, file GSTR-3B by the 20th.</li>
+    <li>Done late or wrong, it costs real money: late fees per day, 18% interest on late tax, credit lost on bills nobody checked.</li>
+  </ul>
+  <div class="foot"><span>Sources: GSTN statistical report Jun 2026; ICAI annual report 2025</span><span>2</span></div>
+</section>
+
+<section class="s">
+  <div class="k">The insight</div>
+  <h2>Don't sell a tool to the accountant. Be the firm.</h2>
+  <div class="cols2">
+    <div><p><b>Tools</b> remove one step and leave the firm's work, cost and bottleneck intact.</p>
+    <p><b>An agent-run firm</b> delivers the finished service, a signed-off GSTR-3B and clean books, and sends people only the decisions that need judgment.</p></div>
+    <div class="card"><span class="pill">Who answers what</span>
+      <div class="people" style="flex-direction:column">
+        <div class="person"><b>Firm reviewer</b><p>"Where does NETVISTA FIBRE go?" Seconds; learned for every client after.</p></div>
+        <div class="person"><b>Client</b><p>"₹40,000 came in with no invoice: your own money, a loan, or a sale?" Only they know.</p></div>
+        <div class="person"><b>Partner (CA)</b><p>"TDS was due on this contractor and wasn't deducted. Recover, or pay with interest?" Then signs the return.</p></div>
+      </div></div>
+  </div>
+  <div class="foot"><span></span><span>3</span></div>
+</section>
+
+<section class="s">
+  <div class="k">What it does</div>
+  <h2>One client-month, end to end, in 0.02 seconds</h2>
+  <div class="flow">
+    <div class="ag"><b>Intake</b>Bank CSV with running-balance check; OCR'd bill photos; invoices; GSTR-2B</div><div class="arrow">→</div>
+    <div class="ag"><b>GST</b>Duplicates, GSTIN checksum, 2B match, s.17(5) blocked credit</div><div class="arrow">→</div>
+    <div class="ag"><b>Bookkeeper</b>Every bank line: match, rule, memory, Claude, or ask</div><div class="arrow">→</div>
+    <div class="ag"><b>Compliance</b>TDS s.194C against the year's total; due dates</div><div class="arrow">→</div>
+    <div class="ag"><b>Books</b>Double entry; trial balance</div><div class="arrow">→</div>
+    <div class="ag"><b>Partner</b>7 review checks; decides readiness; cannot file</div><div class="arrow">→</div>
+    <div class="ag"><b>Client desk</b>Plain-words letter, only the client's questions</div>
+  </div>
+  <ul style="margin-top:34px">
+    <li>GSTR-3B with the <b>legal set-off order</b>: IGST credit first, and CGST credit never pays SGST.</li>
+    <li>Every person's answer teaches the firm. Category questions fall from 2.4 to <b>0</b> per client-month by month 3.</li>
+    <li>Live dashboard: the firm's clients, the agent timeline, decisions for people, 3B, books, letter, audit trail.</li>
+  </ul>
+  <div class="foot"><span></span><span>4</span></div>
+</section>
+
+<section class="s">
+  <div class="k">Architecture</div>
+  <h2>LLMs for language. Code for law. People for judgment.</h2>
+  <div class="cols2">
+    <div>
+      <ul>
+        <li><b>Deterministic, tested code</b> does all money math: tax, set-off, TDS, double entry.</li>
+        <li><b>Claude</b> (optional, <code>claude-opus-5-5</code>, structured output) reads ambiguous bank narrations and drafts the letter. Its answers are validated against the chart; below 0.85 confidence it goes to a person.</li>
+        <li><b>Firm memory</b>: merchant → account, supplier → account, bills already booked, contractor totals for the year.</li>
+        <li>Python standard library. Runs offline in 2 minutes; no key needed to reproduce anything.</li>
+      </ul>
+    </div>
+    <div class="card" style="font-size:17px;line-height:1.7">
+      <b style="font-size:22px;color:#1d2327">Order a bank line is decided in</b>
+      1. Exact match to an invoice or bill<br>2. Part payment, so ask the client<br>3. Starter rules<br>4. Learned from a person's earlier answer<br>5. Claude, if confident and valid<br>6. Otherwise a question, with a suggestion<br><br>
+      <span class="mut">Never forced into a guess.</span>
+    </div>
+  </div>
+  <div class="foot"><span></span><span>5</span></div>
+</section>
+
+<section class="s">
+  <div class="k">Guardrails</div>
+  <h2>Careful with money and private data, by construction</h2>
+  <div class="cols">
+    <div class="card"><b style="font-size:26px">Agents can't pay, file or message</b><span>Policy raises an error without a person's approval. Unknown actions are always refused.</span></div>
+    <div class="card"><b style="font-size:26px">Masked before any model</b><span>GSTIN, PAN, accounts, phones, UPI IDs and names become tokens; restored after.</span></div>
+    <div class="card"><b style="font-size:26px">Hash-chained audit</b><span>Every agent action and human decision is chained with SHA-256. Edit one and the chain breaks there.</span></div>
+    <div class="card"><b style="font-size:26px">Never understates tax</b><span>Unsure means credit held, not claimed. 0 of 120 held-out months too low.</span></div>
+    <div class="card"><b style="font-size:26px">Graceful failure</b><span>Model down or unsure, an unreadable bill, a missing bank row: each becomes a question, never a crash or a guess.</span></div>
+    <div class="card"><b style="font-size:26px">Synthetic data only</b><span>Fictional businesses; the answer key is never read by the agents, and a test proves it.</span></div>
+  </div>
+  <div class="foot"><span></span><span>6</span></div>
+</section>
+
+<section class="s">
+  <div class="k">Evidence: held-out test sets, seeds never seen in development</div>
+  <h2 style="margin-bottom:16px">Measured against a hidden answer key</h2>
+  <table>
+    <tr><th>120 client-months · 3,012 bank lines · 9 kinds of planted problems</th><th class="n">Clean papers</th><th class="n">Hard papers*</th></tr>
+    <tr class="hl"><td>Bank lines booked with no person</td><td class="n"><b>91.0%</b></td><td class="n"><b>90.3%</b></td></tr>
+    <tr class="hl"><td>...of those, booked wrong</td><td class="n"><b>0.0%</b></td><td class="n"><b>0.0%</b></td></tr>
+    <tr><td>Planted problems found (before / after people)</td><td class="n">98.9% / 98.9%</td><td class="n">86.5% / 100%</td></tr>
+    <tr><td>Alarms that were real</td><td class="n">100%</td><td class="n">99.6%</td></tr>
+    <tr class="hl"><td>GST payable exact to the rupee, before any person</td><td class="n"><b>100%</b></td><td class="n">55.0%</td></tr>
+    <tr class="hl"><td>Months where tax came out too low</td><td class="n"><b>0</b></td><td class="n"><b>0</b></td></tr>
+    <tr><td>GST exact after people answered</td><td class="n">100%</td><td class="n">100%</td></tr>
+    <tr><td>Decisions for people per client-month (without learning)</td><td class="n">2.9 (5.5)</td><td class="n">4.1 (7.7)</td></tr>
+  </table>
+  <p class="mut" style="font-size:16px;margin-top:10px">*Hard: other banks' statement formats, merchants no rule knows, OCR damage on bill photos. Reproduce: <code>python -m munshi.evals --data data/test-hard</code></p>
+  <div class="foot"><span></span><span>7</span></div>
+</section>
+
+<section class="s">
+  <div class="k">Reliability: what broke, and how we know</div>
+  <h2>The evaluation found real bugs, and we kept the receipts</h2>
+  <ul>
+    <li><b>v1 held-out run found a reconciliation bug.</b> A short payment taken against the wrong invoice made the full payment look unexplained, costing 4.4% precision. We fixed it, kept the v1 report in the repo, and re-validated on <b>fresh seeds</b> instead of re-scoring a set we had seen.</li>
+    <li><b>Hard papers: 55% exact before people.</b> When a bill's description is lost in a photo, Munshi won't guess what was bought. It holds the credit and asks the reviewer to key it in, so tax is overstated until then and <b>never understated</b>.</li>
+    <li><b>3 of 31 missing bills slipped through.</b> Learning masked a check: once the firm learned a supplier's account, later advances skipped the "where's the bill?" question. The fix is known and is first in the next fresh-seed run.</li>
+    <li>19 unit and end-to-end tests: law (set-off order, GSTIN, TDS), guardrails, OCR parsing, model failure, and that agents never read the answer key.</li>
+  </ul>
+  <div class="foot"><span></span><span>8</span></div>
+</section>
+
+<section class="s">
+  <div class="k">Company potential</div>
+  <h2>A firm whose cost per client falls with every client</h2>
+  <div class="cols2">
+    <div><ul>
+      <li><b>Customers:</b> India's small GST-registered businesses: traders, agencies, shops.</li>
+      <li><b>People per client-month:</b> about 2.9 short decisions, mostly the client's own facts; 0.2 for the firm's reviewer.</li>
+      <li><b>Moat:</b> firm memory (every answer anywhere helps every client) plus an audit trail a CA is willing to sign behind.</li>
+      <li><b>Pricing to validate in a pilot:</b> a flat monthly fee below a local accountant's retainer.</li>
+    </ul></div>
+    <div class="card"><b style="font-size:24px;color:#1d2327">Next</b>
+      <ul style="font-size:19px">
+        <li>Pilot with consenting real businesses, a CA reviewing 100% of output</li>
+        <li>GSTR-1 and TDS returns</li>
+        <li>Bank feeds via Account Aggregator; WhatsApp bill photos</li>
+        <li>Client letters in Indian languages</li>
+        <li>Same agent-firm pattern: payroll, insurance claims</li>
+      </ul></div>
+  </div>
+  <div class="foot"><span></span><span>9</span></div>
+</section>
+
+<section class="s">
+  <div class="k">Try it</div>
+  <h1 style="font-size:54px">The papers come in.<br>The return goes out.<br><span style="color:#0f6b5b">People only decide.</span></h1>
+  <p style="font-family:Consolas,monospace;font-size:22px;background:#fff;border:1px solid #e3e0d8;border-radius:12px;padding:18px 22px;display:inline-block">git clone github.com/____/munshi &amp;&amp; cd munshi<br>python -m munshi.server &nbsp;&nbsp;<span class="mut"># http://127.0.0.1:8000</span></p>
+  <p class="mut">No installs, no key. Python standard library. Claude optional. All data fictional.</p>
+  <div class="foot"><span>Team: ____________</span><span>10</span></div>
+</section>
+</body></html>
