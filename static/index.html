@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Munshi · agent-run accounting firm</title>
+<style>
+:root{--bg:#f6f5f1;--panel:#fff;--ink:#1d2327;--muted:#65707a;--line:#e3e0d8;--accent:#0f6b5b;--accent-soft:#e2f1ec;--warn:#a35a00;--warn-soft:#fdf0dd;--bad:#b3261e;--bad-soft:#fbe4e2;--chip:#efede7;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 16px rgba(0,0,0,.04)}
+@media (prefers-color-scheme:dark){:root{--bg:#121516;--panel:#1a1f21;--ink:#e8ecec;--muted:#98a3a8;--line:#2b3336;--accent:#4cc3a6;--accent-soft:#163a33;--warn:#f0b35a;--warn-soft:#3a2c14;--bad:#ff8a80;--bad-soft:#3d1f1d;--chip:#232a2d;--shadow:none}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--panel)}
+.brand{display:flex;gap:12px;align-items:center}.logo{width:38px;height:38px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:18px}
+.brand h1{margin:0;font-size:18px}.brand p{margin:0;color:var(--muted);font-size:12.5px}
+.kpis{display:flex;gap:18px;flex-wrap:wrap}.kpi b{display:block;font-size:18px}.kpi span{color:var(--muted);font-size:12px}
+.btn{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:7px 12px;font:inherit;cursor:pointer}
+.btn:hover{border-color:var(--accent)}.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}.btn:disabled{opacity:.45;cursor:not-allowed}
+.layout{display:grid;grid-template-columns:290px 1fr;min-height:calc(100vh - 70px)}
+aside{border-right:1px solid var(--line);padding:14px;overflow:auto;background:var(--panel)}
+aside h3{margin:6px 4px 10px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.client{padding:10px;border-radius:10px;margin-bottom:8px;border:1px solid var(--line)}.client .nm{font-weight:600}.client .sub{color:var(--muted);font-size:12px}
+.months{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.mchip{font-size:12px;padding:3px 8px;border-radius:999px;background:var(--chip);cursor:pointer;border:1px solid transparent}
+.mchip.sel{border-color:var(--accent)}.mchip.ok{background:var(--accent-soft);color:var(--accent)}.mchip.wait{background:var(--warn-soft);color:var(--warn)}.mchip.bad{background:var(--bad-soft);color:var(--bad)}
+main{padding:20px;overflow:auto}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow);margin-bottom:16px}
+.head{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:flex-start}
+.head h2{margin:0 0 2px;font-size:20px}.muted{color:var(--muted)}.big{font-size:26px;font-weight:700}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.pill.ok{background:var(--accent-soft);color:var(--accent)}.pill.wait{background:var(--warn-soft);color:var(--warn)}.pill.bad{background:var(--bad-soft);color:var(--bad)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.step{border:1px solid var(--line);border-radius:10px;padding:10px;position:relative}.step .ag{font-weight:600;font-size:13px}.step .ms{position:absolute;right:10px;top:10px;color:var(--muted);font-size:11px}.step .sm{font-size:12.5px;color:var(--muted);margin-top:4px}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:14px}
+.tab{padding:8px 12px;cursor:pointer;border-bottom:2px solid transparent;color:var(--muted)}.tab.on{border-color:var(--accent);color:var(--ink);font-weight:600}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;color:var(--muted);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.q{border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px}.q .t{font-weight:600}.q .d{color:var(--muted);font-size:13px;margin:4px 0 8px}
+.q.answered{opacity:.65}.tag{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--chip);color:var(--muted);margin-left:6px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}select,input{font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.aud h4{margin:14px 0 8px;font-size:13px}.letter{white-space:pre-wrap;font-family:ui-serif,Georgia,serif;background:var(--bg);border-radius:10px;padding:16px;border:1px solid var(--line)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.metric{border:1px solid var(--line);border-radius:12px;padding:14px}.metric b{font-size:24px;display:block}.metric span{color:var(--muted);font-size:12.5px}
+.bar{height:8px;border-radius:4px;background:var(--chip);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--accent)}
+.empty{padding:40px;text-align:center;color:var(--muted)}.check{display:flex;gap:8px}.check .ic{width:18px}
+.toast{position:fixed;bottom:16px;right:16px;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:10px;display:none;max-width:420px}
+@media (max-width:820px){.layout{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="logo">मु</div><div><h1>Munshi</h1><p>An accounting firm run by agents. People only decide what needs judgment.</p></div></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="row"><button class="btn primary" id="runAll">Run every client's month</button><button class="btn" id="showEval">Evaluation</button><button class="btn" id="showAudit">Audit trail</button></div>
+</header>
+<div class="layout">
+  <aside><h3>Clients (fictional)</h3><div id="clients"></div></aside>
+  <main id="main"><div class="empty">Pick a client month on the left, or press <b>Run every client's month</b>.</div></main>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const S = {state:null, sel:null, month:null, tab:"questions"};
+const $ = s => document.querySelector(s);
+const fmt = n => n==null ? "–" : "₹" + Number(n).toLocaleString("en-IN");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cls = st => st==="Signed off"||st==="Ready for partner sign-off" ? "ok" : st.startsWith("Blocked") ? "bad" : st==="Not started" ? "" : "wait";
+function toast(m){const t=$("#toast");t.textContent=m;t.style.display="block";clearTimeout(t._h);t._h=setTimeout(()=>t.style.display="none",3500)}
+async function api(path, body){const r=await fetch(path, body?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}:{});const j=await r.json();if(!r.ok)throw new Error(j.error||r.statusText);return j}
+
+async function loadState(){S.state=await api("/api/state");renderSide()}
+function renderSide(){
+  const t=S.state.totals;
+  $("#kpis").innerHTML=[["Clients",t.clients],["Client-months",t.client_months],["Waiting on people",t.waiting_questions],["Signed off",t.signed_off]]
+    .map(([k,v])=>`<div class="kpi"><b>${v}</b><span>${k}</span></div>`).join("")+`<div class="kpi"><b>${S.state.llm?"On":"Off"}</b><span>Claude (optional)</span></div>`;
+  $("#clients").innerHTML=S.state.clients.map(c=>`<div class="client"><div class="nm">${esc(c.name)}</div><div class="sub">${c.kind} · GSTIN ${c.gstin}</div>
+    <div class="months">${c.months.map(m=>`<span class="mchip ${cls(m.status)} ${S.sel&&S.sel.c===c.id&&S.sel.p===m.period?"sel":""}" data-c="${c.id}" data-p="${m.period}" title="${esc(m.status)}">${m.period.slice(5)}/${m.period.slice(2,4)}${m.open?` · ${m.open}`:""}</span>`).join("")}</div></div>`).join("");
+  document.querySelectorAll(".mchip").forEach(el=>el.onclick=()=>openMonth(el.dataset.c, el.dataset.p));
+}
+async function openMonth(c,p){S.sel={c,p};S.month=await api(`/api/month?client=${c}&period=${p}`);if(S.month.status==="Not started"){S.month=await api("/api/run",{client:c,period:p});await loadState()}renderSide();renderMonth()}
+
+function renderMonth(){
+  const r=S.month, g=r.gstr3b, cash=Object.values(g.cash_payable).reduce((a,b)=>a+Number(b),0);
+  const qs=r.questions, open=qs.filter(q=>q.status==="open").length;
+  const tabs=[["questions",`Decisions for people (${open})`],["gst","GSTR-3B"],["books","Books"],["bank","Bank lines"],["bills","Bills"],["letter","Client letter"],["checks","Partner checks"]];
+  $("#main").innerHTML=`
+  <div class="card head"><div><h2>${esc(r.client.name)}</h2><div class="muted">GSTIN ${r.client.gstin} · ${r.period} · ${r.bank.length} bank lines · ${r.bills.length} bills · ${r.sales.length} invoices · done in ${r.seconds}s</div>
+     <div style="margin-top:8px"><span class="pill ${cls(r.status)}">${esc(r.status)}</span>${r.signoff?` <span class="muted">by ${esc(r.signoff.by)}, ${esc(r.signoff.at)}</span>`:""}</div></div>
+   <div style="text-align:right"><div class="muted">GST to pay</div><div class="big">${fmt(cash)}</div>
+     <div class="row" style="justify-content:flex-end;margin-top:6px"><button class="btn" id="rerun">Re-run month</button>
+     <input id="partner" placeholder="Partner name" style="width:140px"><button class="btn primary" id="sign" ${r.status==="Ready for partner sign-off"?"":"disabled"}>Sign off GSTR-3B</button></div></div></div>
+  <div class="card"><div class="muted" style="margin-bottom:8px">What the agents did</div><div class="steps">${r.steps.map(s=>`<div class="step"><div class="ag">${esc(s.agent)}</div><span class="ms">${s.ms} ms</span><div class="sm">${esc(s.summary)}</div></div>`).join("")}</div></div>
+  <div class="card"><div class="tabs">${tabs.map(([k,v])=>`<div class="tab ${S.tab===k?"on":""}" data-t="${k}">${v}</div>`).join("")}</div><div id="tabbody"></div></div>`;
+  document.querySelectorAll(".tab").forEach(el=>el.onclick=()=>{S.tab=el.dataset.t;renderMonth()});
+  $("#rerun").onclick=async()=>{S.month=await api("/api/run",{client:r.client.id,period:r.period});await loadState();renderMonth();toast("Month re-run by the agents")};
+  $("#sign").onclick=async()=>{try{S.month=await api("/api/signoff",{client:r.client.id,period:r.period,by:$("#partner").value||"Partner"});await loadState();renderMonth();toast("Signed off. Recorded in the audit trail; the return is ready to upload.")}catch(e){toast(e.message)}};
+  ({questions:tabQuestions,gst:tabGst,books:tabBooks,bank:tabBank,bills:tabBills,letter:tabLetter,checks:tabChecks})[S.tab](r);
+}
+function accountSelect(q){
+  const acc=S.state.accounts, pre=q.suggested;
+  let keys=Object.keys(acc).filter(k=>!["1200","1300","2100","2200","1400","1410","6950"].includes(k));
+  if(q.kind==="UNEXPLAINED_RECEIPT") keys=["3100","2500","4200","6900"];
+  return `<select data-q="${q.id}">${keys.map(k=>`<option value="${k}" ${k===pre?"selected":""}>${k} · ${esc(acc[k])}</option>`).join("")}</select>`;
+}
+function tabQuestions(r){
+  const groups={"Firm reviewer":[],"Client":[],"Partner":[]};
+  r.questions.forEach(q=>(groups[q.audience]=groups[q.audience]||[]).push(q));
+  const card=q=>{
+    let ctl="";
+    if(q.status==="answered") ctl=`<span class="tag">answered: ${esc(typeof q.answer==="object"?"keyed in":q.answer)}</span>`;
+    else if(q.mode==="info") ctl=`<span class="tag">handled by the agents, for information</span>`;
+    else if(q.mode==="acknowledge") ctl=`<button class="btn" data-ack="${q.id}">Noted</button>`;
+    else if(q.kind==="EXTRACTION_FAILED") ctl=`<span class="tag">key the bill in by hand (CLI)</span>`;
+    else ctl=`<div class="row">${accountSelect(q)}<button class="btn primary" data-ans="${q.id}">Confirm</button>${q.suggested?`<span class="muted">agent suggests ${q.suggested}</span>`:""}</div>`;
+    return `<div class="q ${q.status!=="open"?"answered":""}"><div class="t">${esc(q.title)}<span class="tag">${q.kind.replace(/_/g," ").toLowerCase()}</span><span class="tag">${esc(q.agent)} agent</span></div><div class="d">${esc(q.detail)}</div>${ctl}</div>`};
+  $("#tabbody").innerHTML=r.questions.length?Object.entries(groups).filter(([,v])=>v.length).map(([k,v])=>`<div class="aud"><h4>${k} · ${v.filter(q=>q.status==="open").length} open</h4>${v.map(card).join("")}</div>`).join(""):`<div class="empty">Nothing needs a person this month.</div>`;
+  document.querySelectorAll("[data-ans]").forEach(b=>b.onclick=()=>answer(b.dataset.ans, document.querySelector(`select[data-q="${b.dataset.ans}"]`).value));
+  document.querySelectorAll("[data-ack]").forEach(b=>b.onclick=()=>answer(b.dataset.ack,"noted"));
+}
+async function answer(qid,value){const r=S.month;S.month=await api("/api/answer",{client:r.client.id,period:r.period,qid,value});await loadState();renderMonth();toast(value==="noted"?"Noted":"Booked. If it was a new merchant, the firm will remember it next time.")}
+function tabGst(r){
+  const g=r.gstr3b, row=(k,o)=>`<tr><td>${k}</td>${["igst","cgst","sgst"].map(h=>`<td class="n">${fmt(o[h])}</td>`).join("")}</tr>`;
+  $("#tabbody").innerHTML=`<table><tr><th>GSTR-3B table</th><th class="n">IGST</th><th class="n">CGST</th><th class="n">SGST</th></tr>
+   ${row("3.1(a) Tax on outward supplies (taxable value "+fmt(g["3.1(a) outward taxable supplies"].taxable_value)+")",g["3.1(a) outward taxable supplies"])}
+   ${row("4(A)(5) Input credit claimed (in GSTR-2B)",g["4(A)(5) all other ITC (in GSTR-2B)"])}${row("4(D)(1) Ineligible, s.17(5)",g["4(D)(1) ineligible ITC, s.17(5)"])}
+   ${row("Held: claim when the supplier files or corrects",g["held: not yet claimable"])}<tr><th>Cash to pay</th>${["igst","cgst","sgst"].map(h=>`<th class="n">${fmt(g.cash_payable[h])}</th>`).join("")}</tr>
+   ${row("Credit carried forward",g.credit_carried_forward)}</table>
+   <p class="muted">Set-off follows the legal order: IGST credit first against IGST, then CGST and SGST; CGST credit never pays SGST, nor SGST credit CGST. ${g.set_off.map(s=>`${s.credit.toUpperCase()}→${s.against.toUpperCase()} ${fmt(s.amount)}`).join(" · ")}</p>
+   <p class="muted">Due: ${r.calendar.map(d=>`${esc(d.what)} by ${d.due}`).join(" · ")}</p>`;
+}
+function tabBooks(r){
+  const tb=r.trial_balance;
+  $("#tabbody").innerHTML=`<p><span class="pill ${tb.balanced?"ok":"bad"}">${tb.balanced?"Trial balance balances":"Does not balance"}</span> <span class="muted">${r.journal.length} double-entry journal entries</span></p>
+  <table><tr><th>Account</th><th class="n">Debit</th><th class="n">Credit</th></tr>${tb.rows.map(x=>`<tr><td>${x.account} · ${esc(x.name)}</td><td class="n">${Number(x.debit)?fmt(x.debit):""}</td><td class="n">${Number(x.credit)?fmt(x.credit):""}</td></tr>`).join("")}
+  <tr><th>Total</th><th class="n">${fmt(tb.total_debit)}</th><th class="n">${fmt(tb.total_credit)}</th></tr></table>`;
+}
+function tabBank(r){
+  const acc=S.state.accounts;
+  $("#tabbody").innerHTML=`<table><tr><th>Date</th><th>Narration</th><th class="n">Out</th><th class="n">In</th><th>Booked to</th><th>How</th></tr>${r.bank.map(b=>`<tr><td>${b.date}</td><td>${esc(b.narration)}</td><td class="n">${Number(b.debit)?fmt(b.debit):""}</td><td class="n">${Number(b.credit)?fmt(b.credit):""}</td><td>${b.account} · ${esc(acc[b.account]||"")}${b.ref?`<div class="muted">${esc(b.ref)}</div>`:""}</td><td class="muted">${esc(b.how)}</td></tr>`).join("")}</table>`;
+}
+function tabBills(r){
+  const acc=S.state.accounts;
+  $("#tabbody").innerHTML=`<table><tr><th>File</th><th>Supplier</th><th>Bill no</th><th>Date</th><th class="n">Taxable</th><th class="n">Total</th><th>Account</th><th>Input credit</th></tr>${r.bills.map(b=>`<tr><td>${esc(b.file)}</td><td>${esc(b.vendor)}<div class="muted">${esc(b.gstin)}</div></td><td>${esc(b.invoice_no)}</td><td>${esc(b.date)}</td><td class="n">${fmt(b.taxable)}</td><td class="n">${fmt(b.total)}</td><td>${esc(b.account||"")} ${esc(acc[b.account]||"")}</td><td>${b.duplicate?'<span class="pill bad">duplicate, not booked</span>':`<span class="pill ${b.itc==="ELIGIBLE"?"ok":b.itc==="BLOCKED"?"bad":"wait"}">${esc(b.itc)}</span>`}</td></tr>`).join("")}</table>`;
+}
+function tabLetter(r){
+  $("#tabbody").innerHTML=`<p class="muted">Drafted by the client desk agent (${esc(r.letter_by)}). Agents never message a client themselves: a person approves first.</p><div class="letter">${esc(r.letter)}</div>
+  <div class="row" style="margin-top:10px">${r.letter_approved_by?`<span class="pill ok">Approved by ${esc(r.letter_approved_by)}</span>`:`<button class="btn primary" id="appr">Approve to send</button>`}</div>`;
+  const a=$("#appr"); if(a) a.onclick=async()=>{S.month=await api("/api/approve_letter",{client:r.client.id,period:r.period,by:$("#partner").value||"Partner"});renderMonth();toast("Approval recorded in the audit trail")};
+}
+function tabChecks(r){
+  $("#tabbody").innerHTML=r.review.checks.map(c=>`<div class="check"><span class="ic">${c.passed?"✅":"❌"}</span><div><b>${esc(c.check)}</b> <span class="muted">${esc(c.detail)}</span></div></div>`).join("")+
+  `<p class="muted">The partner agent checks the work like a reviewing partner would. It cannot file: filing needs a person's sign-off.</p>`;
+}
+async function showEval(){
+  S.sel=null;renderSide();const ev=await api("/api/eval");
+  if(!ev.length){$("#main").innerHTML=`<div class="empty">No evaluation yet. Run <code>python -m munshi.evals --data data/test</code>.</div>`;return}
+  const pct=x=>(100*x).toFixed(1)+"%";
+  $("#main").innerHTML=ev.map(e=>{const r=e.results[e.results.length-1], base=e.results[0];
+    const M=(v,l,b)=>`<div class="metric"><b>${v}</b><span>${l}</span>${b!=null?`<div class="bar"><i style="width:${Math.min(100,b*100)}%"></i></div>`:""}</div>`;
+    return `<div class="card"><h2 style="margin:0 0 4px">${e.file.replace("eval-","").replace(".json","")==="test"?"Held-out test set: clean papers":"Held-out test set: hard (other bank formats, unseen merchants, OCR damage)"}</h2>
+    <div class="muted" style="margin-bottom:12px">${r.client_months} client-months, ${r.bank_lines} bank lines, fictional data scored against a hidden answer key</div>
+    <div class="grid2">${M(pct(r.autonomy_rate),"bank lines booked with no person (without learning: "+pct(base.autonomy_rate)+")",r.autonomy_rate)}
+    ${M(pct(r.false_auto_rate),"booked wrong with no person (the dangerous number)",null)}
+    ${M(pct(r.trap_recall),"planted problems found before any person; "+pct(r.trap_recall_after_people)+" after",r.trap_recall)}
+    ${M(pct(r.gst_exact_rate),"GST payable exact to the rupee before any person; "+pct(r.gst_exact_after_people)+" after. Too low: "+r.gst_understated_months+" months",r.gst_exact_rate)}
+    ${M(Object.values(r.questions_per_client_month).reduce((a,b)=>a+b,0).toFixed(1),"questions for people per client-month (without learning: "+Object.values(base.questions_per_client_month).reduce((a,b)=>a+b,0).toFixed(1)+")",null)}
+    ${M(r.seconds_per_client_month.toFixed(2)+" s","per client-month, on a laptop",null)}</div>
+    <table style="margin-top:14px"><tr><th>Planted problem</th><th class="n">Found / planted</th></tr>${Object.entries(r.traps).map(([k,v])=>`<tr><td>${k.replace(/_/g," ").toLowerCase()}</td><td class="n">${v.found} / ${v.planted}</td></tr>`).join("")}</table></div>`}).join("");
+}
+async function showAudit(){
+  S.sel=null;renderSide();const a=await api("/api/audit");
+  $("#main").innerHTML=`<div class="card"><h2 style="margin:0">Audit trail</h2><p><span class="pill ${a.intact?"ok":"bad"}">${a.intact?"Hash chain intact":"Chain broken at entry "+a.first_bad_entry}</span> <span class="muted">${a.count} entries. Every agent action is chained to the one before it; editing any entry breaks the chain.</span></p>
+  <table><tr><th>#</th><th>When</th><th>Agent</th><th>Action</th><th>Detail</th><th>Approved by</th></tr>${a.recent.map(e=>`<tr><td>${e.seq}</td><td class="muted">${e.at.slice(11,19)}</td><td>${esc(e.agent)}</td><td>${esc(e.action)}</td><td class="muted">${esc(JSON.stringify(e.detail).slice(0,120))}</td><td>${esc(e.approved_by||"")}</td></tr>`).join("")}</table></div>`;
+}
+$("#runAll").onclick=async()=>{$("#runAll").disabled=true;$("#runAll").textContent="Agents working…";const t=performance.now();await api("/api/run",{all:true});await loadState();$("#runAll").disabled=false;$("#runAll").textContent="Run every client's month";toast(`All ${S.state.totals.client_months} client-months closed in ${((performance.now()-t)/1000).toFixed(1)} s`)};
+$("#showEval").onclick=showEval;$("#showAudit").onclick=showAudit;
+loadState();
+</script>
+</body>
+</html>
