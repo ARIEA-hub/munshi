@@ -1,0 +1,12 @@
+Tax Invoice
+HORIZON ENTERPRISES
+GSTIN/UIN : 07SGMQR0690U8ZK
+Inv No. MF-3777   Date: 17-May-26
+Bi1l to: Vindhya Creative Labs  GSTIN 27NCTNE0025I6ZC
+
+Descripti0n: Professional services - design / development work
+Taxable value      28500.00
+IGST                Rs. 5,130.00
+Amount Payable       33,630.00
+
+Thank you for your business

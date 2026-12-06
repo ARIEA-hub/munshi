@@ -1,0 +1,12 @@
+INVOICE
+BLUEFIN ENTERPRISES
+GSTIN/UIN: 24JXJJN6027T1ZT
+Inv No. ZY-1234   Date: 07/05/2026
+Bill to: Pennar Digital Works  GSTIN 29UXTPB7875R7ZE
+
+Description: Professional services - design / development work
+Taxable value      Rs. 68,100.00
+IGST                12,258.00
+Amount Payable       80358.00
+
+Thank you for your business

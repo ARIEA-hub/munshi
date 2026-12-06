@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "019/26-27/140",
+  "date": "2026-06-14",
+  "customer": "Dhruva LLP",
+  "customer_gstin": "07RCMJC5707D5ZO",
+  "place_of_supply": "07",
+  "taxable": "38000.00",
+  "rate": "18",
+  "igst": "6840.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "44840.00"
+ },
+ {
+  "invoice_no": "019/26-27/141",
+  "date": "2026-06-03",
+  "customer": "Apex Enterprises",
+  "customer_gstin": "27YPXTH2063K6ZD",
+  "place_of_supply": "27",
+  "taxable": "84000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "7560.00",
+  "sgst": "7560.00",
+  "total": "99120.00"
+ },
+ {
+  "invoice_no": "019/26-27/142",
+  "date": "2026-06-18",
+  "customer": "Dhruva LLP",
+  "customer_gstin": "07RCMJC5707D5ZO",
+  "place_of_supply": "07",
+  "taxable": "141000.00",
+  "rate": "18",
+  "igst": "25380.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "166380.00"
+ },
+ {
+  "invoice_no": "019/26-27/143",
+  "date": "2026-06-09",
+  "customer": "Dhruva LLP",
+  "customer_gstin": "07RCMJC5707D5ZO",
+  "place_of_supply": "07",
+  "taxable": "121000.00",
+  "rate": "18",
+  "igst": "21780.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "142780.00"
+ },
+ {
+  "invoice_no": "019/26-27/144",
+  "date": "2026-06-15",
+  "customer": "Riverside LLP",
+  "customer_gstin": "33PHOJP4624Q9ZD",
+  "place_of_supply": "33",
+  "taxable": "93500.00",
+  "rate": "18",
+  "igst": "16830.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "110330.00"
+ }
+]

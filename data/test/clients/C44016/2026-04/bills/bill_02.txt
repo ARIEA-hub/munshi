@@ -1,0 +1,13 @@
+Tax Invoice
+GARUDA SOLUTIONS
+GST No: 27KGBAM6171E5ZZ
+Inv No. GA-1450   Date: 01.04.2026
+Bill to: Vindhya Digital Works  GSTIN 27WKIFJ3349P1ZJ
+
+Description: Professional services - design / development work
+Taxable value      25,200.00
+CGST                Rs. 2,268.00
+SGST                Rs. 2,268.00
+Grand Total       29,736.00
+
+Thank you for your business

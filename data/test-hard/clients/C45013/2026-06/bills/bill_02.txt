@@ -1,0 +1,13 @@
+Tax Inv0ice
+MERIDIAN & CO
+GSTIN : 27AFLDG2821R8ZI
+Tax Inv0ice No: GU-6640   Date: 03/06/2026
+Bill to: Aravali Design Studio  GSTIN 27CBPTE3858I9ZR
+
+Description: Professional services - design / development work
+Taxable value      28000.00
+CGST                2520.00
+SGST                Rs. 2,520.00
+Total       Rs. 33,040.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+Tax Invoice
+NOVA ENTERPRISES
+GST No : 27OHTQD2053B5Z4
+Tax Invoice No : MU-7008   Date: 08.05.2026
+Bill to: Krishna Creative Labs  GSTIN 27BEIOM5319R7ZN
+
+Taxable value      61700.00
+CGST                5553.00
+SGST                Rs. 5,553.00
+Amount Payable       72,806.00
+
+Thank y0u for your business

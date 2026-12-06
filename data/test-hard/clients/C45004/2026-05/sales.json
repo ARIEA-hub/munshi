@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "004/26-27/123",
+  "date": "2026-05-14",
+  "customer": "Jasmine Solutions",
+  "customer_gstin": "27QECSY5860E9ZD",
+  "place_of_supply": "27",
+  "taxable": "142500.00",
+  "rate": "18",
+  "igst": "25650.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "168150.00"
+ },
+ {
+  "invoice_no": "004/26-27/124",
+  "date": "2026-05-20",
+  "customer": "Summit Pvt Ltd",
+  "customer_gstin": "33UFOMI5258R6Z6",
+  "place_of_supply": "33",
+  "taxable": "170000.00",
+  "rate": "18",
+  "igst": "30600.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "200600.00"
+ },
+ {
+  "invoice_no": "004/26-27/125",
+  "date": "2026-05-02",
+  "customer": "Crescent Enterprises",
+  "customer_gstin": "27NMBZE6196C1ZB",
+  "place_of_supply": "27",
+  "taxable": "49500.00",
+  "rate": "18",
+  "igst": "8910.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "58410.00"
+ },
+ {
+  "invoice_no": "004/26-27/126",
+  "date": "2026-05-06",
+  "customer": "Crescent Enterprises",
+  "customer_gstin": "27NMBZE6196C1ZB",
+  "place_of_supply": "27",
+  "taxable": "47500.00",
+  "rate": "18",
+  "igst": "8550.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "56050.00"
+ },
+ {
+  "invoice_no": "004/26-27/127",
+  "date": "2026-05-20",
+  "customer": "Jasmine Solutions",
+  "customer_gstin": "27QECSY5860E9ZD",
+  "place_of_supply": "27",
+  "taxable": "55000.00",
+  "rate": "18",
+  "igst": "9900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "64900.00"
+ },
+ {
+  "invoice_no": "004/26-27/128",
+  "date": "2026-05-17",
+  "customer": "Crescent Enterprises",
+  "customer_gstin": "27NMBZE6196C1ZB",
+  "place_of_supply": "27",
+  "taxable": "83500.00",
+  "rate": "18",
+  "igst": "15030.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "98530.00"
+ }
+]

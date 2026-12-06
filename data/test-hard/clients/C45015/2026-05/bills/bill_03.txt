@@ -1,0 +1,12 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GST No : 27OSTLP1589L6ZE
+Invoice No NH-6247   Date: 17/05/2026
+Bill to: Shivalik Boutique  GSTIN 27JKXRF7090A7ZF
+
+Taxable value      4,350.00
+CGST                108.75
+SGST                108.75
+Amount Payable       Rs. 4,567.50
+
+Thank you for your business

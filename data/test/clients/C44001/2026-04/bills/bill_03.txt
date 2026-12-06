@@ -1,0 +1,12 @@
+TAX INVOICE
+APEX INDUSTRIES
+GSTIN/UIN: 07JROCK4222C8ZD
+Invoice No PO-2838   Date: 09-Apr-26
+Bill to: Saraswati Digital Works  GSTIN 33YWVKL1549F2ZW
+
+Description: Professional services - design / development work
+Taxable value      90100.00
+IGST                16,218.00
+Amount Payable       Rs. 106,318.00
+
+Thank you for your business

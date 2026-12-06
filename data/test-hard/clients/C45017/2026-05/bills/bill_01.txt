@@ -1,0 +1,12 @@
+INVOICE
+FALCON ENTERPRISES
+GST No: 29UNXAZ2022Y7ZI
+Tax Invoice No: NW-7553   Date: 11.05.2026
+Bill to: Chambal Steel Mart  GSTIN 29JZIBW5414U2ZO
+
+Taxable value      17500.00
+CGST                1,575.00
+SGST                1,575.00
+Total       Rs. 20,650.00
+
+Thank y0u for your business

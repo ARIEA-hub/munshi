@@ -1,0 +1,13 @@
+Tax Inv0ice
+NOVA ENTERPRISES
+GSTIN: 27OHTQD2053B5Z4
+Inv0ice No MU-7008   Date : 08-May-26
+Bi1l to: Krishna Creative Labs  GSTIN 27BEIOM5319R7ZN
+
+Description: Professional services - design / development work
+Taxable value      61,700.00
+CGST                5,553.00
+SGST                Rs. 5,553.00
+Tota1       72,806.00
+
+Thank you for your business

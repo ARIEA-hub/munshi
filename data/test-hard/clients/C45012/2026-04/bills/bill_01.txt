@@ -1,0 +1,12 @@
+Tax Invoice
+JASMINE LLP
+GSTIN/UIN: 33CFXRV4898H6Z1
+Tax Invoice No: OM-5585   Date: 04/04/2026
+Bi1l to: Sahyadri Fabrics  GSTIN 33POCIY0166K5ZM
+
+Taxable value      68800.00
+CGST                6192.00
+SGST                Rs. 6,192.00
+Amount Payab1e       81184.00
+
+Thank you for your business

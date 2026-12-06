@@ -1,0 +1,12 @@
+Tax Invoice
+HORIZON PVT LTD
+GST N0 : 24QBZUX5391T6Z5
+Tax Invoice No: JA-3765   Date: 17-Apr-26
+Bill t0 : Saraswati Electricals  GSTIN 33CUEYF2546Z7Z8
+
+Description: Goods as per challan (assorted items)
+Taxable value      73,000.00
+IGST                Rs. 13,140.00
+Total       86,140.00
+
+Thank you for your business

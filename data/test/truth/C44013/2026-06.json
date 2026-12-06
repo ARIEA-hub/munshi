@@ -1,0 +1,325 @@
+{
+ "client": "C44013",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 5629688",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ATM WDL 205308 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "UPI/DR/932763957077/ZESTO FOODS/okaxis",
+   "debit": "8840.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "NEFT DR-LOTUS ENTERPRISES-DX-2539",
+   "debit": "21240.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DX-2539",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "NEFT DR-GARUDA INDUSTRIES-LA-7447",
+   "debit": "48380.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LA-7447",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "IMPS CR ORCHID ENTERPRISES 154644",
+   "debit": "0.00",
+   "credit": "138443.50",
+   "account": "1300",
+   "ref": "013/26-27/167",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "NEFT CR-HDFC0002457-ORCHID ENTERPRISES-INV 163",
+   "debit": "0.00",
+   "credit": "97350.00",
+   "account": "1300",
+   "ref": "013/26-27/163",
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "NEFT CR-ICIC0003662-APEX PVT LTD-INV 165",
+   "debit": "0.00",
+   "credit": "100890.00",
+   "account": "1300",
+   "ref": "013/26-27/165",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI/DR/119152820734/WORKSUITE SUBSCRIPTION/paytm",
+   "debit": "4840.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "NEFT CR-ICIC0007256-JASMINE INDUSTRIES-PAYMENT",
+   "debit": "0.00",
+   "credit": "130390.00",
+   "account": "1300",
+   "ref": "013/26-27/164",
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "UPI/DR/612562141823/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "2760.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "GST CHALLAN CPIN 25992532562684",
+   "debit": "59346.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "NEFT CR-HDFC0005928-JASMINE INDUSTRIES-INV 161",
+   "debit": "0.00",
+   "credit": "28910.00",
+   "account": "1300",
+   "ref": "013/26-27/161",
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "NEFT CR-SBIN0002162-APEX PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "132750.00",
+   "account": "1300",
+   "ref": "013/26-27/162",
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "UPI/DR/912010758994/URJA DISCOM PORTAL/okaxis",
+   "debit": "1740.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "UPI/DR/642776994226/CLOUDNEST HOSTING/okaxis",
+   "debit": "2030.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "UPI/DR/858670652166/NETVISTA FIBRE/ybl",
+   "debit": "4740.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI/DR/201094490691/ANNAPURNA CATERERS DAILY/paytm",
+   "debit": "500.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "UPI/DR/484281950889/SRI BALAJI FILLING STN/okaxis",
+   "debit": "4620.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "NEFT CR-UTIB0008915-ORCHID ENTERPRISES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "133930.00",
+   "account": "1300",
+   "ref": "013/26-27/166",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1756.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 4144",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 8659",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 2051",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Lotus Enterprises",
+   "gstin": "24RSSBS8099A5ZD",
+   "invoice_no": "DX-2539",
+   "date": "2026-06-14",
+   "taxable": "18000.00",
+   "igst": "3240.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "21240.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Garuda Industries",
+   "gstin": "27YXZBB8351Q5ZG",
+   "invoice_no": "LA-7447",
+   "date": "2026-06-02",
+   "taxable": "41000.00",
+   "igst": "0.00",
+   "cgst": "3690.00",
+   "sgst": "3690.00",
+   "total": "48380.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03_resent.txt",
+   "vendor": "Lotus Enterprises",
+   "gstin": "24RSSBS8099A5ZD",
+   "invoice_no": "DX-2539",
+   "date": "2026-06-14",
+   "taxable": "18000.00",
+   "igst": "3240.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "21240.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "013/26-27/167"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "DX-2539"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "LA-7447"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "DX-2539"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "24300.00",
+   "cgst": "46575.00",
+   "sgst": "46575.00"
+  },
+  "itc": {
+   "igst": "3240.00",
+   "cgst": "3690.00",
+   "sgst": "3690.00"
+  },
+  "cash_payable": {
+   "igst": "21060",
+   "cgst": "42885",
+   "sgst": "42885"
+  }
+ }
+}

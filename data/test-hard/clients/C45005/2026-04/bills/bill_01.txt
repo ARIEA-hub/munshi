@@ -1,0 +1,13 @@
+INVOICE
+GARUDA LLP
+GST No: 29RWGMX5326Y2ZP
+Bill # SD-8173   Date : 20.04.2026
+Bill to : Nilgiri Steel Mart  GSTIN 29MLKND5799P7ZM
+
+Description : Goods as per challan (assorted items)
+Taxable value      92,600.00
+CGST                8334.00
+SGST                8334.00
+T0tal       Rs. 109,268.00
+
+Thank you for your business

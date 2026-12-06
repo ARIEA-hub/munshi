@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "017/26-27/149",
+  "date": "2026-06-01",
+  "customer": "Summit Enterprises",
+  "customer_gstin": "24VZZTO5426D5Z4",
+  "place_of_supply": "24",
+  "taxable": "155000.00",
+  "rate": "18",
+  "igst": "27900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "182900.00"
+ },
+ {
+  "invoice_no": "017/26-27/150",
+  "date": "2026-06-02",
+  "customer": "Horizon Solutions",
+  "customer_gstin": "33IHNSE3494V2Z1",
+  "place_of_supply": "33",
+  "taxable": "20000.00",
+  "rate": "18",
+  "igst": "3600.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "23600.00"
+ },
+ {
+  "invoice_no": "017/26-27/151",
+  "date": "2026-06-06",
+  "customer": "Summit Enterprises",
+  "customer_gstin": "24VZZTO5426D5Z4",
+  "place_of_supply": "24",
+  "taxable": "63500.00",
+  "rate": "18",
+  "igst": "11430.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "74930.00"
+ },
+ {
+  "invoice_no": "017/26-27/152",
+  "date": "2026-06-08",
+  "customer": "Kestrel Enterprises",
+  "customer_gstin": "07RQTIR2396Q6ZC",
+  "place_of_supply": "07",
+  "taxable": "71500.00",
+  "rate": "18",
+  "igst": "12870.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "84370.00"
+ },
+ {
+  "invoice_no": "017/26-27/153",
+  "date": "2026-06-10",
+  "customer": "Kestrel Enterprises",
+  "customer_gstin": "07RQTIR2396Q6ZC",
+  "place_of_supply": "07",
+  "taxable": "114500.00",
+  "rate": "18",
+  "igst": "20610.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "135110.00"
+ }
+]

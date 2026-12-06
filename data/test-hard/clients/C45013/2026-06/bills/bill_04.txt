@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 27RSKON0469I6ZT
+Inv0ice No JN-2480   Date: 03-Jun-26
+Bill to: Aravali Design Studio  GSTIN 27CBPTE3858I9ZR
+
+Description : Lunch catering for staff - 22 plates
+Taxable value      Rs. 4,050.00
+CGST                101.25
+SGST                101.25
+Grand Total       4252.50
+
+Thank y0u for your business

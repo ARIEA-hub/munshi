@@ -1,0 +1,12 @@
+TAX INVOICE
+SUMMIT & CO
+GSTIN: 24VBPYV1314Y5ZG
+Tax Invoice No: GT-7527   Date: 21.06.2026
+Bill to : Deccan Digital Works  GSTIN 33IGDPZ2953M8ZG
+
+Description: Professional services - design / development work
+Taxable value      64,700.00
+IGST                Rs. 11,646.00
+Grand Total       Rs. 76,346.00
+
+Thank you for your business

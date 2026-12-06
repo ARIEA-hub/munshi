@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "003/26-27/150",
+  "date": "2026-06-15",
+  "customer": "Indus LLP",
+  "customer_gstin": "29XHHHH9986D8ZF",
+  "place_of_supply": "29",
+  "taxable": "39500.00",
+  "rate": "5",
+  "igst": "1975.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "41475.00"
+ },
+ {
+  "invoice_no": "003/26-27/151",
+  "date": "2026-06-20",
+  "customer": "Falcon Enterprises",
+  "customer_gstin": "24KXPUY9677B8ZX",
+  "place_of_supply": "24",
+  "taxable": "176500.00",
+  "rate": "5",
+  "igst": "8825.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "185325.00"
+ },
+ {
+  "invoice_no": "003/26-27/152",
+  "date": "2026-06-11",
+  "customer": "Falcon Enterprises",
+  "customer_gstin": "24KXPUY9677B8ZX",
+  "place_of_supply": "24",
+  "taxable": "107000.00",
+  "rate": "5",
+  "igst": "5350.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "112350.00"
+ },
+ {
+  "invoice_no": "003/26-27/153",
+  "date": "2026-06-20",
+  "customer": "Riverside Pvt Ltd",
+  "customer_gstin": "33VFMSZ1282J1Z7",
+  "place_of_supply": "33",
+  "taxable": "138500.00",
+  "rate": "5",
+  "igst": "6925.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "145425.00"
+ },
+ {
+  "invoice_no": "003/26-27/154",
+  "date": "2026-06-04",
+  "customer": "Riverside Pvt Ltd",
+  "customer_gstin": "33VFMSZ1282J1Z7",
+  "place_of_supply": "33",
+  "taxable": "130500.00",
+  "rate": "5",
+  "igst": "6525.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "137025.00"
+ },
+ {
+  "invoice_no": "003/26-27/155",
+  "date": "2026-06-12",
+  "customer": "Falcon Enterprises",
+  "customer_gstin": "24KXPUY9677B8ZX",
+  "place_of_supply": "24",
+  "taxable": "77500.00",
+  "rate": "5",
+  "igst": "3875.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "81375.00"
+ }
+]

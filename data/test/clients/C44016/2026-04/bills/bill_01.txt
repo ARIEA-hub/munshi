@@ -1,0 +1,12 @@
+Tax Invoice
+BLUEFIN INDUSTRIES
+GSTIN/UIN: 24SNTNN1698Q2ZG
+Tax Invoice No: LQ-9961   Date: 04-Apr-26
+Bill to: Vindhya Digital Works  GSTIN 27WKIFJ3349P1ZJ
+
+Description: Professional services - design / development work
+Taxable value      Rs. 30,800.00
+IGST                5,544.00
+Grand Total       36344.00
+
+Thank you for your business

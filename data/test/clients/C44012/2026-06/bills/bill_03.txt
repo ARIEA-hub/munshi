@@ -1,0 +1,13 @@
+TAX INVOICE
+KESTREL SOLUTIONS
+GST No: 29AOHAU4458M9ZN
+Tax Invoice No: LH-8196   Date: 22-Jun-26
+Bill to: Krishna Ethnic Wear  GSTIN 29LMPBJ9124V8Z3
+
+Description: Goods as per challan (assorted items)
+Taxable value      45800.00
+CGST                Rs. 4,122.00
+SGST                4,122.00
+Total       Rs. 54,044.00
+
+Thank you for your business

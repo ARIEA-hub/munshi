@@ -1,0 +1,13 @@
+Tax Invoice
+CRESCENT PVT LTD
+GST No: 29QZICN3358V3ZE
+Bill # AO-3607   Date: 18.06.2026
+Bill to: Coromandel Fabrics  GSTIN 29FVDAR8504Z6ZT
+
+Description: Goods as per challan (assorted items)
+Taxable value      61,500.00
+CGST                5535.00
+SGST                5535.00
+Total       Rs. 72,570.00
+
+Thank you for your business

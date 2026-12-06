@@ -1,0 +1,13 @@
+TAX INVOICE
+GARUDA INDUSTRIES
+GSTIN/UIN: 27YXZBB8351Q5ZG
+Inv No. LA-7447   Date: 02/06/2026
+Bill to: Yamuna Design Studio  GSTIN 27UDFRH5025A3ZG
+
+Description: Professional services - design / development work
+Taxable value      41000.00
+CGST                3,690.00
+SGST                Rs. 3,690.00
+Grand Total       Rs. 48,380.00
+
+Thank you for your business

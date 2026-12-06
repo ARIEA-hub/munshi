@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "003/26-27/160",
+  "date": "2026-06-05",
+  "customer": "Garuda Enterprises",
+  "customer_gstin": "07TPICH7190Z3ZT",
+  "place_of_supply": "07",
+  "taxable": "107500.00",
+  "rate": "5",
+  "igst": "5375.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "112875.00"
+ },
+ {
+  "invoice_no": "003/26-27/161",
+  "date": "2026-06-12",
+  "customer": "Garuda Enterprises",
+  "customer_gstin": "07TPICH7190Z3ZT",
+  "place_of_supply": "07",
+  "taxable": "157500.00",
+  "rate": "5",
+  "igst": "7875.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "165375.00"
+ },
+ {
+  "invoice_no": "003/26-27/162",
+  "date": "2026-06-06",
+  "customer": "Lotus LLP",
+  "customer_gstin": "36NZQDS7140R7ZF",
+  "place_of_supply": "36",
+  "taxable": "119500.00",
+  "rate": "5",
+  "igst": "5975.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "125475.00"
+ },
+ {
+  "invoice_no": "003/26-27/163",
+  "date": "2026-06-12",
+  "customer": "Kestrel & Co",
+  "customer_gstin": "24SBRKW0378P1ZG",
+  "place_of_supply": "24",
+  "taxable": "155000.00",
+  "rate": "5",
+  "igst": "7750.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "162750.00"
+ },
+ {
+  "invoice_no": "003/26-27/164",
+  "date": "2026-06-09",
+  "customer": "Kestrel & Co",
+  "customer_gstin": "24SBRKW0378P1ZG",
+  "place_of_supply": "24",
+  "taxable": "137000.00",
+  "rate": "5",
+  "igst": "6850.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "143850.00"
+ },
+ {
+  "invoice_no": "003/26-27/165",
+  "date": "2026-06-14",
+  "customer": "Lotus LLP",
+  "customer_gstin": "36NZQDS7140R7ZF",
+  "place_of_supply": "36",
+  "taxable": "148500.00",
+  "rate": "5",
+  "igst": "7425.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "155925.00"
+ }
+]

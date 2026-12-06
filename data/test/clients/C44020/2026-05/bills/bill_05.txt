@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GST No: 29LSVRE4762J7ZG
+Invoice No VN-4109   Date: 02.05.2026
+Bill to: Ganga Electricals  GSTIN 29DSOYQ1997D8ZA
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      4,900.00
+CGST                Rs. 122.50
+SGST                Rs. 122.50
+Total       5145.00
+
+Thank you for your business

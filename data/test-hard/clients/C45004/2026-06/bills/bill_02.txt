@@ -1,0 +1,12 @@
+Tax Invoice
+FALCON PVT LTD
+GSTIN : 29JRDQO9984C2ZW
+Tax Invoice No: UJ-1968   Date: 13-Jun-26
+Bill to: Tungabhadra Digital Works  GSTIN 29QQKBB7751G1Z0
+
+Taxable value      63900.00
+CGST                5,751.00
+SGST                5,751.00
+Amount Payable       75,402.00
+
+Thank you for your business

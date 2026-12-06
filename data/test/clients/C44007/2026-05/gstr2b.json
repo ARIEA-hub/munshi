@@ -1,0 +1,15 @@
+{
+ "gstin": "33DIVAF3096G5ZP",
+ "period": "052026",
+ "b2b": [
+  {
+   "supplier_gstin": "24AYGBO2249Z9ZZ",
+   "invoice_no": "WX-1714",
+   "date": "2026-05-09",
+   "taxable": "39100.00",
+   "igst": "7038.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  }
+ ]
+}

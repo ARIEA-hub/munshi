@@ -1,0 +1,12 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN/UIN: 29JITNU8692T9ZX
+Bill # MD-8371   Date: 12/04/2026
+Bill to: Tungabhadra Digital Works  GSTIN 29QQKBB7751G1Z0
+
+Taxable value      Rs. 4,650.00
+CGST                116.25
+SGST                116.25
+Total       Rs. 4,882.50
+
+Thank y0u for your business

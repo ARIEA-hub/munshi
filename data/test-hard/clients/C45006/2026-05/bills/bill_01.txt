@@ -1,0 +1,11 @@
+Tax Invoice
+DHRUVA & CO
+GSTIN/UIN : 07RDWEL5896K8ZE
+Inv No. KP-3628   Date: 06/05/2026
+Bill to: Narmada Fabrics  GSTIN 33LIKBK5187A2ZW
+
+Taxable value      Rs. 41,600.00
+IGST                7,488.00
+Amount Payable       49,088.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 29CNCIJ4847X6Z2
+Inv No. QB-2093   Date: 07.04.2026
+Bill to: Pennar Digital Works  GSTIN 29UXTPB7875R7ZE
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 7,950.00
+CGST                198.75
+SGST                198.75
+Amount Payable       8347.50
+
+Thank you for your business

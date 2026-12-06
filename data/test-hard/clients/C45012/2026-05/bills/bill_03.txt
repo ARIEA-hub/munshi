@@ -1,0 +1,13 @@
+TAX INVOICE
+JASMINE LLP
+GSTIN: 33CFXRV4898H6Z1
+Inv No. OQ-9853   Date: 11-May-26
+Bill to : Sahyadri Fabrics  GSTIN 33POCIY0166K5ZM
+
+Descripti0n: Goods as per challan (assorted items)
+Taxable value      59600.00
+CGST                5,364.00
+SGST                5,364.00
+Grand T0tal       Rs. 70,328.00
+
+Thank you for your business

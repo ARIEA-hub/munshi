@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN: 33RMRBO4933B8Z7
+Tax Invoice No: BO-5488   Date: 09/06/2026
+Bill to: Deccan Creative Labs  GSTIN 33DIVAF3096G5ZP
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      9100.00
+CGST                Rs. 227.50
+SGST                227.50
+Amount Payable       Rs. 9,555.00
+
+Thank you for your business

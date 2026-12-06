@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GST No: 33STPUU4473D8ZE
+Tax Invoice No: EI-3369   Date: 11-Jun-26
+Bill to: Sahyadri Electricals  GSTIN 33DLISX8384X5Z5
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      5200.00
+CGST                130.00
+SGST                130.00
+Grand Total       Rs. 5,460.00
+
+Thank you for your business

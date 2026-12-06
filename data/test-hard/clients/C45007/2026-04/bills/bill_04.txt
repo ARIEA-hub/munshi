@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN : 29WEGPP0333H5ZU
+Bill # DJ-3463   Date: 02.04.2026
+Bill to: Tapti Creative Labs  GSTIN 33HQZXO6270C8ZO
+
+Description: Annual software licence - PixelForge Pro
+Taxab1e value      64000.00
+IGST                Rs. 11,520.00
+Total       75,520.00
+
+Thank you for your business

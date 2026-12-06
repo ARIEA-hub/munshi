@@ -1,0 +1,13 @@
+INVOICE
+NOVA ENTERPRISES
+GSTIN: 27FCOVV6192E2Z0
+Inv No. FO-2227   Date: 08-Jun-26
+Bi1l to : Krishna Creative Labs  GSTIN 27BEIOM5319R7ZN
+
+Description : Professiona1 services - design / development work
+Taxab1e value      Rs. 22,400.00
+CGST                Rs. 2,016.00
+SGST                2016.00
+Total       26432.00
+
+Thank you for your business

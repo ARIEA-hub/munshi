@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN : 29DNKJT9017D3Z0
+Bill # JD-6366   Date: 13-May-26
+Bill to: Saraswati Electricals  GSTIN 33CUEYF2546Z7Z8
+
+Descripti0n: Annual software licence - PixelForge Pro
+Taxable value      70600.00
+IGST                12,708.00
+Amount Payab1e       83308.00
+
+Thank you for your business

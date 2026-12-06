@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN: 27DCRSP4112T6ZD
+Tax Invoice No: FB-7272   Date: 20/06/2026
+Bill to: Bhima Electricals  GSTIN 27YNRAC7155U9ZX
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      10,250.00
+CGST                Rs. 256.25
+SGST                256.25
+Grand Total       10,762.50
+
+Thank you for your business

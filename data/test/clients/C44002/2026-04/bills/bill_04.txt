@@ -1,0 +1,12 @@
+Tax Invoice
+RIVERSIDE INDUSTRIES
+GSTIN/UIN: 24YFJPX1501Z4ZT
+Inv No. ZV-9211   Date: 22-Apr-26
+Bill to: Bhima Electricals  GSTIN 27YNRAC7155U9ZX
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 59,600.00
+IGST                Rs. 10,728.00
+Amount Payable       Rs. 70,328.00
+
+Thank you for your business

@@ -1,0 +1,11 @@
+TAX INVOICE
+GARUDA INDUSTRIES
+GSTIN/UIN: 24JGOCA5312Z3Z7
+Tax Invoice No: NL-2788   Date: 03-Jun-26
+Bill to: Chambal Steel Mart  GSTIN 29JZIBW5414U2ZO
+
+Taxable value      52,500.00
+IGST                Rs. 9,450.00
+Amount Payable       61,950.00
+
+Thank you for your business

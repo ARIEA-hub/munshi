@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "009/26-27/109",
+  "date": "2026-04-20",
+  "customer": "Crescent Solutions",
+  "customer_gstin": "24VVNQN1501H4Z4",
+  "place_of_supply": "24",
+  "taxable": "140500.00",
+  "rate": "5",
+  "igst": "7025.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "147525.00"
+ },
+ {
+  "invoice_no": "009/26-27/110",
+  "date": "2026-04-09",
+  "customer": "Meridian Enterprises",
+  "customer_gstin": "27LGAJZ8520T8Z8",
+  "place_of_supply": "27",
+  "taxable": "168000.00",
+  "rate": "5",
+  "igst": "8400.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "176400.00"
+ },
+ {
+  "invoice_no": "009/26-27/111",
+  "date": "2026-04-03",
+  "customer": "Apex & Co",
+  "customer_gstin": "36CUSHH1977R8ZR",
+  "place_of_supply": "36",
+  "taxable": "134000.00",
+  "rate": "5",
+  "igst": "6700.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "140700.00"
+ },
+ {
+  "invoice_no": "009/26-27/112",
+  "date": "2026-04-18",
+  "customer": "Crescent Solutions",
+  "customer_gstin": "24VVNQN1501H4Z4",
+  "place_of_supply": "24",
+  "taxable": "176000.00",
+  "rate": "5",
+  "igst": "8800.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "184800.00"
+ },
+ {
+  "invoice_no": "009/26-27/113",
+  "date": "2026-04-01",
+  "customer": "Quartz Pvt Ltd",
+  "customer_gstin": "33GNODS9534Y1Z0",
+  "place_of_supply": "33",
+  "taxable": "113000.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "2825.00",
+  "sgst": "2825.00",
+  "total": "118650.00"
+ }
+]

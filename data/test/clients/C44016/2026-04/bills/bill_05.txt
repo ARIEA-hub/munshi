@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN: 29KPLIX1322U9Z0
+Inv No. EE-6939   Date: 13-Apr-26
+Bill to: Vindhya Digital Works  GSTIN 27WKIFJ3349P1ZJ
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      81600.00
+IGST                Rs. 14,688.00
+Grand Total       Rs. 96,288.00
+
+Thank you for your business

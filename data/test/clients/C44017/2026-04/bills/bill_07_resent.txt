@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29CIXPQ4121O9Z2
+Inv No. OO-5394   Date: 16/04/2026
+Bill to: Aravali Electricals  GSTIN 27MVQSX2786J6ZU
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      79000.00
+IGST                Rs. 14,220.00
+Total       Rs. 93,220.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+Tax Invoice
+GARUDA LLP
+GST No: 27ZFXSL9439F1ZT
+Invoice No EQ-5829   Date: 06-Apr-26
+Bill to: Yamuna Boutique  GSTIN 27AOJCL1414G9ZP
+
+Description: Goods as per challan (assorted items)
+Taxable value      45,100.00
+CGST                Rs. 4,059.00
+SGST                4059.00
+Total       Rs. 53,218.00
+
+Thank you for your business

@@ -1,0 +1,349 @@
+{
+ "client": "C45009",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT VIKRAM 9452",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 5112693",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI CR KIRAN@okbank 1567516138",
+   "debit": "0.00",
+   "credit": "51000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI/DR/752686276697/ST XAVIERS SCHOOL FEES/okhdfc",
+   "debit": "21500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "UPI/DR/263605678970/ANNAPURNA CATERERS DAILY/ybl",
+   "debit": "8170.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI/DR/325584081911/SHAKTI POWER CO/paytm",
+   "debit": "810.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "NEFT DR-NOVA PVT LTD-ADV",
+   "debit": "35300.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N7650274*HORIZON PVT LTD",
+   "debit": "0.00",
+   "credit": "92925.00",
+   "account": "1300",
+   "ref": "009/26-27/132",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "NEFT DR-KESTREL SOLUTIONS-ZE-3478",
+   "debit": "47908.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZE-3478",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI-BIRYANI HOUSE-biryani@paytm-620018195280-PAYMENT FROM PHONE",
+   "debit": "6360.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "POS 45737262XXXX7441 ACCOUNTS SOFTWARE ANNUAL",
+   "debit": "7810.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI-FUEL STATION-fuel@ybl-564267558737-PAYMENT FROM PHONE",
+   "debit": "5020.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT CR-SBIN0002485-LOTUS & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "64050.00",
+   "account": "1300",
+   "ref": "009/26-27/134",
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "UPI/DR/669983098534/BESCOM BILLPAY/paytm",
+   "debit": "7720.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "POS 41759085XXXX7634 CLOUDNEST HOSTING",
+   "debit": "780.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "NEFT DR-FALCON LLP-WX-9989",
+   "debit": "70092.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WX-9989",
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "ATM WDL 432011 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT CR-HDFC0008495-EVEREST INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "26250.00",
+   "account": "1300",
+   "ref": "009/26-27/130",
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "NEFT CR-ICIC0007938-HORIZON PVT LTD-INV 131",
+   "debit": "0.00",
+   "credit": "51450.00",
+   "account": "1300",
+   "ref": "009/26-27/131",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "POS 45575820XXXX4048 METRO SMART CARD TOPUP",
+   "debit": "8290.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N4027826*LOTUS & CO",
+   "debit": "0.00",
+   "credit": "177975.00",
+   "account": "1300",
+   "ref": "009/26-27/133",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*FW-3589*FALCON LLP",
+   "debit": "27022.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FW-3589",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2166.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 3764",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 5809",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI/DR/757740782887/ZOOMLINE ISP/okaxis",
+   "debit": "4280.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Kestrel Solutions",
+   "gstin": "24AXSCQ3684O7Z0",
+   "invoice_no": "ZE-3478",
+   "date": "2026-06-12",
+   "taxable": "40600.00",
+   "igst": "7308.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "47908.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Falcon LLP",
+   "gstin": "29OHQVK6517F6Z4",
+   "invoice_no": "FW-3589",
+   "date": "2026-06-21",
+   "taxable": "22900.00",
+   "igst": "0.00",
+   "cgst": "2061.00",
+   "sgst": "2061.00",
+   "total": "27022.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Falcon LLP",
+   "gstin": "29OHQVK6517F6Z4",
+   "invoice_no": "WX-9989",
+   "date": "2026-06-17",
+   "taxable": "59400.00",
+   "igst": "0.00",
+   "cgst": "5346.00",
+   "sgst": "5346.00",
+   "total": "70092.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "51000.00"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "35300.00",
+   "vendor": "Nova Pvt Ltd"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "21500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "27700.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "7308.00",
+   "cgst": "7407.00",
+   "sgst": "7407.00"
+  },
+  "cash_payable": {
+   "igst": "5578",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

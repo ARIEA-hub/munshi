@@ -1,0 +1,312 @@
+{
+ "client": "C45019",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 3880466",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/125873582810/BIRYANI HOUSE/ybl",
+   "debit": "6880.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "GST CHALLAN CPIN 70613109311894",
+   "debit": "55404.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI CR KIRAN@okbank 8665695794",
+   "debit": "0.00",
+   "credit": "27000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "UPI/DR/303416348024/CITYCAB RIDES/ybl",
+   "debit": "3930.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "ATM WDL 262756 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "UPI/DR/462936400131/PIXELFORGE PRO/paytm",
+   "debit": "4170.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "NEFT CR-HDFC0005988-JASMINE INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "131570.00",
+   "account": "1300",
+   "ref": "019/26-27/134",
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI-URJA DISCOM PORTAL-urja@ybl-106775973465-PAYMENT FROM PHONE",
+   "debit": "1860.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "UPI/DR/322854484826/SHAKTI POWER CO/paytm",
+   "debit": "3010.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1417.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "NEFT CR-UTIB0004507-ORCHID PVT LTD-INV 133",
+   "debit": "0.00",
+   "credit": "73160.00",
+   "account": "1300",
+   "ref": "019/26-27/133",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-MJ-3836",
+   "debit": "64900.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "MJ-3836",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 9025",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 3902",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 2608",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 7389",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI-ZOOMLINE ISP-zoomline@okaxis-841573081308-PAYMENT FROM PHONE",
+   "debit": "500.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Pinnacle Solutions",
+   "gstin": "07ILDOD8955V5ZV",
+   "invoice_no": "RM-7823",
+   "date": "2026-06-14",
+   "taxable": "39000.00",
+   "igst": "7020.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "46020.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Horizon LLP",
+   "gstin": "07UCGHQ5392N1ZS",
+   "invoice_no": "CB-9276",
+   "date": "2026-06-15",
+   "taxable": "44300.00",
+   "igst": "7974.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "52274.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27CONAT0446U7ZI",
+   "invoice_no": "IW-5608",
+   "date": "2026-06-21",
+   "taxable": "5550.00",
+   "igst": "0.00",
+   "cgst": "138.75",
+   "sgst": "138.75",
+   "total": "5827.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29BYKYN3455X1ZK",
+   "invoice_no": "MJ-3836",
+   "date": "2026-06-08",
+   "taxable": "55000.00",
+   "igst": "9900.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "64900.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27CONAT0446U7ZI",
+   "invoice_no": "IW-5608",
+   "date": "2026-06-21",
+   "taxable": "5550.00",
+   "igst": "0.00",
+   "cgst": "138.75",
+   "sgst": "138.75",
+   "total": "5827.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "27000.00"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "IW-5608"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "IW-5608"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "144720.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "24894.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "119826",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

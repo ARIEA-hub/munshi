@@ -1,0 +1,13 @@
+INVOICE
+HORIZON & CO
+GSTIN/UIN: 29FXKPQ6643V9ZP
+Inv No. RA-1326   Date: 02.05.2026
+Bill to: Coromandel Fabrics  GSTIN 29FVDAR8504Z6ZT
+
+Description: Goods as per challan (assorted items)
+Taxable value      18,200.00
+CGST                1,638.00
+SGST                Rs. 1,638.00
+Amount Payable       Rs. 21,476.00
+
+Thank you for your business

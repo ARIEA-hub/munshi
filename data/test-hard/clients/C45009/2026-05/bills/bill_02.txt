@@ -1,0 +1,11 @@
+INVOICE
+KESTREL SOLUTIONS
+GSTIN/UIN : 24AXSCQ3684O7Z0
+Inv0ice No MP-9058   Date: 19-May-26
+Bill to: Sutlej Fabrics  GSTIN 29XABJD3261P5Z4
+
+Taxable value      66,500.00
+IGST                Rs. 11,970.00
+Grand Total       78,470.00
+
+Thank you for your business

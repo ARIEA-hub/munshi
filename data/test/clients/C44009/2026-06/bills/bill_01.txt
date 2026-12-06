@@ -1,0 +1,13 @@
+Tax Invoice
+TULIP INDUSTRIES
+GSTIN/UIN: 33TSMLJ6098N8Z0
+Bill # BW-5148   Date: 10-Jun-26
+Bill to: Kaveri Boutique  GSTIN 33BETBA6891T6Z4
+
+Description: Goods as per challan (assorted items)
+Taxable value      90700.00
+CGST                8,163.00
+SGST                8163.00
+Amount Payable       Rs. 107,026.00
+
+Thank you for your business

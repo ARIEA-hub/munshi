@@ -1,0 +1,162 @@
+[
+ {
+  "id": "C45001",
+  "name": "Vindhya Creative Labs",
+  "kind": "agency",
+  "gstin": "27NCTNE0025I6ZC",
+  "state": "27",
+  "plan": "Starter"
+ },
+ {
+  "id": "C45002",
+  "name": "Saraswati Electricals",
+  "kind": "trader",
+  "gstin": "33CUEYF2546Z7Z8",
+  "state": "33",
+  "plan": "Starter"
+ },
+ {
+  "id": "C45003",
+  "name": "Yamuna Boutique",
+  "kind": "boutique",
+  "gstin": "27AOJCL1414G9ZP",
+  "state": "27",
+  "plan": "Growth"
+ },
+ {
+  "id": "C45004",
+  "name": "Tungabhadra Digital Works",
+  "kind": "agency",
+  "gstin": "29QQKBB7751G1Z0",
+  "state": "29",
+  "plan": "Growth"
+ },
+ {
+  "id": "C45005",
+  "name": "Nilgiri Steel Mart",
+  "kind": "trader",
+  "gstin": "29MLKND5799P7ZM",
+  "state": "29",
+  "plan": "Growth"
+ },
+ {
+  "id": "C45006",
+  "name": "Narmada Fabrics",
+  "kind": "boutique",
+  "gstin": "33LIKBK5187A2ZW",
+  "state": "33",
+  "plan": "Starter"
+ },
+ {
+  "id": "C45007",
+  "name": "Tapti Creative Labs",
+  "kind": "agency",
+  "gstin": "33HQZXO6270C8ZO",
+  "state": "33",
+  "plan": "Growth"
+ },
+ {
+  "id": "C45008",
+  "name": "Kaveri Electricals",
+  "kind": "trader",
+  "gstin": "27EMOET9522L8ZH",
+  "state": "27",
+  "plan": "Growth"
+ },
+ {
+  "id": "C45009",
+  "name": "Sutlej Fabrics",
+  "kind": "boutique",
+  "gstin": "29XABJD3261P5Z4",
+  "state": "29",
+  "plan": "Growth"
+ },
+ {
+  "id": "C45010",
+  "name": "Deccan Digital Works",
+  "kind": "agency",
+  "gstin": "33IGDPZ2953M8ZG",
+  "state": "33",
+  "plan": "Growth"
+ },
+ {
+  "id": "C45011",
+  "name": "Bhima Hardware Traders",
+  "kind": "trader",
+  "gstin": "33UPQGM5498R5ZJ",
+  "state": "33",
+  "plan": "Starter"
+ },
+ {
+  "id": "C45012",
+  "name": "Sahyadri Fabrics",
+  "kind": "boutique",
+  "gstin": "33POCIY0166K5ZM",
+  "state": "33",
+  "plan": "Starter"
+ },
+ {
+  "id": "C45013",
+  "name": "Aravali Design Studio",
+  "kind": "agency",
+  "gstin": "27CBPTE3858I9ZR",
+  "state": "27",
+  "plan": "Growth"
+ },
+ {
+  "id": "C45014",
+  "name": "Coromandel Hardware Traders",
+  "kind": "trader",
+  "gstin": "29KKJHW2884A7ZS",
+  "state": "29",
+  "plan": "Starter"
+ },
+ {
+  "id": "C45015",
+  "name": "Shivalik Boutique",
+  "kind": "boutique",
+  "gstin": "27JKXRF7090A7ZF",
+  "state": "27",
+  "plan": "Growth"
+ },
+ {
+  "id": "C45016",
+  "name": "Krishna Creative Labs",
+  "kind": "agency",
+  "gstin": "27BEIOM5319R7ZN",
+  "state": "27",
+  "plan": "Starter"
+ },
+ {
+  "id": "C45017",
+  "name": "Chambal Steel Mart",
+  "kind": "trader",
+  "gstin": "29JZIBW5414U2ZO",
+  "state": "29",
+  "plan": "Growth"
+ },
+ {
+  "id": "C45018",
+  "name": "Ganga Fabrics",
+  "kind": "boutique",
+  "gstin": "33IMZXC8770F5ZV",
+  "state": "33",
+  "plan": "Starter"
+ },
+ {
+  "id": "C45019",
+  "name": "Mahanadi Creative Labs",
+  "kind": "agency",
+  "gstin": "27DJXLT4891H6Z5",
+  "state": "27",
+  "plan": "Starter"
+ },
+ {
+  "id": "C45020",
+  "name": "Malabar Electricals",
+  "kind": "trader",
+  "gstin": "27KSGDP9472D9ZK",
+  "state": "27",
+  "plan": "Starter"
+ }
+]

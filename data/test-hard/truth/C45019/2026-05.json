@@ -1,0 +1,331 @@
+{
+ "client": "C45019",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT ARJUN 4160",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "UPI/DR/163310590455/FUEL STATION/ybl",
+   "debit": "8040.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-04",
+   "narration": "UPI/DR/241421733566/REDLINE TRAVELS/ybl",
+   "debit": "3420.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 8225289",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "NEFT CR-HDFC0003968-DHRUVA & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "70210.00",
+   "account": "1300",
+   "ref": "019/26-27/130",
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N6482989*DHRUVA & CO",
+   "debit": "0.00",
+   "credit": "196470.00",
+   "account": "1300",
+   "ref": "019/26-27/129",
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N1234095*HORIZON INDUSTRIES",
+   "debit": "0.00",
+   "credit": "60770.00",
+   "account": "1300",
+   "ref": "019/26-27/131",
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "UPI CR ANITA@okbank 6371217311",
+   "debit": "0.00",
+   "credit": "46000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "UPI/DR/212409014883/ZESTO FOODS/ybl",
+   "debit": "4450.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "UPI/DR/710729118718/CLOUDNEST HOSTING/ybl",
+   "debit": "7890.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "NEFT DR-DHRUVA SOLUTIONS-FP-7108",
+   "debit": "63248.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "FP-7108",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-GZ-2330",
+   "debit": "45666.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GZ-2330",
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "POS 41820066XXXX4116 LIFESTYLE HOME DECOR PERSONAL",
+   "debit": "11000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "UPI/DR/904963809777/CLOUDNEST HOSTING/paytm",
+   "debit": "2100.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "UPI/DR/349457928842/CITYPOWER ELECTRICITY/paytm",
+   "debit": "2460.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "GST CHALLAN CPIN 93337693011887",
+   "debit": "74358.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "POS 49553868XXXX2423 SKYLINK BROADBAND",
+   "debit": "6060.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*YP-8535*PINNACLE SOLUTIONS",
+   "debit": "24780.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YP-8535",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI-TIFFIN WALA-tiffin@paytm-284370599992-PAYMENT FROM PHONE",
+   "debit": "3850.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "ATM WDL 758727 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT RAHUL 4124",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT MEERA 6185",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT VIKRAM 2775",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Dhruva Solutions",
+   "gstin": "27MPHLI9350O8ZY",
+   "invoice_no": "FP-7108",
+   "date": "2026-05-05",
+   "taxable": "53600.00",
+   "igst": "0.00",
+   "cgst": "4824.00",
+   "sgst": "4824.00",
+   "total": "63248.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Pinnacle Solutions",
+   "gstin": "07ILDOD8955V5ZV",
+   "invoice_no": "YP-8535",
+   "date": "2026-05-06",
+   "taxable": "21000.00",
+   "igst": "3780.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "24780.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29BYKYN3455X1ZK",
+   "invoice_no": "GZ-2330",
+   "date": "2026-05-16",
+   "taxable": "38700.00",
+   "igst": "6966.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "45666.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "46000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "FP-7108"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "FP-7108"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "YP-8535"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "11000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "66150.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "10746.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "55404",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

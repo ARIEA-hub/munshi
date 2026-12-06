@@ -1,0 +1,332 @@
+{
+ "client": "C44015",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT ARJUN 8369",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT VIKRAM 8538",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "UPI/DR/461828478004/SKYLINK BROADBAND/okaxis",
+   "debit": "550.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6914368",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-XV-8534",
+   "debit": "7507.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XV-8534",
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "UPI/DR/544780265958/CITYPOWER ELECTRICITY/paytm",
+   "debit": "8830.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "NEFT CR-UTIB0006206-KESTREL INDUSTRIES-PAYMENT",
+   "debit": "0.00",
+   "credit": "155925.00",
+   "account": "1300",
+   "ref": "015/26-27/126",
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "NEFT DR-FALCON & CO-UU-3559",
+   "debit": "60298.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UU-3559",
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "UPI/DR/823031782709/PIXELFORGE PRO/okaxis",
+   "debit": "3840.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "NEFT DR-TULIP SOLUTIONS-WS-7725",
+   "debit": "41418.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WS-7725",
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "NEFT CR-HDFC0005539-SUMMIT PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "116025.00",
+   "account": "1300",
+   "ref": "015/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "NEFT CR-ICIC0006655-ORCHID LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "147000.00",
+   "account": "1300",
+   "ref": "015/26-27/124",
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "GST CHALLAN CPIN 91858940285180",
+   "debit": "6179.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "NEFT DR-INDUS SOLUTIONS-YF-3294",
+   "debit": "46256.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YF-3294",
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "NEFT DR-INDUS SOLUTIONS-XD-1327",
+   "debit": "61950.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XD-1327",
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/431919842481/FUEL STATION/ybl",
+   "debit": "8860.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "UPI/DR/706128590611/TELEDOT RECHARGE/ybl",
+   "debit": "4100.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "UPI/DR/244257901441/ZESTO FOODS/paytm",
+   "debit": "6930.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "ATM WDL 187154 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "UPI/DR/439730945043/FUEL STATION/okaxis",
+   "debit": "3490.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Falcon & Co",
+   "gstin": "33JQLPB9190S5ZQ",
+   "invoice_no": "UU-3559",
+   "date": "2026-05-13",
+   "taxable": "51100.00",
+   "igst": "0.00",
+   "cgst": "4599.00",
+   "sgst": "4599.00",
+   "total": "60298.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Tulip Solutions",
+   "gstin": "07QFYIU6834W6ZH",
+   "invoice_no": "WS-7725",
+   "date": "2026-05-01",
+   "taxable": "35100.00",
+   "igst": "6318.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "41418.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Indus Solutions",
+   "gstin": "24SDBXS0713W2Z4",
+   "invoice_no": "YF-3294",
+   "date": "2026-05-13",
+   "taxable": "39200.00",
+   "igst": "7056.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "46256.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Indus Solutions",
+   "gstin": "24SDBXS0713W2Z4",
+   "invoice_no": "XD-1327",
+   "date": "2026-05-16",
+   "taxable": "52500.00",
+   "igst": "9450.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "61950.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33KSXRE7365M1ZL",
+   "invoice_no": "XV-8534",
+   "date": "2026-05-20",
+   "taxable": "7150.00",
+   "igst": "0.00",
+   "cgst": "178.75",
+   "sgst": "178.75",
+   "total": "7507.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "WS-7725"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "YF-3294"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "XV-8534"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "16125.00",
+   "cgst": "2762.50",
+   "sgst": "2762.50"
+  },
+  "itc": {
+   "igst": "9450.00",
+   "cgst": "4599.00",
+   "sgst": "4599.00"
+  },
+  "cash_payable": {
+   "igst": "3002",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

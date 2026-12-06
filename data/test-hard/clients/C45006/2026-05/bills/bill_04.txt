@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GST No: 33YMPYN4726S5ZX
+Bill # FD-9650   Date: 17.05.2026
+Bill to: Narmada Fabrics  GSTIN 33LIKBK5187A2ZW
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      11,950.00
+CGST                Rs. 298.75
+SGST                298.75
+Total       Rs. 12,547.50
+
+Thank you for your business

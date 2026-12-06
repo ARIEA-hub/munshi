@@ -1,0 +1,24 @@
+{
+ "gstin": "33BETBA6891T6Z4",
+ "period": "052026",
+ "b2b": [
+  {
+   "supplier_gstin": "33PFYVN2602S8ZS",
+   "invoice_no": "YI-3946",
+   "date": "2026-05-19",
+   "taxable": "46100.00",
+   "igst": "0.00",
+   "cgst": "4149.00",
+   "sgst": "4149.00"
+  },
+  {
+   "supplier_gstin": "33PFYVN2602S8ZS",
+   "invoice_no": "KB-4096",
+   "date": "2026-05-05",
+   "taxable": "40300.00",
+   "igst": "0.00",
+   "cgst": "3627.00",
+   "sgst": "3627.00"
+  }
+ ]
+}

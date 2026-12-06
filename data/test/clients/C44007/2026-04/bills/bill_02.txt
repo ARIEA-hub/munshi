@@ -1,0 +1,12 @@
+Tax Invoice
+APEX SOLUTIONS
+GSTIN/UIN: 24AYGBO2249Z9ZZ
+Bill # RK-8299   Date: 06-Apr-26
+Bill to: Deccan Creative Labs  GSTIN 33DIVAF3096G5ZP
+
+Description: Professional services - design / development work
+Taxable value      Rs. 81,100.00
+IGST                Rs. 14,598.00
+Grand Total       95,698.00
+
+Thank you for your business

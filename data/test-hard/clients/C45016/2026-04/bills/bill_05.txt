@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN : 27PXCQE6691B3Z4
+Tax Invoice No: UA-7855   Date: 11-Apr-26
+Bill to: Krishna Creative Labs  GSTIN 27BEIOM5319R7ZN
+
+Description: Lunch catering for staff - 22 plates
+Taxab1e value      8600.00
+CGST                Rs. 215.00
+SGST                215.00
+Amount Payable       9,030.00
+
+Thank y0u for your business

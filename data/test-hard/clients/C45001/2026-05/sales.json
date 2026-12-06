@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "001/26-27/143",
+  "date": "2026-05-04",
+  "customer": "Kestrel Enterprises",
+  "customer_gstin": "33ZMWXQ8949V1Z5",
+  "place_of_supply": "33",
+  "taxable": "174500.00",
+  "rate": "18",
+  "igst": "31410.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "205910.00"
+ },
+ {
+  "invoice_no": "001/26-27/144",
+  "date": "2026-05-15",
+  "customer": "Dhruva Industries",
+  "customer_gstin": "33GLEUZ0379N5ZX",
+  "place_of_supply": "33",
+  "taxable": "170000.00",
+  "rate": "18",
+  "igst": "30600.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "200600.00"
+ },
+ {
+  "invoice_no": "001/26-27/145",
+  "date": "2026-05-08",
+  "customer": "Kestrel Enterprises",
+  "customer_gstin": "33ZMWXQ8949V1Z5",
+  "place_of_supply": "33",
+  "taxable": "55000.00",
+  "rate": "18",
+  "igst": "9900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "64900.00"
+ },
+ {
+  "invoice_no": "001/26-27/146",
+  "date": "2026-05-07",
+  "customer": "Apex Solutions",
+  "customer_gstin": "33BMDAT9594O8ZO",
+  "place_of_supply": "33",
+  "taxable": "141500.00",
+  "rate": "18",
+  "igst": "25470.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "166970.00"
+ },
+ {
+  "invoice_no": "001/26-27/147",
+  "date": "2026-05-02",
+  "customer": "Dhruva Industries",
+  "customer_gstin": "33GLEUZ0379N5ZX",
+  "place_of_supply": "33",
+  "taxable": "161000.00",
+  "rate": "18",
+  "igst": "28980.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "189980.00"
+ },
+ {
+  "invoice_no": "001/26-27/148",
+  "date": "2026-05-18",
+  "customer": "Nova LLP",
+  "customer_gstin": "07MMESO8186B9Z7",
+  "place_of_supply": "07",
+  "taxable": "145500.00",
+  "rate": "18",
+  "igst": "26190.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "171690.00"
+ }
+]

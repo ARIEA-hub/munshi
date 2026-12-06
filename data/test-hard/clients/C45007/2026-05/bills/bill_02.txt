@@ -1,0 +1,12 @@
+TAX INVOICE
+BLUEFIN SOLUTIONS
+GSTIN: 24SFJJU0444M6ZU
+Bill # TI-4899   Date: 21-May-26
+Bi1l to: Tapti Creative Labs  GSTIN 33HQZXO6270C8ZO
+
+Description: Professiona1 services - design / development work
+Taxable value      90100.00
+IGST                Rs. 16,218.00
+Tota1       106318.00
+
+Thank you for your business

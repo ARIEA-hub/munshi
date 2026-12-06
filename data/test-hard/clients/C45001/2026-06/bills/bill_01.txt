@@ -1,0 +1,12 @@
+Tax Invoice
+GARUDA & CO
+GST No: 27PAEAT4712T4ZB
+Invoice No PQ-8875   Date: 13/06/2026
+Bill to: Vindhya Creative Labs  GSTIN 27NCTNE0025I6ZC
+
+Taxable value      53100.00
+CGST                4,779.00
+SGST                Rs. 4,779.00
+Grand T0tal       62658.00
+
+Thank you for your business

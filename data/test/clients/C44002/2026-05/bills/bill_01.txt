@@ -1,0 +1,13 @@
+INVOICE
+CRESCENT INDUSTRIES
+GSTIN: 27OSMUC9559F9ZG
+Invoice No LE-7317   Date: 04-May-26
+Bill to: Bhima Electricals  GSTIN 27YNRAC7155U9ZX
+
+Description: Goods as per challan (assorted items)
+Taxable value      68,200.00
+CGST                6138.00
+SGST                6,138.00
+Amount Payable       Rs. 80,476.00
+
+Thank you for your business

@@ -1,0 +1,313 @@
+{
+ "client": "C44016",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT ARJUN 1142",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "ATM WDL 711965 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 1341925",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "UPI/DR/839514163058/OFFICE CANTEEN/ybl",
+   "debit": "2330.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "UPI CR KIRAN@okbank 5532606611",
+   "debit": "0.00",
+   "credit": "78000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-WZ-7964",
+   "debit": "11340.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WZ-7964",
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "NEFT CR-ICIC0004523-EVEREST ENTERPRISES-INV 132",
+   "debit": "0.00",
+   "credit": "77290.00",
+   "account": "1300",
+   "ref": "016/26-27/132",
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "UPI/DR/641004732531/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "1360.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "IMPS CR EVEREST ENTERPRISE 892903",
+   "debit": "0.00",
+   "credit": "105374.00",
+   "account": "1300",
+   "ref": "016/26-27/134",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI/DR/162655160838/CLOUDNEST HOSTING/okaxis",
+   "debit": "8610.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "UPI/DR/348056590471/PIXELFORGE PRO/ybl",
+   "debit": "4890.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "NEFT CR-ICIC0003120-CRESCENT INDUSTRIES-INV 135",
+   "debit": "0.00",
+   "credit": "191160.00",
+   "account": "1300",
+   "ref": "016/26-27/135",
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI/DR/965987593326/AIRWAVE MOBILE POSTPAID/okaxis",
+   "debit": "7370.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "NEFT CR-UTIB0004010-ORCHID ENTERPRISES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "162250.00",
+   "account": "1300",
+   "ref": "016/26-27/131",
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI/DR/744388702076/CITYCAB RIDES/ybl",
+   "debit": "3120.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT DR-HORIZON INDUSTRIES-MM-7997",
+   "debit": "39412.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "MM-7997",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI/DR/719260873397/URJA DISCOM PORTAL/paytm",
+   "debit": "4490.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2526.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 9883",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI/DR/160772565716/ANNAPURNA CATERERS DAILY/okaxis",
+   "debit": "4270.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Horizon Industries",
+   "gstin": "27QPTQD7213J3Z2",
+   "invoice_no": "UQ-1423",
+   "date": "2026-06-08",
+   "taxable": "54200.00",
+   "igst": "0.00",
+   "cgst": "4878.00",
+   "sgst": "4878.00",
+   "total": "63956.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Horizon Industries",
+   "gstin": "27QPTQD7213J3Z2",
+   "invoice_no": "MM-7997",
+   "date": "2026-06-16",
+   "taxable": "33400.00",
+   "igst": "0.00",
+   "cgst": "3006.00",
+   "sgst": "3006.00",
+   "total": "39412.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27JTAFN6455N8ZA",
+   "invoice_no": "WZ-7964",
+   "date": "2026-06-21",
+   "taxable": "10800.00",
+   "igst": "0.00",
+   "cgst": "270.00",
+   "sgst": "270.00",
+   "total": "11340.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04_resent.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27JTAFN6455N8ZA",
+   "invoice_no": "WZ-7964",
+   "date": "2026-06-21",
+   "taxable": "10800.00",
+   "igst": "0.00",
+   "cgst": "270.00",
+   "sgst": "270.00",
+   "total": "11340.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "016/26-27/134"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "78000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "MM-7997"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "WZ-7964"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "WZ-7964"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "92700.00",
+   "cgst": "14580.00",
+   "sgst": "14580.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "7884.00",
+   "sgst": "7884.00"
+  },
+  "cash_payable": {
+   "igst": "92700",
+   "cgst": "6696",
+   "sgst": "6696"
+  }
+ }
+}

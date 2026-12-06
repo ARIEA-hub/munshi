@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN: 29SICZA4348V9ZC
+Bill # DH-1513   Date: 18/05/2026
+Bill to: Yamuna Design Studio  GSTIN 27UDFRH5025A3ZG
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 59,100.00
+IGST                Rs. 10,638.00
+Amount Payable       Rs. 69,738.00
+
+Thank you for your business

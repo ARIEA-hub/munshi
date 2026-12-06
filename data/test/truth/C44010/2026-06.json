@@ -1,0 +1,360 @@
+{
+ "client": "C44010",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT PRIYA 1257",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/498709297186/TASKGRID INC/paytm",
+   "debit": "720.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "UPI/DR/851594484298/CITYPOWER ELECTRICITY/ybl",
+   "debit": "8350.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/446855716319/SKYLINK BROADBAND/paytm",
+   "debit": "1430.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 8533723",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "NEFT CR-HDFC0003929-ORCHID ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "113870.00",
+   "account": "1300",
+   "ref": "010/26-27/156",
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI/DR/752202878532/GOA HOLIDAY RESORT/okhdfc",
+   "debit": "34000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "NEFT CR-ICIC0008769-DHRUVA LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "207680.00",
+   "account": "1300",
+   "ref": "010/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI/DR/700944579155/CHAI POINT KIOSK/okaxis",
+   "debit": "8810.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "UPI/DR/330099911557/TASKGRID INC/paytm",
+   "debit": "3560.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI/DR/934831187973/PETROL PUMP/paytm",
+   "debit": "3010.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI/DR/619524868709/CITYPOWER ELECTRICITY/paytm",
+   "debit": "6270.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT CR-HDFC0003807-ORCHID ENTERPRISES-INV 157",
+   "debit": "0.00",
+   "credit": "171100.00",
+   "account": "1300",
+   "ref": "010/26-27/157",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT DR-SUMMIT SOLUTIONS-UX-9755",
+   "debit": "72806.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UX-9755",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/311488752759/CITYCAB RIDES/okaxis",
+   "debit": "3890.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "GST CHALLAN CPIN 11953890908881",
+   "debit": "41346.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "ATM WDL 418818 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "NEFT DR-SUMMIT SOLUTIONS-KR-9689",
+   "debit": "54634.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "KR-9689",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "NEFT CR-SBIN0002910-JASMINE PVT LTD-INV 155",
+   "debit": "0.00",
+   "credit": "164610.00",
+   "account": "1300",
+   "ref": "010/26-27/155",
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "NEFT DR-MERIDIAN SOLUTIONS-ADV",
+   "debit": "17800.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "IMPS CR DHRUVA LLP 191332",
+   "debit": "0.00",
+   "credit": "163666.00",
+   "account": "1300",
+   "ref": "010/26-27/153",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1917.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 9539",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 3450",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 3890",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI/DR/512741863684/NETVISTA FIBRE/okaxis",
+   "debit": "3300.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Summit Solutions",
+   "gstin": "24NXZCO7420A9ZJ",
+   "invoice_no": "UX-9755",
+   "date": "2026-06-21",
+   "taxable": "61700.00",
+   "igst": "11106.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "72806.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Summit Solutions",
+   "gstin": "24NXZCO7420A9ZJ",
+   "invoice_no": "KR-9689",
+   "date": "2026-06-19",
+   "taxable": "46300.00",
+   "igst": "8334.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "54634.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03_resent.txt",
+   "vendor": "Summit Solutions",
+   "gstin": "24NXZCO7420A9ZJ",
+   "invoice_no": "UX-9755",
+   "date": "2026-06-21",
+   "taxable": "61700.00",
+   "igst": "11106.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "72806.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "010/26-27/153"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "UX-9755"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "UX-9755"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "KR-9689"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "UX-9755"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "17800.00",
+   "vendor": "Meridian Solutions"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "34000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "141300.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "8334.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "132966",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+INVOICE
+ORCHID & CO
+GSTIN/UIN: 24KSICD9073V3ZA
+Bill # DM-5767   Date: 18-Jun-26
+Bill to: Ganga Electricals  GSTIN 29DSOYQ1997D8ZA
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 59,200.00
+IGST                10656.00
+Total       Rs. 69,856.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+TAX INVOICE
+CRESCENT PVT LTD
+GSTIN: 29QZICN3358V3ZE
+Bill # GI-3737   Date: 03-May-26
+Bill to: Coromandel Fabrics  GSTIN 29FVDAR8504Z6ZT
+
+Description: Goods as per challan (assorted items)
+Taxable value      38900.00
+CGST                3,501.00
+SGST                3,501.00
+Amount Payable       45,902.00
+
+Thank you for your business

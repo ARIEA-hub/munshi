@@ -1,0 +1,279 @@
+{
+ "client": "C45013",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-01",
+   "narration": "POS 42108343XXXX6060 REDLINE TRAVELS",
+   "debit": "2720.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MRS S IYER-RENT APR26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 9005460",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "NEFT CR-ICIC0005544-GARUDA INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "92040.00",
+   "account": "1300",
+   "ref": "013/26-27/115",
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "NEFT CR-SBIN0003673-JASMINE ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "197060.00",
+   "account": "1300",
+   "ref": "013/26-27/111",
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "ATM WDL 663680 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "UPI-SKYLINK BROADBAND-skylink@ybl-607456885622-PAYMENT FROM PHONE",
+   "debit": "7270.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "IMPS CR CRESCENT SOLUTIONS 726719",
+   "debit": "0.00",
+   "credit": "154698.00",
+   "account": "1300",
+   "ref": "013/26-27/114",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "UPI/DR/723566234741/URJA DISCOM PORTAL/okaxis",
+   "debit": "4100.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "UPI-TANISHKA JEWELLERS-tanishka@okhdfc-976041480200-PAYMENT FROM PHONE",
+   "debit": "37000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-17",
+   "narration": "UPI-CHAI POINT KIOSK-chai@ybl-942030451079-PAYMENT FROM PHONE",
+   "debit": "530.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "NEFT CR-UTIB0008025-SUMMIT INDUSTRIES-PAYMENT",
+   "debit": "0.00",
+   "credit": "84960.00",
+   "account": "1300",
+   "ref": "013/26-27/113",
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "NEFT DR-SUMMIT LLP-ZX-5397",
+   "debit": "23010.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZX-5397",
+   "trap": null
+  },
+  {
+   "date": "2026-04-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "UPI/DR/889102171726/WORKSUITE SUBSCRIPTION/ybl",
+   "debit": "5520.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "UPI/DR/702716216308/ZOOMLINE ISP/ybl",
+   "debit": "1150.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "NEFT DR-SUMMIT LLP-ADV",
+   "debit": "21500.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 8659",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 9321",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 5967",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 7364",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/130294924100/CITYPOWER ELECTRICITY/paytm",
+   "debit": "8400.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Crescent & Co",
+   "gstin": "24ZICNM1394A6Z1",
+   "invoice_no": "YN-6384",
+   "date": "2026-04-05",
+   "taxable": "13400.00",
+   "igst": "2412.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "15812.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Summit LLP",
+   "gstin": "24VVAZV3781Z6Z2",
+   "invoice_no": "ZX-5397",
+   "date": "2026-04-11",
+   "taxable": "19500.00",
+   "igst": "3510.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "23010.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "013/26-27/114"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "21500.00",
+   "vendor": "Summit LLP"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "37000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "76050.00",
+   "cgst": "6480.00",
+   "sgst": "6480.00"
+  },
+  "itc": {
+   "igst": "5922.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "70128",
+   "cgst": "6480",
+   "sgst": "6480"
+  }
+ }
+}

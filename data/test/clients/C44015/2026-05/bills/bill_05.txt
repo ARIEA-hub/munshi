@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GSTIN: 33KSXRE7365M1ZL
+Invoice No XV-8534   Date: 20-May-26
+Bill to: Nilgiri Fabrics  GSTIN 33WCHCI1427R4ZH
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 7,150.00
+CGST                Rs. 178.75
+SGST                178.75
+Amount Payable       7,507.50
+
+Thank you for your business

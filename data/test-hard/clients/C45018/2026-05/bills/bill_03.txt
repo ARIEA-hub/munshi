@@ -1,0 +1,11 @@
+Tax Invoice
+GARUDA LLP
+GSTIN/UIN: 24QPKTH2376Y3Z7
+Inv0ice No CI-4845   Date: 11/05/2026
+Bill to: Ganga Fabrics  GSTIN 33IMZXC8770F5ZV
+
+Taxable value      50900.00
+IGST                9,162.00
+Grand Total       Rs. 60,062.00
+
+Thank you for your business

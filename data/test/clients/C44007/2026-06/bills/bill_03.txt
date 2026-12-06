@@ -1,0 +1,12 @@
+Tax Invoice
+APEX SOLUTIONS
+GST No: 24AYGBO2249Z9ZZ
+Invoice No AF-2345   Date: 13.06.2026
+Bill to: Deccan Creative Labs  GSTIN 33DIVAF3096G5ZP
+
+Description: Professional services - design / development work
+Taxable value      Rs. 13,200.00
+IGST                2,376.00
+Grand Total       Rs. 15,576.00
+
+Thank you for your business

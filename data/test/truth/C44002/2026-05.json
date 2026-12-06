@@ -1,0 +1,262 @@
+{
+ "client": "C44002",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT MAY26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "UPI/DR/416302227593/BESCOM BILLPAY/okaxis",
+   "debit": "4010.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6021822",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI/DR/356904809755/OFFICE CANTEEN/paytm",
+   "debit": "6210.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-06",
+   "narration": "UPI/DR/943864054634/ZESTO FOODS/okaxis",
+   "debit": "2050.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "NEFT DR-CRESCENT INDUSTRIES-LE-7317",
+   "debit": "80476.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LE-7317",
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "UPI/DR/396026327356/PETROL PUMP/paytm",
+   "debit": "8060.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "NEFT CR-HDFC0005295-INDUS LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "35990.00",
+   "account": "1300",
+   "ref": "002/26-27/126",
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "UPI/DR/476041751243/SRI BALAJI FILLING STN/okaxis",
+   "debit": "670.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-11",
+   "narration": "UPI/DR/919222032721/TELEDOT RECHARGE/paytm",
+   "debit": "5920.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "NEFT CR-SBIN0004041-RIVERSIDE LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "71980.00",
+   "account": "1300",
+   "ref": "002/26-27/128",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "GST CHALLAN CPIN 41385250331422",
+   "debit": "57312.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "UPI CR KIRAN@okbank 5059268903",
+   "debit": "0.00",
+   "credit": "70000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "ATM WDL 514438 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "NEFT DR-SUMMIT SOLUTIONS-BE-8170",
+   "debit": "42952.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BE-8170",
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "UPI/DR/210715686244/TASKGRID INC/ybl",
+   "debit": "5300.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "IMPS CR RIVERSIDE LLP 787814",
+   "debit": "0.00",
+   "credit": "159583.20",
+   "account": "1300",
+   "ref": "002/26-27/124",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT MEERA 7473",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT SANA 6847",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Crescent Industries",
+   "gstin": "27OSMUC9559F9ZG",
+   "invoice_no": "LE-7317",
+   "date": "2026-05-04",
+   "taxable": "68200.00",
+   "igst": "0.00",
+   "cgst": "6138.00",
+   "sgst": "6138.00",
+   "total": "80476.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Summit Solutions",
+   "gstin": "24YJPFM6423I1ZW",
+   "invoice_no": "BE-8170",
+   "date": "2026-05-12",
+   "taxable": "36400.00",
+   "igst": "6552.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "42952.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "002/26-27/124"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "70000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "LE-7317"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "83790.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "6552.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "77238",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

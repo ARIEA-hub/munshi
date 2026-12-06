@@ -1,0 +1,24 @@
+{
+ "gstin": "27KSGDP9472D9ZK",
+ "period": "052026",
+ "b2b": [
+  {
+   "supplier_gstin": "27FOSBH6834N3ZQ",
+   "invoice_no": "OF-4972",
+   "date": "2026-05-19",
+   "taxable": "68300.00",
+   "igst": "0.00",
+   "cgst": "6147.00",
+   "sgst": "6147.00"
+  },
+  {
+   "supplier_gstin": "27HHYAZ2360Q5ZK",
+   "invoice_no": "TK-5383",
+   "date": "2026-05-09",
+   "taxable": "10750.00",
+   "igst": "0.00",
+   "cgst": "268.75",
+   "sgst": "268.75"
+  }
+ ]
+}

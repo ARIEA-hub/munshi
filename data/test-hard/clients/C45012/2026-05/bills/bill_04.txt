@@ -1,0 +1,13 @@
+TAX INVOICE
+MERIDIAN INDUSTRIES
+GSTIN/UIN: 33UVEMS1553O4ZR
+Invoice No AX-6109   Date : 12.05.2026
+Bill to : Sahyadri Fabrics  GSTIN 33POCIY0166K5ZM
+
+Description: Goods as per cha1lan (assorted items)
+Taxable value      Rs. 73,500.00
+CGST                Rs. 6,615.00
+SGST                6615.00
+Amount Payab1e       Rs. 86,730.00
+
+Thank you for your business

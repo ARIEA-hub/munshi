@@ -1,0 +1,24 @@
+{
+ "gstin": "29QABNO7967K9ZD",
+ "period": "052026",
+ "b2b": [
+  {
+   "supplier_gstin": "29FNGLK5999I6Z3",
+   "invoice_no": "DC-4695",
+   "date": "2026-05-16",
+   "taxable": "32100.00",
+   "igst": "0.00",
+   "cgst": "2889.00",
+   "sgst": "2889.00"
+  },
+  {
+   "supplier_gstin": "29FNGLK5999I6Z3",
+   "invoice_no": "FX-5414",
+   "date": "2026-05-06",
+   "taxable": "65100.00",
+   "igst": "0.00",
+   "cgst": "5859.00",
+   "sgst": "5859.00"
+  }
+ ]
+}

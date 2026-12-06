@@ -1,0 +1,363 @@
+{
+ "client": "C45007",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "POS 45972352XXXX4704 ZOOMLINE ISP",
+   "debit": "4460.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT PRIYA 8363",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT MAY26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 2570314",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "NEFT CR-HDFC0005030-APEX & CO-PAYMENT",
+   "debit": "0.00",
+   "credit": "54870.00",
+   "account": "1300",
+   "ref": "007/26-27/138",
+   "trap": null
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*BM-2990*PIXELFORGE SOFTWARE",
+   "debit": "39530.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BM-2990",
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "UPI/DR/847920356063/CITYCAB RIDES/ybl",
+   "debit": "530.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "GST CHALLAN CPIN 78008500336384",
+   "debit": "47880.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "NEFT CR-SBIN0009445-LOTUS LLP-INV 140",
+   "debit": "0.00",
+   "credit": "145140.00",
+   "account": "1300",
+   "ref": "007/26-27/140",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N3256179*LOTUS LLP",
+   "debit": "0.00",
+   "credit": "130390.00",
+   "account": "1300",
+   "ref": "007/26-27/142",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "NEFT DR-BLUEFIN SOLUTIONS-TI-4899",
+   "debit": "106318.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "TI-4899",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*CQ-4742*DHRUVA LLP",
+   "debit": "93338.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "CQ-4742",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "POS 44385008XXXX8027 ZESTO FOODS",
+   "debit": "4410.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "UPI/DR/132778896935/REDLINE TRAVELS/paytm",
+   "debit": "7990.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "ATM WDL 354412 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-WM-1234",
+   "debit": "10605.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WM-1234",
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "UPI/DR/611483951929/CODEVAULT SEATS/paytm",
+   "debit": "6940.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "NEFT DR-DHRUVA LLP-ADV",
+   "debit": "8000.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "UPI-URJA DISCOM PORTAL-urja@okaxis-634347237251-PAYMENT FROM PHONE",
+   "debit": "3970.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "UPI-ZOOMLINE ISP-zoomline@okaxis-259486166830-PAYMENT FROM PHONE",
+   "debit": "1600.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "UPI/DR/999937839020/BESCOM BILLPAY/okaxis",
+   "debit": "1620.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT MEERA 5724",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "IMPS CR FALCON & CO 618470",
+   "debit": "0.00",
+   "credit": "47790.00",
+   "account": "1300",
+   "ref": "007/26-27/143",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT RAHUL 1810",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT VIKRAM 4946",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Dhruva LLP",
+   "gstin": "33QXNFG3627W9ZL",
+   "invoice_no": "CQ-4742",
+   "date": "2026-05-21",
+   "taxable": "79100.00",
+   "igst": "0.00",
+   "cgst": "7119.00",
+   "sgst": "7119.00",
+   "total": "93338.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Bluefin Solutions",
+   "gstin": "24SFJJU0444M6ZU",
+   "invoice_no": "TI-4899",
+   "date": "2026-05-21",
+   "taxable": "90100.00",
+   "igst": "16218.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "106318.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33HSYXO2964M8ZZ",
+   "invoice_no": "WM-1234",
+   "date": "2026-05-09",
+   "taxable": "10100.00",
+   "igst": "0.00",
+   "cgst": "252.50",
+   "sgst": "252.50",
+   "total": "10605.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29WEGPP0333H5ZU",
+   "invoice_no": "BM-2990",
+   "date": "2026-05-06",
+   "taxable": "33500.00",
+   "igst": "6030.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "39530.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "007/26-27/143"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "CQ-4742"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "TI-4899"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "TI-4899"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "WM-1234"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "8000.00",
+   "vendor": "Dhruva LLP"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "64980.00",
+   "cgst": "13590.00",
+   "sgst": "13590.00"
+  },
+  "itc": {
+   "igst": "6030.00",
+   "cgst": "7119.00",
+   "sgst": "7119.00"
+  },
+  "cash_payable": {
+   "igst": "58950",
+   "cgst": "6471",
+   "sgst": "6471"
+  }
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "client": "C45002",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MRS S IYER-RENT APR26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-03",
+   "narration": "UPI/DR/196619360798/CITYCAB RIDES/paytm",
+   "debit": "6290.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 5324073",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-06",
+   "narration": "ATM WDL 483337 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-07",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*ADV*CRESCENT & CO",
+   "debit": "12100.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "POS 43504968XXXX4237 ZOOMLINE ISP",
+   "debit": "2370.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "UPI-TIFFIN WALA-tiffin@paytm-344297989235-PAYMENT FROM PHONE",
+   "debit": "3310.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "UPI/DR/901317777204/DESIGNHUB ANNUAL/ybl",
+   "debit": "3110.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N6104591*PINNACLE ENTERPRISES",
+   "debit": "0.00",
+   "credit": "119770.00",
+   "account": "1300",
+   "ref": "002/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "NEFT CR-SBIN0006278-PINNACLE ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "201780.00",
+   "account": "1300",
+   "ref": "002/26-27/130",
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-MC-4787",
+   "debit": "87792.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "MC-4787",
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "UPI/DR/379137255557/CITYCAB RIDES/paytm",
+   "debit": "3670.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "NEFT DR-CRESCENT & CO-QB-8373",
+   "debit": "17700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QB-8373",
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "UPI/DR/966165431169/BESCOM BILLPAY/okaxis",
+   "debit": "6610.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "NEFT CR-ICIC0003577-PINNACLE ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "147500.00",
+   "account": "1300",
+   "ref": "002/26-27/126",
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-29",
+   "narration": "UPI-WORKSUITE SUBSCRIPTION-worksuite@okaxis-151879221352-PAYMENT FROM PHONE",
+   "debit": "2490.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N8074262*QUARTZ PVT LTD",
+   "debit": "0.00",
+   "credit": "85550.00",
+   "account": "1300",
+   "ref": "002/26-27/127",
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 5567",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT RAHUL 4321",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 8431",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 8318",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Horizon Pvt Ltd",
+   "gstin": "24QBZUX5391T6Z5",
+   "invoice_no": "JA-3765",
+   "date": "2026-04-17",
+   "taxable": "73000.00",
+   "igst": "13140.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "86140.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Crescent & Co",
+   "gstin": "33MGNPV1800S7ZB",
+   "invoice_no": "QB-8373",
+   "date": "2026-04-11",
+   "taxable": "15000.00",
+   "igst": "0.00",
+   "cgst": "1350.00",
+   "sgst": "1350.00",
+   "total": "17700.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29YEZWV2304F6Z0",
+   "invoice_no": "MC-4787",
+   "date": "2026-04-21",
+   "taxable": "74400.00",
+   "igst": "13392.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "87792.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04_resent.txt",
+   "vendor": "Crescent & Co",
+   "gstin": "33MGNPV1800S7ZB",
+   "invoice_no": "QB-8373",
+   "date": "2026-04-11",
+   "taxable": "15000.00",
+   "igst": "0.00",
+   "cgst": "1350.00",
+   "sgst": "1350.00",
+   "total": "17700.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "MC-4787"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "QB-8373"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "12100.00",
+   "vendor": "Crescent & Co"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "99810.00",
+   "cgst": "16875.00",
+   "sgst": "16875.00"
+  },
+  "itc": {
+   "igst": "13140.00",
+   "cgst": "1350.00",
+   "sgst": "1350.00"
+  },
+  "cash_payable": {
+   "igst": "86670",
+   "cgst": "15525",
+   "sgst": "15525"
+  }
+ }
+}

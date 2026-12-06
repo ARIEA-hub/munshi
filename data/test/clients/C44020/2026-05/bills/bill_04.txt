@@ -1,0 +1,12 @@
+INVOICE
+TULIP & CO
+GST No: 07NZRAK2821O2ZA
+Tax Invoice No: CP-3204   Date: 04-May-26
+Bill to: Ganga Electricals  GSTIN 29DSOYQ1997D8ZA
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 87,900.00
+IGST                Rs. 15,822.00
+Amount Payable       Rs. 103,722.00
+
+Thank you for your business

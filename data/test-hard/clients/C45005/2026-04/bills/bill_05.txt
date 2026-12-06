@@ -1,0 +1,13 @@
+Tax Inv0ice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29MGGIS1199O5ZE
+Bill # YA-5426   Date: 08-Apr-26
+Bill to: Nilgiri Steel Mart  GSTIN 29MLKND5799P7ZM
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      9,900.00
+CGST                Rs. 891.00
+SGST                Rs. 891.00
+Amount Payab1e       11,682.00
+
+Thank you for your business

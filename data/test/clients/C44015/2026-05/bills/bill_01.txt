@@ -1,0 +1,13 @@
+Tax Invoice
+FALCON & CO
+GST No: 33JQLPB9190S5ZQ
+Inv No. UU-3559   Date: 13/05/2026
+Bill to: Nilgiri Fabrics  GSTIN 33WCHCI1427R4ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      51,100.00
+CGST                4599.00
+SGST                Rs. 4,599.00
+Total       60298.00
+
+Thank you for your business

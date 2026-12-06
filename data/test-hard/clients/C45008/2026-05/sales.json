@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "008/26-27/112",
+  "date": "2026-05-01",
+  "customer": "Quartz Enterprises",
+  "customer_gstin": "27UPQAW8785J6ZP",
+  "place_of_supply": "27",
+  "taxable": "69500.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "6255.00",
+  "sgst": "6255.00",
+  "total": "82010.00"
+ },
+ {
+  "invoice_no": "008/26-27/113",
+  "date": "2026-05-15",
+  "customer": "Orchid Enterprises",
+  "customer_gstin": "24ZPONO4969V3ZU",
+  "place_of_supply": "24",
+  "taxable": "114000.00",
+  "rate": "18",
+  "igst": "20520.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "134520.00"
+ },
+ {
+  "invoice_no": "008/26-27/114",
+  "date": "2026-05-08",
+  "customer": "Kestrel & Co",
+  "customer_gstin": "36XSFFR4955S8ZF",
+  "place_of_supply": "36",
+  "taxable": "83000.00",
+  "rate": "18",
+  "igst": "14940.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "97940.00"
+ },
+ {
+  "invoice_no": "008/26-27/115",
+  "date": "2026-05-13",
+  "customer": "Garuda LLP",
+  "customer_gstin": "33QXEKR8892G3ZQ",
+  "place_of_supply": "33",
+  "taxable": "39000.00",
+  "rate": "18",
+  "igst": "7020.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "46020.00"
+ }
+]

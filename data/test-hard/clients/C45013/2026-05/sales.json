@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "013/26-27/116",
+  "date": "2026-05-09",
+  "customer": "Jasmine Enterprises",
+  "customer_gstin": "36JYSXT0114A5ZU",
+  "place_of_supply": "36",
+  "taxable": "81000.00",
+  "rate": "18",
+  "igst": "14580.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "95580.00"
+ },
+ {
+  "invoice_no": "013/26-27/117",
+  "date": "2026-05-11",
+  "customer": "Jasmine Enterprises",
+  "customer_gstin": "36JYSXT0114A5ZU",
+  "place_of_supply": "36",
+  "taxable": "38000.00",
+  "rate": "18",
+  "igst": "6840.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "44840.00"
+ },
+ {
+  "invoice_no": "013/26-27/118",
+  "date": "2026-05-16",
+  "customer": "Garuda Industries",
+  "customer_gstin": "24WSUVP1974V9Z7",
+  "place_of_supply": "24",
+  "taxable": "176500.00",
+  "rate": "18",
+  "igst": "31770.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "208270.00"
+ },
+ {
+  "invoice_no": "013/26-27/119",
+  "date": "2026-05-12",
+  "customer": "Garuda Industries",
+  "customer_gstin": "24WSUVP1974V9Z7",
+  "place_of_supply": "24",
+  "taxable": "74500.00",
+  "rate": "18",
+  "igst": "13410.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "87910.00"
+ }
+]

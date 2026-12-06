@@ -1,0 +1,13 @@
+INVOICE
+FALCON INDUSTRIES
+GST No: 29SENUD8771E4ZA
+Inv No. IC-8637   Date: 14/04/2026
+Bill to: Ganga Electricals  GSTIN 29DSOYQ1997D8ZA
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 59,900.00
+CGST                5391.00
+SGST                5,391.00
+Total       Rs. 70,682.00
+
+Thank you for your business

@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "012/26-27/146",
+  "date": "2026-04-17",
+  "customer": "Garuda Industries",
+  "customer_gstin": "27CUARG0573B5ZY",
+  "place_of_supply": "27",
+  "taxable": "167500.00",
+  "rate": "5",
+  "igst": "8375.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "175875.00"
+ },
+ {
+  "invoice_no": "012/26-27/147",
+  "date": "2026-04-16",
+  "customer": "Nova Solutions",
+  "customer_gstin": "33QZPPG6682M1Z9",
+  "place_of_supply": "33",
+  "taxable": "38000.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "950.00",
+  "sgst": "950.00",
+  "total": "39900.00"
+ },
+ {
+  "invoice_no": "012/26-27/148",
+  "date": "2026-04-11",
+  "customer": "Apex Solutions",
+  "customer_gstin": "36NWZEK4029G9Z5",
+  "place_of_supply": "36",
+  "taxable": "23500.00",
+  "rate": "5",
+  "igst": "1175.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "24675.00"
+ },
+ {
+  "invoice_no": "012/26-27/149",
+  "date": "2026-04-10",
+  "customer": "Riverside LLP",
+  "customer_gstin": "07XMRQU1833B3Z7",
+  "place_of_supply": "07",
+  "taxable": "33000.00",
+  "rate": "5",
+  "igst": "1650.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "34650.00"
+ }
+]

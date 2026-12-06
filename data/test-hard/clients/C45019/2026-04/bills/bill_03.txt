@@ -1,0 +1,12 @@
+INVOICE
+HORIZON LLP
+GSTIN/UIN: 07UCGHQ5392N1ZS
+Invoice No AY-8263   Date: 09.04.2026
+Bill to : Mahanadi Creative Labs  GSTIN 27DJXLT4891H6Z5
+
+Description: Professional services - design / development work
+Taxable value      Rs. 64,100.00
+IGST                11538.00
+Amount Payab1e       75,638.00
+
+Thank you for your business

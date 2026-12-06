@@ -1,0 +1,339 @@
+{
+ "client": "C44009",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "UPI/DR/545726659813/CITYPOWER ELECTRICITY/paytm",
+   "debit": "3520.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/169372176232/ZESTO FOODS/paytm",
+   "debit": "8030.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "UPI/DR/923339502526/CLOUDNEST HOSTING/okaxis",
+   "debit": "8550.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 2252142",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "NEFT CR-SBIN0009241-QUARTZ PVT LTD-INV 122",
+   "debit": "0.00",
+   "credit": "163800.00",
+   "account": "1300",
+   "ref": "009/26-27/122",
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "ATM WDL 453978 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "NEFT DR-TULIP INDUSTRIES-BW-5148",
+   "debit": "107026.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BW-5148",
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "UPI/DR/732861429328/PETROL PUMP/ybl",
+   "debit": "5240.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT CR-ICIC0004061-CRESCENT SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "57750.00",
+   "account": "1300",
+   "ref": "009/26-27/119",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT CR-UTIB0005565-QUARTZ PVT LTD-INV 121",
+   "debit": "0.00",
+   "credit": "185325.00",
+   "account": "1300",
+   "ref": "009/26-27/121",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT DR-GARUDA PVT LTD-TL-2644",
+   "debit": "76110.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "TL-2644",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/663122422855/WORKSUITE SUBSCRIPTION/paytm",
+   "debit": "7220.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT CR-ICIC0004730-APEX & CO-INV 124",
+   "debit": "0.00",
+   "credit": "170100.00",
+   "account": "1300",
+   "ref": "009/26-27/124",
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "GST CHALLAN CPIN 89155957496422",
+   "debit": "4848.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "UPI/DR/103668466634/SKYLINK BROADBAND/okaxis",
+   "debit": "3690.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "UPI/DR/110601141709/BESCOM BILLPAY/okaxis",
+   "debit": "1570.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "NEFT CR-UTIB0009784-CRESCENT SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "148050.00",
+   "account": "1300",
+   "ref": "009/26-27/120",
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "NEFT CR-SBIN0003020-CRESCENT SOLUTIONS-INV 118",
+   "debit": "0.00",
+   "credit": "152250.00",
+   "account": "1300",
+   "ref": "009/26-27/118",
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "UPI/DR/756749321280/CITYCAB RIDES/ybl",
+   "debit": "980.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "NEFT CR-SBIN0005330-MERIDIAN ENTERPRISES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "168000.00",
+   "account": "1300",
+   "ref": "009/26-27/123",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1671.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 6166",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 6977",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 9788",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 9384",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Tulip Industries",
+   "gstin": "33TSMLJ6098N8Z0",
+   "invoice_no": "BW-5148",
+   "date": "2026-06-10",
+   "taxable": "90700.00",
+   "igst": "0.00",
+   "cgst": "8163.00",
+   "sgst": "8163.00",
+   "total": "107026.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Garuda Pvt Ltd",
+   "gstin": "33WJTCZ7606D5ZS",
+   "invoice_no": "TL-2644",
+   "date": "2026-06-13",
+   "taxable": "64500.00",
+   "igst": "0.00",
+   "cgst": "5805.00",
+   "sgst": "5805.00",
+   "total": "76110.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03_resent.txt",
+   "vendor": "Tulip Industries",
+   "gstin": "33TSMLJ6098N8Z0",
+   "invoice_no": "BW-5148",
+   "date": "2026-06-10",
+   "taxable": "90700.00",
+   "igst": "0.00",
+   "cgst": "8163.00",
+   "sgst": "8163.00",
+   "total": "107026.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "BW-5148"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "BW-5148"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "33150.00",
+   "cgst": "8312.50",
+   "sgst": "8312.50"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "5805.00",
+   "sgst": "5805.00"
+  },
+  "cash_payable": {
+   "igst": "33150",
+   "cgst": "2508",
+   "sgst": "2508"
+  }
+ }
+}

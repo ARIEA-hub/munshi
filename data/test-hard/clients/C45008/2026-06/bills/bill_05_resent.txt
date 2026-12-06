@@ -1,0 +1,11 @@
+INVOICE
+APEX SOLUTIONS
+GSTIN/UIN: 07ZGBNS9484V6ZB
+Invoice No NH-3570   Date: 03/06/2026
+Bill to: Kaveri Electricals  GSTIN 27EMOET9522L8ZH
+
+Taxable value      33100.00
+IGST                5,958.00
+Total       Rs. 39,058.00
+
+Thank you for your business

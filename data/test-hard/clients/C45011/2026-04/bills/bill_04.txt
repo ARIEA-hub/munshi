@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 33VIYFK1014E7ZD
+Invoice No NN-9111   Date: 03.04.2026
+Bill t0: Bhima Hardware Traders  GSTIN 33UPQGM5498R5ZJ
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      9,500.00
+CGST                237.50
+SGST                Rs. 237.50
+Amount Payable       9975.00
+
+Thank y0u for your business

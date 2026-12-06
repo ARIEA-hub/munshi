@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "012/26-27/140",
+  "date": "2026-05-19",
+  "customer": "Garuda & Co",
+  "customer_gstin": "07AANCQ7324E7Z4",
+  "place_of_supply": "07",
+  "taxable": "91500.00",
+  "rate": "5",
+  "igst": "4575.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "96075.00"
+ },
+ {
+  "invoice_no": "012/26-27/141",
+  "date": "2026-05-10",
+  "customer": "Everest Industries",
+  "customer_gstin": "29TGCCJ6425V6ZN",
+  "place_of_supply": "29",
+  "taxable": "85500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "2137.50",
+  "sgst": "2137.50",
+  "total": "89775.00"
+ },
+ {
+  "invoice_no": "012/26-27/142",
+  "date": "2026-05-16",
+  "customer": "Garuda & Co",
+  "customer_gstin": "07AANCQ7324E7Z4",
+  "place_of_supply": "07",
+  "taxable": "160000.00",
+  "rate": "5",
+  "igst": "8000.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "168000.00"
+ },
+ {
+  "invoice_no": "012/26-27/143",
+  "date": "2026-05-12",
+  "customer": "Crescent LLP",
+  "customer_gstin": "07DDWFY3504P8ZU",
+  "place_of_supply": "07",
+  "taxable": "163500.00",
+  "rate": "5",
+  "igst": "8175.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "171675.00"
+ },
+ {
+  "invoice_no": "012/26-27/144",
+  "date": "2026-05-11",
+  "customer": "Garuda & Co",
+  "customer_gstin": "07AANCQ7324E7Z4",
+  "place_of_supply": "07",
+  "taxable": "65500.00",
+  "rate": "5",
+  "igst": "3275.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "68775.00"
+ },
+ {
+  "invoice_no": "012/26-27/145",
+  "date": "2026-05-20",
+  "customer": "Bluefin & Co",
+  "customer_gstin": "29SQVPH5735M1ZF",
+  "place_of_supply": "29",
+  "taxable": "176500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "4412.50",
+  "sgst": "4412.50",
+  "total": "185325.00"
+ }
+]

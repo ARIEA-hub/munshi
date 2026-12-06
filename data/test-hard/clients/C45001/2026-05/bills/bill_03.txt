@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 27UZSVB3933B1ZN
+Bill # EH-5282   Date: 17/05/2026
+Bill to : Vindhya Creative Labs  GSTIN 27NCTNE0025I6ZC
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      8900.00
+CGST                Rs. 222.50
+SGST                222.50
+T0tal       9345.00
+
+Thank you for your business

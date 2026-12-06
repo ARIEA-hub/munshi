@@ -1,0 +1,12 @@
+INVOICE
+KESTREL LLP
+GST No: 07KFUQT8569R3ZD
+Inv No. GX-1202   Date: 04-Apr-26
+Bill to: Sahyadri Electricals  GSTIN 33DLISX8384X5Z5
+
+Description: Goods as per challan (assorted items)
+Taxable value      57,900.00
+IGST                10,422.00
+Grand Total       Rs. 68,322.00
+
+Thank you for your business

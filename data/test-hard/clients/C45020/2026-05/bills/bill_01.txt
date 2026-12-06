@@ -1,0 +1,13 @@
+INVOICE
+LOTUS LLP
+GSTIN: 27TEWUX5052P1ZG
+Invoice No KM-6399   Date: 14/05/2026
+Bill to: Malabar Electricals  GSTIN 27KSGDP9472D9ZK
+
+Description: Goods as per cha1lan (assorted items)
+Taxable value      35,300.00
+CGST                3,177.00
+SGST                3177.00
+Am0unt Payable       Rs. 41,654.00
+
+Thank you for your business

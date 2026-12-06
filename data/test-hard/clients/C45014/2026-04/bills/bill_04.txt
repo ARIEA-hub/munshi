@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GST N0: 29MGEHI1747B7ZO
+Invoice No XY-6184   Date: 16.04.2026
+Bill to: Coromandel Hardware Traders  GSTIN 29KKJHW2884A7ZS
+
+Taxable value      Rs. 37,800.00
+CGST                Rs. 3,402.00
+SGST                3,402.00
+Total       44,604.00
+
+Thank you for your business

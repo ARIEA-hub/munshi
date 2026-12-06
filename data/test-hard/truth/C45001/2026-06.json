@@ -1,0 +1,345 @@
+{
+ "client": "C45001",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR A K NAIR-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 4968533",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*ADV*INDUS INDUSTRIES",
+   "debit": "6700.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N2131893*APEX SOLUTIONS",
+   "debit": "0.00",
+   "credit": "40120.00",
+   "account": "1300",
+   "ref": "001/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "NEFT CR-ICIC0002049-NOVA LLP-INV 150",
+   "debit": "0.00",
+   "credit": "148090.00",
+   "account": "1300",
+   "ref": "001/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "POS 43238401XXXX4549 CITYCAB RIDES",
+   "debit": "1980.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "ATM WDL 938030 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "UPI-ANNAPURNA CATERERS DAILY-annapurna@ybl-305995796864-PAYMENT FROM PHONE",
+   "debit": "1670.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "POS 43072422XXXX9383 BIRYANI HOUSE",
+   "debit": "7930.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "UPI CR RAVI@okbank 9876585737",
+   "debit": "0.00",
+   "credit": "89000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "GST CHALLAN CPIN 71668660009151",
+   "debit": "137160.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT CR-SBIN0003774-DHRUVA INDUSTRIES-INV 149",
+   "debit": "0.00",
+   "credit": "90270.00",
+   "account": "1300",
+   "ref": "001/26-27/149",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT DR-GARUDA & CO-PQ-8875",
+   "debit": "62658.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PQ-8875",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI-ACCOUNTS SOFTWARE ANNUAL-accounts@okaxis-574232603396-PAYMENT FROM PHONE",
+   "debit": "1110.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "NEFT CR-ICIC0007424-NOVA LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "183490.00",
+   "account": "1300",
+   "ref": "001/26-27/153",
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "UPI-URJA DISCOM PORTAL-urja@paytm-125851832370-PAYMENT FROM PHONE",
+   "debit": "7180.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "UPI/DR/187326275291/TASKGRID INC/paytm",
+   "debit": "8930.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "NEFT DR-INDUS INDUSTRIES-UI-5236",
+   "debit": "89444.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UI-5236",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "UPI/DR/240192512162/TANISHKA JEWELLERS/okhdfc",
+   "debit": "21000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/291936794626/NETVISTA FIBRE/okaxis",
+   "debit": "3440.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1213.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 4093",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 6284",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 8803",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 4603",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*VT-8509*PIXELFORGE SOFTWARE",
+   "debit": "93574.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VT-8509",
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Garuda & Co",
+   "gstin": "27PAEAT4712T4ZB",
+   "invoice_no": "PQ-8875",
+   "date": "2026-06-13",
+   "taxable": "53100.00",
+   "igst": "0.00",
+   "cgst": "4779.00",
+   "sgst": "4779.00",
+   "total": "62658.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Indus Industries",
+   "gstin": "07VKJZA5863U2Z0",
+   "invoice_no": "UI-5236",
+   "date": "2026-06-02",
+   "taxable": "75800.00",
+   "igst": "13644.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "89444.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29CTZLS4578W7ZL",
+   "invoice_no": "VT-8509",
+   "date": "2026-06-19",
+   "taxable": "79300.00",
+   "igst": "14274.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "93574.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "89000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "PQ-8875"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "UI-5236"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "UI-5236"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "6700.00",
+   "vendor": "Indus Industries"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "21000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "99000.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "14274.00",
+   "cgst": "4779.00",
+   "sgst": "4779.00"
+  },
+  "cash_payable": {
+   "igst": "75168",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

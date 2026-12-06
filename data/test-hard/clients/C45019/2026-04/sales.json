@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "019/26-27/123",
+  "date": "2026-04-20",
+  "customer": "Horizon Industries",
+  "customer_gstin": "33SMYQW5991C7ZJ",
+  "place_of_supply": "33",
+  "taxable": "34500.00",
+  "rate": "18",
+  "igst": "6210.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "40710.00"
+ },
+ {
+  "invoice_no": "019/26-27/124",
+  "date": "2026-04-14",
+  "customer": "Jasmine Industries",
+  "customer_gstin": "36AZLAH1135T9ZH",
+  "place_of_supply": "36",
+  "taxable": "143500.00",
+  "rate": "18",
+  "igst": "25830.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "169330.00"
+ },
+ {
+  "invoice_no": "019/26-27/125",
+  "date": "2026-04-18",
+  "customer": "Jasmine Industries",
+  "customer_gstin": "36AZLAH1135T9ZH",
+  "place_of_supply": "36",
+  "taxable": "99000.00",
+  "rate": "18",
+  "igst": "17820.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "116820.00"
+ },
+ {
+  "invoice_no": "019/26-27/126",
+  "date": "2026-04-05",
+  "customer": "Horizon Industries",
+  "customer_gstin": "33SMYQW5991C7ZJ",
+  "place_of_supply": "33",
+  "taxable": "136500.00",
+  "rate": "18",
+  "igst": "24570.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "161070.00"
+ },
+ {
+  "invoice_no": "019/26-27/127",
+  "date": "2026-04-20",
+  "customer": "Jasmine Industries",
+  "customer_gstin": "36AZLAH1135T9ZH",
+  "place_of_supply": "36",
+  "taxable": "44500.00",
+  "rate": "18",
+  "igst": "8010.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "52510.00"
+ },
+ {
+  "invoice_no": "019/26-27/128",
+  "date": "2026-04-01",
+  "customer": "Orchid Pvt Ltd",
+  "customer_gstin": "29XFHEC4913T6ZQ",
+  "place_of_supply": "29",
+  "taxable": "63500.00",
+  "rate": "18",
+  "igst": "11430.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "74930.00"
+ }
+]

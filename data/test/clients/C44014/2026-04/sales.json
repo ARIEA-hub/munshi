@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "014/26-27/101",
+  "date": "2026-04-11",
+  "customer": "Jasmine Solutions",
+  "customer_gstin": "36XJFHX0294A2Z2",
+  "place_of_supply": "36",
+  "taxable": "63000.00",
+  "rate": "18",
+  "igst": "11340.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "74340.00"
+ },
+ {
+  "invoice_no": "014/26-27/102",
+  "date": "2026-04-07",
+  "customer": "Jasmine Solutions",
+  "customer_gstin": "36XJFHX0294A2Z2",
+  "place_of_supply": "36",
+  "taxable": "150000.00",
+  "rate": "18",
+  "igst": "27000.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "177000.00"
+ },
+ {
+  "invoice_no": "014/26-27/103",
+  "date": "2026-04-08",
+  "customer": "Nova Industries",
+  "customer_gstin": "36KVEXI2260G2Z4",
+  "place_of_supply": "36",
+  "taxable": "140500.00",
+  "rate": "18",
+  "igst": "25290.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "165790.00"
+ },
+ {
+  "invoice_no": "014/26-27/104",
+  "date": "2026-04-19",
+  "customer": "Apex Solutions",
+  "customer_gstin": "36FCVNJ7316I9ZV",
+  "place_of_supply": "36",
+  "taxable": "40500.00",
+  "rate": "18",
+  "igst": "7290.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "47790.00"
+ },
+ {
+  "invoice_no": "014/26-27/105",
+  "date": "2026-04-08",
+  "customer": "Apex Solutions",
+  "customer_gstin": "36FCVNJ7316I9ZV",
+  "place_of_supply": "36",
+  "taxable": "114500.00",
+  "rate": "18",
+  "igst": "20610.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "135110.00"
+ },
+ {
+  "invoice_no": "014/26-27/106",
+  "date": "2026-04-08",
+  "customer": "Apex Solutions",
+  "customer_gstin": "36FCVNJ7316I9ZV",
+  "place_of_supply": "36",
+  "taxable": "61500.00",
+  "rate": "18",
+  "igst": "11070.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "72570.00"
+ }
+]

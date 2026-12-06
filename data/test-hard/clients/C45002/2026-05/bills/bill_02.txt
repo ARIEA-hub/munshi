@@ -1,0 +1,13 @@
+TAX INVOICE
+ORCHID ENTERPRISES
+GST N0 : 33LCUSA4447A7ZC
+Inv No. FZ-9230   Date: 19-May-26
+Bill to : Saraswati Electricals  GSTIN 33CUEYF2546Z7Z8
+
+Description: Goods as per challan (assorted items)
+Taxable value      19700.00
+CGST                1,773.00
+SGST                1773.00
+Tota1       23246.00
+
+Thank you for your business

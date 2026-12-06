@@ -1,0 +1,15 @@
+{
+ "gstin": "29UXTPB7875R7ZE",
+ "period": "062026",
+ "b2b": [
+  {
+   "supplier_gstin": "24NXZCO7420A9ZJ",
+   "invoice_no": "KR-9689",
+   "date": "2026-06-19",
+   "taxable": "46300.00",
+   "igst": "8334.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  }
+ ]
+}

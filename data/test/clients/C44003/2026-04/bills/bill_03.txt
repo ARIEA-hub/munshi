@@ -1,0 +1,12 @@
+Tax Invoice
+ORCHID SOLUTIONS
+GSTIN: 24ZMWZZ0477G2Z2
+Inv No. SF-7828   Date: 07-Apr-26
+Bill to: Chambal Ethnic Wear  GSTIN 33GFEQG6579D5Z8
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 11,700.00
+IGST                2106.00
+Amount Payable       13,806.00
+
+Thank you for your business

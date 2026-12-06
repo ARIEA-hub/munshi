@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN: 27JTAFN6455N8ZA
+Invoice No WZ-7964   Date: 21/06/2026
+Bill to: Vindhya Digital Works  GSTIN 27WKIFJ3349P1ZJ
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      10,800.00
+CGST                Rs. 270.00
+SGST                270.00
+Total       11,340.00
+
+Thank you for your business

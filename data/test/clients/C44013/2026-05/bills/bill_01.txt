@@ -1,0 +1,12 @@
+INVOICE
+HORIZON PVT LTD
+GSTIN: 24INHEO3118G4ZK
+Bill # NH-3204   Date: 08/05/2026
+Bill to: Yamuna Design Studio  GSTIN 27UDFRH5025A3ZG
+
+Description: Professional services - design / development work
+Taxable value      Rs. 71,800.00
+IGST                Rs. 12,924.00
+Grand Total       84,724.00
+
+Thank you for your business

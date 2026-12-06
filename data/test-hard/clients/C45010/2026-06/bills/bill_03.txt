@@ -1,0 +1,12 @@
+TAX INVOICE
+CRESCENT ENTERPRISES
+GSTIN/UIN: 33BNVZU0760K8ZM
+Inv No. UB-3636   Date: 09-Jun-26
+Bill to: Deccan Digital Works  GSTIN 33IGDPZ2953M8ZG
+
+Taxable value      42900.00
+CGST                3,861.00
+SGST                Rs. 3,861.00
+Total       50,622.00
+
+Thank you for your business

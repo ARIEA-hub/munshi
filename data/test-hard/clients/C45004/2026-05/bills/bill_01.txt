@@ -1,0 +1,13 @@
+Tax Invoice
+GARUDA SOLUTIONS
+GSTIN : 29ISKPV3281D7ZY
+Tax Invoice No: EX-5956   Date: 03/05/2026
+Bi1l to: Tungabhadra Digital Works  GSTIN 29QQKBB7751G1Z0
+
+Description: Professional services - design / development work
+Taxable value      8,100.00
+CGST                Rs. 729.00
+SGST                729.00
+Amount Payable       9558.00
+
+Thank you for your business

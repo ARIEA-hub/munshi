@@ -1,0 +1,11 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN: 29XCFXC3138F5ZQ
+Invoice No KE-7155   Date: 15/06/2026
+Bill to: Sahyadri Fabrics  GSTIN 33POCIY0166K5ZM
+
+Taxable value      11,800.00
+IGST                2124.00
+Grand Total       13924.00
+
+Thank you for your business

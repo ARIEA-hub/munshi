@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29HNDRM9475O8ZH
+Invoice No FX-1934   Date: 04.05.2026
+Bill to: Deccan Creative Labs  GSTIN 33DIVAF3096G5ZP
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 25,300.00
+IGST                Rs. 4,554.00
+Amount Payable       Rs. 29,854.00
+
+Thank you for your business

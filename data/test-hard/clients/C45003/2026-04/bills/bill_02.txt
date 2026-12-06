@@ -1,0 +1,11 @@
+TAX INVOICE
+NOVA & CO
+GST No: 24XDYCS9695K4Z6
+Tax Invoice No : DH-7492   Date: 18/04/2026
+Bill t0: Yamuna Boutique  GSTIN 27AOJCL1414G9ZP
+
+Taxable value      21,500.00
+IGST                3870.00
+Total       25370.00
+
+Thank you for your business

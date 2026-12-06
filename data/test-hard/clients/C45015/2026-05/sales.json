@@ -1,0 +1,93 @@
+[
+ {
+  "invoice_no": "015/26-27/147",
+  "date": "2026-05-20",
+  "customer": "Nova Solutions",
+  "customer_gstin": "24IYUZH5114Q7ZX",
+  "place_of_supply": "24",
+  "taxable": "150500.00",
+  "rate": "5",
+  "igst": "7525.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "158025.00"
+ },
+ {
+  "invoice_no": "015/26-27/148",
+  "date": "2026-05-01",
+  "customer": "Orchid Pvt Ltd",
+  "customer_gstin": "24LQGFC6333F4ZH",
+  "place_of_supply": "24",
+  "taxable": "160500.00",
+  "rate": "5",
+  "igst": "8025.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "168525.00"
+ },
+ {
+  "invoice_no": "015/26-27/149",
+  "date": "2026-05-14",
+  "customer": "Dhruva LLP",
+  "customer_gstin": "29RNXNZ4989D3Z9",
+  "place_of_supply": "29",
+  "taxable": "100500.00",
+  "rate": "5",
+  "igst": "5025.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "105525.00"
+ },
+ {
+  "invoice_no": "015/26-27/150",
+  "date": "2026-05-01",
+  "customer": "Tulip Industries",
+  "customer_gstin": "29QOJQN5997Q3ZZ",
+  "place_of_supply": "29",
+  "taxable": "75500.00",
+  "rate": "5",
+  "igst": "3775.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "79275.00"
+ },
+ {
+  "invoice_no": "015/26-27/151",
+  "date": "2026-05-20",
+  "customer": "Orchid Pvt Ltd",
+  "customer_gstin": "24LQGFC6333F4ZH",
+  "place_of_supply": "24",
+  "taxable": "95500.00",
+  "rate": "5",
+  "igst": "4775.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "100275.00"
+ },
+ {
+  "invoice_no": "015/26-27/152",
+  "date": "2026-05-17",
+  "customer": "Dhruva LLP",
+  "customer_gstin": "29RNXNZ4989D3Z9",
+  "place_of_supply": "29",
+  "taxable": "165500.00",
+  "rate": "5",
+  "igst": "8275.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "173775.00"
+ },
+ {
+  "invoice_no": "015/26-27/153",
+  "date": "2026-05-04",
+  "customer": "Nova Solutions",
+  "customer_gstin": "24IYUZH5114Q7ZX",
+  "place_of_supply": "24",
+  "taxable": "95000.00",
+  "rate": "5",
+  "igst": "4750.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "99750.00"
+ }
+]

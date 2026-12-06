@@ -1,0 +1,13 @@
+Tax Invoice
+BLUEFIN PVT LTD
+GSTIN: 27ZHPIR4718F8Z0
+Tax Invoice No: GD-9769   Date: 16.06.2026
+Bill to : Kaveri Electricals  GSTIN 27EMOET9522L8ZH
+
+Description : Goods as per challan (assorted items)
+Taxable value      50,400.00
+CGST                4536.00
+SGST                4,536.00
+T0tal       59472.00
+
+Thank you for your business

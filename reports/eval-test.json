@@ -1,0 +1,178 @@
+[
+ {
+  "label": "Without learning",
+  "data": "data/test",
+  "learn": false,
+  "llm": false,
+  "client_months": 60,
+  "bank_lines": 1490,
+  "autonomy_rate": 0.8060402684563759,
+  "auto_accuracy": 1.0,
+  "false_auto_rate": 0.0,
+  "escalated_rate": 0.19395973154362417,
+  "suggestion_accuracy_on_escalated": 0.31833910034602075,
+  "trap_recall": 0.9886363636363636,
+  "trap_precision": 1.0,
+  "traps": {
+   "BLOCKED_ITC": {
+    "found": 36,
+    "planted": 36
+   },
+   "DUPLICATE_BILL": {
+    "found": 24,
+    "planted": 24
+   },
+   "INVALID_GSTIN": {
+    "found": 19,
+    "planted": 19
+   },
+   "MISSING_BILL": {
+    "found": 28,
+    "planted": 31
+   },
+   "NOT_IN_GSTR2B": {
+    "found": 22,
+    "planted": 22
+   },
+   "PERSONAL_EXPENSE": {
+    "found": 28,
+    "planted": 28
+   },
+   "SHORT_PAYMENT": {
+    "found": 36,
+    "planted": 36
+   },
+   "TDS_NOT_DEDUCTED": {
+    "found": 39,
+    "planted": 39
+   },
+   "UNEXPLAINED_RECEIPT": {
+    "found": 29,
+    "planted": 29
+   }
+  },
+  "bill_field_accuracy": 1.0,
+  "itc_status_accuracy": 1.0,
+  "gst_exact_rate": 1.0,
+  "gst_exact_after_people": 1.0,
+  "gst_overstated_months": 0,
+  "gst_understated_months": 0,
+  "trap_recall_after_people": 0.9886363636363636,
+  "itc_status_after_people": 1.0,
+  "books_balanced_rate": 1.0,
+  "partner_checks_pass_rate": 1.0,
+  "signed_off_after_answers_rate": 1.0,
+  "questions_per_client_month": {
+   "Client": 2.0166666666666666,
+   "Firm reviewer": 2.8,
+   "Partner": 0.65
+  },
+  "unknown_category_questions_by_month": {
+   "month 1": 2.4,
+   "month 2": 3,
+   "month 3": 3
+  },
+  "seconds_per_client_month": 0.020383333333333333,
+  "wall_seconds": 21.6,
+  "audit_chain_intact": true,
+  "llm_calls": 0,
+  "llm_tokens": [
+   0,
+   0
+  ],
+  "errors_sample": [
+   "C44001 2026-05 MISSED {'type': 'MISSING_BILL', 'amount': '12800.00', 'vendor': 'Everest & Co'}",
+   "C44008 2026-04 MISSED {'type': 'MISSING_BILL', 'amount': '32800.00', 'vendor': 'Pinnacle & Co'}",
+   "C44016 2026-04 MISSED {'type': 'MISSING_BILL', 'amount': '19900.00', 'vendor': 'Apex & Co'}"
+  ],
+  "error_count": 3
+ },
+ {
+  "label": "Munshi (learns from answers)",
+  "data": "data/test",
+  "learn": true,
+  "llm": false,
+  "client_months": 60,
+  "bank_lines": 1490,
+  "autonomy_rate": 0.9100671140939597,
+  "auto_accuracy": 1.0,
+  "false_auto_rate": 0.0,
+  "escalated_rate": 0.08993288590604027,
+  "suggestion_accuracy_on_escalated": 0.6865671641791045,
+  "trap_recall": 0.9886363636363636,
+  "trap_precision": 1.0,
+  "traps": {
+   "BLOCKED_ITC": {
+    "found": 36,
+    "planted": 36
+   },
+   "DUPLICATE_BILL": {
+    "found": 24,
+    "planted": 24
+   },
+   "INVALID_GSTIN": {
+    "found": 19,
+    "planted": 19
+   },
+   "MISSING_BILL": {
+    "found": 28,
+    "planted": 31
+   },
+   "NOT_IN_GSTR2B": {
+    "found": 22,
+    "planted": 22
+   },
+   "PERSONAL_EXPENSE": {
+    "found": 28,
+    "planted": 28
+   },
+   "SHORT_PAYMENT": {
+    "found": 36,
+    "planted": 36
+   },
+   "TDS_NOT_DEDUCTED": {
+    "found": 39,
+    "planted": 39
+   },
+   "UNEXPLAINED_RECEIPT": {
+    "found": 29,
+    "planted": 29
+   }
+  },
+  "bill_field_accuracy": 1.0,
+  "itc_status_accuracy": 1.0,
+  "gst_exact_rate": 1.0,
+  "gst_exact_after_people": 1.0,
+  "gst_overstated_months": 0,
+  "gst_understated_months": 0,
+  "trap_recall_after_people": 0.9886363636363636,
+  "itc_status_after_people": 1.0,
+  "books_balanced_rate": 1.0,
+  "partner_checks_pass_rate": 1.0,
+  "signed_off_after_answers_rate": 1.0,
+  "questions_per_client_month": {
+   "Client": 2.0166666666666666,
+   "Firm reviewer": 0.21666666666666667,
+   "Partner": 0.65
+  },
+  "unknown_category_questions_by_month": {
+   "month 1": 0.3,
+   "month 2": 0.35,
+   "month 3": 0
+  },
+  "seconds_per_client_month": 0.0167,
+  "wall_seconds": 18.9,
+  "audit_chain_intact": true,
+  "llm_calls": 0,
+  "llm_tokens": [
+   0,
+   0
+  ],
+  "errors_sample": [
+   "C44001 2026-05 MISSED {'type': 'MISSING_BILL', 'amount': '12800.00', 'vendor': 'Everest & Co'}",
+   "C44008 2026-04 MISSED {'type': 'MISSING_BILL', 'amount': '32800.00', 'vendor': 'Pinnacle & Co'}",
+   "C44016 2026-04 MISSED {'type': 'MISSING_BILL', 'amount': '19900.00', 'vendor': 'Apex & Co'}"
+  ],
+  "error_count": 3
+ }
+]

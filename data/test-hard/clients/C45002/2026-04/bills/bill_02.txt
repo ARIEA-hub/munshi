@@ -1,0 +1,12 @@
+Tax Invoice
+CRESCENT & CO
+GSTIN/UIN: 33MGNPV1800S7ZB
+Tax Invoice No: QB-8373   Date: 11/04/2026
+Bill to: Saraswati Electricals  GSTIN 33CUEYF2546Z7Z8
+
+Taxable value      15,000.00
+CGST                Rs. 1,350.00
+SGST                Rs. 1,350.00
+Amount Payable       17700.00
+
+Thank you for your business

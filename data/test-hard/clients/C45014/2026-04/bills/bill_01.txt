@@ -1,0 +1,12 @@
+INVOICE
+FALCON ENTERPRISES
+GSTIN/UIN : 29IHJYE4227X1ZQ
+Inv No. PJ-9133   Date : 13/04/2026
+Bill to: Coromandel Hardware Traders  GSTIN 29KKJHW2884A7ZS
+
+Taxable value      Rs. 47,400.00
+CGST                4,266.00
+SGST                4,266.00
+Amount Payable       55,932.00
+
+Thank you for your business

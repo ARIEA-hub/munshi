@@ -1,0 +1,12 @@
+INVOICE
+APEX SOLUTIONS
+GST N0 : 07ZGBNS9484V6ZB
+Tax Invoice No: YV-2053   Date: 02/06/2026
+Bi1l to : Kaveri Electricals  GSTIN 27EMOET9522L8ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 61,200.00
+IGST                Rs. 11,016.00
+Tota1       72216.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+Tax Invoice
+EVEREST PVT LTD
+GST No: 07KFTUW3081N9ZO
+Tax Invoice No: RA-6007   Date: 07-Jun-26
+Bill to: Tungabhadra Electricals  GSTIN 29QABNO7967K9ZD
+
+Description: Goods as per challan (assorted items)
+Taxable value      36200.00
+IGST                6,516.00
+Amount Payable       Rs. 42,716.00
+
+Thank you for your business

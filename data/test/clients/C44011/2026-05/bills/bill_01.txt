@@ -1,0 +1,13 @@
+TAX INVOICE
+FALCON INDUSTRIES
+GSTIN/UIN: 33YOWCX7203V3ZN
+Invoice No WK-8401   Date: 20.05.2026
+Bill to: Sahyadri Electricals  GSTIN 33DLISX8384X5Z5
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 89,400.00
+CGST                8,046.00
+SGST                8046.00
+Amount Payable       Rs. 105,492.00
+
+Thank you for your business

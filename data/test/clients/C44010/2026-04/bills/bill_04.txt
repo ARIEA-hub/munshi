@@ -1,0 +1,12 @@
+INVOICE
+APEX & CO
+GST No: 07ZCPNQ9747L6ZT
+Tax Invoice No: NS-1773   Date: 16-Apr-26
+Bill to: Pennar Digital Works  GSTIN 29UXTPB7875R7ZE
+
+Description: Professional services - design / development work
+Taxable value      73,700.00
+IGST                Rs. 13,266.00
+Total       86,966.00
+
+Thank you for your business

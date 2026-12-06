@@ -1,0 +1,292 @@
+{
+ "client": "C44004",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT PRIYA 8022",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "ATM WDL 521786 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/496145561615/NETVISTA FIBRE/paytm",
+   "debit": "4330.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 1857403",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "NEFT CR-SBIN0004684-HORIZON PVT LTD-INV 142",
+   "debit": "0.00",
+   "credit": "67850.00",
+   "account": "1300",
+   "ref": "004/26-27/142",
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "UPI/DR/420957871085/BESCOM BILLPAY/paytm",
+   "debit": "6990.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "UPI/DR/751077416995/METRO SMART CARD TOPUP/okaxis",
+   "debit": "7740.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI/DR/969135708107/WORKSUITE SUBSCRIPTION/ybl",
+   "debit": "3300.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "NEFT DR-JASMINE LLP-ADV",
+   "debit": "32400.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "NEFT CR-SBIN0004777-HORIZON PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "25960.00",
+   "account": "1300",
+   "ref": "004/26-27/141",
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI/DR/983211488048/ANNAPURNA CATERERS DAILY/paytm",
+   "debit": "1390.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "NEFT CR-SBIN0007472-CRESCENT SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "64310.00",
+   "account": "1300",
+   "ref": "004/26-27/140",
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "UPI/DR/801999646570/CITYCAB RIDES/ybl",
+   "debit": "3010.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "GST CHALLAN CPIN 70750487178425",
+   "debit": "29196.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "NEFT CR-HDFC0002477-ORCHID LLP-INV 138",
+   "debit": "0.00",
+   "credit": "199420.00",
+   "account": "1300",
+   "ref": "004/26-27/138",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT CR-SBIN0001110-APEX ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "77880.00",
+   "account": "1300",
+   "ref": "004/26-27/143",
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT DR-JASMINE LLP-DG-5463",
+   "debit": "71744.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DG-5463",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "NEFT DR-HORIZON PVT LTD-DE-2298",
+   "debit": "57230.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DE-2298",
+   "trap": "TDS_NOT_DEDUCTED"
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1649.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 6989",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI CR KIRAN@okbank 2677681536",
+   "debit": "0.00",
+   "credit": "63000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Horizon Pvt Ltd",
+   "gstin": "07IMRWD4601M9Z2",
+   "invoice_no": "DE-2298",
+   "date": "2026-06-01",
+   "taxable": "48500.00",
+   "igst": "8730.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "57230.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Jasmine LLP",
+   "gstin": "07GSHCH4228G6ZC",
+   "invoice_no": "DG-5463",
+   "date": "2026-06-21",
+   "taxable": "60800.00",
+   "igst": "10944.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "71744.00",
+   "account": "6800",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "63000.00"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "DE-2298"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "DG-5463"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "32400.00",
+   "vendor": "Jasmine LLP"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "70740.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "19674.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "51066",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

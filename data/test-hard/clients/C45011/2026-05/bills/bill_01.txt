@@ -1,0 +1,11 @@
+Tax Invoice
+TULIP ENTERPRISES
+GSTIN: 24YOYDO7470U2ZH
+Bill # SP-9820   Date: 16/05/2026
+Bi1l to: Bhima Hardware Traders  GSTIN 33UPQGM5498R5ZJ
+
+Taxable value      49200.00
+IGST                Rs. 8,856.00
+T0tal       58,056.00
+
+Thank you for your business

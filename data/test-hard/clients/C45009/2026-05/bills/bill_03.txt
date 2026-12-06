@@ -1,0 +1,12 @@
+Tax Invoice
+FALCON LLP
+GSTIN/UIN: 29OHQVK6517F6Z4
+Invoice No UU-3494   Date: 01/05/2026
+Bill to: Sutlej Fabrics  GSTIN 29XABJD3261P5Z4
+
+Taxable value      Rs. 12,300.00
+CGST                Rs. 1,107.00
+SGST                1107.00
+Total       14,514.00
+
+Thank you for your business

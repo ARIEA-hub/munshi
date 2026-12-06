@@ -1,0 +1,371 @@
+{
+ "client": "C44003",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT ARJUN 8641",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT SANA 8296",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-01",
+   "narration": "UPI/DR/271189132016/OFFICE CANTEEN/paytm",
+   "debit": "2280.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/707372608030/TASKGRID INC/paytm",
+   "debit": "2290.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "ATM WDL 907757 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 5378906",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI/DR/671015794384/METRO SMART CARD TOPUP/paytm",
+   "debit": "1950.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "UPI CR KIRAN@okbank 8821444894",
+   "debit": "0.00",
+   "credit": "78000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-RZ-4165",
+   "debit": "7140.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "RZ-4165",
+   "trap": null
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "UPI/DR/572385104401/ZESTO FOODS/ybl",
+   "debit": "6090.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "NEFT CR-HDFC0007554-GARUDA ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "112875.00",
+   "account": "1300",
+   "ref": "003/26-27/160",
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/321451297343/CITYPOWER ELECTRICITY/paytm",
+   "debit": "8870.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI/DR/300406088718/SKYLINK BROADBAND/okaxis",
+   "debit": "7020.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT DR-FALCON PVT LTD-BQ-8924",
+   "debit": "72924.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BQ-8924",
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "NEFT DR-ORCHID SOLUTIONS-ZU-7321",
+   "debit": "94518.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ZU-7321",
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "NEFT CR-UTIB0006486-GARUDA ENTERPRISES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "165375.00",
+   "account": "1300",
+   "ref": "003/26-27/161",
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI/DR/875457580372/CLOUDNEST HOSTING/okaxis",
+   "debit": "2180.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "NEFT CR-SBIN0007481-LOTUS LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "155925.00",
+   "account": "1300",
+   "ref": "003/26-27/165",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "NEFT DR-FALCON PVT LTD-QE-8927",
+   "debit": "69738.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QE-8927",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/770882649869/CITYCAB RIDES/okaxis",
+   "debit": "6220.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1468.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 5572",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 7318",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Falcon Pvt Ltd",
+   "gstin": "07WEWBP1414Y5ZE",
+   "invoice_no": "BQ-8924",
+   "date": "2026-06-18",
+   "taxable": "61800.00",
+   "igst": "11124.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "72924.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Nova LLP",
+   "gstin": "24PVDAO6712V1ZB",
+   "invoice_no": "DK-6670",
+   "date": "2026-06-04",
+   "taxable": "80400.00",
+   "igst": "14472.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "94872.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Falcon Pvt Ltd",
+   "gstin": "07WEWBP1414Y5ZE",
+   "invoice_no": "QE-8927",
+   "date": "2026-06-01",
+   "taxable": "59100.00",
+   "igst": "10638.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "69738.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Orchid Solutions",
+   "gstin": "24ZMWZZ0477G2Z2",
+   "invoice_no": "ZU-7321",
+   "date": "2026-06-03",
+   "taxable": "80100.00",
+   "igst": "14418.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "94518.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33GRXFH3029F3Z5",
+   "invoice_no": "RZ-4165",
+   "date": "2026-06-18",
+   "taxable": "6800.00",
+   "igst": "0.00",
+   "cgst": "170.00",
+   "sgst": "170.00",
+   "total": "7140.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06_resent.txt",
+   "vendor": "Orchid Solutions",
+   "gstin": "24ZMWZZ0477G2Z2",
+   "invoice_no": "ZU-7321",
+   "date": "2026-06-03",
+   "taxable": "80100.00",
+   "igst": "14418.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "94518.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "78000.00"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "RZ-4165"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "ZU-7321"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "41250.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "50652.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

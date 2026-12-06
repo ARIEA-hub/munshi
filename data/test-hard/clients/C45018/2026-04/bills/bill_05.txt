@@ -1,0 +1,12 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN: 29BITGR7478T9ZP
+Bill # VV-7260   Date : 20.04.2026
+Bi1l to: Ganga Fabrics  GSTIN 33IMZXC8770F5ZV
+
+Descripti0n : Annual software licence - PixelForge Pro
+Taxable value      Rs. 14,500.00
+IGST                Rs. 2,610.00
+Amount Payable       Rs. 17,110.00
+
+Thank you for your business

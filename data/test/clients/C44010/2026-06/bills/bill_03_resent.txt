@@ -1,0 +1,12 @@
+Tax Invoice
+SUMMIT SOLUTIONS
+GSTIN: 24NXZCO7420A9ZJ
+Inv No. UX-9755   Date: 21.06.2026
+Bill to: Pennar Digital Works  GSTIN 29UXTPB7875R7ZE
+
+Description: Professional services - design / development work
+Taxable value      Rs. 61,700.00
+IGST                11106.00
+Amount Payable       72,806.00
+
+Thank you for your business

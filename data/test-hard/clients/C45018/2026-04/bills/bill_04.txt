@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 33IXVLD1767R3ZM
+Inv0ice No XG-7565   Date: 22-Apr-26
+Bill to : Ganga Fabrics  GSTIN 33IMZXC8770F5ZV
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      3350.00
+CGST                Rs. 83.75
+SGST                83.75
+Grand Total       Rs. 3,517.50
+
+Thank y0u for your business

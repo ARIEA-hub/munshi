@@ -1,0 +1,13 @@
+Tax Inv0ice
+APEX ENTERPRISES
+GST No : 27EWCAR7996A7ZP
+Bill # JR-7467   Date: 11.05.2026
+Bill to: Krishna Creative Labs  GSTIN 27BEIOM5319R7ZN
+
+Description : Professiona1 services - design / development work
+Taxable value      8300.00
+CGST                747.00
+SGST                747.00
+Total       9794.00
+
+Thank you for your business

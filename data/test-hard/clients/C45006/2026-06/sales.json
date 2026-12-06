@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "006/26-27/115",
+  "date": "2026-06-07",
+  "customer": "Kestrel Industries",
+  "customer_gstin": "07JYOMJ9994O4ZX",
+  "place_of_supply": "07",
+  "taxable": "172000.00",
+  "rate": "5",
+  "igst": "8600.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "180600.00"
+ },
+ {
+  "invoice_no": "006/26-27/116",
+  "date": "2026-06-14",
+  "customer": "Garuda Enterprises",
+  "customer_gstin": "33MPYIO1289F1ZG",
+  "place_of_supply": "33",
+  "taxable": "120500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "3012.50",
+  "sgst": "3012.50",
+  "total": "126525.00"
+ },
+ {
+  "invoice_no": "006/26-27/117",
+  "date": "2026-06-02",
+  "customer": "Meridian Pvt Ltd",
+  "customer_gstin": "29CMBHL6340G1ZI",
+  "place_of_supply": "29",
+  "taxable": "127500.00",
+  "rate": "5",
+  "igst": "6375.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "133875.00"
+ },
+ {
+  "invoice_no": "006/26-27/118",
+  "date": "2026-06-08",
+  "customer": "Everest Industries",
+  "customer_gstin": "33OHLYO3324I3ZF",
+  "place_of_supply": "33",
+  "taxable": "166500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "4162.50",
+  "sgst": "4162.50",
+  "total": "174825.00"
+ }
+]

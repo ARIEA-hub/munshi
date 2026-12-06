@@ -1,0 +1,12 @@
+TAX INVOICE
+SUMMIT SOLUTIONS
+GST No: 24YJPFM6423I1ZW
+Inv No. JF-1457   Date: 20-Apr-26
+Bill to: Bhima Electricals  GSTIN 27YNRAC7155U9ZX
+
+Description: Goods as per challan (assorted items)
+Taxable value      40400.00
+IGST                7272.00
+Amount Payable       47672.00
+
+Thank you for your business

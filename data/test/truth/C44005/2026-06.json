@@ -1,0 +1,375 @@
+{
+ "client": "C44005",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/169559575301/OFFICE CANTEEN/ybl",
+   "debit": "8390.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-04",
+   "narration": "UPI/DR/208454115243/WORKSUITE SUBSCRIPTION/okaxis",
+   "debit": "1940.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 7052362",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-07",
+   "narration": "NEFT CR-HDFC0005521-HORIZON INDUSTRIES-INV 153",
+   "debit": "0.00",
+   "credit": "28320.00",
+   "account": "1300",
+   "ref": "005/26-27/153",
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "NEFT DR-QUARTZ LLP-IG-1627",
+   "debit": "22538.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "IG-1627",
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI/DR/559724747705/SKYLINK BROADBAND/ybl",
+   "debit": "8900.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI/DR/684202597173/TASKGRID INC/ybl",
+   "debit": "6110.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "UPI/DR/438013755241/ANNAPURNA CATERERS DAILY/okaxis",
+   "debit": "7180.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "UPI/DR/967650531370/TANISHKA JEWELLERS/okhdfc",
+   "debit": "50500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "NEFT CR-HDFC0006482-APEX LLP-INV 152",
+   "debit": "0.00",
+   "credit": "51920.00",
+   "account": "1300",
+   "ref": "005/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "ATM WDL 860425 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "NEFT CR-SBIN0004666-NOVA SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "75520.00",
+   "account": "1300",
+   "ref": "005/26-27/151",
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "GST CHALLAN CPIN 36182790529528",
+   "debit": "56718.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "UPI/DR/568396456300/URJA DISCOM PORTAL/paytm",
+   "debit": "6020.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "NEFT CR-UTIB0002869-EVEREST ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "165200.00",
+   "account": "1300",
+   "ref": "005/26-27/156",
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "NEFT CR-ICIC0008287-APEX LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "50740.00",
+   "account": "1300",
+   "ref": "005/26-27/154",
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "NEFT DR-APEX SOLUTIONS-PS-5220",
+   "debit": "102896.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "PS-5220",
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "NEFT CR-HDFC0009552-NOVA SOLUTIONS-INV 157",
+   "debit": "0.00",
+   "credit": "175230.00",
+   "account": "1300",
+   "ref": "005/26-27/157",
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "NEFT DR-SUMMIT SOLUTIONS-MD-2498",
+   "debit": "53690.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "MD-2498",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI/DR/159829014350/FUEL STATION/paytm",
+   "debit": "1630.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-HH-6077",
+   "debit": "109976.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HH-6077",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2385.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 8661",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 7066",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT SANA 2961",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "UPI/DR/766941281502/TELEDOT RECHARGE/ybl",
+   "debit": "900.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Summit Solutions",
+   "gstin": "29DVIRS0298F8ZQ",
+   "invoice_no": "MD-2498",
+   "date": "2026-06-04",
+   "taxable": "45500.00",
+   "igst": "0.00",
+   "cgst": "4095.00",
+   "sgst": "4095.00",
+   "total": "53690.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Quartz LLP",
+   "gstin": "07RFQCH0315K5Z0",
+   "invoice_no": "IG-1627",
+   "date": "2026-06-12",
+   "taxable": "19100.00",
+   "igst": "3438.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "22538.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Quartz LLP",
+   "gstin": "07AOAOZ7307Y2ZR",
+   "invoice_no": "JG-8543",
+   "date": "2026-06-20",
+   "taxable": "44700.00",
+   "igst": "8046.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "52746.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Apex Solutions",
+   "gstin": "29AVUBJ3921U1Z7",
+   "invoice_no": "PS-5220",
+   "date": "2026-06-07",
+   "taxable": "87200.00",
+   "igst": "0.00",
+   "cgst": "7848.00",
+   "sgst": "7848.00",
+   "total": "102896.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29LSHWC4688T4ZW",
+   "invoice_no": "HH-6077",
+   "date": "2026-06-19",
+   "taxable": "93200.00",
+   "igst": "0.00",
+   "cgst": "8388.00",
+   "sgst": "8388.00",
+   "total": "109976.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "MD-2498"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "IG-1627"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "50500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "115290.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "8046.00",
+   "cgst": "16236.00",
+   "sgst": "16236.00"
+  },
+  "cash_payable": {
+   "igst": "74772",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

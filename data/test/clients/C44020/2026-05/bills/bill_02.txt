@@ -1,0 +1,12 @@
+Tax Invoice
+BLUEFIN PVT LTD
+GST No: 24WBHAT6293W6ZH
+Bill # MS-5523   Date: 11/05/2026
+Bill to: Ganga Electricals  GSTIN 29DSOYQ1997D8ZA
+
+Description: Goods as per challan (assorted items)
+Taxable value      83700.00
+IGST                Rs. 15,066.00
+Grand Total       Rs. 98,766.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 27XXXOV0838C5Z9
+Inv No. TA-7462   Date: 01-Jun-26
+Bi1l to: Yamuna Boutique  GSTIN 27AOJCL1414G9ZP
+
+Description : Lunch catering for staff - 22 plates
+Taxable value      Rs. 7,800.00
+CGST                195.00
+SGST                Rs. 195.00
+Grand Total       8,190.00
+
+Thank you for your business

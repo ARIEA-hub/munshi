@@ -1,0 +1,13 @@
+INVOICE
+LOTUS LLP
+GST No: 27TEWUX5052P1ZG
+Bill # CW-3190   Date: 18-Jun-26
+Bill to: Malabar Electricals  GSTIN 27KSGDP9472D9ZK
+
+Description: Goods as per challan (assorted items)
+Taxab1e value      34,500.00
+CGST                Rs. 3,105.00
+SGST                Rs. 3,105.00
+Grand Total       40710.00
+
+Thank you for your business

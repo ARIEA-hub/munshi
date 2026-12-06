@@ -1,0 +1,13 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29NMANA7768N3Z7
+Tax Invoice No: CG-3017   Date: 14/05/2026
+Bill to: Pennar Digital Works  GSTIN 29UXTPB7875R7ZE
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      81400.00
+CGST                Rs. 7,326.00
+SGST                7326.00
+Amount Payable       96,052.00
+
+Thank you for your business

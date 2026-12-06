@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "018/26-27/123",
+  "date": "2026-06-18",
+  "customer": "Bluefin Solutions",
+  "customer_gstin": "33LYBZG6476P4Z1",
+  "place_of_supply": "33",
+  "taxable": "177500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "4437.50",
+  "sgst": "4437.50",
+  "total": "186375.00"
+ },
+ {
+  "invoice_no": "018/26-27/124",
+  "date": "2026-06-11",
+  "customer": "Nova LLP",
+  "customer_gstin": "07OZVGQ7413D9ZX",
+  "place_of_supply": "07",
+  "taxable": "128000.00",
+  "rate": "5",
+  "igst": "6400.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "134400.00"
+ },
+ {
+  "invoice_no": "018/26-27/125",
+  "date": "2026-06-14",
+  "customer": "Kestrel Enterprises",
+  "customer_gstin": "07BTSCN9267U4ZQ",
+  "place_of_supply": "07",
+  "taxable": "80000.00",
+  "rate": "5",
+  "igst": "4000.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "84000.00"
+ },
+ {
+  "invoice_no": "018/26-27/126",
+  "date": "2026-06-17",
+  "customer": "Pinnacle & Co",
+  "customer_gstin": "07XPNKT3748C6Z3",
+  "place_of_supply": "07",
+  "taxable": "119500.00",
+  "rate": "5",
+  "igst": "5975.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "125475.00"
+ },
+ {
+  "invoice_no": "018/26-27/127",
+  "date": "2026-06-04",
+  "customer": "Jasmine Industries",
+  "customer_gstin": "27KBXLH4286H9ZR",
+  "place_of_supply": "27",
+  "taxable": "37000.00",
+  "rate": "5",
+  "igst": "1850.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "38850.00"
+ }
+]

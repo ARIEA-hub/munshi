@@ -1,0 +1,13 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN: 29FCHEZ8794N7Z0
+Bill # GQ-3811   Date: 16-Jun-26
+Bill to: Ganga Electricals  GSTIN 29DSOYQ1997D8ZA
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      8,900.00
+CGST                Rs. 801.00
+SGST                801.00
+Total       Rs. 10,502.00
+
+Thank you for your business

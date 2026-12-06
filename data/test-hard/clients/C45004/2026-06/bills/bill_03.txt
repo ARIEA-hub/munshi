@@ -1,0 +1,12 @@
+INVOICE
+ORCHID & CO
+GSTIN/UIN: 24LQTST4011D7ZA
+Inv No. IO-5428   Date: 09-Jun-26
+Bill to: Tungabhadra Digital Works  GSTIN 29QQKBB7751G1Z0
+
+Description : Professional services - design / development work
+Taxable value      Rs. 39,200.00
+IGST                Rs. 7,056.00
+T0tal       Rs. 46,256.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+TAX INVOICE
+FALCON PVT LTD
+GSTIN: 07WEWBP1414Y5ZE
+Inv No. PP-3298   Date: 09-Apr-26
+Bill to: Chambal Ethnic Wear  GSTIN 33GFEQG6579D5Z8
+
+Description: Goods as per challan (assorted items)
+Taxable value      31300.00
+IGST                5,634.00
+Amount Payable       36,934.00
+
+Thank you for your business

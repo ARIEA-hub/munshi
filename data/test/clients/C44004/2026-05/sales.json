@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "004/26-27/132",
+  "date": "2026-05-07",
+  "customer": "Orchid LLP",
+  "customer_gstin": "36GSHEW7752B9ZO",
+  "place_of_supply": "36",
+  "taxable": "68000.00",
+  "rate": "18",
+  "igst": "12240.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "80240.00"
+ },
+ {
+  "invoice_no": "004/26-27/133",
+  "date": "2026-05-12",
+  "customer": "Meridian LLP",
+  "customer_gstin": "36FJCYJ8669E9Z4",
+  "place_of_supply": "36",
+  "taxable": "42500.00",
+  "rate": "18",
+  "igst": "7650.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "50150.00"
+ },
+ {
+  "invoice_no": "004/26-27/134",
+  "date": "2026-05-18",
+  "customer": "Horizon Pvt Ltd",
+  "customer_gstin": "24OFSQV4870O8ZQ",
+  "place_of_supply": "24",
+  "taxable": "48000.00",
+  "rate": "18",
+  "igst": "8640.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "56640.00"
+ },
+ {
+  "invoice_no": "004/26-27/135",
+  "date": "2026-05-08",
+  "customer": "Apex Enterprises",
+  "customer_gstin": "36QXFFT5511C6ZN",
+  "place_of_supply": "36",
+  "taxable": "26500.00",
+  "rate": "18",
+  "igst": "4770.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "31270.00"
+ },
+ {
+  "invoice_no": "004/26-27/136",
+  "date": "2026-05-12",
+  "customer": "Meridian LLP",
+  "customer_gstin": "36FJCYJ8669E9Z4",
+  "place_of_supply": "36",
+  "taxable": "33500.00",
+  "rate": "18",
+  "igst": "6030.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "39530.00"
+ },
+ {
+  "invoice_no": "004/26-27/137",
+  "date": "2026-05-15",
+  "customer": "Orchid LLP",
+  "customer_gstin": "36GSHEW7752B9ZO",
+  "place_of_supply": "36",
+  "taxable": "81500.00",
+  "rate": "18",
+  "igst": "14670.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "96170.00"
+ }
+]

@@ -1,0 +1,12 @@
+INVOICE
+CRESCENT & CO
+GSTIN/UIN: 24ZICNM1394A6Z1
+Tax Invoice No: YN-6384   Date: 05-Apr-26
+Bill t0: Aravali Design Studio  GSTIN 27CBPTE3858I9ZR
+
+Description : Professional services - design / development work
+Taxable value      Rs. 13,400.00
+IGST                2,412.00
+Total       15812.00
+
+Thank you for your business

@@ -1,0 +1,80 @@
+[
+ {
+  "invoice_no": "007/26-27/138",
+  "date": "2026-05-05",
+  "customer": "Apex & Co",
+  "customer_gstin": "07JUWDG6010U3Z7",
+  "place_of_supply": "07",
+  "taxable": "46500.00",
+  "rate": "18",
+  "igst": "8370.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "54870.00"
+ },
+ {
+  "invoice_no": "007/26-27/139",
+  "date": "2026-05-02",
+  "customer": "Falcon & Co",
+  "customer_gstin": "33ZLYUH2968R2Z0",
+  "place_of_supply": "33",
+  "taxable": "106000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "9540.00",
+  "sgst": "9540.00",
+  "total": "125080.00"
+ },
+ {
+  "invoice_no": "007/26-27/140",
+  "date": "2026-05-18",
+  "customer": "Lotus LLP",
+  "customer_gstin": "36TSTGG6939A2ZH",
+  "place_of_supply": "36",
+  "taxable": "123000.00",
+  "rate": "18",
+  "igst": "22140.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "145140.00"
+ },
+ {
+  "invoice_no": "007/26-27/141",
+  "date": "2026-05-14",
+  "customer": "Indus Industries",
+  "customer_gstin": "07PDOWD9464P5ZS",
+  "place_of_supply": "07",
+  "taxable": "81000.00",
+  "rate": "18",
+  "igst": "14580.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "95580.00"
+ },
+ {
+  "invoice_no": "007/26-27/142",
+  "date": "2026-05-17",
+  "customer": "Lotus LLP",
+  "customer_gstin": "36TSTGG6939A2ZH",
+  "place_of_supply": "36",
+  "taxable": "110500.00",
+  "rate": "18",
+  "igst": "19890.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "130390.00"
+ },
+ {
+  "invoice_no": "007/26-27/143",
+  "date": "2026-05-20",
+  "customer": "Falcon & Co",
+  "customer_gstin": "33ZLYUH2968R2Z0",
+  "place_of_supply": "33",
+  "taxable": "45000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "4050.00",
+  "sgst": "4050.00",
+  "total": "53100.00"
+ }
+]

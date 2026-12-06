@@ -1,0 +1,13 @@
+Tax Invoice
+FALCON ENTERPRISES
+GST No: 29IHJYE4227X1ZQ
+Inv No. HK-9584   Date: 18/06/2026
+Bill to: Coromandel Hardware Traders  GSTIN 29KKJHW2884A7ZS
+
+Descripti0n: Goods as per challan (assorted items)
+Taxable value      41,900.00
+CGST                3771.00
+SGST                3771.00
+Total       Rs. 49,442.00
+
+Thank you for your business

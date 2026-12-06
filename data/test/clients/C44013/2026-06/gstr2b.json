@@ -1,0 +1,24 @@
+{
+ "gstin": "27UDFRH5025A3ZG",
+ "period": "062026",
+ "b2b": [
+  {
+   "supplier_gstin": "24RSSBS8099A5ZD",
+   "invoice_no": "DX-2539",
+   "date": "2026-06-14",
+   "taxable": "18000.00",
+   "igst": "3240.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  {
+   "supplier_gstin": "27YXZBB8351Q5ZG",
+   "invoice_no": "LA-7447",
+   "date": "2026-06-02",
+   "taxable": "41000.00",
+   "igst": "0.00",
+   "cgst": "3690.00",
+   "sgst": "3690.00"
+  }
+ ]
+}

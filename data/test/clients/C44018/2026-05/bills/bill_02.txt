@@ -1,0 +1,13 @@
+Tax Invoice
+APEX ENTERPRISES
+GSTIN: 29NNTIL5405C7ZQ
+Invoice No VJ-1669   Date: 14/05/2026
+Bill to: Sutlej Ethnic Wear  GSTIN 29QXMQX3617G4ZB
+
+Description: Goods as per challan (assorted items)
+Taxable value      83700.00
+CGST                7,533.00
+SGST                7,533.00
+Amount Payable       98766.00
+
+Thank you for your business

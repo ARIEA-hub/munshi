@@ -1,0 +1,12 @@
+Tax Invoice
+SUMMIT SOLUTIONS
+GST No: 24FSUVK4776S8ZU
+Invoice No SA-4424   Date: 11.04.2026
+Bill to: Coromandel Fabrics  GSTIN 29FVDAR8504Z6ZT
+
+Description: Goods as per challan (assorted items)
+Taxable value      59,700.00
+IGST                Rs. 10,746.00
+Amount Payable       70,446.00
+
+Thank you for your business

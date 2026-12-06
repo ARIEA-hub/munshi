@@ -1,0 +1,12 @@
+TAX INVOICE
+LOTUS LLP
+GSTIN/UIN: 07ZKYMY2910T7Z0
+Invoice No XD-6295   Date: 21.04.2026
+Bill to: Sutlej Ethnic Wear  GSTIN 29QXMQX3617G4ZB
+
+Description: Goods as per challan (assorted items)
+Taxable value      28,600.00
+IGST                Rs. 5,148.00
+Amount Payable       33748.00
+
+Thank you for your business

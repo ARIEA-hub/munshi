@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "019/26-27/130",
+  "date": "2026-04-19",
+  "customer": "Riverside LLP",
+  "customer_gstin": "33PHOJP4624Q9ZD",
+  "place_of_supply": "33",
+  "taxable": "52500.00",
+  "rate": "18",
+  "igst": "9450.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "61950.00"
+ },
+ {
+  "invoice_no": "019/26-27/131",
+  "date": "2026-04-14",
+  "customer": "Crescent Solutions",
+  "customer_gstin": "24ASGJR7310P4ZK",
+  "place_of_supply": "24",
+  "taxable": "61500.00",
+  "rate": "18",
+  "igst": "11070.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "72570.00"
+ },
+ {
+  "invoice_no": "019/26-27/132",
+  "date": "2026-04-15",
+  "customer": "Dhruva LLP",
+  "customer_gstin": "07RCMJC5707D5ZO",
+  "place_of_supply": "07",
+  "taxable": "91500.00",
+  "rate": "18",
+  "igst": "16470.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "107970.00"
+ },
+ {
+  "invoice_no": "019/26-27/133",
+  "date": "2026-04-06",
+  "customer": "Crescent Solutions",
+  "customer_gstin": "24ASGJR7310P4ZK",
+  "place_of_supply": "24",
+  "taxable": "174500.00",
+  "rate": "18",
+  "igst": "31410.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "205910.00"
+ }
+]

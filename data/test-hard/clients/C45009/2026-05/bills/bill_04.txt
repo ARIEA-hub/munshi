@@ -1,0 +1,12 @@
+TAX INVOICE
+KESTREL SOLUTIONS
+GST No : 24VLNPF4200D2Z0
+Tax Invoice No: LB-2734   Date: 07-May-26
+Bill to: Sutlej Fabrics  GSTIN 29XABJD3261P5Z4
+
+Descripti0n: Goods as per challan (assorted items)
+Taxable value      35300.00
+IGST                6,354.00
+Grand Total       Rs. 41,654.00
+
+Thank you for your business

@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "014/26-27/114",
+  "date": "2026-06-08",
+  "customer": "Kestrel Pvt Ltd",
+  "customer_gstin": "07IIAXQ7318V1ZQ",
+  "place_of_supply": "07",
+  "taxable": "33000.00",
+  "rate": "18",
+  "igst": "5940.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "38940.00"
+ },
+ {
+  "invoice_no": "014/26-27/115",
+  "date": "2026-06-12",
+  "customer": "Jasmine Solutions",
+  "customer_gstin": "36XJFHX0294A2Z2",
+  "place_of_supply": "36",
+  "taxable": "154500.00",
+  "rate": "18",
+  "igst": "27810.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "182310.00"
+ },
+ {
+  "invoice_no": "014/26-27/116",
+  "date": "2026-06-03",
+  "customer": "Apex Solutions",
+  "customer_gstin": "36FCVNJ7316I9ZV",
+  "place_of_supply": "36",
+  "taxable": "166000.00",
+  "rate": "18",
+  "igst": "29880.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "195880.00"
+ },
+ {
+  "invoice_no": "014/26-27/117",
+  "date": "2026-06-16",
+  "customer": "Dhruva & Co",
+  "customer_gstin": "36BEDUE3545E7ZG",
+  "place_of_supply": "36",
+  "taxable": "50000.00",
+  "rate": "18",
+  "igst": "9000.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "59000.00"
+ }
+]

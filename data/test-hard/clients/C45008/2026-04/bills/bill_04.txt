@@ -1,0 +1,13 @@
+Tax Invoice
+NOVA ENTERPRISES
+GST No: 27PJJAU2053J6Z0
+Inv N0. WD-9168   Date: 05.04.2026
+Bill to: Kaveri Electricals  GSTIN 27EMOET9522L8ZH
+
+Description: Goods as per challan (assorted items)
+Taxab1e value      Rs. 31,400.00
+CGST                Rs. 2,826.00
+SGST                2,826.00
+Amount Payable       37052.00
+
+Thank you for your business

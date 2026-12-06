@@ -1,0 +1,13 @@
+TAX INVOICE
+CRESCENT & CO
+GSTIN: 33MGNPV1800S7ZB
+Invoice No FK-6687   Date: 13/05/2026
+Bill to: Saraswati Electricals  GSTIN 33CUEYF2546Z7Z8
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 38,700.00
+CGST                Rs. 3,483.00
+SGST                3,483.00
+Tota1       45666.00
+
+Thank you for your business

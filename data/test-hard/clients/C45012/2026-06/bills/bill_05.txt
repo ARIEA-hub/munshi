@@ -1,0 +1,12 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN : 33WVFFQ0471E1ZU
+Bill # WM-7551   Date: 07-Jun-26
+Bill to: Sahyadri Fabrics  GSTIN 33POCIY0166K5ZM
+
+Taxable value      Rs. 8,350.00
+CGST                208.75
+SGST                208.75
+Grand Total       8,767.50
+
+Thank y0u for your business

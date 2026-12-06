@@ -1,0 +1,12 @@
+Tax Invoice
+LOTUS ENTERPRISES
+GSTIN/UIN: 24RSSBS8099A5ZD
+Invoice No SD-2180   Date: 20/04/2026
+Bill to: Yamuna Design Studio  GSTIN 27UDFRH5025A3ZG
+
+Description: Professional services - design / development work
+Taxable value      25,200.00
+IGST                Rs. 4,536.00
+Amount Payable       29736.00
+
+Thank you for your business

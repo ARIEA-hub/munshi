@@ -1,0 +1,376 @@
+{
+ "client": "C45017",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 3659486",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI/DR/345838840872/ZOOMLINE ISP/okaxis",
+   "debit": "2270.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-06",
+   "narration": "UPI/DR/962964898270/DESIGNHUB ANNUAL/paytm",
+   "debit": "640.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-WM-4507",
+   "debit": "11812.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WM-4507",
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "POS 45769840XXXX2743 CODEVAULT SEATS",
+   "debit": "1800.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "UPI/DR/907781418237/CITYCAB RIDES/okaxis",
+   "debit": "930.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "NEFT CR-HDFC0006456-ORCHID INDUSTRIES-INV 150",
+   "debit": "0.00",
+   "credit": "202370.00",
+   "account": "1300",
+   "ref": "017/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "UPI/DR/823246604343/SHAKTI POWER CO/okaxis",
+   "debit": "7970.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "IMPS CR RIVERSIDE SOLUTION 571918",
+   "debit": "0.00",
+   "credit": "128502.00",
+   "account": "1300",
+   "ref": "017/26-27/154",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-12",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N1255134*NOVA LLP",
+   "debit": "0.00",
+   "credit": "119180.00",
+   "account": "1300",
+   "ref": "017/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT CR-UTIB0007870-NOVA LLP-INV 155",
+   "debit": "0.00",
+   "credit": "181720.00",
+   "account": "1300",
+   "ref": "017/26-27/155",
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI-NETVISTA FIBRE-netvista@ybl-264837944440-PAYMENT FROM PHONE",
+   "debit": "8000.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "GST CHALLAN CPIN 87104173049708",
+   "debit": "38772.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "IMPS CR MERIDIAN LLP 104293",
+   "debit": "0.00",
+   "credit": "124254.00",
+   "account": "1300",
+   "ref": "017/26-27/151",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI CR ANITA@okbank 4788324115",
+   "debit": "0.00",
+   "credit": "43000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "ATM WDL 290497 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "NEFT CR-HDFC0009347-MERIDIAN LLP-INV 156",
+   "debit": "0.00",
+   "credit": "47790.00",
+   "account": "1300",
+   "ref": "017/26-27/156",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "POS 46939872XXXX3382 SHAKTI POWER CO",
+   "debit": "1990.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*NL-2788*GARUDA INDUSTRIES",
+   "debit": "61950.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "NL-2788",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "UPI/DR/465926675007/CITYCAB RIDES/ybl",
+   "debit": "790.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "NEFT CR-ICIC0008812-NOVA LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "209450.00",
+   "account": "1300",
+   "ref": "017/26-27/153",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-YL-8154",
+   "debit": "18998.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YL-8154",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/959397068743/TIFFIN WALA/paytm",
+   "debit": "3130.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1464.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 7584",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 5693",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Lotus Solutions",
+   "gstin": "29MCHOL5548T1Z9",
+   "invoice_no": "ZN-4167",
+   "date": "2026-06-12",
+   "taxable": "50100.00",
+   "igst": "0.00",
+   "cgst": "4509.00",
+   "sgst": "4509.00",
+   "total": "59118.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Garuda Industries",
+   "gstin": "24JGOCA5312Z3Z7",
+   "invoice_no": "NL-2788",
+   "date": "2026-06-03",
+   "taxable": "52500.00",
+   "igst": "9450.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "61950.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29TOEDV7029J3ZF",
+   "invoice_no": "WM-4507",
+   "date": "2026-06-12",
+   "taxable": "11250.00",
+   "igst": "0.00",
+   "cgst": "281.25",
+   "sgst": "281.25",
+   "total": "11812.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29ALVUX9794N6ZR",
+   "invoice_no": "YL-8154",
+   "date": "2026-06-17",
+   "taxable": "16100.00",
+   "igst": "0.00",
+   "cgst": "1449.00",
+   "sgst": "1449.00",
+   "total": "18998.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "017/26-27/151"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "017/26-27/154"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "43000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "NL-2788"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "WM-4507"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "158850.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "5958.00",
+   "sgst": "5958.00"
+  },
+  "cash_payable": {
+   "igst": "146934",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

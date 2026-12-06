@@ -1,0 +1,13 @@
+Tax Invoice
+HORIZON & CO
+GSTIN/UIN: 27LAWSQ6920G8ZG
+Tax Invoice No: LF-7457   Date: 10.06.2026
+Bill to: Bhima Electricals  GSTIN 27YNRAC7155U9ZX
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 62,400.00
+CGST                Rs. 5,616.00
+SGST                5,616.00
+Amount Payable       73,632.00
+
+Thank you for your business

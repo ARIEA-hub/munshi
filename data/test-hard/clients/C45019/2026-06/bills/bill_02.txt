@@ -1,0 +1,12 @@
+INVOICE
+HORIZON LLP
+GST No: 07UCGHQ5392N1ZS
+Inv N0. CB-9276   Date: 15-Jun-26
+Bill to: Mahanadi Creative Labs  GSTIN 27DJXLT4891H6Z5
+
+Description: Professional services - design / development work
+Taxable value      44300.00
+IGST                Rs. 7,974.00
+T0tal       Rs. 52,274.00
+
+Thank you for your business

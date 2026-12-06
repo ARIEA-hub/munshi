@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "003/26-27/149",
+  "date": "2026-04-06",
+  "customer": "Quartz Industries",
+  "customer_gstin": "36AXZGZ0466A5ZC",
+  "place_of_supply": "36",
+  "taxable": "138000.00",
+  "rate": "5",
+  "igst": "6900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "144900.00"
+ },
+ {
+  "invoice_no": "003/26-27/150",
+  "date": "2026-04-10",
+  "customer": "Quartz Industries",
+  "customer_gstin": "36AXZGZ0466A5ZC",
+  "place_of_supply": "36",
+  "taxable": "61000.00",
+  "rate": "5",
+  "igst": "3050.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "64050.00"
+ },
+ {
+  "invoice_no": "003/26-27/151",
+  "date": "2026-04-01",
+  "customer": "Jasmine & Co",
+  "customer_gstin": "29GBJKJ8795J1ZU",
+  "place_of_supply": "29",
+  "taxable": "50000.00",
+  "rate": "5",
+  "igst": "2500.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "52500.00"
+ },
+ {
+  "invoice_no": "003/26-27/152",
+  "date": "2026-04-07",
+  "customer": "Garuda Enterprises",
+  "customer_gstin": "07TPICH7190Z3ZT",
+  "place_of_supply": "07",
+  "taxable": "169000.00",
+  "rate": "5",
+  "igst": "8450.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "177450.00"
+ }
+]

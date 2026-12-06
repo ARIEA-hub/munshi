@@ -1,0 +1,13 @@
+Tax Invoice
+ORCHID & CO
+GSTIN/UIN: 29CGZES3878T7ZW
+Inv0ice No ZB-4844   Date: 18/06/2026
+Bill to: Coromandel Hardware Traders  GSTIN 29KKJHW2884A7ZS
+
+Description: Goods as per challan (assorted items)
+Taxable value      8800.00
+CGST                792.00
+SGST                Rs. 792.00
+Total       10384.00
+
+Thank you for your business

@@ -1,0 +1,410 @@
+{
+ "client": "C44008",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-03",
+   "narration": "UPI/DR/472892129864/PIXELFORGE PRO/okaxis",
+   "debit": "3760.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 6481710",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-HB-6224",
+   "debit": "9397.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "HB-6224",
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "UPI/DR/394697260997/ANNAPURNA CATERERS DAILY/okaxis",
+   "debit": "3120.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-10",
+   "narration": "IMPS CR FALCON LLP 431674",
+   "debit": "0.00",
+   "credit": "179360.00",
+   "account": "1300",
+   "ref": "008/26-27/141",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "ATM WDL 445292 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-11",
+   "narration": "UPI/DR/962865949333/URJA DISCOM PORTAL/ybl",
+   "debit": "2860.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "IMPS CR BLUEFIN LLP 912479",
+   "debit": "0.00",
+   "credit": "43011.00",
+   "account": "1300",
+   "ref": "008/26-27/140",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "NEFT CR-ICIC0002884-APEX ENTERPRISES-INV 143",
+   "debit": "0.00",
+   "credit": "143960.00",
+   "account": "1300",
+   "ref": "008/26-27/143",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "IMPS CR APEX ENTERPRISES 499006",
+   "debit": "0.00",
+   "credit": "109858.00",
+   "account": "1300",
+   "ref": "008/26-27/138",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "GST CHALLAN CPIN 34851161554312",
+   "debit": "112032.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "NEFT DR-DHRUVA SOLUTIONS-EB-5208",
+   "debit": "22420.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EB-5208",
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "NEFT DR-PINNACLE & CO-XU-8767",
+   "debit": "72098.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "XU-8767",
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "NEFT DR-FALCON PVT LTD-ADV",
+   "debit": "17200.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI/DR/855955881506/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "3500.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "UPI CR DEEPAK@okbank 3976956048",
+   "debit": "0.00",
+   "credit": "72000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "UPI/DR/976822672035/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "3610.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "NEFT CR-SBIN0004146-BLUEFIN LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "138650.00",
+   "account": "1300",
+   "ref": "008/26-27/139",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "UPI/DR/780379356282/FUEL STATION/paytm",
+   "debit": "4500.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2582.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 8960",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT PRIYA 8533",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT RAHUL 5405",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Pinnacle & Co",
+   "gstin": "33WWHSK7082B6ZT",
+   "invoice_no": "KZ-5647",
+   "date": "2026-06-08",
+   "taxable": "13600.00",
+   "igst": "0.00",
+   "cgst": "1224.00",
+   "sgst": "1224.00",
+   "total": "16048.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Dhruva Solutions",
+   "gstin": "24LPZKL1860T8ZL",
+   "invoice_no": "EB-5208",
+   "date": "2026-06-09",
+   "taxable": "19000.00",
+   "igst": "3420.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "22420.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Pinnacle & Co",
+   "gstin": "33WWHSK7082B6ZT",
+   "invoice_no": "XU-8767",
+   "date": "2026-06-21",
+   "taxable": "61100.00",
+   "igst": "0.00",
+   "cgst": "5499.00",
+   "sgst": "5499.00",
+   "total": "72098.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Dhruva Solutions",
+   "gstin": "24LPZKL1860T8ZL",
+   "invoice_no": "VX-9321",
+   "date": "2026-06-19",
+   "taxable": "21200.00",
+   "igst": "3816.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "25016.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33QOMFZ2810I8ZN",
+   "invoice_no": "HB-6224",
+   "date": "2026-06-17",
+   "taxable": "8950.00",
+   "igst": "0.00",
+   "cgst": "223.75",
+   "sgst": "223.75",
+   "total": "9397.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29EHYUX2838V8ZW",
+   "invoice_no": "OF-6864",
+   "date": "2026-06-19",
+   "taxable": "59300.00",
+   "igst": "10674.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "69974.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_07_resent.txt",
+   "vendor": "Pinnacle & Co",
+   "gstin": "33WWHSK7082B6ZT",
+   "invoice_no": "XU-8767",
+   "date": "2026-06-21",
+   "taxable": "61100.00",
+   "igst": "0.00",
+   "cgst": "5499.00",
+   "sgst": "5499.00",
+   "total": "72098.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "008/26-27/138"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "008/26-27/140"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "008/26-27/141"
+  },
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "72000.00"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "EB-5208"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "HB-6224"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "XU-8767"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "17200.00",
+   "vendor": "Falcon Pvt Ltd"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "115740.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "14490.00",
+   "cgst": "6723.00",
+   "sgst": "6723.00"
+  },
+  "cash_payable": {
+   "igst": "87804",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

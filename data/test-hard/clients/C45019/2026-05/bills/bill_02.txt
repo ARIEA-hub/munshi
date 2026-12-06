@@ -1,0 +1,12 @@
+TAX INVOICE
+PINNACLE SOLUTIONS
+GSTIN/UIN: 07ILDOD8955V5ZV
+Tax Invoice No : YP-8535   Date: 06.05.2026
+Bill to: Mahanadi Creative Labs  GSTIN 27DJXLT4891H6Z5
+
+Description: Professional services - design / development work
+Taxable value      21000.00
+IGST                3780.00
+Am0unt Payable       24,780.00
+
+Thank you for your business

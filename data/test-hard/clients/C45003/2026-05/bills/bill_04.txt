@@ -1,0 +1,12 @@
+TAX INVOICE
+GARUDA LLP
+GSTIN: 27ZFXSL9439F1ZT
+Inv No. RO-3360   Date: 21-May-26
+Bill to: Yamuna Boutique  GSTIN 27AOJCL1414G9ZP
+
+Taxable value      28,000.00
+CGST                Rs. 2,520.00
+SGST                2,520.00
+Total       Rs. 33,040.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GST No: 29THJCU8559U4ZS
+Inv No. PN-9596   Date : 21.04.2026
+Bill to: Deccan Digital Works  GSTIN 33IGDPZ2953M8ZG
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      69300.00
+IGST                12,474.00
+Grand Total       Rs. 81,774.00
+
+Thank you for your business

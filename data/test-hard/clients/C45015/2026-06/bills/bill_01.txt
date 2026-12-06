@@ -1,0 +1,13 @@
+TAX INVOICE
+GARUDA INDUSTRIES
+GSTIN : 27TNVUY2334E5ZL
+Inv No. TC-2094   Date: 15-Jun-26
+Bill to: Shivalik Boutique  GSTIN 27JKXRF7090A7ZF
+
+Description : Goods as per challan (assorted items)
+Taxable value      17800.00
+CGST                Rs. 1,602.00
+SGST                1602.00
+Total       21004.00
+
+Thank y0u for your business

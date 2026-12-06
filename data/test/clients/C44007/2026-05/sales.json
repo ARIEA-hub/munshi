@@ -1,0 +1,93 @@
+[
+ {
+  "invoice_no": "007/26-27/156",
+  "date": "2026-05-17",
+  "customer": "Dhruva Pvt Ltd",
+  "customer_gstin": "29JBQLQ4422G1ZA",
+  "place_of_supply": "29",
+  "taxable": "150500.00",
+  "rate": "18",
+  "igst": "27090.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "177590.00"
+ },
+ {
+  "invoice_no": "007/26-27/157",
+  "date": "2026-05-07",
+  "customer": "Summit Industries",
+  "customer_gstin": "36WDSKP8380O7ZV",
+  "place_of_supply": "36",
+  "taxable": "126000.00",
+  "rate": "18",
+  "igst": "22680.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "148680.00"
+ },
+ {
+  "invoice_no": "007/26-27/158",
+  "date": "2026-05-19",
+  "customer": "Everest Pvt Ltd",
+  "customer_gstin": "27TUMQZ2991X5Z5",
+  "place_of_supply": "27",
+  "taxable": "104000.00",
+  "rate": "18",
+  "igst": "18720.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "122720.00"
+ },
+ {
+  "invoice_no": "007/26-27/159",
+  "date": "2026-05-06",
+  "customer": "Dhruva Pvt Ltd",
+  "customer_gstin": "29JBQLQ4422G1ZA",
+  "place_of_supply": "29",
+  "taxable": "45500.00",
+  "rate": "18",
+  "igst": "8190.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "53690.00"
+ },
+ {
+  "invoice_no": "007/26-27/160",
+  "date": "2026-05-20",
+  "customer": "Summit Industries",
+  "customer_gstin": "36WDSKP8380O7ZV",
+  "place_of_supply": "36",
+  "taxable": "96500.00",
+  "rate": "18",
+  "igst": "17370.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "113870.00"
+ },
+ {
+  "invoice_no": "007/26-27/161",
+  "date": "2026-05-07",
+  "customer": "Summit Industries",
+  "customer_gstin": "36WDSKP8380O7ZV",
+  "place_of_supply": "36",
+  "taxable": "74500.00",
+  "rate": "18",
+  "igst": "13410.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "87910.00"
+ },
+ {
+  "invoice_no": "007/26-27/162",
+  "date": "2026-05-01",
+  "customer": "Everest Pvt Ltd",
+  "customer_gstin": "27TUMQZ2991X5Z5",
+  "place_of_supply": "27",
+  "taxable": "76500.00",
+  "rate": "18",
+  "igst": "13770.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "90270.00"
+ }
+]

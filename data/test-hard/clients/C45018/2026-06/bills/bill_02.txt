@@ -1,0 +1,13 @@
+INVOICE
+MERIDIAN & CO
+GSTIN: 33AYKMI4086X1ZK
+Bi1l # LO-4679   Date: 10/06/2026
+Bill t0: Ganga Fabrics  GSTIN 33IMZXC8770F5ZV
+
+Description : Goods as per cha1lan (assorted items)
+Taxable value      79600.00
+CGST                7,164.00
+SGST                7164.00
+Am0unt Payable       Rs. 93,928.00
+
+Thank you for your business

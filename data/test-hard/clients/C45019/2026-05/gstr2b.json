@@ -1,0 +1,24 @@
+{
+ "gstin": "27DJXLT4891H6Z5",
+ "period": "052026",
+ "b2b": [
+  {
+   "supplier_gstin": "07ILDOD8955V5ZV",
+   "invoice_no": "YP-8535",
+   "date": "2026-05-06",
+   "taxable": "21000.00",
+   "igst": "3780.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  {
+   "supplier_gstin": "29BYKYN3455X1ZK",
+   "invoice_no": "GZ-2330",
+   "date": "2026-05-16",
+   "taxable": "38700.00",
+   "igst": "6966.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  }
+ ]
+}

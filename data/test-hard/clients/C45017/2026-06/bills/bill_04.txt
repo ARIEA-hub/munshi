@@ -1,0 +1,13 @@
+INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29ALVUX9794N6ZR
+Bill # YL-8154   Date: 17/06/2026
+Bill to: Chambal Steel Mart  GSTIN 29JZIBW5414U2ZO
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 16,100.00
+CGST                1449.00
+SGST                Rs. 1,449.00
+Grand Tota1       Rs. 18,998.00
+
+Thank you for your business

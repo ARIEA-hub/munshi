@@ -1,0 +1,12 @@
+Tax Invoice
+NOVA PVT LTD
+GSTIN: 24DPIKG9331K6ZT
+Tax Invoice No: OL-1155   Date: 19/06/2026
+Bill to: Sahyadri Fabrics  GSTIN 33POCIY0166K5ZM
+
+Descripti0n: Goods as per challan (assorted items)
+Taxable value      52100.00
+IGST                9,378.00
+Amount Payable       61,478.00
+
+Thank you for your business

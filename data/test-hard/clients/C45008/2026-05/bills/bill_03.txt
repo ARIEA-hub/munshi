@@ -1,0 +1,12 @@
+INVOICE
+KESTREL & CO
+GST No: 24XIZNL0635Y6ZE
+Bill # HS-6879   Date: 10.05.2026
+Bill to: Kaveri Electricals  GSTIN 27EMOET9522L8ZH
+
+Description: Goods as per cha1lan (assorted items)
+Taxab1e value      Rs. 37,300.00
+IGST                Rs. 6,714.00
+Grand Tota1       44,014.00
+
+Thank you for your business

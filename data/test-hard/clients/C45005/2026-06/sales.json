@@ -1,0 +1,54 @@
+[
+ {
+  "invoice_no": "005/26-27/129",
+  "date": "2026-06-01",
+  "customer": "Kestrel LLP",
+  "customer_gstin": "36HOPMI8154A8ZP",
+  "place_of_supply": "36",
+  "taxable": "24500.00",
+  "rate": "18",
+  "igst": "4410.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "28910.00"
+ },
+ {
+  "invoice_no": "005/26-27/130",
+  "date": "2026-06-11",
+  "customer": "Everest Enterprises",
+  "customer_gstin": "24QZTEH9657K1ZP",
+  "place_of_supply": "24",
+  "taxable": "91500.00",
+  "rate": "18",
+  "igst": "16470.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "107970.00"
+ },
+ {
+  "invoice_no": "005/26-27/131",
+  "date": "2026-06-03",
+  "customer": "Pinnacle & Co",
+  "customer_gstin": "24HVUTM8037J3ZH",
+  "place_of_supply": "24",
+  "taxable": "127500.00",
+  "rate": "18",
+  "igst": "22950.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "150450.00"
+ },
+ {
+  "invoice_no": "005/26-27/132",
+  "date": "2026-06-16",
+  "customer": "Everest Enterprises",
+  "customer_gstin": "24QZTEH9657K1ZP",
+  "place_of_supply": "24",
+  "taxable": "125500.00",
+  "rate": "18",
+  "igst": "22590.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "148090.00"
+ }
+]

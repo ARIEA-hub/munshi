@@ -1,0 +1,12 @@
+TAX INVOICE
+HORIZON PVT LTD
+GSTIN: 07IMRWD4601M9Z2
+Invoice No DE-2298   Date: 01/06/2026
+Bill to: Godavari Creative Labs  GSTIN 33SBMOR7522O2ZK
+
+Description: Professional services - design / development work
+Taxable value      48,500.00
+IGST                8,730.00
+Amount Payable       Rs. 57,230.00
+
+Thank you for your business

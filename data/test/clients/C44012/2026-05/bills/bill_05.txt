@@ -1,0 +1,13 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29FVCNX9819Y1ZS
+Inv No. NO-8336   Date: 04.05.2026
+Bill to: Krishna Ethnic Wear  GSTIN 29LMPBJ9124V8Z3
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      80,000.00
+CGST                7200.00
+SGST                Rs. 7,200.00
+Amount Payable       94,400.00
+
+Thank you for your business

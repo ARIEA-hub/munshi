@@ -1,0 +1,252 @@
+[
+ {
+  "label": "Without learning",
+  "data": "data/test-hard",
+  "learn": false,
+  "llm": false,
+  "client_months": 60,
+  "bank_lines": 1522,
+  "autonomy_rate": 0.7628120893561103,
+  "auto_accuracy": 1.0,
+  "false_auto_rate": 0.0,
+  "escalated_rate": 0.2371879106438896,
+  "suggestion_accuracy_on_escalated": 0.27146814404432135,
+  "trap_recall": 0.8652482269503546,
+  "trap_precision": 0.9959183673469387,
+  "traps": {
+   "BLOCKED_ITC": {
+    "found": 29,
+    "planted": 36
+   },
+   "DUPLICATE_BILL": {
+    "found": 12,
+    "planted": 15
+   },
+   "INVALID_GSTIN": {
+    "found": 19,
+    "planted": 29
+   },
+   "MISSING_BILL": {
+    "found": 26,
+    "planted": 26
+   },
+   "NOT_IN_GSTR2B": {
+    "found": 24,
+    "planted": 31
+   },
+   "PERSONAL_EXPENSE": {
+    "found": 29,
+    "planted": 29
+   },
+   "SHORT_PAYMENT": {
+    "found": 43,
+    "planted": 43
+   },
+   "TDS_NOT_DEDUCTED": {
+    "found": 32,
+    "planted": 43
+   },
+   "UNEXPLAINED_RECEIPT": {
+    "found": 30,
+    "planted": 30
+   }
+  },
+  "bill_field_accuracy": 0.9955974842767296,
+  "itc_status_accuracy": 0.8,
+  "gst_exact_rate": 0.55,
+  "gst_exact_after_people": 1.0,
+  "gst_overstated_months": 27,
+  "gst_understated_months": 0,
+  "trap_recall_after_people": 1.0,
+  "itc_status_after_people": 1.0,
+  "books_balanced_rate": 1.0,
+  "partner_checks_pass_rate": 1.0,
+  "signed_off_after_answers_rate": 1.0,
+  "questions_per_client_month": {
+   "Firm reviewer": 5.016666666666667,
+   "Client": 2.1333333333333333,
+   "Partner": 0.55
+  },
+  "unknown_category_questions_by_month": {
+   "month 1": 4.25,
+   "month 2": 3.5,
+   "month 3": 3.9
+  },
+  "seconds_per_client_month": 0.017083333333333332,
+  "wall_seconds": 28.6,
+  "audit_chain_intact": true,
+  "llm_calls": 0,
+  "llm_tokens": [
+   0,
+   0
+  ],
+  "errors_sample": [
+   "C45001 2026-04 MISSED {'type': 'BLOCKED_ITC', 'ref': 'YZ-3843'}",
+   "C45002 2026-04 MISSED {'type': 'DUPLICATE_BILL', 'ref': 'QB-8373'}",
+   "C45002 2026-04 GST {'igst': '86670', 'cgst': '16875', 'sgst': '16875'} vs truth {'igst': '86670', 'cgst': '15525', 'sgst': '15525'}",
+   "C45002 2026-05 GST {'igst': '41850', 'cgst': '1089', 'sgst': '1089'} vs truth {'igst': '32796', 'cgst': '0', 'sgst': '0'}",
+   "C45002 2026-06 GST {'igst': '110700', 'cgst': '7200', 'sgst': '7200'} vs truth {'igst': '103158', 'cgst': '4995', 'sgst': '4995'}",
+   "C45003 2026-04 GST {'igst': '20907', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '4005', 'cgst': '0', 'sgst': '0'}",
+   "C45004 2026-04 MISSED {'type': 'NOT_IN_GSTR2B', 'ref': 'NM-1911'}",
+   "C45004 2026-04 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'NM-1911'}",
+   "C45004 2026-04 MISSED {'type': 'BLOCKED_ITC', 'ref': 'MD-8371'}",
+   "C45004 2026-04 MISSED {'type': 'INVALID_GSTIN', 'ref': 'SU-2252'}",
+   "C45004 2026-04 GST {'igst': '127170', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '86814', 'cgst': '0', 'sgst': '0'}",
+   "C45004 2026-06 GST {'igst': '108162', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '96660', 'cgst': '0', 'sgst': '0'}",
+   "C45005 2026-04 GST {'igst': '89802', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '73134', 'cgst': '0', 'sgst': '0'}",
+   "C45006 2026-04 MISSED {'type': 'BLOCKED_ITC', 'ref': 'DW-3210'}",
+   "C45006 2026-04 GST {'igst': '26094', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '10542', 'cgst': '0', 'sgst': '0'}",
+   "C45006 2026-05 MISSED {'type': 'NOT_IN_GSTR2B', 'ref': 'QH-6272'}",
+   "C45006 2026-05 MISSED {'type': 'INVALID_GSTIN', 'ref': 'XY-4590'}",
+   "C45006 2026-05 MISSED {'type': 'INVALID_GSTIN', 'ref': 'FL-1187'}",
+   "C45007 2026-04 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'QB-3828'}",
+   "C45007 2026-04 GST {'igst': '54450', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '47880', 'cgst': '0', 'sgst': '0'}",
+   "C45007 2026-06 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'VX-6432'}",
+   "C45007 2026-06 MISSED {'type': 'INVALID_GSTIN', 'ref': 'XS-8271'}",
+   "C45007 2026-06 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'XS-8271'}",
+   "C45007 2026-06 FALSE ALARM TDS_NOT_DEDUCTED: TDS of about 1132.00 was due on Apex Llp bill None",
+   "C45007 2026-06 GST {'igst': '75978', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '65790', 'cgst': '0', 'sgst': '0'}",
+   "C45008 2026-04 MISSED {'type': 'INVALID_GSTIN', 'ref': 'XP-9241'}",
+   "C45008 2026-04 MISSED {'type': 'INVALID_GSTIN', 'ref': 'WD-9168'}",
+   "C45008 2026-05 GST {'igst': '27918', 'cgst': '1899', 'sgst': '1899'} vs truth {'igst': '22032', 'cgst': '0', 'sgst': '0'}",
+   "C45008 2026-06 MISSED {'type': 'INVALID_GSTIN', 'ref': 'GD-9769'}",
+   "C45009 2026-04 MISSED {'type': 'BLOCKED_ITC', 'ref': 'FN-1459'}",
+   "C45009 2026-05 MISSED {'type': 'NOT_IN_GSTR2B', 'ref': 'UU-3494'}",
+   "C45010 2026-04 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'DP-4464'}",
+   "C45010 2026-04 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'WS-5989'}",
+   "C45010 2026-04 GST {'igst': '91314', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '86796', 'cgst': '0', 'sgst': '0'}",
+   "C45010 2026-05 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'PM-1185'}",
+   "C45010 2026-05 GST {'igst': '87246', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '75564', 'cgst': '0', 'sgst': '0'}",
+   "C45011 2026-04 GST {'igst': '148068', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '146322', 'cgst': '0', 'sgst': '0'}",
+   "C45011 2026-05 MISSED {'type': 'NOT_IN_GSTR2B', 'ref': 'SP-9820'}",
+   "C45011 2026-05 GST {'igst': '110340', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '106776', 'cgst': '0', 'sgst': '0'}",
+   "C45012 2026-04 MISSED {'type': 'NOT_IN_GSTR2B', 'ref': 'OM-5585'}"
+  ],
+  "error_count": 66
+ },
+ {
+  "label": "Munshi (learns from answers)",
+  "data": "data/test-hard",
+  "learn": true,
+  "llm": false,
+  "client_months": 60,
+  "bank_lines": 1522,
+  "autonomy_rate": 0.9034165571616294,
+  "auto_accuracy": 1.0,
+  "false_auto_rate": 0.0,
+  "escalated_rate": 0.09658344283837056,
+  "suggestion_accuracy_on_escalated": 0.6666666666666666,
+  "trap_recall": 0.8652482269503546,
+  "trap_precision": 0.9959183673469387,
+  "traps": {
+   "BLOCKED_ITC": {
+    "found": 29,
+    "planted": 36
+   },
+   "DUPLICATE_BILL": {
+    "found": 12,
+    "planted": 15
+   },
+   "INVALID_GSTIN": {
+    "found": 19,
+    "planted": 29
+   },
+   "MISSING_BILL": {
+    "found": 26,
+    "planted": 26
+   },
+   "NOT_IN_GSTR2B": {
+    "found": 24,
+    "planted": 31
+   },
+   "PERSONAL_EXPENSE": {
+    "found": 29,
+    "planted": 29
+   },
+   "SHORT_PAYMENT": {
+    "found": 43,
+    "planted": 43
+   },
+   "TDS_NOT_DEDUCTED": {
+    "found": 32,
+    "planted": 43
+   },
+   "UNEXPLAINED_RECEIPT": {
+    "found": 30,
+    "planted": 30
+   }
+  },
+  "bill_field_accuracy": 0.9955974842767296,
+  "itc_status_accuracy": 0.8,
+  "gst_exact_rate": 0.55,
+  "gst_exact_after_people": 1.0,
+  "gst_overstated_months": 27,
+  "gst_understated_months": 0,
+  "trap_recall_after_people": 1.0,
+  "itc_status_after_people": 1.0,
+  "books_balanced_rate": 1.0,
+  "partner_checks_pass_rate": 1.0,
+  "signed_off_after_answers_rate": 1.0,
+  "questions_per_client_month": {
+   "Firm reviewer": 1.45,
+   "Client": 2.1333333333333333,
+   "Partner": 0.55
+  },
+  "unknown_category_questions_by_month": {
+   "month 1": 0.35,
+   "month 2": 0.35,
+   "month 3": 0.25
+  },
+  "seconds_per_client_month": 0.0173,
+  "wall_seconds": 17.9,
+  "audit_chain_intact": true,
+  "llm_calls": 0,
+  "llm_tokens": [
+   0,
+   0
+  ],
+  "errors_sample": [
+   "C45001 2026-04 MISSED {'type': 'BLOCKED_ITC', 'ref': 'YZ-3843'}",
+   "C45002 2026-04 MISSED {'type': 'DUPLICATE_BILL', 'ref': 'QB-8373'}",
+   "C45002 2026-04 GST {'igst': '86670', 'cgst': '16875', 'sgst': '16875'} vs truth {'igst': '86670', 'cgst': '15525', 'sgst': '15525'}",
+   "C45002 2026-05 GST {'igst': '41850', 'cgst': '1089', 'sgst': '1089'} vs truth {'igst': '32796', 'cgst': '0', 'sgst': '0'}",
+   "C45002 2026-06 GST {'igst': '110700', 'cgst': '7200', 'sgst': '7200'} vs truth {'igst': '103158', 'cgst': '4995', 'sgst': '4995'}",
+   "C45003 2026-04 GST {'igst': '20907', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '4005', 'cgst': '0', 'sgst': '0'}",
+   "C45004 2026-04 MISSED {'type': 'NOT_IN_GSTR2B', 'ref': 'NM-1911'}",
+   "C45004 2026-04 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'NM-1911'}",
+   "C45004 2026-04 MISSED {'type': 'BLOCKED_ITC', 'ref': 'MD-8371'}",
+   "C45004 2026-04 MISSED {'type': 'INVALID_GSTIN', 'ref': 'SU-2252'}",
+   "C45004 2026-04 GST {'igst': '127170', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '86814', 'cgst': '0', 'sgst': '0'}",
+   "C45004 2026-06 GST {'igst': '108162', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '96660', 'cgst': '0', 'sgst': '0'}",
+   "C45005 2026-04 GST {'igst': '89802', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '73134', 'cgst': '0', 'sgst': '0'}",
+   "C45006 2026-04 MISSED {'type': 'BLOCKED_ITC', 'ref': 'DW-3210'}",
+   "C45006 2026-04 GST {'igst': '26094', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '10542', 'cgst': '0', 'sgst': '0'}",
+   "C45006 2026-05 MISSED {'type': 'NOT_IN_GSTR2B', 'ref': 'QH-6272'}",
+   "C45006 2026-05 MISSED {'type': 'INVALID_GSTIN', 'ref': 'XY-4590'}",
+   "C45006 2026-05 MISSED {'type': 'INVALID_GSTIN', 'ref': 'FL-1187'}",
+   "C45007 2026-04 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'QB-3828'}",
+   "C45007 2026-04 GST {'igst': '54450', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '47880', 'cgst': '0', 'sgst': '0'}",
+   "C45007 2026-06 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'VX-6432'}",
+   "C45007 2026-06 MISSED {'type': 'INVALID_GSTIN', 'ref': 'XS-8271'}",
+   "C45007 2026-06 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'XS-8271'}",
+   "C45007 2026-06 FALSE ALARM TDS_NOT_DEDUCTED: TDS of about 1132.00 was due on Apex Llp bill None",
+   "C45007 2026-06 GST {'igst': '75978', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '65790', 'cgst': '0', 'sgst': '0'}",
+   "C45008 2026-04 MISSED {'type': 'INVALID_GSTIN', 'ref': 'XP-9241'}",
+   "C45008 2026-04 MISSED {'type': 'INVALID_GSTIN', 'ref': 'WD-9168'}",
+   "C45008 2026-05 GST {'igst': '27918', 'cgst': '1899', 'sgst': '1899'} vs truth {'igst': '22032', 'cgst': '0', 'sgst': '0'}",
+   "C45008 2026-06 MISSED {'type': 'INVALID_GSTIN', 'ref': 'GD-9769'}",
+   "C45009 2026-04 MISSED {'type': 'BLOCKED_ITC', 'ref': 'FN-1459'}",
+   "C45009 2026-05 MISSED {'type': 'NOT_IN_GSTR2B', 'ref': 'UU-3494'}",
+   "C45010 2026-04 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'DP-4464'}",
+   "C45010 2026-04 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'WS-5989'}",
+   "C45010 2026-04 GST {'igst': '91314', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '86796', 'cgst': '0', 'sgst': '0'}",
+   "C45010 2026-05 MISSED {'type': 'TDS_NOT_DEDUCTED', 'ref': 'PM-1185'}",
+   "C45010 2026-05 GST {'igst': '87246', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '75564', 'cgst': '0', 'sgst': '0'}",
+   "C45011 2026-04 GST {'igst': '148068', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '146322', 'cgst': '0', 'sgst': '0'}",
+   "C45011 2026-05 MISSED {'type': 'NOT_IN_GSTR2B', 'ref': 'SP-9820'}",
+   "C45011 2026-05 GST {'igst': '110340', 'cgst': '0', 'sgst': '0'} vs truth {'igst': '106776', 'cgst': '0', 'sgst': '0'}",
+   "C45012 2026-04 MISSED {'type': 'NOT_IN_GSTR2B', 'ref': 'OM-5585'}"
+  ],
+  "error_count": 66
+ }
+]

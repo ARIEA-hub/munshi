@@ -1,0 +1,33 @@
+{
+ "gstin": "29FVDAR8504Z6ZT",
+ "period": "062026",
+ "b2b": [
+  {
+   "supplier_gstin": "29FXKPQ6643V9ZP",
+   "invoice_no": "EX-2944",
+   "date": "2026-06-20",
+   "taxable": "49600.00",
+   "igst": "0.00",
+   "cgst": "4464.00",
+   "sgst": "4464.00"
+  },
+  {
+   "supplier_gstin": "29FXKPQ6643V9ZP",
+   "invoice_no": "YQ-2340",
+   "date": "2026-06-03",
+   "taxable": "36900.00",
+   "igst": "0.00",
+   "cgst": "3321.00",
+   "sgst": "3321.00"
+  },
+  {
+   "supplier_gstin": "29QZICN3358V3ZE",
+   "invoice_no": "AO-3607",
+   "date": "2026-06-18",
+   "taxable": "61500.00",
+   "igst": "0.00",
+   "cgst": "5535.00",
+   "sgst": "5535.00"
+  }
+ ]
+}

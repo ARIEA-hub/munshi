@@ -1,0 +1,24 @@
+{
+ "gstin": "27WKIFJ3349P1ZJ",
+ "period": "062026",
+ "b2b": [
+  {
+   "supplier_gstin": "27QPTQD7213J3Z2",
+   "invoice_no": "UQ-1423",
+   "date": "2026-06-08",
+   "taxable": "54200.00",
+   "igst": "0.00",
+   "cgst": "4878.00",
+   "sgst": "4878.00"
+  },
+  {
+   "supplier_gstin": "27QPTQD7213J3Z2",
+   "invoice_no": "MM-7997",
+   "date": "2026-06-16",
+   "taxable": "33400.00",
+   "igst": "0.00",
+   "cgst": "3006.00",
+   "sgst": "3006.00"
+  }
+ ]
+}

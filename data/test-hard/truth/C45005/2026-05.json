@@ -1,0 +1,310 @@
+{
+ "client": "C45005",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT MEERA 1019",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT PRIYA 6698",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "UPI CR RAVI@okbank 2147059798",
+   "debit": "0.00",
+   "credit": "31000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 8732454",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "NEFT CR-HDFC0006529-KESTREL LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "181130.00",
+   "account": "1300",
+   "ref": "005/26-27/124",
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "NEFT CR-HDFC0006774-PINNACLE & CO-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "126850.00",
+   "account": "1300",
+   "ref": "005/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-05-09",
+   "narration": "UPI-ZOOMLINE ISP-zoomline@okaxis-547129846556-PAYMENT FROM PHONE",
+   "debit": "5200.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "UPI-SHAKTI POWER CO-shakti@ybl-294625092725-PAYMENT FROM PHONE",
+   "debit": "2060.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "UPI/DR/536182322857/CITYCAB RIDES/ybl",
+   "debit": "1880.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N8149848*JASMINE ENTERPRISES",
+   "debit": "0.00",
+   "credit": "94400.00",
+   "account": "1300",
+   "ref": "005/26-27/128",
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*SJ-3716*GARUDA LLP",
+   "debit": "39412.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "SJ-3716",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "ATM WDL 946958 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "GST CHALLAN CPIN 51343241735994",
+   "debit": "73134.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*UN-4902*APEX & CO",
+   "debit": "32332.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UN-4902",
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N9843073*EVEREST ENTERPRISES",
+   "debit": "0.00",
+   "credit": "65490.00",
+   "account": "1300",
+   "ref": "005/26-27/126",
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "UPI/DR/822077802333/CLOUDNEST HOSTING/paytm",
+   "debit": "980.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/256811501195/OFFICE CANTEEN/okaxis",
+   "debit": "8820.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N4089533*EVEREST ENTERPRISES",
+   "debit": "0.00",
+   "credit": "33630.00",
+   "account": "1300",
+   "ref": "005/26-27/127",
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "UPI/DR/253781483553/ACCOUNTS SOFTWARE ANNUAL/paytm",
+   "debit": "440.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N9634749*KESTREL LLP",
+   "debit": "0.00",
+   "credit": "82600.00",
+   "account": "1300",
+   "ref": "005/26-27/123",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*LG-4907*APEX & CO",
+   "debit": "61006.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "LG-4907",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT ARJUN 2878",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT VIKRAM 8482",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Garuda LLP",
+   "gstin": "29RELGN1492W3Z0",
+   "invoice_no": "SJ-3716",
+   "date": "2026-05-22",
+   "taxable": "33400.00",
+   "igst": "0.00",
+   "cgst": "3006.00",
+   "sgst": "3006.00",
+   "total": "39412.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Apex & Co",
+   "gstin": "07VARAY3923K1Z7",
+   "invoice_no": "UN-4902",
+   "date": "2026-05-19",
+   "taxable": "27400.00",
+   "igst": "4932.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "32332.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Apex & Co",
+   "gstin": "07VARAY3923K1Z7",
+   "invoice_no": "LG-4907",
+   "date": "2026-05-21",
+   "taxable": "51700.00",
+   "igst": "9306.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "61006.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "31000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "SJ-3716"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "89100.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "14238.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "74862",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

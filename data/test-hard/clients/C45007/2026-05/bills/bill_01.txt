@@ -1,0 +1,12 @@
+Tax Invoice
+DHRUVA LLP
+GSTIN: 33QXNFG3627W9ZL
+Inv0ice No CQ-4742   Date : 21/05/2026
+Bill to: Tapti Creative Labs  GSTIN 33HQZXO6270C8ZO
+
+Taxab1e value      Rs. 79,100.00
+CGST                Rs. 7,119.00
+SGST                7,119.00
+Amount Payable       93338.00
+
+Thank you for your business

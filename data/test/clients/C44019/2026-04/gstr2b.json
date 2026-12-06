@@ -1,0 +1,24 @@
+{
+ "gstin": "27BIHKX9257D1ZY",
+ "period": "042026",
+ "b2b": [
+  {
+   "supplier_gstin": "27MUKLB4089F8Z9",
+   "invoice_no": "CV-2109",
+   "date": "2026-04-20",
+   "taxable": "20300.00",
+   "igst": "0.00",
+   "cgst": "1827.00",
+   "sgst": "1827.00"
+  },
+  {
+   "supplier_gstin": "27MUKLB4089F8Z9",
+   "invoice_no": "MT-2165",
+   "date": "2026-04-05",
+   "taxable": "57100.00",
+   "igst": "0.00",
+   "cgst": "5139.00",
+   "sgst": "5139.00"
+  }
+ ]
+}

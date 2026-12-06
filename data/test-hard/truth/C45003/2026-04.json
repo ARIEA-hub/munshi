@@ -1,0 +1,377 @@
+{
+ "client": "C45003",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 4103937",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "UPI/DR/663700998493/AIRWAVE MOBILE POSTPAID/okaxis",
+   "debit": "8680.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-07",
+   "narration": "UPI/DR/456431239287/SKYLINK BROADBAND/paytm",
+   "debit": "7610.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "POS 44015530XXXX4842 URJA DISCOM PORTAL",
+   "debit": "3330.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "NEFT DR-NOVA & CO-ADV",
+   "debit": "11300.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-04-09",
+   "narration": "POS 48303535XXXX6292 DESIGNHUB ANNUAL",
+   "debit": "3740.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "NEFT DR-GARUDA LLP-EQ-5829",
+   "debit": "53218.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EQ-5829",
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "NEFT CR-UTIB0007557-MERIDIAN PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "166950.00",
+   "account": "1300",
+   "ref": "003/26-27/141",
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "UPI CR RAVI@okbank 8717714534",
+   "debit": "0.00",
+   "credit": "74000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N4296084*MERIDIAN PVT LTD",
+   "debit": "0.00",
+   "credit": "22050.00",
+   "account": "1300",
+   "ref": "003/26-27/143",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*CV-3537*FALCON SOLUTIONS",
+   "debit": "62186.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "CV-3537",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*VE-3012*ANNAPURNA CATERERS",
+   "debit": "8820.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "VE-3012",
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "UPI/DR/515841479900/DESIGNHUB ANNUAL/ybl",
+   "debit": "4540.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "UPI/DR/601602166523/CITYCAB RIDES/okaxis",
+   "debit": "6160.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT CR-ICIC0008417-RIVERSIDE PVT LTD-INV 140",
+   "debit": "0.00",
+   "credit": "41475.00",
+   "account": "1300",
+   "ref": "003/26-27/140",
+   "trap": null
+  },
+  {
+   "date": "2026-04-23",
+   "narration": "UPI-HIGHWAY TOLL TAG RECHARGE-highway@ybl-499487918622-PAYMENT FROM PHONE",
+   "debit": "8250.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "UPI/DR/116720628764/LIFESTYLE HOME DECOR PERSONAL/okhdfc",
+   "debit": "14500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "ATM WDL 604120 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "NEFT CR-ICIC0007842-INDUS LLP-INV 142",
+   "debit": "0.00",
+   "credit": "152775.00",
+   "account": "1300",
+   "ref": "003/26-27/142",
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 2621",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 8094",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 9344",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/686986533435/TIFFIN WALA/ybl",
+   "debit": "4040.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Garuda LLP",
+   "gstin": "27ZFXSL9439F1ZT",
+   "invoice_no": "PP-8461",
+   "date": "2026-04-17",
+   "taxable": "72400.00",
+   "igst": "0.00",
+   "cgst": "6516.00",
+   "sgst": "6516.00",
+   "total": "85432.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Nova & Co",
+   "gstin": "24XDYCS9695K4Z6",
+   "invoice_no": "DH-7492",
+   "date": "2026-04-18",
+   "taxable": "21500.00",
+   "igst": "3870.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "25370.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Falcon Solutions",
+   "gstin": "24PLVYO8043J5Z0",
+   "invoice_no": "CV-3537",
+   "date": "2026-04-21",
+   "taxable": "52700.00",
+   "igst": "9486.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "62186.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "INVALID_GSTIN"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Garuda LLP",
+   "gstin": "27ZFXSL9439F1ZT",
+   "invoice_no": "EQ-5829",
+   "date": "2026-04-06",
+   "taxable": "45100.00",
+   "igst": "0.00",
+   "cgst": "4059.00",
+   "sgst": "4059.00",
+   "total": "53218.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27XXXOV0838C5Z9",
+   "invoice_no": "VE-3012",
+   "date": "2026-04-21",
+   "taxable": "8400.00",
+   "igst": "0.00",
+   "cgst": "210.00",
+   "sgst": "210.00",
+   "total": "8820.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06_resent.txt",
+   "vendor": "Garuda LLP",
+   "gstin": "27ZFXSL9439F1ZT",
+   "invoice_no": "EQ-5829",
+   "date": "2026-04-06",
+   "taxable": "45100.00",
+   "igst": "0.00",
+   "cgst": "4059.00",
+   "sgst": "4059.00",
+   "total": "53218.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "74000.00"
+  },
+  {
+   "type": "INVALID_GSTIN",
+   "ref": "CV-3537"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "VE-3012"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "EQ-5829"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "11300.00",
+   "vendor": "Nova & Co"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "14500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "29025.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "3870.00",
+   "cgst": "10575.00",
+   "sgst": "10575.00"
+  },
+  "cash_payable": {
+   "igst": "4005",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

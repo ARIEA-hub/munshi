@@ -1,0 +1,325 @@
+{
+ "client": "C45004",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT SANA 2621",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-03",
+   "narration": "ATM WDL 191899 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 2290892",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "NEFT CR-HDFC0009025-CRESCENT ENTERPRISES-PAYMENT",
+   "debit": "0.00",
+   "credit": "58410.00",
+   "account": "1300",
+   "ref": "004/26-27/125",
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "POS 48197327XXXX6393 AIRWAVE MOBILE POSTPAID",
+   "debit": "8070.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "UPI/DR/397865212824/MSEDCL BILL PAY/paytm",
+   "debit": "3780.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-15",
+   "narration": "GST CHALLAN CPIN 44161924373485",
+   "debit": "86814.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "NEFT CR-ICIC0006721-CRESCENT ENTERPRISES-INV 128",
+   "debit": "0.00",
+   "credit": "98530.00",
+   "account": "1300",
+   "ref": "004/26-27/128",
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-EZ-1513",
+   "debit": "56522.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EZ-1513",
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/452043341273/CLOUDNEST HOSTING/ybl",
+   "debit": "7560.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/991904692558/ZESTO FOODS/ybl",
+   "debit": "7740.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-24",
+   "narration": "UPI/DR/449322483088/PETROL PUMP/okaxis",
+   "debit": "410.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N6702789*CRESCENT ENTERPRISES",
+   "debit": "0.00",
+   "credit": "56050.00",
+   "account": "1300",
+   "ref": "004/26-27/126",
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "UPI/DR/329946981264/METRO SMART CARD TOPUP/paytm",
+   "debit": "8110.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "POS 43096435XXXX5199 LIFESTYLE HOME DECOR PERSONAL",
+   "debit": "43000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-29",
+   "narration": "UPI/DR/615164549450/ZOOMLINE ISP/paytm",
+   "debit": "8630.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT PRIYA 7153",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*GH-3969*ORCHID & CO",
+   "debit": "83308.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GH-3969",
+   "trap": "TDS_NOT_DEDUCTED"
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Garuda Solutions",
+   "gstin": "29ISKPV3281D7ZY",
+   "invoice_no": "EX-5956",
+   "date": "2026-05-03",
+   "taxable": "8100.00",
+   "igst": "0.00",
+   "cgst": "729.00",
+   "sgst": "729.00",
+   "total": "9558.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Orchid & Co",
+   "gstin": "24LQTST4011D7ZA",
+   "invoice_no": "GH-3969",
+   "date": "2026-05-18",
+   "taxable": "70600.00",
+   "igst": "12708.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "83308.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29JITNU8692T9ZX",
+   "invoice_no": "WC-6924",
+   "date": "2026-05-04",
+   "taxable": "10750.00",
+   "igst": "0.00",
+   "cgst": "268.75",
+   "sgst": "268.75",
+   "total": "11287.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29HTDYS3509L1ZJ",
+   "invoice_no": "EZ-1513",
+   "date": "2026-05-17",
+   "taxable": "47900.00",
+   "igst": "0.00",
+   "cgst": "4311.00",
+   "sgst": "4311.00",
+   "total": "56522.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Orchid & Co",
+   "gstin": "24LQTST4011D7ZA",
+   "invoice_no": "GH-3969",
+   "date": "2026-05-18",
+   "taxable": "70600.00",
+   "igst": "12708.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "83308.00",
+   "account": "6800",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "EX-5956"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "GH-3969"
+  },
+  {
+   "type": "TDS_NOT_DEDUCTED",
+   "ref": "GH-3969"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "WC-6924"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "EZ-1513"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "GH-3969"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "43000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "98640.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "cash_payable": {
+   "igst": "98640",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

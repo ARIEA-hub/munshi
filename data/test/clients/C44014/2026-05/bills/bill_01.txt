@@ -1,0 +1,13 @@
+INVOICE
+LOTUS INDUSTRIES
+GST No: 29FNGLK5999I6Z3
+Inv No. DC-4695   Date: 16-May-26
+Bill to: Tungabhadra Electricals  GSTIN 29QABNO7967K9ZD
+
+Description: Goods as per challan (assorted items)
+Taxable value      32100.00
+CGST                2,889.00
+SGST                2,889.00
+Grand Total       37,878.00
+
+Thank you for your business

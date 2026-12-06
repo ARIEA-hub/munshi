@@ -1,0 +1,12 @@
+Tax Invoice
+JASMINE INDUSTRIES
+GST No: 24OCISY2488L4Z7
+Invoice No PL-3622   Date: 06.05.2026
+Bill to: Saraswati Digital Works  GSTIN 33YWVKL1549F2ZW
+
+Description: Professional services - design / development work
+Taxable value      9100.00
+IGST                Rs. 1,638.00
+Grand Total       10738.00
+
+Thank you for your business

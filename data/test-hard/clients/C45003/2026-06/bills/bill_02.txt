@@ -1,0 +1,13 @@
+Tax Invoice
+MERIDIAN INDUSTRIES
+GST No: 27XVNMD9226O4ZD
+Inv No. BW-2665   Date : 19-Jun-26
+Bill to: Yamuna Boutique  GSTIN 27AOJCL1414G9ZP
+
+Description: Goods as per challan (assorted items)
+Taxable value      25300.00
+CGST                2,277.00
+SGST                2,277.00
+Grand Tota1       29854.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+Tax Invoice
+RIVERSIDE SOLUTIONS
+GSTIN/UIN: 33AXVRM7022G3Z0
+Bill # LG-6241   Date: 19/06/2026
+Bi1l to : Bhima Hardware Traders  GSTIN 33UPQGM5498R5ZJ
+
+Description: Goods as per challan (assorted items)
+Taxable value      34,200.00
+CGST                3,078.00
+SGST                Rs. 3,078.00
+Amount Payable       Rs. 40,356.00
+
+Thank you for your business

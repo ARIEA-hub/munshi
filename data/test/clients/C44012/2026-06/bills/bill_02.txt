@@ -1,0 +1,12 @@
+Tax Invoice
+INDUS INDUSTRIES
+GSTIN/UIN: 07RXVIJ4189Q6Z1
+Inv No. IM-3018   Date: 20.06.2026
+Bill to: Krishna Ethnic Wear  GSTIN 29LMPBJ9124V8Z3
+
+Description: Goods as per challan (assorted items)
+Taxable value      61,300.00
+IGST                Rs. 11,034.00
+Total       72334.00
+
+Thank you for your business

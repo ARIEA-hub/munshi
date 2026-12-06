@@ -1,0 +1,380 @@
+{
+ "client": "C45012",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-01",
+   "narration": "SALARY NEFT RAHUL 7121",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-02",
+   "narration": "UPI-PIXELFORGE PRO-pixelforge@paytm-269434996488-PAYMENT FROM PHONE",
+   "debit": "8480.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 7825852",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "IMPS CR APEX SOLUTIONS 152755",
+   "debit": "0.00",
+   "credit": "60196.50",
+   "account": "1300",
+   "ref": "012/26-27/154",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "NEFT CR-UTIB0001192-NOVA SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "127575.00",
+   "account": "1300",
+   "ref": "012/26-27/153",
+   "trap": null
+  },
+  {
+   "date": "2026-05-07",
+   "narration": "NEFT CR-HDFC0005428-NOVA SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "103950.00",
+   "account": "1300",
+   "ref": "012/26-27/152",
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "POS 45614132XXXX6571 SKYLINK BROADBAND",
+   "debit": "8760.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-08",
+   "narration": "TO TRANSFER-NEFT*SBIN0000789*AX-6109*MERIDIAN INDUSTRIES",
+   "debit": "86730.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "AX-6109",
+   "trap": null
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "UPI-MSEDCL BILL PAY-msedcl@paytm-564691288960-PAYMENT FROM PHONE",
+   "debit": "3410.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-14",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N6439412*NOVA SOLUTIONS",
+   "debit": "0.00",
+   "credit": "32550.00",
+   "account": "1300",
+   "ref": "012/26-27/151",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-SC-4827",
+   "debit": "90034.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "SC-4827",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "UPI/DR/308205849712/ANNAPURNA CATERERS DAILY/paytm",
+   "debit": "400.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*OQ-9853*JASMINE LLP",
+   "debit": "70328.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "OQ-9853",
+   "trap": null
+  },
+  {
+   "date": "2026-05-19",
+   "narration": "UPI/DR/620843709131/OFFICE CANTEEN/paytm",
+   "debit": "6640.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "POS 42568324XXXX6276 PETROL PUMP",
+   "debit": "4690.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-23",
+   "narration": "POS 42434117XXXX2852 TELEDOT RECHARGE",
+   "debit": "1390.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "UPI/DR/924025501832/FUEL STATION/ybl",
+   "debit": "5050.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "ATM WDL 139115 ANDHERI",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "NEFT DR-ORCHID LLP-EQ-7154",
+   "debit": "42834.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "EQ-7154",
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "UPI/DR/331087734490/PIXELFORGE PRO/okaxis",
+   "debit": "5760.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "NEFT CR-UTIB0005531-RIVERSIDE LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "64575.00",
+   "account": "1300",
+   "ref": "012/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "CHGS INCL GST",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT ARJUN 5110",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT PRIYA 8993",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT VIKRAM 5982",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Orchid LLP",
+   "gstin": "24OCHKM6300M1ZI",
+   "invoice_no": "PH-3059",
+   "date": "2026-05-18",
+   "taxable": "72400.00",
+   "igst": "13032.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "85432.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Orchid LLP",
+   "gstin": "24OCHKM6300M1ZI",
+   "invoice_no": "EQ-7154",
+   "date": "2026-05-14",
+   "taxable": "36300.00",
+   "igst": "6534.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "42834.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Jasmine LLP",
+   "gstin": "33CFXRV4898H6Z1",
+   "invoice_no": "OQ-9853",
+   "date": "2026-05-11",
+   "taxable": "59600.00",
+   "igst": "0.00",
+   "cgst": "5364.00",
+   "sgst": "5364.00",
+   "total": "70328.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Meridian Industries",
+   "gstin": "33UVEMS1553O4ZR",
+   "invoice_no": "AX-6109",
+   "date": "2026-05-12",
+   "taxable": "73500.00",
+   "igst": "0.00",
+   "cgst": "6615.00",
+   "sgst": "6615.00",
+   "total": "86730.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29XCFXC3138F5ZQ",
+   "invoice_no": "SC-4827",
+   "date": "2026-05-22",
+   "taxable": "76300.00",
+   "igst": "13734.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "90034.00",
+   "account": "6400",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_06_resent.txt",
+   "vendor": "Orchid LLP",
+   "gstin": "24OCHKM6300M1ZI",
+   "invoice_no": "PH-3059",
+   "date": "2026-05-18",
+   "taxable": "72400.00",
+   "igst": "13032.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "85432.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "012/26-27/154"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "SC-4827"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "PH-3059"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "6000.00",
+   "cgst": "6287.50",
+   "sgst": "6287.50"
+  },
+  "itc": {
+   "igst": "19566.00",
+   "cgst": "11979.00",
+   "sgst": "11979.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

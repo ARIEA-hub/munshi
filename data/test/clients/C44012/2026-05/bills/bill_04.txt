@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 29DXNMV1413A2ZL
+Inv No. LI-9921   Date: 18/05/2026
+Bill to: Krishna Ethnic Wear  GSTIN 29LMPBJ9124V8Z3
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      8300.00
+CGST                207.50
+SGST                207.50
+Grand Total       Rs. 8,715.00
+
+Thank you for your business

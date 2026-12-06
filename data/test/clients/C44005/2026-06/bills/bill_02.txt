@@ -1,0 +1,12 @@
+Tax Invoice
+QUARTZ LLP
+GSTIN/UIN: 07RFQCH0315K5Z0
+Invoice No IG-1627   Date: 12.06.2026
+Bill to: Konkan Hardware Traders  GSTIN 29TBJIB0789V3ZH
+
+Description: Goods as per challan (assorted items)
+Taxable value      19,100.00
+IGST                3438.00
+Amount Payable       22538.00
+
+Thank you for your business

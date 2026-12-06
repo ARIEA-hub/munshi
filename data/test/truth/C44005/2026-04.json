@@ -1,0 +1,332 @@
+{
+ "client": "C44005",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MR R K DESHPANDE-RENT APR26",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-03",
+   "narration": "ATM WDL 763543 T NAGAR",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 3854147",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "UPI/DR/384592398084/URJA DISCOM PORTAL/okaxis",
+   "debit": "1100.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "NEFT CR-SBIN0009991-APEX LLP-INV 141",
+   "debit": "0.00",
+   "credit": "181130.00",
+   "account": "1300",
+   "ref": "005/26-27/141",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "NEFT CR-ICIC0006150-APEX LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "102070.00",
+   "account": "1300",
+   "ref": "005/26-27/144",
+   "trap": null
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "UPI/DR/320806207444/ST XAVIERS SCHOOL FEES/okhdfc",
+   "debit": "49000.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-14",
+   "narration": "UPI/DR/598993289972/PETROL PUMP/okaxis",
+   "debit": "3280.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-15",
+   "narration": "UPI/DR/738561346911/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "3320.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-19",
+   "narration": "UPI/DR/877468288795/ANNAPURNA CATERERS DAILY/ybl",
+   "debit": "2560.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "NEFT CR-ICIC0008708-HORIZON INDUSTRIES-PAYMENT",
+   "debit": "0.00",
+   "credit": "172280.00",
+   "account": "1300",
+   "ref": "005/26-27/145",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-UJ-8002",
+   "debit": "5827.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "UJ-8002",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "UPI/DR/263982521092/CLOUDNEST HOSTING/paytm",
+   "debit": "7270.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT DR-NOVA SOLUTIONS-CO-3929",
+   "debit": "88264.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "CO-3929",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "NEFT DR-SUMMIT SOLUTIONS-BP-4411",
+   "debit": "79296.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "BP-4411",
+   "trap": null
+  },
+  {
+   "date": "2026-04-22",
+   "narration": "UPI CR RAVI@okbank 8881812023",
+   "debit": "0.00",
+   "credit": "25000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "118.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-DA-1049",
+   "debit": "33630.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DA-1049",
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "NEFT CR-HDFC0007063-APEX LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "39530.00",
+   "account": "1300",
+   "ref": "005/26-27/143",
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 5039",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT PRIYA 8735",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 8658",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Summit Solutions",
+   "gstin": "29DVIRS0298F8ZQ",
+   "invoice_no": "BP-4411",
+   "date": "2026-04-06",
+   "taxable": "67200.00",
+   "igst": "0.00",
+   "cgst": "6048.00",
+   "sgst": "6048.00",
+   "total": "79296.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Nova Solutions",
+   "gstin": "29NSVLL6976C8ZL",
+   "invoice_no": "CO-3929",
+   "date": "2026-04-18",
+   "taxable": "74800.00",
+   "igst": "0.00",
+   "cgst": "6732.00",
+   "sgst": "6732.00",
+   "total": "88264.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "29DEEPX5771J3ZK",
+   "invoice_no": "UJ-8002",
+   "date": "2026-04-13",
+   "taxable": "5550.00",
+   "igst": "0.00",
+   "cgst": "138.75",
+   "sgst": "138.75",
+   "total": "5827.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29LSHWC4688T4ZW",
+   "invoice_no": "DA-1049",
+   "date": "2026-04-22",
+   "taxable": "28500.00",
+   "igst": "0.00",
+   "cgst": "2565.00",
+   "sgst": "2565.00",
+   "total": "33630.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Summit Solutions",
+   "gstin": "29DVIRS0298F8ZQ",
+   "invoice_no": "BP-4411",
+   "date": "2026-04-06",
+   "taxable": "67200.00",
+   "igst": "0.00",
+   "cgst": "6048.00",
+   "sgst": "6048.00",
+   "total": "79296.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "25000.00"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "UJ-8002"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "BP-4411"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "49000.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "83970.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "0.00",
+   "cgst": "15345.00",
+   "sgst": "15345.00"
+  },
+  "cash_payable": {
+   "igst": "53280",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

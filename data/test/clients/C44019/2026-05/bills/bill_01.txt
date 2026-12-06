@@ -1,0 +1,13 @@
+INVOICE
+RIVERSIDE PVT LTD
+GSTIN/UIN: 27YRCEN0099J6Z0
+Bill # DF-7856   Date: 16.05.2026
+Bill to: Malabar Digital Works  GSTIN 27BIHKX9257D1ZY
+
+Description: Professional services - design / development work
+Taxable value      73,600.00
+CGST                Rs. 6,624.00
+SGST                6,624.00
+Amount Payable       Rs. 86,848.00
+
+Thank you for your business

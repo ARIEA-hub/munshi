@@ -1,0 +1,351 @@
+{
+ "client": "C44011",
+ "period": "2026-04",
+ "bank": [
+  {
+   "date": "2026-04-01",
+   "narration": "UPI/DR/132572871833/MSEDCL BILL PAY/paytm",
+   "debit": "4860.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-02",
+   "narration": "NEFT DR-MRS S IYER-RENT APR26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-05",
+   "narration": "ACH D- TP ACH CAPFIRST-LOAN EMI 4553978",
+   "debit": "18750.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-08",
+   "narration": "NEFT CR-HDFC0003469-LOTUS LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "153990.00",
+   "account": "1300",
+   "ref": "011/26-27/109",
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "UPI/DR/756049743083/OFFICE CANTEEN/okaxis",
+   "debit": "7540.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-10",
+   "narration": "UPI/DR/982344227651/SKYLINK BROADBAND/paytm",
+   "debit": "8720.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "NEFT CR-ICIC0004369-SUMMIT PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "36580.00",
+   "account": "1300",
+   "ref": "011/26-27/106",
+   "trap": null
+  },
+  {
+   "date": "2026-04-11",
+   "narration": "UPI/DR/277550572913/FUEL STATION/paytm",
+   "debit": "3000.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-12",
+   "narration": "NEFT CR-UTIB0008519-SUMMIT PVT LTD-PAYMENT",
+   "debit": "0.00",
+   "credit": "57230.00",
+   "account": "1300",
+   "ref": "011/26-27/103",
+   "trap": null
+  },
+  {
+   "date": "2026-04-13",
+   "narration": "NEFT DR-JASMINE LLP-OS-5033",
+   "debit": "50504.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "OS-5033",
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "ATM WDL 717535 KORAMANGALA",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-YB-2886",
+   "debit": "5512.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "YB-2886",
+   "trap": null
+  },
+  {
+   "date": "2026-04-16",
+   "narration": "NEFT DR-FALCON INDUSTRIES-KU-5764",
+   "debit": "99592.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "KU-5764",
+   "trap": null
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "UPI/DR/704284833803/GOA HOLIDAY RESORT/okhdfc",
+   "debit": "52500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-04-20",
+   "narration": "UPI/DR/832485328624/CITYCAB RIDES/okaxis",
+   "debit": "7120.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-21",
+   "narration": "NEFT DR-JASMINE LLP-ME-6721",
+   "debit": "99946.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "ME-6721",
+   "trap": null
+  },
+  {
+   "date": "2026-04-24",
+   "narration": "NEFT CR-SBIN0005390-CRESCENT SOLUTIONS-INV 108",
+   "debit": "0.00",
+   "credit": "148680.00",
+   "account": "1300",
+   "ref": "011/26-27/108",
+   "trap": null
+  },
+  {
+   "date": "2026-04-27",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "NEFT DR-KESTREL LLP-GX-1202",
+   "debit": "68322.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "GX-1202",
+   "trap": null
+  },
+  {
+   "date": "2026-04-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT ARJUN 1211",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT MEERA 1131",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT SANA 7630",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "SALARY NEFT VIKRAM 6528",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/198326580049/MSEDCL BILL PAY/paytm",
+   "debit": "1210.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-04-30",
+   "narration": "UPI/DR/821177012857/TASKGRID INC/ybl",
+   "debit": "5540.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Jasmine LLP",
+   "gstin": "07OCUIN7389I4ZI",
+   "invoice_no": "OS-5033",
+   "date": "2026-04-16",
+   "taxable": "42800.00",
+   "igst": "7704.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "50504.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Kestrel LLP",
+   "gstin": "07KFUQT8569R3ZD",
+   "invoice_no": "GX-1202",
+   "date": "2026-04-04",
+   "taxable": "57900.00",
+   "igst": "10422.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "68322.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Falcon Industries",
+   "gstin": "33YOWCX7203V3ZN",
+   "invoice_no": "KU-5764",
+   "date": "2026-04-22",
+   "taxable": "84400.00",
+   "igst": "0.00",
+   "cgst": "7596.00",
+   "sgst": "7596.00",
+   "total": "99592.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Jasmine LLP",
+   "gstin": "07OCUIN7389I4ZI",
+   "invoice_no": "ME-6721",
+   "date": "2026-04-05",
+   "taxable": "84700.00",
+   "igst": "15246.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "99946.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33STPUU4473D8ZE",
+   "invoice_no": "YB-2886",
+   "date": "2026-04-13",
+   "taxable": "5250.00",
+   "igst": "0.00",
+   "cgst": "131.25",
+   "sgst": "131.25",
+   "total": "5512.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "YB-2886"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "52500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "137340.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "33372.00",
+   "cgst": "7596.00",
+   "sgst": "7596.00"
+  },
+  "cash_payable": {
+   "igst": "88776",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

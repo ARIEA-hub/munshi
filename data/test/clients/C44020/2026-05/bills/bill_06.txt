@@ -1,0 +1,13 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29AREMR9265O1ZV
+Inv No. RV-3666   Date: 12/05/2026
+Bill to: Ganga Electricals  GSTIN 29DSOYQ1997D8ZA
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      26,900.00
+CGST                2,421.00
+SGST                Rs. 2,421.00
+Total       Rs. 31,742.00
+
+Thank you for your business

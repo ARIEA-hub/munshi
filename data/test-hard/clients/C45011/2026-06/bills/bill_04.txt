@@ -1,0 +1,12 @@
+Tax Invoice
+PIXELFORGE SOFTWARE
+GST No: 29LFTKJ4651R8Z0
+Bill # SK-1469   Date : 11/06/2026
+Bill to: Bhima Hardware Traders  GSTIN 33UPQGM5498R5ZJ
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      26600.00
+IGST                Rs. 4,788.00
+Amount Payable       Rs. 31,388.00
+
+Thank you for your business

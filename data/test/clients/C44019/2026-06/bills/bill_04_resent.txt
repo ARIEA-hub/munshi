@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GST No: 27IRRJC8593Q4ZN
+Bill # ZJ-4936   Date: 05-Jun-26
+Bill to: Malabar Digital Works  GSTIN 27BIHKX9257D1ZY
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      11400.00
+CGST                285.00
+SGST                285.00
+Amount Payable       11970.00
+
+Thank you for your business

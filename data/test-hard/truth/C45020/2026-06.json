@@ -1,0 +1,373 @@
+{
+ "client": "C45020",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT SANA 6418",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "UPI-SHAKTI POWER CO-shakti@ybl-655710726546-PAYMENT FROM PHONE",
+   "debit": "7590.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 4153594",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-08",
+   "narration": "NEFT DR-PINNACLE INDUSTRIES-ADV",
+   "debit": "25900.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "POS 45734883XXXX3608 CLOUDNEST HOSTING",
+   "debit": "5970.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-13",
+   "narration": "UPI/DR/818214393131/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "7200.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI/DR/215657468400/AIRWAVE MOBILE POSTPAID/ybl",
+   "debit": "6740.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "GST CHALLAN CPIN 21873597432105",
+   "debit": "124956.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "NEFT DR-LOTUS LLP-OL-4706",
+   "debit": "9676.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "OL-4706",
+   "trap": null
+  },
+  {
+   "date": "2026-06-15",
+   "narration": "UPI/DR/759598605297/SHAKTI POWER CO/paytm",
+   "debit": "1950.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "UPI/DR/958776430443/TASKGRID INC/paytm",
+   "debit": "6970.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "IMPS CR BLUEFIN LLP 653068",
+   "debit": "0.00",
+   "credit": "201213.60",
+   "account": "1300",
+   "ref": "020/26-27/146",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "ATM WDL 426334 ANDHERI",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "NEFT CR-ICIC0004153-JASMINE PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "167560.00",
+   "account": "1300",
+   "ref": "020/26-27/149",
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "UPI/DR/279942819492/LIFESTYLE HOME DECOR PERSONAL/okhdfc",
+   "debit": "55500.00",
+   "credit": "0.00",
+   "account": "3200",
+   "ref": null,
+   "trap": "PERSONAL_EXPENSE"
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "UPI/DR/281101081230/FUEL STATION/okaxis",
+   "debit": "1570.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "UPI/DR/317572021090/BIRYANI HOUSE/paytm",
+   "debit": "2370.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "IMPS CR EVEREST LLP 841645",
+   "debit": "0.00",
+   "credit": "181602.00",
+   "account": "1300",
+   "ref": "020/26-27/148",
+   "trap": "SHORT_PAYMENT"
+  },
+  {
+   "date": "2026-06-27",
+   "narration": "NEFT DR-LOTUS LLP-DY-1507",
+   "debit": "90860.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "DY-1507",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "BY TRANSFER-NEFT*ICIC0000456*N6807284*JASMINE PVT LTD",
+   "debit": "0.00",
+   "credit": "185260.00",
+   "account": "1300",
+   "ref": "020/26-27/145",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "NEFT DR-SUMMIT LLP-RG-7115",
+   "debit": "74576.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "RG-7115",
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "NEFT DR-LOTUS LLP-CW-3190",
+   "debit": "40710.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "CW-3190",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "CHGS INCL GST",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "2414.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT MEERA 4932",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT VIKRAM 8656",
+   "debit": "22000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Lotus LLP",
+   "gstin": "27TEWUX5052P1ZG",
+   "invoice_no": "OL-4706",
+   "date": "2026-06-03",
+   "taxable": "8200.00",
+   "igst": "0.00",
+   "cgst": "738.00",
+   "sgst": "738.00",
+   "total": "9676.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Lotus LLP",
+   "gstin": "27TEWUX5052P1ZG",
+   "invoice_no": "CW-3190",
+   "date": "2026-06-18",
+   "taxable": "34500.00",
+   "igst": "0.00",
+   "cgst": "3105.00",
+   "sgst": "3105.00",
+   "total": "40710.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Summit LLP",
+   "gstin": "27FOSBH6834N3ZQ",
+   "invoice_no": "RG-7115",
+   "date": "2026-06-01",
+   "taxable": "63200.00",
+   "igst": "0.00",
+   "cgst": "5688.00",
+   "sgst": "5688.00",
+   "total": "74576.00",
+   "account": "5100",
+   "itc": "HOLD",
+   "traps": [
+    "NOT_IN_GSTR2B"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "Lotus LLP",
+   "gstin": "27TEWUX5052P1ZG",
+   "invoice_no": "DY-1507",
+   "date": "2026-06-09",
+   "taxable": "77000.00",
+   "igst": "0.00",
+   "cgst": "6930.00",
+   "sgst": "6930.00",
+   "total": "90860.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29BYKQY1554Y4ZO",
+   "invoice_no": "RL-1274",
+   "date": "2026-06-15",
+   "taxable": "62000.00",
+   "igst": "11160.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "73160.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "020/26-27/146"
+  },
+  {
+   "type": "SHORT_PAYMENT",
+   "ref": "020/26-27/148"
+  },
+  {
+   "type": "NOT_IN_GSTR2B",
+   "ref": "RG-7115"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "25900.00",
+   "vendor": "Pinnacle Industries"
+  },
+  {
+   "type": "PERSONAL_EXPENSE",
+   "amount": "55500.00"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "82980.00",
+   "cgst": "31770.00",
+   "sgst": "31770.00"
+  },
+  "itc": {
+   "igst": "11160.00",
+   "cgst": "10773.00",
+   "sgst": "10773.00"
+  },
+  "cash_payable": {
+   "igst": "71820",
+   "cgst": "20997",
+   "sgst": "20997"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+TAX INVOICE
+BLUEFIN INDUSTRIES
+GSTIN: 24SNTNN1698Q2ZG
+Bill # PX-3153   Date: 15.05.2026
+Bill to: Vindhya Digital Works  GSTIN 27WKIFJ3349P1ZJ
+
+Description: Professional services - design / development work
+Taxable value      92,400.00
+IGST                Rs. 16,632.00
+Amount Payable       109,032.00
+
+Thank you for your business

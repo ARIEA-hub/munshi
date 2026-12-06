@@ -1,0 +1,12 @@
+TAX INVOICE
+JASMINE LLP
+GST No: 07GSHCH4228G6ZC
+Bill # DG-5463   Date: 21-Jun-26
+Bill to: Godavari Creative Labs  GSTIN 33SBMOR7522O2ZK
+
+Description: Professional services - design / development work
+Taxable value      60,800.00
+IGST                10944.00
+Total       71744.00
+
+Thank you for your business

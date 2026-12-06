@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GST No: 27RSKON0469I6ZT
+Bill # JV-1893   Date: 05-May-26
+Bill to : Aravali Design Studio  GSTIN 27CBPTE3858I9ZR
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 4,550.00
+CGST                113.75
+SGST                113.75
+Total       Rs. 4,777.50
+
+Thank you for your business

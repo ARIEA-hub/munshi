@@ -1,0 +1,24 @@
+{
+ "gstin": "29KKJHW2884A7ZS",
+ "period": "052026",
+ "b2b": [
+  {
+   "supplier_gstin": "29IHJYE4227X1ZQ",
+   "invoice_no": "PX-6226",
+   "date": "2026-05-13",
+   "taxable": "37300.00",
+   "igst": "0.00",
+   "cgst": "3357.00",
+   "sgst": "3357.00"
+  },
+  {
+   "supplier_gstin": "29CGZES3878T7ZW",
+   "invoice_no": "XZ-5552",
+   "date": "2026-05-17",
+   "taxable": "19500.00",
+   "igst": "0.00",
+   "cgst": "1755.00",
+   "sgst": "1755.00"
+  }
+ ]
+}

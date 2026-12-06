@@ -1,0 +1,13 @@
+INVOICE
+DHRUVA PVT LTD
+GSTIN: 27EIMWM6628D5Z0
+Bill # HZ-6872   Date: 10/05/2026
+Bill to: Aravali Electricals  GSTIN 27MVQSX2786J6ZU
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 29,000.00
+CGST                2,610.00
+SGST                2,610.00
+Grand Total       34,220.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+INVOICE
+DHRUVA INDUSTRIES
+GSTIN: 33RUCSY0111X4ZE
+Bill # JH-1424   Date: 16/04/2026
+Bill to: Kaveri Boutique  GSTIN 33BETBA6891T6Z4
+
+Description: Goods as per challan (assorted items)
+Taxable value      76200.00
+CGST                6858.00
+SGST                6858.00
+Amount Payable       89916.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GST No: 27JTAFN6455N8ZA
+Inv No. YG-4882   Date: 09.04.2026
+Bill to: Vindhya Digital Works  GSTIN 27WKIFJ3349P1ZJ
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      4,950.00
+CGST                123.75
+SGST                123.75
+Amount Payable       5197.50
+
+Thank you for your business

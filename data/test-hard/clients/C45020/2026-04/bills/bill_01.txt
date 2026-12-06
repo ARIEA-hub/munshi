@@ -1,0 +1,13 @@
+Tax Invoice
+SUMMIT LLP
+GSTIN: 27ZVENV1470D7Z0
+Bi1l # IL-6723   Date: 12.04.2026
+Bill to : Malabar Electricals  GSTIN 27KSGDP9472D9ZK
+
+Descripti0n: Goods as per challan (assorted items)
+Taxab1e value      86,400.00
+CGST                7776.00
+SGST                7776.00
+Amount Payab1e       Rs. 101,952.00
+
+Thank you for your business

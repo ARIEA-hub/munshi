@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GST No: 29ELEQE6798L2Z5
+Bill # YF-9323   Date: 16.04.2026
+Bill to: Tungabhadra Electricals  GSTIN 29QABNO7967K9ZD
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      11,350.00
+CGST                283.75
+SGST                283.75
+Grand Total       11,917.50
+
+Thank you for your business

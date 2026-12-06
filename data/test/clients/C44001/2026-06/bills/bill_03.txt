@@ -1,0 +1,13 @@
+Tax Invoice
+FALCON ENTERPRISES
+GSTIN/UIN: 33QYZTK8714P5ZM
+Inv No. TM-6948   Date: 19.06.2026
+Bill to: Saraswati Digital Works  GSTIN 33YWVKL1549F2ZW
+
+Description: Professional services - design / development work
+Taxable value      Rs. 72,800.00
+CGST                6552.00
+SGST                6,552.00
+Amount Payable       85,904.00
+
+Thank you for your business

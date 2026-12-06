@@ -1,0 +1,337 @@
+{
+ "client": "C44015",
+ "period": "2026-06",
+ "bank": [
+  {
+   "date": "2026-06-01",
+   "narration": "SALARY NEFT VIKRAM 5828",
+   "debit": "28000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-02",
+   "narration": "NEFT DR-MRS S IYER-RENT JUN26",
+   "debit": "25000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 3265016",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-09",
+   "narration": "UPI CR ANITA@okbank 9764723795",
+   "debit": "0.00",
+   "credit": "45000.00",
+   "account": null,
+   "ref": null,
+   "trap": "UNEXPLAINED_RECEIPT"
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "NEFT CR-SBIN0005140-ORCHID LLP-PAYMENT",
+   "debit": "0.00",
+   "credit": "42525.00",
+   "account": "1300",
+   "ref": "015/26-27/128",
+   "trap": null
+  },
+  {
+   "date": "2026-06-14",
+   "narration": "UPI/DR/456629031162/ANNAPURNA CATERERS DAILY/paytm",
+   "debit": "7050.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "GST CHALLAN CPIN 35376935198926",
+   "debit": "3002.00",
+   "credit": "0.00",
+   "account": "2300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-16",
+   "narration": "NEFT DR-ANNAPURNA CATERERS-OW-1317",
+   "debit": "10290.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "OW-1317",
+   "trap": null
+  },
+  {
+   "date": "2026-06-17",
+   "narration": "UPI/DR/974641680226/PIXELFORGE PRO/okaxis",
+   "debit": "4490.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-18",
+   "narration": "UPI/DR/251965200299/PETROL PUMP/ybl",
+   "debit": "2680.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-19",
+   "narration": "UPI/DR/180613778620/URJA DISCOM PORTAL/ybl",
+   "debit": "6650.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-20",
+   "narration": "ATM WDL 647771 KORAMANGALA",
+   "debit": "5000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-21",
+   "narration": "UPI/DR/107583951150/URJA DISCOM PORTAL/okaxis",
+   "debit": "750.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "NEFT CR-SBIN0003202-BLUEFIN LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "97125.00",
+   "account": "1300",
+   "ref": "015/26-27/131",
+   "trap": null
+  },
+  {
+   "date": "2026-06-22",
+   "narration": "NEFT CR-SBIN0007738-PINNACLE SOLUTIONS-PAYMENT",
+   "debit": "0.00",
+   "credit": "76125.00",
+   "account": "1300",
+   "ref": "015/26-27/132",
+   "trap": null
+  },
+  {
+   "date": "2026-06-23",
+   "narration": "UPI/DR/654343693286/AIRWAVE MOBILE POSTPAID/paytm",
+   "debit": "6430.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-24",
+   "narration": "UPI/DR/309165482937/METRO SMART CARD TOPUP/okaxis",
+   "debit": "3650.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-25",
+   "narration": "NEFT DR-TULIP SOLUTIONS-QW-4219",
+   "debit": "41418.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "QW-4219",
+   "trap": null
+  },
+  {
+   "date": "2026-06-26",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "NEFT CR-HDFC0003119-KESTREL INDUSTRIES-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "74025.00",
+   "account": "1300",
+   "ref": "015/26-27/129",
+   "trap": null
+  },
+  {
+   "date": "2026-06-28",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "236.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-29",
+   "narration": "NEFT DR-FALCON & CO-WQ-9318",
+   "debit": "87320.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WQ-9318",
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "INT.PD:SB ACCOUNT QTR",
+   "debit": "0.00",
+   "credit": "1953.00",
+   "account": "4200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-06-30",
+   "narration": "SALARY NEFT ARJUN 5713",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Tulip Solutions",
+   "gstin": "07QFYIU6834W6ZH",
+   "invoice_no": "QW-4219",
+   "date": "2026-06-05",
+   "taxable": "35100.00",
+   "igst": "6318.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "41418.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Falcon & Co",
+   "gstin": "33JQLPB9190S5ZQ",
+   "invoice_no": "WQ-9318",
+   "date": "2026-06-10",
+   "taxable": "74000.00",
+   "igst": "0.00",
+   "cgst": "6660.00",
+   "sgst": "6660.00",
+   "total": "87320.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "33KSXRE7365M1ZL",
+   "invoice_no": "OW-1317",
+   "date": "2026-06-18",
+   "taxable": "9800.00",
+   "igst": "0.00",
+   "cgst": "245.00",
+   "sgst": "245.00",
+   "total": "10290.00",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29BLIIB6425G6ZE",
+   "invoice_no": "RY-6525",
+   "date": "2026-06-08",
+   "taxable": "48000.00",
+   "igst": "8640.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "56640.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_05_resent.txt",
+   "vendor": "Falcon & Co",
+   "gstin": "33JQLPB9190S5ZQ",
+   "invoice_no": "WQ-9318",
+   "date": "2026-06-10",
+   "taxable": "74000.00",
+   "igst": "0.00",
+   "cgst": "6660.00",
+   "sgst": "6660.00",
+   "total": "87320.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": true
+  }
+ ],
+ "traps": [
+  {
+   "type": "UNEXPLAINED_RECEIPT",
+   "amount": "45000.00"
+  },
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "OW-1317"
+  },
+  {
+   "type": "DUPLICATE_BILL",
+   "ref": "WQ-9318"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "21750.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "14958.00",
+   "cgst": "6660.00",
+   "sgst": "6660.00"
+  },
+  "cash_payable": {
+   "igst": "0",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

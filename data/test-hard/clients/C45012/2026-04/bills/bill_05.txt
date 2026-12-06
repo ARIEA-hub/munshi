@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GST No: 29XCFXC3138F5ZQ
+Invoice No QM-3343   Date: 18-Apr-26
+Bill t0: Sahyadri Fabrics  GSTIN 33POCIY0166K5ZM
+
+Description: Annual software licence - PixelForge Pro
+Taxable value      Rs. 53,400.00
+IGST                9,612.00
+Grand Total       63,012.00
+
+Thank you for your business

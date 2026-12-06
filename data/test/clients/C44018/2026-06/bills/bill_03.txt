@@ -1,0 +1,13 @@
+TAX INVOICE
+SUMMIT INDUSTRIES
+GSTIN/UIN: 29VSUEA2850A1Z0
+Inv No. XR-6628   Date: 09/06/2026
+Bill to: Sutlej Ethnic Wear  GSTIN 29QXMQX3617G4ZB
+
+Description: Goods as per challan (assorted items)
+Taxable value      46500.00
+CGST                4,185.00
+SGST                4,185.00
+Total       54870.00
+
+Thank you for your business

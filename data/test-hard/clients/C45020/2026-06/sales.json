@@ -1,0 +1,67 @@
+[
+ {
+  "invoice_no": "020/26-27/145",
+  "date": "2026-06-09",
+  "customer": "Jasmine Pvt Ltd",
+  "customer_gstin": "36PCXLG4275O7ZC",
+  "place_of_supply": "36",
+  "taxable": "157000.00",
+  "rate": "18",
+  "igst": "28260.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "185260.00"
+ },
+ {
+  "invoice_no": "020/26-27/146",
+  "date": "2026-06-11",
+  "customer": "Bluefin LLP",
+  "customer_gstin": "27VPFRT7861X9ZH",
+  "place_of_supply": "27",
+  "taxable": "174000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "15660.00",
+  "sgst": "15660.00",
+  "total": "205320.00"
+ },
+ {
+  "invoice_no": "020/26-27/147",
+  "date": "2026-06-02",
+  "customer": "Bluefin LLP",
+  "customer_gstin": "27VPFRT7861X9ZH",
+  "place_of_supply": "27",
+  "taxable": "179000.00",
+  "rate": "18",
+  "igst": "0.00",
+  "cgst": "16110.00",
+  "sgst": "16110.00",
+  "total": "211220.00"
+ },
+ {
+  "invoice_no": "020/26-27/148",
+  "date": "2026-06-17",
+  "customer": "Everest LLP",
+  "customer_gstin": "36DKPRK5646C3ZR",
+  "place_of_supply": "36",
+  "taxable": "162000.00",
+  "rate": "18",
+  "igst": "29160.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "191160.00"
+ },
+ {
+  "invoice_no": "020/26-27/149",
+  "date": "2026-06-01",
+  "customer": "Jasmine Pvt Ltd",
+  "customer_gstin": "36PCXLG4275O7ZC",
+  "place_of_supply": "36",
+  "taxable": "142000.00",
+  "rate": "18",
+  "igst": "25560.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "167560.00"
+ }
+]

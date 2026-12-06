@@ -1,0 +1,13 @@
+TAX INVOICE
+ANNAPURNA CATERERS
+GSTIN/UIN : 27CONAT0446U7ZI
+Inv N0. IW-5608   Date: 21-Jun-26
+Bill t0: Mahanadi Creative Labs  GSTIN 27DJXLT4891H6Z5
+
+Descripti0n : Lunch catering for staff - 22 plates
+Taxable value      Rs. 5,550.00
+CGST                138.75
+SGST                138.75
+Amount Payable       5827.50
+
+Thank you for your business

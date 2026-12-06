@@ -1,0 +1,13 @@
+INVOICE
+LOTUS LLP
+GSTIN: 27TEWUX5052P1ZG
+Bill # OL-4706   Date: 03.06.2026
+Bill t0: Malabar Electricals  GSTIN 27KSGDP9472D9ZK
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 8,200.00
+CGST                738.00
+SGST                738.00
+T0tal       9676.00
+
+Thank you for your business

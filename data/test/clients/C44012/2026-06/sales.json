@@ -1,0 +1,93 @@
+[
+ {
+  "invoice_no": "012/26-27/146",
+  "date": "2026-06-15",
+  "customer": "Crescent LLP",
+  "customer_gstin": "07DDWFY3504P8ZU",
+  "place_of_supply": "07",
+  "taxable": "88000.00",
+  "rate": "5",
+  "igst": "4400.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "92400.00"
+ },
+ {
+  "invoice_no": "012/26-27/147",
+  "date": "2026-06-16",
+  "customer": "Crescent LLP",
+  "customer_gstin": "07DDWFY3504P8ZU",
+  "place_of_supply": "07",
+  "taxable": "169000.00",
+  "rate": "5",
+  "igst": "8450.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "177450.00"
+ },
+ {
+  "invoice_no": "012/26-27/148",
+  "date": "2026-06-11",
+  "customer": "Crescent LLP",
+  "customer_gstin": "07DDWFY3504P8ZU",
+  "place_of_supply": "07",
+  "taxable": "56000.00",
+  "rate": "5",
+  "igst": "2800.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "58800.00"
+ },
+ {
+  "invoice_no": "012/26-27/149",
+  "date": "2026-06-06",
+  "customer": "Bluefin & Co",
+  "customer_gstin": "29SQVPH5735M1ZF",
+  "place_of_supply": "29",
+  "taxable": "77000.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "1925.00",
+  "sgst": "1925.00",
+  "total": "80850.00"
+ },
+ {
+  "invoice_no": "012/26-27/150",
+  "date": "2026-06-13",
+  "customer": "Crescent LLP",
+  "customer_gstin": "07DDWFY3504P8ZU",
+  "place_of_supply": "07",
+  "taxable": "93000.00",
+  "rate": "5",
+  "igst": "4650.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "97650.00"
+ },
+ {
+  "invoice_no": "012/26-27/151",
+  "date": "2026-06-01",
+  "customer": "Garuda & Co",
+  "customer_gstin": "07AANCQ7324E7Z4",
+  "place_of_supply": "07",
+  "taxable": "40000.00",
+  "rate": "5",
+  "igst": "2000.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "42000.00"
+ },
+ {
+  "invoice_no": "012/26-27/152",
+  "date": "2026-06-03",
+  "customer": "Garuda & Co",
+  "customer_gstin": "07AANCQ7324E7Z4",
+  "place_of_supply": "07",
+  "taxable": "77500.00",
+  "rate": "5",
+  "igst": "3875.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "81375.00"
+ }
+]

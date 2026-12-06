@@ -1,0 +1,13 @@
+Tax Invoice
+CRESCENT LLP
+GSTIN: 27DTMWK6353X3ZW
+Inv No. PP-7828   Date: 10-Jun-26
+Bill to: Malabar Digital Works  GSTIN 27BIHKX9257D1ZY
+
+Description: Professional services - design / development work
+Taxable value      Rs. 70,600.00
+CGST                6354.00
+SGST                6,354.00
+Grand Total       83308.00
+
+Thank you for your business

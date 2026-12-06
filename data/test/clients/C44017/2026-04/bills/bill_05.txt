@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 27ACIJY3701S9ZW
+Invoice No OI-3733   Date: 13-Apr-26
+Bill to: Aravali Electricals  GSTIN 27MVQSX2786J6ZU
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 11,200.00
+CGST                280.00
+SGST                Rs. 280.00
+Amount Payable       Rs. 11,760.00
+
+Thank you for your business

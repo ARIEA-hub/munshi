@@ -1,0 +1,13 @@
+Tax Invoice
+RIVERSIDE PVT LTD
+GSTIN/UIN: 27MUKLB4089F8Z9
+Inv No. CV-2109   Date: 20.04.2026
+Bill to: Malabar Digital Works  GSTIN 27BIHKX9257D1ZY
+
+Description: Professional services - design / development work
+Taxable value      Rs. 20,300.00
+CGST                Rs. 1,827.00
+SGST                Rs. 1,827.00
+Amount Payable       23954.00
+
+Thank you for your business

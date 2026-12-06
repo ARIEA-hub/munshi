@@ -1,0 +1,12 @@
+INVOICE
+LOTUS INDUSTRIES
+GSTIN/UIN: 24JLITL0501B1ZI
+Bill # CN-1716   Date: 20/04/2026
+Bill to: Coromandel Fabrics  GSTIN 29FVDAR8504Z6ZT
+
+Description: Goods as per challan (assorted items)
+Taxable value      70,300.00
+IGST                Rs. 12,654.00
+Amount Payable       82,954.00
+
+Thank you for your business

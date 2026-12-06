@@ -1,0 +1,13 @@
+TAX INVOICE
+GARUDA SOLUTIONS
+GSTIN/UIN: 29GJSGK6649U2Z1
+Invoice No PE-8642   Date: 18.06.2026
+Bill to: Tungabhadra Digital Works  GSTIN 29QQKBB7751G1Z0
+
+Description: Professional services - design / development work
+Taxable value      39100.00
+CGST                3519.00
+SGST                Rs. 3,519.00
+Total       46138.00
+
+Thank you for your business

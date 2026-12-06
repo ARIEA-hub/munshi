@@ -1,0 +1,12 @@
+TAX INVOICE
+TULIP ENTERPRISES
+GSTIN/UIN: 33HMUNO8927F9Z6
+Inv No. OV-4234   Date : 20.06.2026
+Bill to: Deccan Digital Works  GSTIN 33IGDPZ2953M8ZG
+
+Taxable value      84,400.00
+CGST                7596.00
+SGST                7,596.00
+Total       Rs. 99,592.00
+
+Thank you for your business

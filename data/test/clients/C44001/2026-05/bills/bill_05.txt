@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GST No: 33BWHRP1846W3ZF
+Invoice No DU-8668   Date: 15-May-26
+Bill to: Saraswati Digital Works  GSTIN 33YWVKL1549F2ZW
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      7,850.00
+CGST                196.25
+SGST                196.25
+Amount Payable       8242.50
+
+Thank you for your business

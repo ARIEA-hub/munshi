@@ -1,0 +1,13 @@
+INVOICE
+DHRUVA SOLUTIONS
+GSTIN : 27MPHLI9350O8ZY
+Tax Inv0ice No: FP-7108   Date: 05.05.2026
+Bill to: Mahanadi Creative Labs  GSTIN 27DJXLT4891H6Z5
+
+Description : Professional services - design / development work
+Taxab1e value      Rs. 53,600.00
+CGST                4,824.00
+SGST                Rs. 4,824.00
+Amount Payable       63,248.00
+
+Thank you for your business

@@ -1,0 +1,13 @@
+Tax Invoice
+ANNAPURNA CATERERS
+GST No: 29ZQPOT0103U2ZB
+Inv No. FT-8988   Date: 15-Apr-26
+Bill to: Sutlej Ethnic Wear  GSTIN 29QXMQX3617G4ZB
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      Rs. 10,950.00
+CGST                273.75
+SGST                273.75
+Total       11497.50
+
+Thank you for your business

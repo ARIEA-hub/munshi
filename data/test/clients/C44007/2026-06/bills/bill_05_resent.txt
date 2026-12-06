@@ -1,0 +1,13 @@
+TAX INVOICE
+HORIZON ENTERPRISES
+GSTIN: 33DSHTX4943N1ZP
+Bill # YM-4163   Date: 09.06.2026
+Bill to: Deccan Creative Labs  GSTIN 33DIVAF3096G5ZP
+
+Description: Professional services - design / development work
+Taxable value      Rs. 25,300.00
+CGST                Rs. 2,277.00
+SGST                Rs. 2,277.00
+Amount Payable       29,854.00
+
+Thank you for your business

@@ -1,0 +1,12 @@
+INVOICE
+GARUDA INDUSTRIES
+GSTIN/UIN: 24JGOCA5312Z3Z7
+Inv No. MR-9947   Date: 06.05.2026
+Bill to : Chambal Steel Mart  GSTIN 29JZIBW5414U2ZO
+
+Description : Goods as per challan (assorted items)
+Taxable value      39,100.00
+IGST                Rs. 7,038.00
+Amount Payab1e       46,138.00
+
+Thank you for your business

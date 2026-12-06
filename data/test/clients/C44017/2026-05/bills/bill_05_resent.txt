@@ -1,0 +1,13 @@
+TAX INVOICE
+DHRUVA PVT LTD
+GSTIN: 27PNEYM7764P1Z7
+Inv No. LT-3797   Date: 07.05.2026
+Bill to: Aravali Electricals  GSTIN 27MVQSX2786J6ZU
+
+Description: Goods as per challan (assorted items)
+Taxable value      13300.00
+CGST                Rs. 1,197.00
+SGST                1,197.00
+Amount Payable       15694.00
+
+Thank you for your business

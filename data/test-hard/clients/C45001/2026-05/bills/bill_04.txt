@@ -1,0 +1,12 @@
+TAX INVOICE
+PIXELFORGE SOFTWARE
+GSTIN/UIN: 29CTZLS4578W7ZL
+Invoice No CB-5167   Date: 05.05.2026
+Bill to: Vindhya Creative Labs  GSTIN 27NCTNE0025I6ZC
+
+Description: Annua1 software licence - PixelForge Pro
+Taxable value      85500.00
+IGST                Rs. 15,390.00
+Grand Total       100890.00
+
+Thank you for your business

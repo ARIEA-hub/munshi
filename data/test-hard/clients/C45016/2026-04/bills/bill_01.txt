@@ -1,0 +1,12 @@
+Tax Invoice
+RIVERSIDE SOLUTIONS
+GST No: 24QZPVS3510V7Z0
+Inv No. DV-9558   Date: 04/04/2026
+Bill to: Krishna Creative Labs  GSTIN 27BEIOM5319R7ZN
+
+Description: Professional services - design / development work
+Taxable value      72800.00
+IGST                Rs. 13,104.00
+Total       Rs. 85,904.00
+
+Thank you for your business

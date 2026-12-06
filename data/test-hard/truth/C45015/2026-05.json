@@ -1,0 +1,318 @@
+{
+ "client": "C45015",
+ "period": "2026-05",
+ "bank": [
+  {
+   "date": "2026-05-02",
+   "narration": "NEFT DR-MRS S IYER-RENT MAY26",
+   "debit": "45000.00",
+   "credit": "0.00",
+   "account": "6100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "ACH D- TP ACH FINSERV-LOAN EMI 3664425",
+   "debit": "12500.00",
+   "credit": "0.00",
+   "account": "2500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-05",
+   "narration": "NEFT CR-UTIB0003505-ORCHID PVT LTD-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "100275.00",
+   "account": "1300",
+   "ref": "015/26-27/151",
+   "trap": null
+  },
+  {
+   "date": "2026-05-10",
+   "narration": "POS 42803501XXXX3963 METRO SMART CARD TOPUP",
+   "debit": "5900.00",
+   "credit": "0.00",
+   "account": "6500",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-12",
+   "narration": "NEFT DR-MERIDIAN INDUSTRIES-ADV",
+   "debit": "27600.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": null,
+   "trap": "MISSING_BILL"
+  },
+  {
+   "date": "2026-05-13",
+   "narration": "UPI-URJA DISCOM PORTAL-urja@paytm-783995490040-PAYMENT FROM PHONE",
+   "debit": "6040.00",
+   "credit": "0.00",
+   "account": "6300",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-16",
+   "narration": "NEFT DR-MERIDIAN INDUSTRIES-TN-1191",
+   "debit": "92748.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "TN-1191",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "NEFT CR-HDFC0006474-TULIP INDUSTRIES-INV 150",
+   "debit": "0.00",
+   "credit": "79275.00",
+   "account": "1300",
+   "ref": "015/26-27/150",
+   "trap": null
+  },
+  {
+   "date": "2026-05-17",
+   "narration": "NEFT DR-PIXELFORGE SOFTWARE-WK-3697",
+   "debit": "102188.00",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "WK-3697",
+   "trap": null
+  },
+  {
+   "date": "2026-05-18",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N3135307*ORCHID PVT LTD",
+   "debit": "0.00",
+   "credit": "168525.00",
+   "account": "1300",
+   "ref": "015/26-27/148",
+   "trap": null
+  },
+  {
+   "date": "2026-05-20",
+   "narration": "NEFT CR-HDFC0005442-NOVA SOLUTIONS-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "99750.00",
+   "account": "1300",
+   "ref": "015/26-27/153",
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI-TIFFIN WALA-tiffin@paytm-307642497563-PAYMENT FROM PHONE",
+   "debit": "2070.00",
+   "credit": "0.00",
+   "account": "6600",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-21",
+   "narration": "UPI/DR/500546313143/DESIGNHUB ANNUAL/paytm",
+   "debit": "4930.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-22",
+   "narration": "UPI/DR/167839916883/SKYLINK BROADBAND/paytm",
+   "debit": "1080.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-25",
+   "narration": "SMS ALERT CHARGES",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-26",
+   "narration": "UPI/DR/645826674185/TASKGRID INC/okaxis",
+   "debit": "8310.00",
+   "credit": "0.00",
+   "account": "6400",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-27",
+   "narration": "ATM WDL 657189 T NAGAR",
+   "debit": "10000.00",
+   "credit": "0.00",
+   "account": "1100",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "CHGS INCL GST",
+   "debit": "59.00",
+   "credit": "0.00",
+   "account": "6700",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "NEFT CR-HDFC0008974-DHRUVA LLP-BILL SETTLEMENT",
+   "debit": "0.00",
+   "credit": "105525.00",
+   "account": "1300",
+   "ref": "015/26-27/149",
+   "trap": null
+  },
+  {
+   "date": "2026-05-28",
+   "narration": "TO TRANSFER-NEFT*UTIB0000321*NH-6247*ANNAPURNA CATERERS",
+   "debit": "4567.50",
+   "credit": "0.00",
+   "account": "2100",
+   "ref": "NH-6247",
+   "trap": null
+  },
+  {
+   "date": "2026-05-30",
+   "narration": "SALARY NEFT SANA 2389",
+   "debit": "18000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "BY TRANSFER-NEFT*HDFC0000123*N9751589*NOVA SOLUTIONS",
+   "debit": "0.00",
+   "credit": "158025.00",
+   "account": "1300",
+   "ref": "015/26-27/147",
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "SALARY NEFT MEERA 9730",
+   "debit": "35000.00",
+   "credit": "0.00",
+   "account": "6200",
+   "ref": null,
+   "trap": null
+  },
+  {
+   "date": "2026-05-31",
+   "narration": "UPI-AIRWAVE MOBILE POSTPAID-airwave@paytm-586688497819-PAYMENT FROM PHONE",
+   "debit": "3180.00",
+   "credit": "0.00",
+   "account": "6310",
+   "ref": null,
+   "trap": null
+  }
+ ],
+ "bills": [
+  {
+   "file": "bill_01.txt",
+   "vendor": "Garuda Industries",
+   "gstin": "27TNVUY2334E5ZL",
+   "invoice_no": "QE-3883",
+   "date": "2026-05-13",
+   "taxable": "11400.00",
+   "igst": "0.00",
+   "cgst": "1026.00",
+   "sgst": "1026.00",
+   "total": "13452.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_02.txt",
+   "vendor": "Meridian Industries",
+   "gstin": "27CVBJE5810X2Z9",
+   "invoice_no": "TN-1191",
+   "date": "2026-05-07",
+   "taxable": "78600.00",
+   "igst": "0.00",
+   "cgst": "7074.00",
+   "sgst": "7074.00",
+   "total": "92748.00",
+   "account": "5100",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  },
+  {
+   "file": "bill_03.txt",
+   "vendor": "Annapurna Caterers",
+   "gstin": "27OSTLP1589L6ZE",
+   "invoice_no": "NH-6247",
+   "date": "2026-05-17",
+   "taxable": "4350.00",
+   "igst": "0.00",
+   "cgst": "108.75",
+   "sgst": "108.75",
+   "total": "4567.50",
+   "account": "6600",
+   "itc": "BLOCKED",
+   "traps": [
+    "BLOCKED_ITC"
+   ],
+   "duplicate": false
+  },
+  {
+   "file": "bill_04.txt",
+   "vendor": "PixelForge Software",
+   "gstin": "29NQLTA8343J1ZX",
+   "invoice_no": "WK-3697",
+   "date": "2026-05-16",
+   "taxable": "86600.00",
+   "igst": "15588.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "total": "102188.00",
+   "account": "6400",
+   "itc": "ELIGIBLE",
+   "traps": [],
+   "duplicate": false
+  }
+ ],
+ "traps": [
+  {
+   "type": "BLOCKED_ITC",
+   "ref": "NH-6247"
+  },
+  {
+   "type": "MISSING_BILL",
+   "amount": "27600.00",
+   "vendor": "Meridian Industries"
+  }
+ ],
+ "gst": {
+  "output": {
+   "igst": "42150.00",
+   "cgst": "0.00",
+   "sgst": "0.00"
+  },
+  "itc": {
+   "igst": "15588.00",
+   "cgst": "8100.00",
+   "sgst": "8100.00"
+  },
+  "cash_payable": {
+   "igst": "10362",
+   "cgst": "0",
+   "sgst": "0"
+  }
+ }
+}

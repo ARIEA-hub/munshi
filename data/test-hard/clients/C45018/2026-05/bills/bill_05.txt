@@ -1,0 +1,12 @@
+Tax Inv0ice
+ANNAPURNA CATERERS
+GSTIN/UIN: 33IXVLD1767R3ZM
+Bill # BC-9635   Date: 01.05.2026
+Bill to : Ganga Fabrics  GSTIN 33IMZXC8770F5ZV
+
+Taxable value      7050.00
+CGST                Rs. 176.25
+SGST                Rs. 176.25
+Grand Total       7402.50
+
+Thank you for your business

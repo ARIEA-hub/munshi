@@ -1,0 +1,93 @@
+[
+ {
+  "invoice_no": "006/26-27/115",
+  "date": "2026-04-03",
+  "customer": "Quartz & Co",
+  "customer_gstin": "24WKOOP0121C2Z4",
+  "place_of_supply": "24",
+  "taxable": "68500.00",
+  "rate": "5",
+  "igst": "3425.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "71925.00"
+ },
+ {
+  "invoice_no": "006/26-27/116",
+  "date": "2026-04-16",
+  "customer": "Quartz & Co",
+  "customer_gstin": "24WKOOP0121C2Z4",
+  "place_of_supply": "24",
+  "taxable": "141000.00",
+  "rate": "5",
+  "igst": "7050.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "148050.00"
+ },
+ {
+  "invoice_no": "006/26-27/117",
+  "date": "2026-04-07",
+  "customer": "Quartz & Co",
+  "customer_gstin": "24WKOOP0121C2Z4",
+  "place_of_supply": "24",
+  "taxable": "114000.00",
+  "rate": "5",
+  "igst": "5700.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "119700.00"
+ },
+ {
+  "invoice_no": "006/26-27/118",
+  "date": "2026-04-17",
+  "customer": "Quartz & Co",
+  "customer_gstin": "24WKOOP0121C2Z4",
+  "place_of_supply": "24",
+  "taxable": "158000.00",
+  "rate": "5",
+  "igst": "7900.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "165900.00"
+ },
+ {
+  "invoice_no": "006/26-27/119",
+  "date": "2026-04-04",
+  "customer": "Falcon Solutions",
+  "customer_gstin": "29HQIZO0309P8ZF",
+  "place_of_supply": "29",
+  "taxable": "151500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "3787.50",
+  "sgst": "3787.50",
+  "total": "159075.00"
+ },
+ {
+  "invoice_no": "006/26-27/120",
+  "date": "2026-04-05",
+  "customer": "Falcon Solutions",
+  "customer_gstin": "29HQIZO0309P8ZF",
+  "place_of_supply": "29",
+  "taxable": "149500.00",
+  "rate": "5",
+  "igst": "0.00",
+  "cgst": "3737.50",
+  "sgst": "3737.50",
+  "total": "156975.00"
+ },
+ {
+  "invoice_no": "006/26-27/121",
+  "date": "2026-04-07",
+  "customer": "Horizon Solutions",
+  "customer_gstin": "36AHJKG7662C4ZK",
+  "place_of_supply": "36",
+  "taxable": "111500.00",
+  "rate": "5",
+  "igst": "5575.00",
+  "cgst": "0.00",
+  "sgst": "0.00",
+  "total": "117075.00"
+ }
+]

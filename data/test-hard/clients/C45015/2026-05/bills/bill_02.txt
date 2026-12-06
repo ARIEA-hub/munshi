@@ -1,0 +1,12 @@
+TAX INVOICE
+MERIDIAN INDUSTRIES
+GSTIN: 27CVBJE5810X2Z9
+Bill # TN-1191   Date: 07-May-26
+Bill to: Shivalik Boutique  GSTIN 27JKXRF7090A7ZF
+
+Taxable value      Rs. 78,600.00
+CGST                7074.00
+SGST                7074.00
+Amount Payable       92748.00
+
+Thank y0u for your business

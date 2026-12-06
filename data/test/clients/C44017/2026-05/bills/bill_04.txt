@@ -1,0 +1,12 @@
+TAX INVOICE
+FALCON ENTERPRISES
+GSTIN/UIN: 24YOORD6059W6Z2
+Bill # PP-8705   Date: 13/05/2026
+Bill to: Aravali Electricals  GSTIN 27MVQSX2786J6ZU
+
+Description: Goods as per challan (assorted items)
+Taxable value      Rs. 85,800.00
+IGST                Rs. 15,444.00
+Amount Payable       Rs. 101,244.00
+
+Thank you for your business

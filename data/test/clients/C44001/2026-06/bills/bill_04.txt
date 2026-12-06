@@ -1,0 +1,13 @@
+INVOICE
+ANNAPURNA CATERERS
+GSTIN: 33BWHRP1846W3ZF
+Bill # BM-8399   Date: 16-Jun-26
+Bill to: Saraswati Digital Works  GSTIN 33YWVKL1549F2ZW
+
+Description: Lunch catering for staff - 22 plates
+Taxable value      11,100.00
+CGST                277.50
+SGST                277.50
+Total       11655.00
+
+Thank you for your business
