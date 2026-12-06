@@ -1,0 +1,3 @@
+# Nothing is required: Munshi runs on the Python 3.10+ standard library.
+# Optional, for the Claude backend (set ANTHROPIC_API_KEY):
+anthropic
