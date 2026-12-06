@@ -287,39 +287,65 @@ async def capture(out, numbers):
         except Exception:
             pass
         shutil.rmtree(prof, ignore_errors=True)
+    jsonio.save(shots, os.path.join(out, "shots.json"))
     return shots
 
 
 def script(n, ev, evh):
-    pct = lambda x: f"{round(100 * x)} percent"
+    """Narration per scene, written for a natural voice. `speakable()` spells abbreviations out for the Windows voice."""
     return [
         ("s01", ["slide1"], "Meet Munshi. Not a tool for accountants, but the accounting firm itself, run by agents. "
-                            "Our entry for the Agents track: A two, the full-stack A I firm."),
-        ("s02", ["slide2"], "India has one point six seven crore G S T taxpayers, and about one point six lakh practising chartered accountants. "
-                            "That is a hundred businesses per C A, every month."),
+                            "Our entry for the Agents track: A2, the full-stack AI firm."),
+        ("s02", ["slide2"], "India has 1.67 crore GST taxpayers, and about 1.6 lakh practising chartered accountants. "
+                            "That is a hundred businesses per CA, every month."),
         ("s03", ["slide3"], "So Munshi delivers the finished service. Agents do the whole job, and people only make the calls that need judgment."),
         ("s04", ["empty", "ran"], f"This is the real app, on a held-out test set: twenty fictional businesses the code never saw. "
-                                  f"Bank statements, invoices, bill photos and G S T R two B. "
+                                  f"Bank statements, invoices, bill photos and GSTR-2B. "
                                   f"One click, and all {n['client_months']} client-months are closed in {n['run_all_s']} seconds."),
-        ("s05", ["timeline"], "Seven agents do the whole month: intake, G S T checks, bookkeeping, T D S, the return, double-entry books, a partner review, and the client letter."),
+        ("s05", ["timeline"], "Seven agents do the whole month: intake, GST checks, bookkeeping, TDS, the return, double-entry books, a partner review, and the client letter."),
         ("s06", ["q_all", "q_client", "q_partner"], "Only judgment reaches people, routed to whoever can answer. The reviewer places a new merchant. "
-                                                    "The client explains money that came in with no invoice. And the partner decides on T D S that was never deducted."),
+                                                    "The client explains money that came in with no invoice. And the partner decides on TDS that was never deducted."),
         ("s07", ["answered", "learned"], "Answers take seconds, and every answer teaches the firm. Next month, the same merchant is booked automatically, "
                                          "marked: learned from a person's earlier answer."),
         ("s08", ["gst"], "Tax math is tested code, never a language model, and it follows the legal set-off order."),
-        ("s09", ["bills"], "Every bill is checked against G S T R two B, the G S T I N checksum, blocked credits, and duplicates. "
+        ("s09", ["bills"], "Every bill is checked against GSTR-2B, the GSTIN checksum, blocked credits, and duplicates. "
                            "When in doubt, credit is held, so tax is never understated."),
         ("s10", ["books", "checks"], "The books balance, and a partner agent runs seven review checks."),
         ("s11", ["letter", "signed"], "No agent can send a message, pay, or file. A person approves, and the partner signs off."),
         ("s12", ["audit", "slide6"], "Every action is hash-chained, so tampering shows, and private details are masked before any model sees them."),
         ("s13", ["terminal", "terminal_eval"], f"And it is measured: {n['tests']} automated tests, and an evaluation that replays every client "
                                                f"against a hidden answer key, with nine kinds of planted problems."),
-        ("s14", ["eval_clean", "eval_hard"], f"On clean held-out papers: {pct(ev['autonomy_rate'])} of bank lines booked with no person, none wrong, "
-                                             f"every planted problem found, and G S T exact in every month. On damaged papers, tax was never understated."),
+        ("s14", ["eval_clean", "eval_hard"], f"On clean held-out papers: {round(100 * ev['autonomy_rate'])} percent of bank lines booked with no person, none wrong, "
+                                             f"every planted problem found, and GST exact in every month. On damaged papers, tax was never understated."),
         ("s15", ["slide8"], "Every test run found real bugs. We fixed them, kept the old reports, and re-tested on fresh data."),
         ("s16", ["slide9", "slide10"], "Plain Python, no setup, Claude optional, every number reproducible. A firm whose cost per client falls with every client. "
                                        "The papers come in, the return goes out, and people only decide."),
     ]
+
+
+def speakable(text):
+    """How the built-in Windows voice should say it (natural voices such as Firefly's read the plain text)."""
+    for a, b in [("GSTR-2B", "G S T R two B"), ("GSTIN", "G S T I N"), ("GST", "G S T"), ("TDS", "T D S"), ("A2,", "A two,"),
+                 (" AI ", " A I "), (" CA,", " C A,"), ("1.67 crore", "one point six seven crore"), ("1.6 lakh", "one point six lakh")]:
+        text = text.replace(a, b)
+    return text
+
+
+AUDIO_EXT = (".wav", ".mp3", ".m4a", ".aac", ".ogg", ".flac")
+
+
+def voice_files(segs, audio_in, out, ffmpeg):
+    """Normalise every scene's narration to 48 kHz mono WAV at a broadcast loudness (EBU R128, -16 LUFS)."""
+    norm = os.path.join(out, "audio48")
+    os.makedirs(norm, exist_ok=True)
+    for sid, _, _ in segs:
+        src = next((os.path.join(audio_in, sid + e) for e in AUDIO_EXT if os.path.exists(os.path.join(audio_in, sid + e))), None)
+        if not src:
+            raise SystemExit(f"no audio for scene {sid} in {audio_in} (expected {sid}.mp3 / .wav / .m4a)")
+        subprocess.run([ffmpeg, "-v", "error", "-y", "-i", src, "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
+                        "silenceremove=start_periods=1:start_threshold=-50dB,areverse,loudnorm=I=-16:TP=-1.5:LRA=11",
+                        "-ar", "48000", "-ac", "1", "-c:a", "pcm_s16le", os.path.join(norm, sid + ".wav")], check=True)
+    return norm
 
 
 def wav_len(p):
@@ -327,11 +353,13 @@ def wav_len(p):
         return w.getnframes() / w.getframerate()
 
 
-def assemble(out, shots, segs, ffmpeg):
-    audio_dir = os.path.join(out, "audio")
-    jsonio.save([{"id": sid, "say": say} for sid, _, say in segs], os.path.join(out, "segments.json"))
-    subprocess.run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", os.path.join(HERE, "tts.ps1"),
-                    "-Script", os.path.join(out, "segments.json"), "-OutDir", audio_dir], check=True)
+def assemble(out, shots, segs, ffmpeg, audio_in=None):
+    if not audio_in:  # built-in Windows voice
+        audio_in = os.path.join(out, "audio")
+        jsonio.save([{"id": sid, "say": speakable(say)} for sid, _, say in segs], os.path.join(out, "segments.json"))
+        subprocess.run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", os.path.join(HERE, "tts.ps1"),
+                        "-Script", os.path.join(out, "segments.json"), "-OutDir", audio_in], check=True)
+    audio_dir = voice_files(segs, audio_in, out, ffmpeg)
     timeline, srt, t = [], [], 0.0
     pieces = []
     params = None
@@ -387,17 +415,30 @@ def assemble(out, shots, segs, ffmpeg):
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("--out", default=os.path.join(ROOT, "..", "video"))
+    a.add_argument("--audio", help="folder with your own narration per scene (s01.mp3 ... s16.mp3), e.g. from Adobe Firefly")
+    a.add_argument("--reuse", action="store_true", help="reuse the footage already captured in --out (same numbers as before)")
+    a.add_argument("--script-only", action="store_true", help="write voiceover-script.txt for recording elsewhere, then stop")
     o = a.parse_args()
     out = os.path.abspath(o.out)
     os.makedirs(out, exist_ok=True)
     import imageio_ffmpeg
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
     numbers = {}
-    shots = asyncio.run(capture(out, numbers))
+    if o.reuse or o.script_only:
+        numbers = jsonio.load(os.path.join(out, "numbers.json"))
+        shots = jsonio.load(os.path.join(out, "shots.json"))
+    else:
+        shots = asyncio.run(capture(out, numbers))
     ev = jsonio.load(os.path.join(ROOT, "reports", "eval-test.json"))[-1]
     evh = jsonio.load(os.path.join(ROOT, "reports", "eval-test-hard.json"))[-1]
     segs = script(numbers, ev, evh)
-    total = assemble(out, shots, segs, ffmpeg)
+    with open(os.path.join(out, "voiceover-script.txt"), "w", encoding="utf-8") as f:
+        f.write("Narration, one file per scene. Save each as s01.mp3, s02.mp3, ... in one folder.\n\n")
+        for sid, _, say in segs:
+            f.write(f"{sid}\n{say}\n\n")
+    if o.script_only:
+        print(os.path.join(out, "voiceover-script.txt")); return
+    total = assemble(out, shots, segs, ffmpeg, o.audio)
     jsonio.save(numbers, os.path.join(out, "numbers.json"))
     print(f"video: {os.path.join(out, 'munshi-demo.mp4')}  ({total:.0f} s)  client: {numbers['client']}")
 

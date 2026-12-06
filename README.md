@@ -63,7 +63,7 @@ python -m munshi.evals --data data/test                    # reproduce the numbe
 python tools/video/make_video.py --out ../video     # Windows: needs Edge, a Windows voice, and imageio-ffmpeg
 ```
 
-The builder runs the real app on the held-out test set (`MUNSHI_DATA=data/test`) and drives Edge through it with real clicks. A person's answers come from the answer key, as in the evaluation. The builder then runs the real tests and evaluation, narrates each scene with a Windows Indian English voice (Heera), and writes a 1080p MP4 with an `.srt` subtitle file. Nothing on screen is mocked; the narration voice is synthetic.
+The builder runs the real app on the held-out test set (`MUNSHI_DATA=data/test`) and drives Edge through it with real clicks. A person's answers come from the answer key, as in the evaluation. The builder then runs the real tests and evaluation, narrates each scene with a Windows Indian English voice (Heera), and writes a 1080p MP4 with an `.srt` subtitle file. Nothing on screen is mocked; the narration voice is synthetic. To use another voice (for example Adobe Firefly text-to-speech), run with `--script-only` to get `voiceover-script.txt`, record one file per scene (`s01.mp3` …), then `--reuse --audio <folder>`: the footage is kept and each scene is timed to its narration.
 
 ### Optional: Claude
 
