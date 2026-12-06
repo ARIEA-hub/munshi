@@ -5,7 +5,7 @@ from decimal import Decimal
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.environ["MUNSHI_OFFLINE"] = "1"
 
-from munshi import rules, synth
+from munshi import jsonio, rules, synth
 from munshi.guardrails import AuditLog, Masker, PolicyViolation, authorise
 from munshi.agents import intake
 from munshi.agents.bookkeeper import decide_bank_lines
@@ -84,7 +84,8 @@ class Intake(unittest.TestCase):
     def test_bank_balance_gap_is_reported_not_ignored(self):
         d = tempfile.mkdtemp()
         p = os.path.join(d, "bank.csv")
-        open(p, "w").write("Txn Date,Narration,Withdrawal,Deposit,Balance\n01/04/2026,A,100.00,,900.00\n02/04/2026,B,100.00,,700.00\n03/04/2026,C,bad,,600.00\n")
+        with open(p, "w", encoding="utf-8") as fh:
+            fh.write("Txn Date,Narration,Withdrawal,Deposit,Balance\n01/04/2026,A,100.00,,900.00\n02/04/2026,B,100.00,,700.00\n03/04/2026,C,bad,,600.00\n")
         lines, problems = intake.read_bank(p)
         self.assertEqual(len(lines), 2)
         self.assertTrue(any("could not be read" in x for x in problems))
@@ -164,7 +165,7 @@ class EndToEnd(unittest.TestCase):
         cid = sorted(f.clients)[0]
         for p in f.periods(cid):
             r = f.run_month(cid, p)
-            truth = json.load(open(os.path.join(self.tmp, "data", "truth", cid, f"{p}.json")))
+            truth = jsonio.load(os.path.join(self.tmp, "data", "truth", cid, f"{p}.json"))
             self.assertTrue(r["trial_balance"]["balanced"])
             self.assertTrue(all(c["passed"] for c in r["review"]["checks"]), r["review"]["checks"])
             self.assertEqual(r["gstr3b"]["cash_payable"], truth["gst"]["cash_payable"])
