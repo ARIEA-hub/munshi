@@ -22,6 +22,8 @@ People appear only where judgment is needed. Each such decision is routed to the
 | **What people do** | **3.1** decisions per client-month. Most are facts only the client knows (*"was this ₹40,000 your own money or a sale?"*); 0.2 go to the firm's reviewer. |
 | **Safety** | Agents cannot pay, file or message a client; a person approves each of those. Text is masked before any model call. Every action goes into a hash-chained audit trail. When unsure, Munshi holds credit and **never under-states tax**: 0 of 120 held-out months. |
 
+**Demo video:** https://youtu.be/mI-06dmh0kI · **Deck:** [docs/Munshi-pitch-deck.pdf](docs/Munshi-pitch-deck.pdf)
+
 All data is synthetic: fictional businesses, made-up GSTINs with valid checksums. No real person's data is used anywhere.
 
 ---

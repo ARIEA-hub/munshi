@@ -1,5 +1,7 @@
 # YouTube upload kit
 
+**Uploaded:** https://youtu.be/mI-06dmh0kI (unlisted, English subtitles, chapters in the description)
+
 These files are ready to upload in YouTube Studio: **Create → Upload videos**.
 
 | | File |

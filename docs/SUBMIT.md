@@ -5,7 +5,7 @@ The hackathon asks for four things. Status:
 | Required | Where |
 |---|---|
 | Public GitHub repo with a README and setup steps | This folder. Push it to a **new public** repo (steps below). |
-| Demo video link (required) | `docs/media/munshi-demo.mp4` (2:57, narrated): https://github.com/ARIEA-hub/munshi/blob/main/docs/media/munshi-demo.mp4 . For YouTube, see `docs/youtube.md` (title, description with chapters, subtitles, thumbnail). |
+| Demo video link (required) | **https://youtu.be/mI-06dmh0kI** (unlisted, subtitles). Also `docs/media/munshi-demo.mp4`: https://github.com/ARIEA-hub/munshi/blob/main/docs/media/munshi-demo.mp4 . For YouTube, see `docs/youtube.md` (title, description with chapters, subtitles, thumbnail). |
 | Pitch deck link (required) | `docs/Munshi-pitch-deck.pdf` (v4 numbers): https://github.com/ARIEA-hub/munshi/blob/main/docs/Munshi-pitch-deck.pdf |
 | Deployed link (optional) | Skip, or run it locally in the video. The app needs no server setup. |
 
