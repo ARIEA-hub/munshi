@@ -276,7 +276,7 @@ async def capture(out, numbers):
             await b.goto(app, "document.querySelectorAll('.client').length>0")
             await b.js("showEval().then(()=>true)"); await b.wait("document.querySelector('.metric')")
             shots["eval_clean"] = await b.shot(S("eval_clean"), "USP 8 · Held-out results", "Clean papers: 90% booked with no person, 0% wrong, GST exact every month",
-                                               "Every planted problem found", "[...document.querySelectorAll('.card')][0].querySelectorAll('.metric')")
+                                               f"{round(100 * jsonio.load(os.path.join(ROOT, 'reports', 'eval-test.json'))[-1]['trap_recall'], 1)}% of planted problems found before any person", "[...document.querySelectorAll('.card')][0].querySelectorAll('.metric')")
             shots["eval_hard"] = await b.shot(S("eval_hard"), "Safe under stress", "Damaged papers: tax is never understated",
                                               "Other bank formats, unseen merchants, OCR damage on bills",
                                               "[...[...document.querySelectorAll('.card')][1].querySelectorAll('.metric')].filter(m=>/Too low/.test(m.textContent))")
@@ -316,11 +316,51 @@ def script(n, ev, evh):
         ("s13", ["terminal", "terminal_eval"], f"And it is measured: {n['tests']} automated tests, and an evaluation that replays every client "
                                                f"against a hidden answer key, with nine kinds of planted problems."),
         ("s14", ["eval_clean", "eval_hard"], f"On clean held-out papers: {round(100 * ev['autonomy_rate'])} percent of bank lines booked with no person, none wrong, "
-                                             f"every planted problem found, and GST exact in every month. On damaged papers, tax was never understated."),
+                                             f"{round(100 * ev['trap_recall'], 1)} percent of planted problems found, and GST exact in every month. On damaged papers, tax was never understated."),
         ("s15", ["slide8"], "Every test run found real bugs. We fixed them, kept the old reports, and re-tested on fresh data."),
         ("s16", ["slide9", "slide10"], "Plain Python, no setup, Claude optional, every number reproducible. A firm whose cost per client falls with every client. "
                                        "The papers come in, the return goes out, and people only decide."),
     ]
+
+
+import re as _re
+from xml.sax.saxutils import escape as _esc
+
+# Phrases the narration leans into: the claims and numbers a judge should remember.
+STRESS = [r"\d[\d.,]*\s*(?:seconds|percent|crore|lakh|client-months|automated tests)?", r"\bnever\b", r"\bnone wrong\b", r"\bevery planted problem\b",
+          r"\bwhole job\b", r"\bfinished service\b", r"\bonly\b", r"\breal app\b", r"\bhidden answer key\b", r"\bteaches the firm\b",
+          r"\bautomatically\b", r"\breal bugs\b", r"\bfull-stack A I firm\b", r"\bthe accounting firm itself\b", r"\btampering shows\b",
+          r"\bno setup\b", r"\bpeople only decide\b", r"\bseven\b", r"\btwenty\b", r"\bheld-out\b", r"\bfresh data\b"]
+HOOKS = {"Meet Munshi.": "Meet Munshi!", "One click, and all": "One click! And all", "And it is measured:": "And it is measured!",
+         "Every test run found real bugs.": "Every test run found real bugs!"}
+
+
+def expressive(text, lang="en-US", lift=1.0):
+    """SSML for a livelier read: hooks lifted, key claims slowed and stressed, pauses before reveals, a warm falling finish.
+    lift scales the pitch movements: 1.0 is bright and youthful; about 0.5 keeps the energy in pace and volume, which reads more mature."""
+    P = lambda pct: f"{pct * lift:+.0f}%"
+    for a, b in HOOKS.items():
+        text = text.replace(a, b)
+    text = speakable(text)
+    sents = [x for x in _re.split(r"(?<=[.!?])\s+", text.strip()) if x]
+    out = []
+    for i, s in enumerate(sents):
+        last = i == len(sents) - 1
+        body = _esc(s)
+        body = _re.sub("|".join(f"({p})" for p in STRESS),
+                       lambda m: f'<prosody pitch="{P(14)}" rate="-14%" volume="+15%">{m.group(0)}</prosody>', body, flags=_re.I)
+        body = body.replace(":", ':<break time="320ms"/>')
+        if s.endswith("!"):
+            pitch, rate = P(12), "-4%"
+        elif i == 0:
+            pitch, rate = P(7), "+2%"
+        elif last:
+            pitch, rate = P(-6) if lift < 1 else "-3%", "-6%"
+        else:
+            pitch, rate = P(3), "+4%"
+        out.append(f'<prosody pitch="{pitch}" rate="{rate}">{body}</prosody>')
+    return (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="{lang}">'
+            + '<break time="380ms"/>'.join(out) + "</speak>")
 
 
 def speakable(text):
@@ -331,10 +371,19 @@ def speakable(text):
     return text
 
 
+# Voice presets (the samples reviewed for the demo). "bright" is the approved young, expressive US female read.
+VOICES = {
+    "heera":  dict(voice="Heera", rate=1.0, pitch=1.0, lift=None, lang="en-IN", eq=""),
+    "bright": dict(voice="Zira", rate=1.06, pitch=1.12, lift=1.0, lang="en-US",
+                   eq="highpass=f=90,equalizer=f=3200:t=q:w=1.0:g=3,treble=g=2:f=7500,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,"),
+    "mature": dict(voice="Zira", rate=0.98, pitch=0.97, lift=0.5, lang="en-US",
+                   eq="highpass=f=70,equalizer=f=220:t=q:w=1.0:g=2.5,equalizer=f=2800:t=q:w=1.2:g=1.5,treble=g=-1:f=8000,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=150,"),
+}
+
 AUDIO_EXT = (".wav", ".mp3", ".m4a", ".aac", ".ogg", ".flac")
 
 
-def voice_files(segs, audio_in, out, ffmpeg):
+def voice_files(segs, audio_in, out, ffmpeg, eq=""):
     """Normalise every scene's narration to 48 kHz mono WAV at a broadcast loudness (EBU R128, -16 LUFS)."""
     norm = os.path.join(out, "audio48")
     os.makedirs(norm, exist_ok=True)
@@ -343,7 +392,7 @@ def voice_files(segs, audio_in, out, ffmpeg):
         if not src:
             raise SystemExit(f"no audio for scene {sid} in {audio_in} (expected {sid}.mp3 / .wav / .m4a)")
         subprocess.run([ffmpeg, "-v", "error", "-y", "-i", src, "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
-                        "silenceremove=start_periods=1:start_threshold=-50dB,areverse,loudnorm=I=-16:TP=-1.5:LRA=11",
+                        "silenceremove=start_periods=1:start_threshold=-50dB,areverse," + eq + "loudnorm=I=-16:TP=-1.5:LRA=11",
                         "-ar", "48000", "-ac", "1", "-c:a", "pcm_s16le", os.path.join(norm, sid + ".wav")], check=True)
     return norm
 
@@ -353,13 +402,19 @@ def wav_len(p):
         return w.getnframes() / w.getframerate()
 
 
-def assemble(out, shots, segs, ffmpeg, audio_in=None):
-    if not audio_in:  # built-in Windows voice
+def assemble(out, shots, segs, ffmpeg, audio_in=None, preset="bright"):
+    eq = ""
+    if not audio_in:  # built-in Windows voice, directed per phrase with SSML
+        v = VOICES[preset]
         audio_in = os.path.join(out, "audio")
-        jsonio.save([{"id": sid, "say": speakable(say)} for sid, _, say in segs], os.path.join(out, "segments.json"))
+        shutil.rmtree(audio_in, ignore_errors=True)
+        jsonio.save([{"id": sid, "say": speakable(say), **({"ssml": expressive(say, v["lang"], v["lift"])} if v["lift"] else {})}
+                     for sid, _, say in segs], os.path.join(out, "segments.json"))
         subprocess.run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", os.path.join(HERE, "tts.ps1"),
-                        "-Script", os.path.join(out, "segments.json"), "-OutDir", audio_in], check=True)
-    audio_dir = voice_files(segs, audio_in, out, ffmpeg)
+                        "-Script", os.path.join(out, "segments.json"), "-OutDir", audio_in, "-Voice", v["voice"],
+                        "-Rate", str(v["rate"]), "-Pitch", str(v["pitch"])], check=True)
+        eq = v["eq"]
+    audio_dir = voice_files(segs, audio_in, out, ffmpeg, eq)
     timeline, srt, t = [], [], 0.0
     pieces = []
     params = None
@@ -417,6 +472,7 @@ def main():
     a.add_argument("--out", default=os.path.join(ROOT, "..", "video"))
     a.add_argument("--audio", help="folder with your own narration per scene (s01.mp3 ... s16.mp3), e.g. from Adobe Firefly")
     a.add_argument("--reuse", action="store_true", help="reuse the footage already captured in --out (same numbers as before)")
+    a.add_argument("--voice", default="bright", choices=sorted(VOICES), help="built-in voice preset (ignored with --audio)")
     a.add_argument("--script-only", action="store_true", help="write voiceover-script.txt for recording elsewhere, then stop")
     o = a.parse_args()
     out = os.path.abspath(o.out)
@@ -438,7 +494,7 @@ def main():
             f.write(f"{sid}\n{say}\n\n")
     if o.script_only:
         print(os.path.join(out, "voiceover-script.txt")); return
-    total = assemble(out, shots, segs, ffmpeg, o.audio)
+    total = assemble(out, shots, segs, ffmpeg, o.audio, o.voice)
     jsonio.save(numbers, os.path.join(out, "numbers.json"))
     print(f"video: {os.path.join(out, 'munshi-demo.mp4')}  ({total:.0f} s)  client: {numbers['client']}")
 
